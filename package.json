@@ -6,7 +6,7 @@
   "scripts": {
     "dev": "wrangler dev",
     "typecheck": "tsc --noEmit",
-    "test": "node --test tests/markdown.test.js tests/lifecycle.test.js",
+    "test": "node --test tests/*.test.js",
     "test:e2e": "playwright test",
     "build:folders": "python3 scripts/build-folders.py"
   },

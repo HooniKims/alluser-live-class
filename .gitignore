@@ -20,3 +20,4 @@ content/samples/archive/
 # 테스트 (저장소에 올리지 않음)
 tests/
 playwright.config.js
+scripts/contact-*.mjs
