@@ -1,0 +1,3 @@
+# 로컬 개발 전용입니다. .dev.vars로 복사하고 원하는 테스트 암호로 바꾸세요.
+# 실제 운영 비밀번호를 저장하거나 커밋하지 마세요.
+HOST_PASSWORD="local-class-test-only"

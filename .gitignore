@@ -1,0 +1,22 @@
+node_modules/
+.wrangler/
+.dev.vars
+.dev.vars.*
+!.dev.vars.example
+.env*
+test-results/
+playwright-report/
+verification/
+_workspace/
+.DS_Store
+# 내부 작업 문서와 백업 (저장소에 올리지 않음)
+SPEC.md
+NEXT-TASK*.md
+DESIGN-REVIEW.md
+CONTENT-REVIEW.md
+REPORT.md
+content/*backup*.md
+content/samples/archive/
+# 테스트 (저장소에 올리지 않음)
+tests/
+playwright.config.js
