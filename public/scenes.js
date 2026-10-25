@@ -2,6 +2,7 @@ import { escapeHTML as e, inline, promptHTML } from './markdown.js';
 import { parseBlock, value } from './block-data.js';
 import { folders } from './folders.js';
 import { demoHTML, mountDemo } from './demo.js';
+import { introHTML, mountIntro } from './intro.js';
 export { parseBlock } from './block-data.js';
 const replay='<button type="button" class="replay-scene" aria-label="장면 다시 재생">↻ 다시 보기</button>';
 const wrap=(kind,body)=>`<section class="motion-scene ${['windows','break'].includes(kind)?'':'v5-scene'} scene-${kind}" data-scene="${kind}">${replay}${body}</section>`;
@@ -14,12 +15,22 @@ export function sceneHTML(kind, body='', options={}) {
   const d=parseBlock(body),v=key=>value(d,key),r=d.rows;
   if(kind==='break') return wrap(kind,`<div class="break-clock" role="timer" aria-label="휴식 타이머"><svg viewBox="0 0 400 400" aria-hidden="true"><circle cx="200" cy="200" r="184"/><circle class="break-progress" cx="200" cy="200" r="184" pathLength="100"/></svg><div><span>5분 쉬어 가요</span><b>05:00</b><p class="break-status">정지 상태 · 강사가 시작하면 함께 흘러가요</p></div></div>`);
   if(kind==='windows') return wrap(kind,`<div class="window-layout"><div class="mini-window meeting-window"><div class="window-bar">화상회의</div><div class="meeting-person"><span>강사</span></div><span class="window-foot">설명 듣기</span></div><div class="mini-window platform-window"><div class="window-bar">라이브 클래스</div><div class="mini-prompt"><i></i><i></i><b>복사 ↗</b></div><span class="window-foot">자료와 실습 카드</span></div><div class="mini-window app-window"><div class="window-bar">ChatGPT 앱 · Work</div><div class="mini-result"><b>붙여넣기</b><span>✓ 파일 열기</span></div><span class="window-foot">맡기고 검토하기</span></div></div><svg class="scene-cursor" viewBox="0 0 40 48" aria-hidden="true"><path d="M4 3L33 29L20 30L15 43Z"/><circle cx="8" cy="9" r="7"/></svg><div class="window-route">${['복사','붙여넣기','확인','체크인'].map((s,i)=>`<span><small>${i+1}</small>${s}${i<3?'<i>→</i>':''}</span>`).join('')}</div>`);
+  if(['everyday','personalize'].includes(kind))return wrap(kind,introHTML(kind,d));
   if(kind==='demo')return wrap(kind,demoHTML(d,options));
   if(kind==='hero')return wrap(kind,`<div class="hero-kicker">${inline(v('kicker'))}</div><div class="hero-line"><span class="hero-rise"><span class="hero-latin">${inline(v('line1'))}</span></span></div><div class="hero-line"><span class="hero-rise">${inline(v('line2'))}</span></div><div class="hero-outcomes">${(d.fields.item || []).map((x,i)=>`<div class="outcome"><span class="outcome-number">0${i+1}</span><span>${inline(x)}</span></div>`).join('')}</div>`);
   if(kind==='chapter')return wrap(kind,`<div class="chapter-camera"><span class="chapter-number">${e(v('number'))}</span><svg class="chapter-shape" viewBox="0 0 240 240" aria-hidden="true"><path d="M120 20 C175 20 220 65 220 120 C220 175 175 220 120 220 C65 220 20 175 20 120 C20 65 65 20 120 20Z"/></svg><div class="chapter-copy"><p>${inline(v('sub'))}</p><h2>${inline(v('title'))}</h2></div></div>`);
   if(kind==='compare')return wrap(kind,`<div class="compare-diagram"><section><div class="lane-label"><b>Chat</b></div><div class="scene-input">${inline(v('ask'))}</div><div class="chat-answer">${inline(v('chat'))}<div class="text-lines"><i></i><i></i><i></i></div></div><p class="compare-ending">${inline(v('chatEnd'))}</p></section><section><div class="lane-label"><b>Work</b></div><div class="scene-input">${inline(v('ask'))}</div><div class="work-plan">${v('work').split('|').map(x=>`<div><span>✓</span>${inline(x.trim())}</div>`).join('')}</div><div class="work-progress"><span></span></div><div class="work-file">${inline(v('workEnd'))}</div></section></div>${cap(v('caption'))}`);
   if(kind==='define')return wrap(kind,`<div class="definition"><div class="definition-lines">${d.lines.map((line,i)=>`<div class="definition-line"><small>0${i+1}</small><span>${inline(line).replace(/<strong>(.*?)<\/strong>/g,'<strong class="weight-sweep"><span>$1</span><b aria-hidden="true">$1</b></strong>')}</span></div>`).join('')}</div><p class="definition-sentence">${d.lines.map(inline).join(' ')}</p></div>`);
-  if(kind==='evolution')return wrap(kind,`<div class="evolution-meter"><span>나</span><div><i></i></div><span>AI</span></div><svg class="evolution-line" viewBox="0 0 400 180" aria-hidden="true"><path d="M80 40 H320 V120 H80 Z M285 75 A15 15 0 1 1 255 75 A15 15 0 1 1 285 75 L300 105"/></svg><div class="evolution-stages">${r.map((x,i)=>`<article><small>0${i+1}</small><h2>${inline(x[0])}</h2><p>${inline(x[1])}</p><b>${inline(x[2])}</b></article>`).join('')}</div>`);
+  if(kind==='evolution') {
+    // Independent integer-grid icons: never interpolate incompatible path topology.
+    const icons=[
+      'M80 44 H320 V132 H80 Z M112 68 H224 M112 88 H200 M274 68 A18 18 0 1 1 274 104 A18 18 0 1 1 274 68 M288 100 L306 118',
+      'M96 28 H304 V124 H216 L176 156 V124 H96 Z M132 64 H268 M132 88 H232',
+      'M128 52 H272 V144 H128 Z M200 28 V52 M184 28 H216 M160 84 H176 M224 84 H240 M168 116 H232 M104 76 H128 M272 76 H296 M104 76 V120 M296 76 V120',
+      'M132 52 C168 16 240 20 272 56 M248 56 H272 V32 M272 128 C232 164 160 160 128 124 M128 148 V124 H152 M168 88 L192 112 L232 68'
+    ];
+    return wrap(kind,`<div class="evolution-meter"><span>나</span><div><i></i></div><span>AI</span></div><svg class="evolution-line" viewBox="0 0 400 180" aria-hidden="true">${icons.map((d,i)=>`<path class="evolution-icon" data-icon="${i}" d="${d}" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" vector-effect="non-scaling-stroke"/>`).join('')}</svg><div class="evolution-stages">${r.map((x,i)=>`<article><small>0${i+1}</small><h2>${inline(x[0])}</h2><p>${inline(x[1])}</p><b>${inline(x[2])}</b></article>`).join('')}</div>`);
+  }
   if(kind==='anatomy')return wrap(kind,`<div class="anatomy-tools"><button class="anatomy-toggle" aria-expanded="false">분해</button><span>부품을 눌러 설명을 읽어요.</span></div><div class="anatomy-device" data-expanded="false"><svg class="anatomy-leaders" aria-hidden="true">${r.map(()=>'<path pathLength="1"/>').join('')}</svg><div class="anatomy-core"><small>일을 해내는</small><b>에이전트</b></div>${r.map((x,i)=>`<button class="anatomy-part" data-part="${i}" aria-pressed="false"><span class="part-plate"><small>0${i+1}</small><b>${inline(x[0])}</b></span><span class="part-label"><b>${inline(x[1])}</b><span>${inline(x[2])}</span></span></button>`).join('')}</div><div class="anatomy-detail" aria-live="polite">${inline(r[0]?.[2] || '')}</div>`);
   if(kind==='agentlog')return wrap(kind,`<div class="agent-hud"><ol class="agent-lines">${r.map((x,i)=>`<li data-tag="${e(x[0])}"><time>00:${String(i*3).padStart(2,'0')}</time><b>${e(x[0])}</b><span>${inline(x[1])}</span></li>`).join('')}</ol><div class="agent-action"><svg class="agent-ring" viewBox="0 0 140 140" aria-hidden="true"><circle cx="70" cy="70" r="62"/><circle class="agent-progress" cx="70" cy="70" r="62" pathLength="100"/></svg><div class="agent-picture" data-picture="folder"><i></i><i></i><i></i><b>✓</b></div><span class="agent-counter">10 / 10</span><div class="agent-report">${inline(r.at(-1)?.[1] || '')}</div></div></div>${cap(v('caption'))}`);
   if(kind==='autonomy')return wrap(kind,`<div class="autonomy-levels">${r.map((x,i)=>`<button data-level="${i+1}" aria-pressed="${String(x[0]===v('today'))}"><small>${e(x[0])}${x[0]===v('today')?' · 오늘':''}</small><b>${inline(x[1])}</b><span>${inline(x[2])}</span></button>`).join('')}</div><label class="autonomy-slider">맡길 단계<input type="range" min="1" max="${r.length}" value="${e(v('today') || '1')}" aria-label="맡길 단계"></label><div class="autonomy-ratio"><span>나</span><div><i></i></div><span>AI</span></div>`);
@@ -67,7 +78,7 @@ export function mountScenes(root, reduced=false, options={}) {
     });
   }
   function play(scene) {
-    if(scene.dataset.scene==='demo'){demos.find(x=>x.element===scene)?.restart();return;}
+    if(['demo','everyday','personalize'].includes(scene.dataset.scene)){demos.find(x=>x.element===scene)?.restart();return;}
     contexts.get(scene)?.revert();
     scene.dataset.playing=reduced?'final':'playing';
     const ctx=gsap.context(()=>{
@@ -84,9 +95,14 @@ export function mountScenes(root, reduced=false, options={}) {
       }
       if(k==='compare'){enter('.scene-input');enter('.chat-answer',.7);enter('.work-plan>div',1,{x:55,stagger:.55});tl.from(q('.work-progress span'),{scaleX:0,duration:2},1);enter('.work-file',3.6,{x:100,y:20,ease:'back.out(1.4)'});enter('.compare-ending,.scene-caption',4.3);}
       if(k==='evolution'){
-        const shapes=['M65 30 H335 V125 H230 L190 155 V125 H65 Z','M170 145 V70 C170 50 190 50 190 70 V30 C190 10 210 10 210 30 V65 C210 40 230 40 230 65 V75 C230 50 250 50 250 75 V100 C250 140 225 160 200 160 Z','M110 75 A90 65 0 1 1 185 155 M185 155 L215 125 M185 155 L220 160 M110 75 L80 90 M110 75 L115 40'];
+        const icons=q('.evolution-icon');
+        tl.set(icons,{opacity:0,scale:.96,svgOrigin:'200 90'},0).set(icons[0],{opacity:1,scale:1},0);
         q('.evolution-stages article').forEach((el,i)=>{tl.fromTo(el,{opacity:.24,y:12},{opacity:1,y:0,duration:.7},i*1.35);if(i<3)tl.to(el,{opacity:.4,duration:.6},(i+1)*1.35);});
-        shapes.forEach((d,i)=>tl.to(q('.evolution-line path'),{morphSVG:d,duration:1.2},(i+1)*1.35));tl.fromTo(q('.evolution-meter i'),{xPercent:0},{xPercent:300,duration:5,ease:'power3.inOut'},0);tl.to(q('.evolution-stages article'),{opacity:1,duration:.5},5);
+        icons.slice(1).forEach((icon,i)=>{
+          tl.to(icons[i],{opacity:0,scale:1.04,duration:.6},(i+1)*1.35);
+          tl.to(icon,{opacity:1,scale:1,duration:.6},(i+1)*1.35);
+        });
+        tl.fromTo(q('.evolution-meter i'),{xPercent:0},{xPercent:300,duration:5,ease:'power3.inOut'},0);tl.to(q('.evolution-stages article'),{opacity:1,duration:.5},5);
       }
       if(k==='anatomy'){delete scene.querySelector('.anatomy-device').dataset.layout;anatomy(scene,state.expanded,state.selected,true);}
       if(k==='agentlog'){
@@ -110,7 +126,7 @@ export function mountScenes(root, reduced=false, options={}) {
     },scene);contexts.set(scene,ctx);
   }
   for(const scene of scenes){
-    if(scene.dataset.scene==='demo'){const demo=mountDemo(scene,reduced,options);demos.push(demo);cleanups.push(()=>demo.dispose());}
+    if(['demo','everyday','personalize'].includes(scene.dataset.scene)){const demo=scene.dataset.scene==='demo'?mountDemo(scene,reduced,options):mountIntro(scene,reduced,options);demos.push(demo);cleanups.push(()=>demo.dispose());}
     else play(scene);
     if(scene.dataset.scene==='anatomy'){const observer=new ResizeObserver(()=>anatomy(scene,state.expanded,state.selected,true));observer.observe(scene.querySelector('.anatomy-device'));cleanups.push(()=>observer.disconnect());}
     const click=event=>{

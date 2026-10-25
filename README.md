@@ -74,13 +74,14 @@ E2E는 실제 로컬 Wrangler에 강사 1명·참가자 2명 이상의 브라우
 | `src/index.ts` | HTTP 라우팅, 수업 DO, WebSocket, storage, alarm |
 | `src/auth.ts` | 비밀번호 비교, HMAC 서명 강사 세션 |
 | `public/app.js` | 입장·강사·참가자 화면, 자동 재연결 |
-| `public/scenes.js` | 여섯 모션 장면과 재생·모션 감소 처리 |
+| `public/scenes.js` | 원고 블록별 모션 장면과 재생·모션 감소 처리 |
+| `public/intro.js` · `public/round8.css` | 1부 도입 두 장의 반복 고리·설정 조립 장면 |
 | `src/samples.ts` | 샘플 SSR·TXT·강사 답안 접근 제한 |
 | `content/samples/` | S0~S11 가상 자료 마크다운 원본 |
 | `public/markdown.js` | 서버/브라우저 공용 경량 파서 |
 | `public/styles.css` | 반응형, 다크 모드, 모션 및 reduced motion |
 | `public/fonts/` | Paperlogy 9개 굵기 WOFF2, OFL, 출처·해시 |
-| `content/lecture.md` | 20장·120분 강의와 강사 메모 |
+| `content/lecture.md` | 31장·124분 강의와 강사 메모 |
 | `DEPLOY.md` | 사용자가 직접 수행하는 배포 절차 |
 
 WebSocket은 `state.acceptWebSocket`과 attachment를 사용합니다. 서버 타이머를 두지 않고, heartbeat는 Hibernation 자동 응답을 사용합니다.
@@ -148,3 +149,14 @@ npm run test:e2e
 ```
 
 전체 E2E에는 20장 × 4개 화면(강사 1440×900, 참가자 1366×768·760×860·390×844 다크)의 캡처와 가로 넘침·고정 바·토스트 겹침 검사, 6개 모션 장면의 3프레임 캡처가 포함됩니다. 결과는 `verification/v2/`, 측정값은 `manifest.json`에 저장됩니다. 화면만 다시 검증하려면 `npx playwright test tests/verification-v2.spec.js`를 실행합니다. 기존 300명 정원·권한·재연결·종료 검증도 유지합니다.
+
+
+## 8차 도입 장면
+
+현재 원고는 31장·124분이에요. 1부 시작 뒤, “같은 부탁, 다른 반응” 앞에 `everyday`(18초)와 `personalize`(15초)를 추가했어요. 기존 120분 원고에 도입 4분을 더하고 이후 강사 노트의 시간대를 맞췄어요.
+
+두 장은 기존 `demo` WebSocket 상태의 위치·재생 여부·속도·서버 기준 시각을 공유해요. 강사의 다시 보기는 함께 재생하고, 참가자의 다시 보기는 개인 재생으로 전환해요. “선생님과 함께 보기”로 복귀하며, 모션 감소 설정에서는 최종 상태를 표시해요.
+
+OpenAI SVG는 공식 ZIP 원본을 `public/brand/`에 그대로 저장했어요. Claude는 공식 배포 SVG를 확보하지 못해 서비스명 텍스트를 사용해요. 출처와 해시는 `public/brand/SOURCES.md`에 기록했고 해당 문서는 정적 자산 배포에서 제외했어요.
+
+로컬 테스트 파일이 있는 작업 환경에서는 `npx playwright test tests/round8.spec.js`로 세 화면 크기의 시작·중간·끝 다크 캡처, 로고 확대, 재생 동기화·재접속·모션 감소·대비 검사를 재생성해요. 결과는 `verification/round8/index.html`과 `manifest.json`에 남아요. 테스트·검증 산출물·REPORT는 기존 `.gitignore` 정책대로 로컬에 보관해요.

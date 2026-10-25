@@ -1,5 +1,5 @@
 // Preserve authored text; repeated fields (shot, item, q) stay in source order.
-export const sceneKinds = ['hero','chapter','compare','define','evolution','anatomy','agentlog','autonomy','flip','sort','usecases','formula','decide','watch','rules','download','findings','skill','mywork','flow','demo','windows','break'];
+export const sceneKinds = ['everyday','personalize','hero','chapter','compare','define','evolution','anatomy','agentlog','autonomy','flip','sort','usecases','formula','decide','watch','rules','download','findings','skill','mywork','flow','demo','windows','break'];
 export function parseBlock(body) {
   const fields = Object.create(null), rows = [], lines = [];
   let fenced = false;
@@ -14,4 +14,5 @@ export function parseBlock(body) {
 }
 export const value = (data,key) => data.fields[key]?.[0] || '';
 export function demoDurations(data) { return (data.fields.shot || []).map((_,i) => (value(data,'id') === 'practice1' ? [6,6,8,8,6,14,8] : [7,8,10,9,14,8])[i] || 8); }
-export function demoLength(data) { return demoDurations(data).reduce((a,b)=>a+b,0); }
+export const isSyncedScene = kind => ['demo','everyday','personalize'].includes(kind);
+export function demoLength(data) { if(value(data,'id')==='intro-everyday')return 18;if(value(data,'id')==='intro-personalize')return 15;return demoDurations(data).reduce((a,b)=>a+b,0); }

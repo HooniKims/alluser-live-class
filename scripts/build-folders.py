@@ -4,7 +4,7 @@ import json
 import zipfile
 
 ROOT = Path(__file__).resolve().parents[1]
-names = {'F1': '늘봄초_4학년_체험학습', 'F2': '늘봄초_5학년_운동회'}
+names = {'F1': '늘봄초_4학년_체험학습', 'F2': '늘봄중_2학년_체육대회'}
 destination = ROOT / 'public/downloads'
 destination.mkdir(parents=True, exist_ok=True)
 manifest = {}

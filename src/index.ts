@@ -1,5 +1,5 @@
 import { museumResponse } from './museum';
-import { demoLength, value } from '../public/block-data.js';
+import { demoLength, value, isSyncedScene } from '../public/block-data.js';
 import lecture from '../content/lecture.md';
 import { DurableObject } from 'cloudflare:workers';
 import { splitSlides, stripNotes } from '../public/markdown.js';
@@ -103,8 +103,8 @@ type Checkin = 'done'|'help';
 type HelpReason = '자료'|'실행'|'파일'|'스킬';
 interface Timer { endAt:number; duration:number; }
 interface DemoState {id:string;position:number;playing:boolean;speed:number;at:number;}
-interface Room { demo?:DemoState|null; anatomy?:{expanded:boolean;selected:number}|null; code:string; index:number; reveal:number; maxVisited:number; expires:number; ended:boolean; pointer:{element:string;at:number}|null; timer?:Timer|null; slideStartedAt?:number; }
-interface Person { name:string; checks:Record<string,Checkin>; reasons?:Record<string,HelpReason>; }
+interface Room { revealEnabled?:boolean; demo?:DemoState|null; anatomy?:{expanded:boolean;selected:number}|null; code:string; index:number; reveal:number; maxVisited:number; expires:number; ended:boolean; pointer:{element:string;at:number}|null; timer?:Timer|null; slideStartedAt?:number; }
+interface Person { name:string; checks:Record<string,Checkin>; reasons?:Record<string,HelpReason>; helpAt?:Record<string,number>; }
 interface Session { role:'host'|'student'; id:string; name:string; token:string; active:boolean; window:number; messages:number; }
 
 export class Classroom extends DurableObject<Env> {
@@ -126,10 +126,11 @@ export class Classroom extends DurableObject<Env> {
   private snapshot(session:Session) {
     const room=this.room!;
     const present=this.participants();
-    const common={type:'state',code:room.code,index:room.index,reveal:room.reveal,maxVisited:room.maxVisited,pointer:room.pointer,connected:present.size,expires:room.expires,timer:room.timer || null,serverNow:Date.now(),slideStartedAt:room.slideStartedAt || null,demo:room.demo || null,anatomy:room.anatomy || null};
+    const common={type:'state',code:room.code,index:room.index,reveal:room.reveal,revealEnabled:!!room.revealEnabled,maxVisited:room.maxVisited,pointer:room.pointer,connected:present.size,expires:room.expires,timer:room.timer || null,serverNow:Date.now(),slideStartedAt:room.slideStartedAt || null,demo:room.demo || null,anatomy:room.anatomy || null};
     if(session.role==='host') {
-      const roster=[...this.people.entries()].map(([key,p])=>({name:p.name,online:present.has(key.slice(7)),status:p.checks[String(room.index)] || null,reason:p.reasons?.[String(room.index)] || null}));
-      return {...common,roster,counts:{done:roster.filter(p=>p.status==='done').length,help:roster.filter(p=>p.status==='help').length,total:this.people.size},helpNames:roster.filter(p=>p.status==='help').map(p=>p.name)};
+      const roster=[...this.people.entries()].map(([key,p])=>({id:key.slice(7),name:p.name,online:present.has(key.slice(7)),status:p.checks[String(room.index)] || null,reason:p.reasons?.[String(room.index)] || null}));
+      const helpRequests=[...this.people.entries()].flatMap(([key,p])=>Object.entries(p.checks).filter(([,status])=>status==='help').map(([index])=>({id:key.slice(7),name:p.name,index:Number(index),reason:p.reasons?.[index] || '',at:p.helpAt?.[index] || 0})));
+      return {...common,roster,helpRequests,counts:{done:roster.filter(p=>p.status==='done').length,help:roster.filter(p=>p.status==='help').length,total:this.people.size},helpNames:roster.filter(p=>p.status==='help').map(p=>p.name)};
     }
     const person=this.people.get(`person:${session.id}`);
     return {...common,checks:person?.checks || {},reasons:person?.reasons || {}};
@@ -184,7 +185,7 @@ export class Classroom extends DurableObject<Env> {
       if(role==='host' && active.filter(ws=>(ws.deserializeAttachment() as Session).role==='host').length>=5) return fail('강사 창은 최대 5개까지 열 수 있습니다.',429);
       if(duplicate) {const old=duplicate.deserializeAttachment() as Session;old.active=false;duplicate.serializeAttachment(old);duplicate.close(4001,'다른 창에서 연결했습니다.');}
       if(role==='student') {
-        const person={name,checks:existing?.checks || {},reasons:existing?.reasons || {}};
+        const person={name,checks:existing?.checks || {},reasons:existing?.reasons || {},helpAt:existing?.helpAt || {}};
         this.people.set(`person:${id}`,person);await this.state.storage.put(`person:${id}`,person);
       }
       const [client,server]=Object.values(new WebSocketPair());
@@ -206,23 +207,30 @@ export class Classroom extends DurableObject<Env> {
       let data:Record<string,unknown>;
       try{data=JSON.parse(message);if(!data || typeof data!=='object' || Array.isArray(data) || typeof data.type!=='string') throw new Error();}
       catch{this.send(ws,{type:'error',message:'올바르지 않은 메시지입니다.'});return;}
-      const hostActions=['move','reveal','pointer','end','timer','demo','anatomy'];
+      const hostActions=['move','reveal','pointer','end','timer','demo','anatomy','resolveHelp'];
       if(hostActions.includes(String(data.type))) {
         if(session.role!=='host' || !await verifyToken(session.token,this.env.HOST_PASSWORD)) {this.send(ws,{type:'error',message:'강사 권한이 필요합니다.'});return;}
         if(data.type==='end') {await this.end();return;}
+        if(data.type==='resolveHelp') {
+          if(typeof data.id!=='string' || !Number.isInteger(data.index))return;
+          const person=this.people.get(`person:${data.id}`),key=String(data.index);
+          if(!person || person.checks[key]!=='help' || (person.helpAt?.[key] || 0)!==data.at)return;
+          delete person.checks[key];delete person.reasons?.[key];delete person.helpAt?.[key];
+          await this.state.storage.put(`person:${data.id}`,person);this.broadcast();return;
+        }
         if(data.type==='move') {
           if(!Number.isInteger(data.index) || Number(data.index)<0 || Number(data.index)>=slides.length) {this.send(ws,{type:'error',message:'슬라이드 범위를 확인해 주세요.'});return;}
           if(this.room.index!==Number(data.index)) {
             this.room.slideStartedAt=Date.now();
-            const demo=slides[Number(data.index)].scenes.find((s:{kind:string})=>s.kind==='demo');
+            const demo=slides[Number(data.index)].scenes.find((s:{kind:string})=>isSyncedScene(s.kind));
             this.room.demo=demo?{id:value(demo.data,'id'),position:0,playing:true,speed:1,at:Date.now()}:null;
             this.room.anatomy={expanded:false,selected:0};
           }
-          this.room.index=Number(data.index);this.room.reveal=slides[this.room.index].steps;
+          this.room.revealEnabled=false;this.room.index=Number(data.index);this.room.reveal=slides[this.room.index].steps;
           this.room.maxVisited=Math.max(this.room.maxVisited,this.room.index);this.room.pointer=null;
         }
         if(data.type==='demo') {
-          const demo=slides[this.room.index].scenes.find((s:{kind:string})=>s.kind==='demo');
+          const demo=slides[this.room.index].scenes.find((s:{kind:string})=>isSyncedScene(s.kind));
           if(!demo || data.id!==value(demo.data,'id') || typeof data.position!=='number' || !Number.isFinite(data.position) || data.position<0 || data.position>demoLength(demo.data) || typeof data.playing!=='boolean' || ![.75,1].includes(Number(data.speed)) || typeof data.speed!=='number') return;
           this.room.demo={id:String(data.id),position:data.position,playing:data.playing,speed:data.speed,at:Date.now()};
         }
@@ -233,6 +241,8 @@ export class Classroom extends DurableObject<Env> {
         if(data.type==='reveal') {
           if(!Number.isInteger(data.reveal) || Number(data.reveal)<0 || Number(data.reveal)>slides[this.room.index].steps) return;
           this.room.reveal=Number(data.reveal);
+          this.room.revealEnabled=slides[this.room.index].steps>1 && (typeof data.enabled==='boolean'?data.enabled:data.reveal!==slides[this.room.index].steps);
+          if(!this.room.revealEnabled)this.room.reveal=slides[this.room.index].steps;
         }
         if(data.type==='pointer') {
           if(typeof data.element!=='string' || !/^(title|e\d+)$/.test(data.element)) return;
@@ -257,7 +267,8 @@ export class Classroom extends DurableObject<Env> {
         const person=this.people.get(`person:${session.id}`)!;
         const key=String(data.index);
         if(data.status==='help' && !['자료','실행','파일','스킬'].includes(String(data.reason))) {this.send(ws,{type:'error',message:'도움이 필요한 이유를 골라 주세요.'});return;}
-        person.reasons ||= {};
+        person.reasons ||= {};person.helpAt ||= {};
+        if(data.status==='help')person.helpAt[key] ||= Date.now();else delete person.helpAt[key];
         if(data.status==='help')person.reasons[key]=data.reason as HelpReason;else delete person.reasons[key];
         // Set the desired status rather than toggling server-side: retries are idempotent.
         if(data.status===null) delete person.checks[key]; else person.checks[key]=data.status as Checkin;
