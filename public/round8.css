@@ -4,10 +4,9 @@
 .intro-services{display:grid;grid-template-columns:1fr 1fr;gap:16px}
 .intro-service{padding:15px 20px;border-radius:14px;border-top:4px solid #10a37f;background:#fff;color:#171717}
 .intro-service header{display:flex;align-items:center;gap:12px;min-height:38px}
-.intro-service header img{display:block;object-fit:contain;width:36px;height:36px;margin-right:4px}
+.intro-service header img{display:block;object-fit:contain;width:auto;height:36px;margin-right:4px}
 .intro-service header b{font-size:26px}.intro-service header span{margin-left:auto;font-size:14px}
 .intro-service.service-claude{background:#f5f0e8;color:#2a211c;border-color:#d97757}
-.claude-wordmark{font-family:Georgia,serif;letter-spacing:-1px;font-size:32px!important}
 .slide .intro-service p{font-size:18px;margin:10px 0 0}
 .slide .intro-context{font-size:14px;margin:12px 0;color:var(--muted)}
 .intro-paths{display:grid;grid-template-columns:.85fr 1.15fr;gap:28px}

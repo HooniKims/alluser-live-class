@@ -40,7 +40,7 @@
 }
 .intro-service{padding:8px 12px}
 .intro-service header{gap:8px;min-height:36px;line-height:1.1}
-.intro-service header img{width:28px;height:28px;margin-right:0}
+.intro-service header img{width:auto;height:28px;flex-shrink:0;margin-right:0}
 .scene-everyday .intro-camera{position:relative;max-width:none;--ring-diameter:224px}
 /* At desktop size both ellipses have a 224px diameter. Labels sit 8px
    outside the visible ring bounds; side labels share a 44px, centred box. */
