@@ -19,6 +19,10 @@ export function sceneHTML(kind, body='', options={}) {
   if(kind==='demo')return wrap(kind,demoHTML(d,options));
   if(kind==='hero')return wrap(kind,`<div class="hero-kicker">${inline(v('kicker'))}</div><div class="hero-line"><span class="hero-rise"><span class="hero-latin">${inline(v('line1'))}</span></span></div><div class="hero-line"><span class="hero-rise">${inline(v('line2'))}</span></div><div class="hero-outcomes">${(d.fields.item || []).map((x,i)=>`<div class="outcome"><span class="outcome-number">0${i+1}</span><span>${inline(x)}</span></div>`).join('')}</div>`);
   if(kind==='chapter')return wrap(kind,`<div class="chapter-camera"><span class="chapter-number">${e(v('number'))}</span><svg class="chapter-shape" viewBox="0 0 240 240" aria-hidden="true"><path d="M120 20 C175 20 220 65 220 120 C220 175 175 220 120 220 C65 220 20 175 20 120 C20 65 65 20 120 20Z"/></svg><div class="chapter-copy"><p>${inline(v('sub'))}</p><h2>${inline(v('title'))}</h2></div></div>`);
+  if(kind==='team')return wrap(kind,`<div class="team-stage"><section class="solo-work"><h2>${inline(v('single'))}</h2><div class="task-window"><header><span class="window-dots" aria-hidden="true">● ● ●</span>한 AI의 작업 창</header><ol>${r.map(x=>`<li class="solo-line"><b>${inline(x[0])}</b><span>${inline(x[1])}</span></li>`).join('')}</ol><footer>같은 AI가 다음 단계를 이어 가요.</footer></div></section><section class="team-work"><h2>${inline(v('team'))}</h2><div class="team-chain">${r.map((x,i)=>`<div class="role-window"><header><span class="role-dots" aria-hidden="true">● ● ●</span>${inline(x[2])}</header><div class="handoff-file"><span class="sheet-icon" aria-hidden="true"></span>${inline(x[3] || '')}</div></div>${i<r.length-1?'<div class="handoff-arrow" aria-label="다음 담당에게 파일 전달"><i class="sheet-icon transfer-token" aria-hidden="true"></i>↓ <span>파일 전달</span></div>':''}`).join('')}</div></section></div>${cap(v('caption'))}`);
+  if(kind==='results')return wrap(kind,`<div class="result-folder"><header class="folder-path"><span class="folder-icon" aria-hidden="true"></span><b>${inline(v('folder'))}</b></header><p class="preview-notice">${inline(v('notice'))}</p><div class="file-previews">${r.map(x=>`<article class="file-preview"><header><span class="sheet-icon" aria-hidden="true"></span><h2>${inline(x[0])}</h2></header><div class="file-paper"><h3>${inline(x[1])}</h3>${x.slice(2).map(line=>`<p>${inline(line)}</p>`).join('')}</div></article>`).join('')}</div></div>${cap(v('caption'))}`);
+  if(kind==='revision')return wrap(kind,`<p class="revision-issue">${inline(v('issue'))}</p><div class="revision-stage"><section class="rule-editor"><header><span>${inline(v('file'))}</span><span class="rule-saved">✓ 검토 · 저장</span></header><div class="rule-code"><strong class="rule-title"># ${inline(v('title'))}</strong><div class="rule-context"><span class="rule-section">## 할 일</span><span>${inline(v('task'))}</span></div><span class="rule-section">## 확인 기준</span><div class="removed-rule"><span aria-hidden="true">−</span><del>${inline(v('old'))}</del></div><div class="added-rule"><span aria-hidden="true">＋</span><ins>${inline(v('new'))}</ins></div><span class="rule-unchanged">− ${inline(v('keep'))}</span></div></section><div class="revision-arrow" aria-label="새 자료에서 적용 확인">→</div><section class="revised-results"><header><span class="folder-icon" aria-hidden="true"></span>${inline(v('folder'))}</header>${r.map(x=>`<div class="revised-file"><b><span class="sheet-icon" aria-hidden="true"></span>${inline(x[0])}</b><p>${inline(x[1])}</p></div>`).join('')}<span class="verified-rule">✓ 새 자료와 대조</span></section></div>${cap(v('caption'))}`);
+  if(kind==='worksheet')return wrap(kind,`<form class="work-sheet" data-sheet="${e(v('id'))}"><header><h2>${inline(v('heading'))}</h2><span>이 탭에만 저장돼요</span></header><p class="sheet-intro">${inline(v('intro'))}</p><div class="sheet-fields">${r.map((x,i)=>`<label class="sheet-row"><span class="sheet-label">${inline(x[0])}</span><span class="sheet-answer"><span class="sheet-question">${inline(x[1])}</span><input type="text" data-answer="${i}" aria-label="${e(x[0])}" placeholder="${e(x[2] || '')}" maxlength="100" autocomplete="off"></span></label>`).join('')}</div></form>${cap(v('caption'))}`);
   if(kind==='compare')return wrap(kind,`<div class="compare-diagram"><section><div class="lane-label"><b>Chat</b></div><div class="scene-input">${inline(v('ask'))}</div><div class="chat-answer">${inline(v('chat'))}<div class="text-lines"><i></i><i></i><i></i></div></div><p class="compare-ending">${inline(v('chatEnd'))}</p></section><section><div class="lane-label"><b>Work</b></div><div class="scene-input">${inline(v('ask'))}</div><div class="work-plan">${v('work').split('|').map(x=>`<div><span>✓</span>${inline(x.trim())}</div>`).join('')}</div><div class="work-progress"><span></span></div><div class="work-file">${inline(v('workEnd'))}</div></section></div>${cap(v('caption'))}`);
   if(kind==='define')return wrap(kind,`<div class="definition"><div class="definition-lines">${d.lines.map((line,i)=>`<div class="definition-line"><small>0${i+1}</small><span>${inline(line).replace(/<strong>(.*?)<\/strong>/g,'<strong class="weight-sweep"><span>$1</span><b aria-hidden="true">$1</b></strong>')}</span></div>`).join('')}</div><p class="definition-sentence">${d.lines.map(inline).join(' ')}</p></div>`);
   if(kind==='evolution') {
@@ -57,10 +61,10 @@ export function mountScenes(root, reduced=false, options={}) {
     scene.querySelector('.anatomy-toggle').textContent=expanded?'조립':'분해';scene.querySelector('.anatomy-toggle').setAttribute('aria-expanded',String(expanded));
     parts.forEach((part,i)=>part.setAttribute('aria-pressed',String(selected===i)));
     scene.querySelector('.anatomy-detail').textContent=[...(parts[selected]?.querySelector('.part-label').children || [])].map(el=>el.textContent).join(' · ');
-    const w=device.clientWidth,mobile=w<650,key=`${expanded}:${w}`;
+    const w=device.clientWidth,mobile=matchMedia('(max-width:600px)').matches||w<480,key=`${expanded}:${w}`;
     if(device.dataset.layout===key)return;
     device.dataset.layout=key;device.dataset.expanded=String(expanded);
-    const pw=mobile?90:110,ph=pw*Math.sqrt(3)/2,h=expanded?(mobile?900:308):(mobile?320:340),cx=w/2,cy=expanded&&mobile?58:h/2;
+    const pw=mobile?90:100,ph=pw*Math.sqrt(3)/2,h=expanded?(mobile?900:288):(mobile?320:270),cx=w/2,cy=expanded&&mobile?58:h/2;
     device.style.height=`${h}px`;device.style.setProperty('--part-width',`${pw}px`);device.style.setProperty('--label-width',`${mobile?w-130:Math.max(110,w*.29-80)}px`);
     gsap.set(scene.querySelector('.anatomy-core'),{x:cx-pw/2,y:cy-ph/2,width:pw,height:ph});
     const svg=device.querySelector('svg');svg.setAttribute('viewBox',`0 0 ${w} ${h}`);
@@ -68,7 +72,7 @@ export function mountScenes(root, reduced=false, options={}) {
     const spread=[[-1,-1],[1,-1],[1,0],[1,1],[-1,1],[-1,0]];
     parts.forEach((part,i)=>{
       const [dx,dy]=vectors[i],side=spread[i][0];
-      const x=expanded?(mobile?62:cx+side*w*.21):cx+dx*(ph+3),y=expanded?(mobile?190+i*130:cy+spread[i][1]*100):cy+dy*(ph+3);
+      const x=expanded?(mobile?62:cx+side*w*.21):cx+dx*(ph+3),y=expanded?(mobile?190+i*130:cy+spread[i][1]*90):cy+dy*(ph+3);
       part.dataset.side=mobile?'right':side<0?'left':'right';
       gsap.to(part,{x:x-pw/2,y:y-ph/2,rotation:0,scale:1,duration:reduced||immediate?0:1.15,delay:reduced||immediate?0:i*.065,ease:expanded?'back.out(1.35)':'power3.inOut',overwrite:true});
       if(!reduced&&!immediate&&expanded)gsap.fromTo(part.querySelector('.part-plate'),{rotation:side*-9},{rotation:0,duration:1.4,delay:i*.065,ease:'elastic.out(1,.55)',overwrite:true});
@@ -117,6 +121,23 @@ export function mountScenes(root, reduced=false, options={}) {
       if(k==='flip'){q('.flip-card').forEach(b=>{b.setAttribute('aria-pressed','false');b.querySelector('.flip-front').hidden=false;b.querySelector('.flip-back').hidden=true;});enter('.flip-grid',.1,{y:20});}
       if(k==='rules')enter('.rule-card',.2,{stagger:.7});
       if(k==='findings')enter('.finding-card',0,{x:50,stagger:.5});
+      if(k==='team'){
+        enter('.solo-line',.3,{y:18,stagger:.8});
+        enter('.role-window',2.8,{y:0,x:30,stagger:1});
+        enter('.handoff-arrow',3.4,{y:-16,stagger:1});
+        enter('.handoff-file',3.1,{x:-24,y:0,stagger:1});
+        tl.fromTo(q('.transfer-token'),{autoAlpha:0,y:-18},{autoAlpha:1,y:18,duration:.65,stagger:1},3.3).to(q('.transfer-token'),{autoAlpha:0,duration:.15,stagger:1},3.95);
+        enter('.scene-caption',5.2);
+      }
+      // The finished files are present from the first frame; only the review cue enters.
+      if(k==='results')enter('.scene-caption',1.8);
+      if(k==='revision'){
+        tl.from(q('.removed-rule del'),{textDecorationColor:'transparent',duration:.7},.6);
+        enter('.added-rule',1.3,{x:-18,y:0,stagger:.6});enter('.rule-saved',2.8);
+        enter('.revision-arrow',3.4,{x:-18,y:0});enter('.revised-results',3.8,{x:35,y:0});
+        enter('.verified-rule',4.5,{stagger:.4});enter('.scene-caption',5.1);
+      }
+      if(k==='worksheet')enter('.work-sheet',0,{y:12});
       if(k==='download'||k==='usecases'||k==='mywork')enter('.folder-card,.usecase,.mywork-tabs button',.1);
       if(k==='skill'){tl.fromTo(q('.loose-paper'),{opacity:1,x:0,y:0},{opacity:0,x:-120,y:-150,rotation:-40,duration:1.3},.7);enter('.one-off-memory',1.8);enter('.manual-paper',.4,{x:100,y:-60,stagger:.35});enter('.manual-cover',1.8);enter('.new-chat',3);enter('.scene-caption',4);}
       if(k==='flow'){enter('.flow-stop',0,{stagger:.6});tl.from(q('.flow-line'),{scaleX:0,stagger:.6},0);}
@@ -128,6 +149,14 @@ export function mountScenes(root, reduced=false, options={}) {
   for(const scene of scenes){
     if(['demo','everyday','personalize'].includes(scene.dataset.scene)){const demo=scene.dataset.scene==='demo'?mountDemo(scene,reduced,options):mountIntro(scene,reduced,options);demos.push(demo);cleanups.push(()=>demo.dispose());}
     else play(scene);
+    if(scene.dataset.scene==='worksheet'){
+      const form=scene.querySelector('.work-sheet'),key=`worksheet:${options.storageKey}:${form.dataset.sheet}`;
+      let answers={};try{const saved=JSON.parse(sessionStorage.getItem(key) || '{}');if(saved&&typeof saved==='object'&&!Array.isArray(saved))answers=saved;}catch{}
+      form.querySelectorAll('[data-answer]').forEach(input=>input.value=typeof answers[input.dataset.answer]==='string'?answers[input.dataset.answer]:'');
+      const save=event=>{if(!event.target.matches('[data-answer]'))return;answers[event.target.dataset.answer]=event.target.value;try{sessionStorage.setItem(key,JSON.stringify(answers));}catch{}};
+      const preventSubmit=event=>event.preventDefault();form.addEventListener('submit',preventSubmit);cleanups.push(()=>form.removeEventListener('submit',preventSubmit));
+      form.addEventListener('input',save);cleanups.push(()=>form.removeEventListener('input',save));
+    }
     if(scene.dataset.scene==='anatomy'){const observer=new ResizeObserver(()=>anatomy(scene,state.expanded,state.selected,true));observer.observe(scene.querySelector('.anatomy-device'));cleanups.push(()=>observer.disconnect());}
     const click=event=>{
       if(event.target.closest('.replay-scene')){play(scene);return;}

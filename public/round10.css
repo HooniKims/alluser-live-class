@@ -1,0 +1,151 @@
+/* Short teaching beats: a result, a distinction, or a decision per slide. */
+.brief-grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:24px;width:100%}
+.brief-grid[data-brief=one-or-team]{grid-template-columns:repeat(2,minmax(0,1fr))}
+.brief-grid article{border-top:3px solid var(--success);padding:24px 20px;background:var(--soft);min-width:0}
+.brief-number{display:block;color:var(--success);font-size:24px;font-weight:300;margin-bottom:24px}
+.slide .brief-grid h2{font-size:28px;line-height:1.35;margin:0 0 24px}
+.slide .brief-main{font-size:24px;line-height:1.5;margin:0 0 20px;font-weight:600}
+.slide .brief-detail{font-size:18px;line-height:1.6;margin:0}
+.scene-brief{gap:24px;min-height:0}
+@media(min-width:601px) and (max-width:900px){.brief-grid{gap:14px}.brief-grid article{padding:20px 14px}.brief-number{margin-bottom:16px}}
+@media(max-width:600px){.brief-grid,.brief-grid[data-brief=one-or-team]{grid-template-columns:1fr;gap:16px}.brief-grid article{padding:20px}.brief-number{margin-bottom:12px}.slide .brief-grid h2{margin-bottom:16px}}
+@media(min-width:601px){
+ .slide:has(.v5-scene),.slide:has(.practice-card){padding-top:16px;padding-bottom:12px}
+ .slide:has(.v5-scene)>h1,.slide:has(.practice-card)>h1{margin-bottom:16px}
+ .brief-grid article{padding:16px 20px}
+ .brief-number{margin-bottom:12px}
+ .slide .brief-grid h2{margin-bottom:16px}
+ .slide .brief-main{margin-bottom:12px}
+ .scene-brief{gap:16px;min-height:0}
+ .v5-scene .scene-caption{margin-top:12px!important}
+ .scene-compare{min-height:0}
+ .scene-compare .compare-diagram{min-height:300px}
+ .scene-watch{min-height:0}
+ .watch-content{padding:12px;gap:16px}
+ .watch-bar{padding-block:6px}
+ .watch-item{padding:10px 12px;margin-bottom:8px}
+ .slide .watch-item p{margin-top:4px}
+ .scene-agentlog{min-height:0;padding-top:30px}
+ .scene-agentlog .agent-lines li{padding:3px 0}
+ .scene-skill{min-height:0;gap:12px}
+ .scene-anatomy{gap:8px}
+ .scene-demo .demo-viewport{height:calc(100cqh - 250px);min-height:220px}
+ .scene-demo .demo-disclaimer{margin-bottom:6px!important}
+ .scene-demo .demo-caption{min-height:0;padding:8px 0}
+ .scene-demo .demo-controls{margin-bottom:6px}
+ .scene-demo .demo-progress{margin-bottom:4px}
+ .scene-demo .demo-transcript{margin-top:4px}
+ .practice-card{display:block}
+ .practice-top{padding:0;background:none;border:0;margin-bottom:12px}
+ .practice-top>.eyebrow,.practice-top>h2{display:none}
+ .practice-top :is(.quick-copy,.open-demo,.jump-copy){margin-top:0;margin-bottom:8px}
+ .practice-sections{display:flex;gap:8px;margin:0}
+ .practice-sections button{font-size:16px;min-height:36px;padding:6px 16px}
+ .practice-sections button[aria-pressed=true]{background:var(--ink);color:var(--inverse)}
+ .practice-card[data-view="0"] [data-practice-panel]:not([data-practice-panel="0"]),
+ .practice-card[data-view="1"] [data-practice-panel]:not([data-practice-panel="1"]),
+ .practice-card[data-view="2"] [data-practice-panel]:not([data-practice-panel="2"]),
+ .practice-card[data-view="3"] [data-practice-panel]:not([data-practice-panel="3"]){display:none}
+ .practice-copy{padding:14px;max-height:none;margin:0}
+ .practice-copy h3{margin:0 0 8px}
+ .practice-copy .prompt-card{margin:0}
+ .practice-copy pre{max-height:none;overflow:visible}
+ .practice-prep .practice-steps{margin:0 0 12px}
+ .practice-prep .practice-materials{margin:0}
+ .practice-bottom{margin:0;padding:12px;gap:12px}
+ .practice-bottom h3{margin:0 0 8px}
+ .practice-bottom fieldset{padding:8px 12px}
+ .practice-bottom label{padding:4px 0}
+ .practice-help{margin:0}
+}
+@media(min-width:601px) and (max-width:900px){
+ .scene-agentlog .agent-lines li{grid-template-columns:42px 46px 1fr;gap:8px;padding:3px 0}
+ .scene-agentlog .agent-lines{margin:0}
+ .scene-demo .demo-viewport{height:calc(100cqh - 270px)}
+}
+@media(max-width:600px){.practice-sections{display:none}}
+@media(min-width:601px){
+ .practice-card:has(.practice-copy){display:block;padding:14px}
+ .practice-card:has(.practice-copy)>.practice-copy{border:0;padding:0;top:0}
+ .practice-card:has(.practice-copy) .practice-steps{grid-template-columns:1fr 1fr}
+ .practice-card:has(.practice-copy) .practice-bottom{grid-template-columns:1fr 1fr}
+ .practice-copy pre{max-height:none}
+ .scene-skill .skill-diagram{min-height:290px}
+}
+@media(min-width:601px){
+ .scene-compare{gap:8px;padding-top:28px;padding-bottom:0}
+ .scene-anatomy{padding-bottom:0}
+ .scene-watch{padding-top:28px;padding-bottom:0}
+ .scene-agentlog{gap:4px;padding-top:28px;padding-bottom:0}
+ .scene-agentlog .agent-lines li{padding:0;line-height:1.5}
+ .scene-skill{padding-top:28px;padding-bottom:0;gap:4px}
+ .scene-skill .skill-diagram .eyebrow{margin-bottom:10px}
+ .scene-skill .new-chat{margin-top:12px}
+ .scene-demo .demo-viewport{height:calc(100cqh - 295px);min-height:180px}
+ .scene-demo{padding-bottom:0}
+ .slide:has(.practice-card)>.slide-block{margin-top:0}
+ .practice-card:has(.practice-copy){padding:10px}
+ .practice-copy>h3{display:none}
+ .practice-top{margin-bottom:8px}
+}
+@media(min-width:601px) and (max-width:900px){
+ .scene-agentlog .agent-action{margin-top:8px}
+ .slide:has(.scene-agentlog)>.slide-block{margin-top:0}
+}
+
+@media(min-width:601px){
+ .scene-decide{padding-top:24px;padding-bottom:0}
+ .scene-skill .skill-diagram{min-height:270px}
+ .scene-skill .new-chat{margin-top:6px;padding-block:8px}
+ .scene-skill .skill-diagram .eyebrow{margin-bottom:6px}
+}
+
+@media(min-width:601px){
+ .practice-help-choices{display:flex;flex-wrap:wrap;gap:6px;margin:10px 0}
+ .practice-help-choices button{font-size:14px;padding:5px 10px;min-height:32px}
+ .practice-help-choices button[aria-pressed=true]{border-color:var(--success);background:var(--soft)}
+ .practice-help[data-choice="0"] [data-help-panel]:not([data-help-panel="0"]),
+ .practice-help[data-choice="1"] [data-help-panel]:not([data-help-panel="1"]),
+ .practice-help[data-choice="2"] [data-help-panel]:not([data-help-panel="2"]),
+ .practice-help[data-choice="3"] [data-help-panel]:not([data-help-panel="3"]),
+ .practice-help[data-choice="4"] [data-help-panel]:not([data-help-panel="4"]){display:none}
+ .practice-help .help-card{padding:8px 0;margin:0}
+ .practice-help .help-card h4{margin:0 0 8px}
+ .practice-help .help-card p{margin:8px 0}
+ .practice-help .prompt-card{margin:8px 0}
+ .practice-help pre{padding:12px}
+ .practice-help .practice-follow-tip{margin:8px 0}
+}
+@media(max-width:600px){.practice-help-choices{display:none}}
+/* Keep the demo at readable scale; wide host notes use the existing side rail. */
+@media(min-width:1100px){.host-sidebar .host-notes{max-height:none;margin:0;padding:0 0 14px;border-bottom:1px solid var(--line)}.host-sidebar .host-notes>div{flex-wrap:wrap}.host-sidebar .host-notes p{margin-bottom:0}}
+@media(min-width:601px){
+ .slide:has(.scene-demo)>h1{margin-bottom:12px;padding-right:110px}
+ .scene-demo{padding-top:0;padding-bottom:0}
+ .scene-demo .replay-scene{top:-46px}
+ .scene-demo .demo-player,.host-layout .scene-demo .demo-player{display:grid;grid-template-columns:1fr auto;column-gap:12px;position:relative}
+ .scene-demo .demo-disclaimer{grid-column:1;grid-row:1;align-self:center;padding-right:0;margin:0!important}
+ .scene-demo .demo-controls{grid-column:2;grid-row:1;margin-bottom:8px}
+ .scene-demo .demo-viewport{grid-column:1/-1;grid-row:2;height:calc(100cqh - 176px);min-height:350px}
+ .scene-demo .demo-caption{grid-column:1/-1;grid-row:3;padding-right:150px}
+ .scene-demo .demo-progress{grid-column:1/-1;grid-row:4}
+ .scene-demo .demo-transcript{position:absolute;bottom:6px;right:0;margin:0;background:var(--surface);z-index:2}
+ .scene-demo .demo-transcript[open]{bottom:0;max-width:100%;padding:12px;border:1px solid var(--line)}
+ .scene-rules{min-height:calc(100cqh - 128px)}
+}
+@media(min-width:601px){
+ .practice-top{display:flex;align-items:center;flex-wrap:wrap;gap:8px}
+ .practice-top .jump-copy{display:none}
+ .practice-sections{order:-1;flex:1}
+ .practice-top :is(.quick-copy,.open-demo){margin:0}
+ .practice-card:has(.practice-copy) .practice-bottom>section{grid-column:1/-1}
+ .practice-card:has(.practice-copy) .practice-bottom{gap:10px}
+ .practice-bottom label{margin:4px 0}
+ .practice-help .help-card h4{display:none}
+ .practice-help{padding:12px}
+ .practice-help .practice-follow-tip{line-height:1.4}
+}
+@media(min-width:601px){
+ .slide:has(.scene-demo),.host-layout .slide:has(.scene-demo){padding-top:10px;padding-bottom:6px}
+ .slide:has(.scene-demo)>h1{margin-bottom:8px}
+}

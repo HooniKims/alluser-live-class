@@ -1,0 +1,171 @@
+/* Round 11: work on screen, finished files, and writable teaching sheets. */
+:is(.scene-team,.scene-results,.scene-revision,.scene-worksheet){display:flex;flex-direction:column;justify-content:flex-start;gap:16px;padding:32px 0 0;min-height:0;overflow:visible}
+:is(.team-stage,.result-folder,.revision-stage,.work-sheet){width:100%;min-width:0}
+.slide :is(.team-stage,.result-folder,.revision-stage,.work-sheet) h2{font-size:28px;line-height:1.35;margin:0}
+.sheet-icon{display:inline-block;flex:none;width:21px;height:27px;border:1.5px solid currentColor;border-radius:2px;position:relative;vertical-align:middle;color:var(--success)}
+.sheet-icon:after{content:'';position:absolute;left:4px;right:4px;top:10px;height:7px;border-block:1px solid currentColor}
+.team-stage{display:grid;grid-template-columns:1fr 1fr;gap:32px;flex:1}
+.team-stage>section{display:flex;flex-direction:column;gap:14px;min-width:0}
+.task-window,.role-window,.rule-editor{border:1px solid var(--line);background:var(--bg);border-radius:10px}
+.task-window{flex:1;display:flex;flex-direction:column}
+.task-window>header,.role-window>header,.rule-editor>header{padding:12px 16px;border-bottom:1px solid var(--line);font-size:18px}
+.window-dots{font-size:14px;letter-spacing:3px;color:var(--muted);margin-right:12px}
+.task-window ol{display:flex;flex-direction:column;justify-content:center;gap:18px;flex:1;list-style:none;padding:16px;margin:0}
+.slide .solo-line{display:flex;align-items:center;gap:20px;background:var(--surface);border:1px solid var(--line);border-radius:12px 12px 12px 0;padding:12px 16px;font-size:24px;line-height:1.4}
+.solo-line b{color:var(--success)}
+.task-window footer{font-size:18px;padding:12px 16px;border-top:1px solid var(--line);color:var(--muted)}
+.team-chain{display:flex;flex-direction:column;justify-content:space-between;flex:1}
+.role-window{display:grid;grid-template-columns:140px 1fr;align-items:center;min-height:70px}
+.role-window>header{font-size:24px;padding:12px;border:0;border-right:1px solid var(--line)}
+.handoff-file{display:flex;align-items:center;gap:12px;padding:12px;font-size:24px}
+.handoff-arrow{display:flex;align-items:center;justify-content:center;gap:12px;color:var(--success);font-size:28px;line-height:1}
+.handoff-arrow span{font-size:18px}
+.result-folder{border:1px solid var(--line);border-radius:12px;background:var(--soft);display:flex;flex-direction:column;flex:1}
+.folder-path{display:flex;align-items:center;gap:16px;padding:16px 20px;border-bottom:1px solid var(--line);font-size:24px}
+.folder-path .folder-icon,.revised-results .folder-icon{width:32px;height:24px;flex:none}
+.slide .preview-notice{font-size:18px;margin:12px 20px;color:var(--muted)}
+.file-previews{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:18px;padding:0 20px 20px;flex:1}
+.file-preview{display:flex;flex-direction:column;min-width:0}
+.file-preview>header{display:flex;align-items:center;gap:10px;padding:12px 0}
+.slide .file-preview h2{font-size:24px;overflow-wrap:anywhere}
+.file-paper{background:var(--surface);border:1px solid var(--line);border-top:3px solid var(--success);box-shadow:3px 4px 0 var(--line);padding:20px 16px;flex:1}
+.slide .file-paper h3{font-size:24px;line-height:1.4;margin:0 0 24px}
+.slide .file-paper p{font-size:18px;line-height:1.65;margin:12px 0;overflow-wrap:anywhere}
+.slide .revision-issue{font-size:18px;line-height:1.5;margin:0;color:var(--muted)}
+.revision-stage{display:grid;grid-template-columns:1.2fr 36px 1fr;align-items:stretch;gap:14px;flex:1}
+.rule-editor{display:flex;flex-direction:column;min-width:0}
+.rule-code{display:flex;flex-direction:column;justify-content:center;gap:16px;padding:20px 16px;flex:1;font-size:24px;line-height:1.45}
+.rule-section{font-size:18px;color:var(--muted)}
+.rule-code>div{display:flex;gap:8px;align-items:baseline}
+.removed-rule{color:var(--muted)}
+.removed-rule del{text-decoration-thickness:2px}
+.added-rule{color:var(--success);background:var(--soft)}
+.added-rule ins{text-decoration:none}
+.rule-saved{font-size:18px;color:var(--success);padding:12px 16px;border-top:1px solid var(--line)}
+.revision-arrow{align-self:center;text-align:center;font-size:32px;color:var(--success)}
+.revised-results{display:flex;flex-direction:column;gap:12px;min-width:0}
+.revised-results>header{display:flex;gap:12px;align-items:center;font-size:18px;line-height:1.5}
+.revised-file{padding:16px;background:var(--soft);border-bottom:1px solid var(--line);flex:1;display:flex;flex-direction:column;justify-content:center;gap:12px}
+.revised-file>b{font-size:24px;display:flex;align-items:center;gap:12px}
+.slide .revised-file p{font-size:24px;line-height:1.4;margin:0}
+.verified-rule{font-size:18px;color:var(--success)}
+.work-sheet{flex:1;border-top:3px solid var(--success);border-bottom:1px solid var(--line);padding:20px 24px;background:var(--bg);display:flex;flex-direction:column}
+.work-sheet>header{display:flex;align-items:baseline;justify-content:space-between;gap:12px}
+.work-sheet>header>span{font-size:18px;color:var(--muted)}
+.slide .sheet-intro{font-size:18px;margin:12px 0 18px;line-height:1.5;color:var(--muted)}
+.sheet-fields{display:flex;flex-direction:column;justify-content:space-around;flex:1;gap:16px}
+.sheet-row{display:grid;grid-template-columns:150px 1fr;align-items:center;gap:24px}
+.sheet-label{font-size:28px;font-weight:500}
+.sheet-answer{display:flex;flex-direction:column;gap:8px;min-width:0}
+.sheet-question{font-size:18px;color:var(--muted)}
+.sheet-answer input{width:100%;border:0;border-bottom:2px solid var(--muted);border-radius:0;background:transparent;padding:8px 0;font:inherit;font-size:24px;color:var(--ink);line-height:1.4;min-height:50px}
+.sheet-answer input::placeholder{font-size:18px;color:var(--muted);opacity:1}
+.work-sheet[data-sheet=homework]{background:var(--surface);border-top:1px solid var(--line);border-left:5px solid var(--success)}
+.work-sheet[data-sheet=homework] .sheet-row{padding-bottom:12px;border-bottom:1px dashed var(--line)}
+@media(min-width:601px){
+ .slide:has(:is(.scene-team,.scene-results,.scene-revision,.scene-worksheet)){height:100%;display:flex;flex-direction:column}
+ .slide:has(:is(.scene-team,.scene-results,.scene-revision,.scene-worksheet))>h1{flex:none;margin-bottom:8px}
+ .slide:has(:is(.scene-team,.scene-results,.scene-revision,.scene-worksheet))>.slide-block{flex:1;min-height:0;display:flex;margin-top:0}
+ :is(.scene-team,.scene-results,.scene-revision,.scene-worksheet){flex:1}
+ .slide :is(.scene-team,.scene-results,.scene-revision,.scene-worksheet)>.scene-caption{margin:0!important;padding:8px 0 4px}
+ /* Separate the left explanatory sentence from the slide-wide conclusion. */
+ .scene-skill{gap:28px}
+ .scene-skill .scene-caption{margin-top:12px!important;padding-top:12px;border-top:1px solid var(--line)}
+}
+@container(max-width:850px){
+ .team-stage{gap:20px}
+ .role-window{grid-template-columns:1fr;min-height:0}
+ .role-window>header{border-right:0;border-bottom:1px solid var(--line);padding:6px 12px}
+ .handoff-file{padding:8px 12px}
+ .file-previews{gap:12px;padding:0 14px 18px}
+ .file-paper{padding:16px 12px}
+ .file-preview>header{align-items:flex-start}
+ .revision-stage{grid-template-columns:1fr;gap:8px}
+ .rule-code{gap:8px;padding:12px 16px}
+ .revision-arrow{font-size:24px;line-height:1;transform:rotate(90deg)}
+ .revised-results{display:grid;grid-template-columns:1fr 1fr;gap:8px}
+ .revised-results>header{grid-column:1/-1}
+ .revised-file{padding:12px;gap:8px}
+ .sheet-row{grid-template-columns:120px 1fr;gap:16px}
+ .work-sheet{padding:16px}
+}
+@media(max-width:600px){
+ :is(.scene-team,.scene-results,.scene-revision,.scene-worksheet){gap:24px;padding-top:36px}
+ .team-stage{grid-template-columns:1fr;gap:32px}
+ .task-window ol{gap:16px;padding:16px 12px}
+ .slide .solo-line{padding:12px;font-size:24px;gap:12px}
+ .team-chain{gap:10px}
+ .role-window{grid-template-columns:120px 1fr}
+ .role-window>header{border-bottom:0;border-right:1px solid var(--line)}
+ .handoff-file{font-size:24px;gap:8px}
+ .folder-path{padding:16px;font-size:24px;align-items:flex-start;overflow-wrap:anywhere}
+ .file-previews{grid-template-columns:1fr;gap:24px}
+ .file-paper{min-height:230px}
+ .revision-stage{grid-template-columns:1fr}
+ .rule-code{padding:16px 12px;gap:16px}
+ .revised-results{grid-template-columns:1fr}
+ .revised-file{min-height:160px}
+ .work-sheet{padding:20px 12px}
+ .work-sheet>header{flex-wrap:wrap}
+ .sheet-fields{gap:28px}
+ .sheet-row{grid-template-columns:1fr;gap:8px}
+ .sheet-answer input{font-size:24px}
+ .scene-skill{gap:24px}
+}
+@media(min-width:601px){
+ .team-stage>section{gap:10px}
+ .task-window>header{padding:8px 12px}
+ .task-window ol{gap:12px;padding:12px}
+ .slide .solo-line{padding:8px 12px}
+ .task-window footer{padding:8px 12px}
+ .role-window{min-height:62px}
+ .work-sheet{padding-block:12px}
+ .slide .sheet-intro{margin:8px 0 12px}
+ .sheet-fields{gap:10px}
+ .sheet-answer{gap:4px}
+ .sheet-answer input{padding:4px 0;min-height:44px}
+ .work-sheet[data-sheet=homework] .sheet-row{padding-bottom:6px}
+ .file-paper h3{margin-bottom:16px}
+}
+@container(max-width:850px){
+ .role-window>header{padding:4px 12px}
+ .handoff-file{padding:6px 12px}
+}
+.sheet-row{margin:0;font-weight:400}
+.sheet-question{font-weight:400}
+.rule-editor>header{display:flex;flex-wrap:wrap;gap:8px;align-items:center;justify-content:space-between}
+.rule-saved{padding:0;border:0;white-space:nowrap}
+@media(min-width:601px){
+ .folder-path{padding-block:10px}
+ .slide .preview-notice{margin-block:8px}
+ .file-preview>header{padding-block:8px}
+ .file-paper{padding-block:12px}
+ .slide .file-paper h3{margin-bottom:12px}
+ .slide .file-paper p{margin:8px 0}
+}
+@container(max-width:850px){
+ .rule-editor>header{padding:6px 12px}
+ .rule-code{padding:8px 12px;gap:8px}
+ .revised-file{padding:8px 12px;gap:4px}
+}
+.revised-file>b{line-height:1.4}
+@media(min-width:601px){
+ :is(.scene-team,.scene-results,.scene-revision,.scene-worksheet){gap:12px;padding-top:28px}
+ .revised-file{padding:12px;gap:8px}
+ .work-sheet[data-sheet=homework] .sheet-row{padding-bottom:2px}
+}
+@container(max-width:850px){
+ .revision-arrow{justify-self:center;width:32px;height:24px}
+ .revised-file{padding:8px 12px;gap:4px}
+}
+/* Contain entrance transforms inside the scene, as the existing motion scenes do. */
+:is(.scene-team,.scene-results,.scene-revision,.scene-worksheet){overflow:clip}
+@media(min-width:601px){.scene-skill{gap:36px}}
+/* Window chrome distinguishes the three agents from a list of tasks. */
+.role-window{grid-template-columns:1fr;min-height:0}
+.role-window>header{display:flex;align-items:center;gap:12px;line-height:1.3;padding:4px 12px;border-right:0;border-bottom:1px solid var(--line)}
+.role-dots{font-size:14px;color:var(--muted);letter-spacing:2px}
+.handoff-file{padding:4px 12px;line-height:1.4}
+.handoff-arrow{position:relative}
+.transfer-token{position:absolute;left:24%;visibility:hidden;background:var(--surface)}
+.slide .file-preview h2{font-size:28px}

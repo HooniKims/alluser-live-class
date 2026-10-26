@@ -67,6 +67,7 @@ function roomScreen() {
   const toolbar=role==='host'?`<div class="host-toolbar">${nav}<div class="reveal-controls"><button id="start-reveal" aria-pressed="false" title="켜면 항목을 하나씩 공개해요. 끄면 장 전체를 보여 줘요.">하나씩 보여 주기 · 꺼짐</button><button id="reveal-next" title="다음 자리표시에 내용을 공개해요.">다음 항목</button><button id="reveal-all" title="남은 항목을 한 번에 공개해요.">전부 보이기</button><span id="reveal-count" class="quiet"></span></div><button id="desk-toggle" aria-expanded="false">수업 도구</button><button id="presentation" aria-pressed="false" title="P 키">발표 모드 <kbd>P</kbd></button></div>`:'';
   const dock=role==='student'?`<div class="participant-dock">${nav}<button id="follow" class="follow-state" aria-pressed="true">● 따라가는 중</button><div class="checkin-group"><p id="completion-hint"></p><div class="checkin-actions"><button id="check-done" aria-pressed="false">✅ 완료</button><button id="check-help" aria-pressed="false" aria-expanded="false">🙋 도움 필요</button></div><div id="help-sent" role="status" hidden><span>강사에게 도움 요청을 보냈어요</span><button id="withdraw-help">요청 취소</button></div></div>${timer}<div id="help-reasons" class="help-reasons" hidden><span>어디에서 막혔나요?</span>${['자료','실행','파일','스킬'].map(s=>`<button data-reason="${s}">${s}</button>`).join('')}<button id="cancel-help" aria-label="도움 사유 닫기">×</button></div></div>`:'';
   app.innerHTML=header(`<div class="room-header"><span class="quiet">수업 코드</span><button id="copy-code" class="code-badge" aria-label="수업 코드 복사">${code}</button><span id="connection" class="connection" role="status">연결 중</span></div>`)+`<main id="main" class="classroom ${role==='host'?'host-layout':'student-layout'}"><section class="stage-area">${toolbar}${role==='host'?'<details id="help-alert" class="help-alert" hidden><summary id="help-alert-label" role="status"></summary><div id="help-requests"></div></details>':''}<div class="stage-meta"><span class="eyebrow" id="mode-label">${role==='host'?'강사 화면':'선생님 화면 따라가는 중'}</span><span id="slide-counter" class="slide-counter"></span></div><div id="connection-banner" class="connection-banner" hidden>연결이 끊겼어요. 자동으로 다시 연결하고 있어요.</div><div class="slide-frame"><div class="slide-scroll"><article id="slide" class="slide" aria-label="현재 슬라이드"></article></div><div class="scroll-cue" hidden>아래에 더 있어요 <span aria-hidden="true">↓</span></div></div>${role==='host'?'<section class="host-notes" aria-label="강사 메모"><div><strong>강사 메모</strong><span id="slide-timing"></span><a href="/samples/S9" target="_blank" rel="noopener noreferrer">검토 기준 S9 ↗</a></div><p id="host-note"></p></section>':''}</section>${role==='host'?`<aside class="host-sidebar" aria-label="수업 현황"><section class="side-section"><div class="side-heading"><h2>함께하는 선생님</h2><span class="pill"><b id="online-count">0</b>명 접속</span></div><div id="roster" class="roster"></div></section><section class="side-section"><p class="eyebrow">현재 장 체크인</p><div class="stat-grid"><div><span>✅ 완료</span><strong id="done-count">0</strong></div><div id="help-stat"><span>🙋 도움</span><strong id="help-count">0</strong></div></div><div class="progress-track" role="progressbar" aria-label="완료 비율" aria-valuemin="0" aria-valuemax="100" aria-valuenow="0"><span id="done-progress"></span></div><p id="progress-label" class="field-hint"></p><div id="help-list" class="help-list" aria-live="polite"></div></section><section class="side-section timer-panel">${timer}<p class="field-hint">참가자 화면에도 보여요</p><div class="timer-presets">${[5,8,12].map(n=>`<button data-minutes="${n}">${n}분</button>`).join('')}</div><form id="timer-form"><label for="timer-minutes">직접 입력 (1~60분)</label><div class="input-row"><input id="timer-minutes" type="number" min="1" max="60" step="1" value="5" required><button type="submit">시작</button></div></form><div class="timer-actions"><button id="timer-stop">정지</button><button id="timer-extend">+1분</button></div></section><section class="side-section"><p class="eyebrow">다음 슬라이드</p><div id="preview" class="preview"></div></section><button id="end-class" class="end-button">수업 종료</button></aside>`:''}</main>${dock}<dialog id="end-dialog"><h2>수업을 마칠까요?</h2><p>수업을 마치고 기록을 정리해요.</p><div class="dialog-actions"><button id="cancel-end">계속 진행</button><button id="confirm-end" class="primary">수업 종료하기</button></div></dialog>`;
+  placeHostNotes();
   $('#copy-code').onclick=()=>copyText(code,'수업 코드를 복사했어요.');
   $('#prev').onclick=()=>navigate(-1);$('#next').onclick=()=>navigate(1);
   if(role==='host') {
@@ -103,7 +104,7 @@ function roomScreen() {
     const demo=event.target.closest('.open-demo');if(demo){openDemo(demo.dataset.demoId,demo);return;}
     const quick=event.target.closest('.quick-copy');if(quick){await copyText(quick.closest('.practice-card').querySelector('.practice-copy code').textContent,'지시문을 복사했어요.');return;}
     const jump=event.target.closest('.jump-copy');
-    if(jump){const target=jump.closest('.practice-card').querySelector('.practice-copy');target.scrollIntoView({behavior:reduceMotion.matches?'instant':'smooth',block:'start'});target.querySelector('button').focus({preventScroll:true});return;}
+    if(jump){jump.closest('.practice-card').querySelector('.practice-sections button')?.click();const target=jump.closest('.practice-card').querySelector('.practice-copy');target.scrollIntoView({behavior:reduceMotion.matches?'instant':'smooth',block:'start'});target.querySelector('button').focus({preventScroll:true});return;}
     const sample=event.target.closest('.copy-sample');if(sample){await copyText(sample.dataset.url,'자료 주소를 복사했어요.');return;}
     const copy=event.target.closest('.copy-prompt');
     if(copy){const ok=await copyText(copy.closest('.prompt-card').querySelector('code').textContent);if(ok){copy.textContent='✓ 복사됨';copy.classList.add('copied');setTimeout(()=>{copy.textContent='복사';copy.classList.remove('copied');},2200);}return;}
@@ -129,10 +130,30 @@ function updateScrollCue(){
   const el=$('.slide-scroll'),cue=$('.scroll-cue');if(!el || !cue)return;
   cue.hidden=el.scrollHeight-el.clientHeight-el.scrollTop<12;
 }
-function togglePresentation(){document.body.classList.toggle('presenting');$('#presentation').setAttribute('aria-pressed',String(document.body.classList.contains('presenting')));$('#presentation').innerHTML=document.body.classList.contains('presenting')?'현황 보기 <kbd>P</kbd>':'발표 모드 <kbd>P</kbd>';}
+function placeHostNotes(){const notes=document.querySelector('.host-notes'),stage=document.querySelector('.stage-area'),sidebar=document.querySelector('.host-sidebar');if(!notes||!sidebar)return;if(innerWidth>=1100&&!document.body.classList.contains('presenting'))sidebar.prepend(notes);else stage.append(notes);}
+window.addEventListener('resize',placeHostNotes);
+function togglePresentation(){document.body.classList.toggle('presenting');$('#presentation').setAttribute('aria-pressed',String(document.body.classList.contains('presenting')));$('#presentation').innerHTML=document.body.classList.contains('presenting')?'현황 보기 <kbd>P</kbd>':'발표 모드 <kbd>P</kbd>';placeHostNotes();}
 function setupPractice() {
   const cards=[...$('#slide').querySelectorAll('.practice-card')];
   cards.forEach((card,i)=>{card.dataset.practiceIndex=i;const values=stored.get(`practice:${code}:${viewIndex}:${i}`) || [];card.querySelectorAll('[data-check],[data-watch]').forEach((c,j)=>c.checked=!!values[j]);});
+  cards.forEach(card=>{
+    const prep=document.createElement('section');prep.className='practice-prep';
+    prep.append(card.querySelector('.practice-steps'),card.querySelector('.practice-materials'));
+    card.querySelector('.practice-top').after(prep);
+    const nav=document.createElement('nav');nav.className='practice-sections';nav.setAttribute('aria-label','실습 단계');
+    const panels=[['지시문','.practice-copy'],['순서·자료','.practice-prep'],['확인','.practice-bottom'],['도움','.practice-help']];
+    const choose=index=>{card.dataset.view=String(index);nav.querySelectorAll('button').forEach((b,i)=>b.setAttribute('aria-pressed',String(i===index)));requestAnimationFrame(updateScrollCue);};
+    panels.forEach(([label,selector],index)=>{const panel=card.querySelector(selector);if(!panel)return;panel.dataset.practicePanel=index;const b=document.createElement('button');b.type='button';b.textContent=label;b.onclick=()=>choose(index);nav.append(b);});
+    card.querySelector('.practice-top').append(nav);choose(0);
+    const help=card.querySelector('.practice-help'),helpCards=[...help.querySelectorAll('.help-card')];
+    if(helpCards.length){
+      const choices=document.createElement('nav');choices.className='practice-help-choices';choices.setAttribute('aria-label','막힌 상황 선택');
+      const chooseHelp=index=>{help.dataset.choice=index;choices.querySelectorAll('button').forEach((b,i)=>b.setAttribute('aria-pressed',String(i===index)));requestAnimationFrame(updateScrollCue);};
+      helpCards.forEach((item,index)=>{item.dataset.helpPanel=index;const b=document.createElement('button');b.type='button';b.textContent=item.querySelector('h4').textContent;b.onclick=()=>chooseHelp(index);choices.append(b);});
+      help.querySelector('summary').after(choices);chooseHelp(0);
+    }
+
+  });
   if(cards.length>1){
     const nav=document.createElement('nav');nav.className='practice-tabs';nav.setAttribute('aria-label','실습 업무 선택');
     let selected=stored.get(`practice-choice:${code}:${viewIndex}`) || 0;selected=Math.min(selected,cards.length-1);
