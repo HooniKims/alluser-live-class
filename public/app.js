@@ -73,6 +73,18 @@ function viewerScreen() {
   roomScreen();
   $('.room-header').innerHTML='<span class="quiet">언제든 다시 보는 강의</span>';
   $('#mode-label').textContent='내 속도로 다시 보는 중';
+  const parts=[['에이전트 알아보기',0],['오늘의 방법',14],['직접 만들기',19],['내 일에 옮기기',32]];
+  const toc=document.createElement('nav');toc.id='viewer-toc';toc.className='viewer-toc';toc.setAttribute('aria-label','장 목록');
+  toc.innerHTML='<div class="toc-head"><strong>장 목록</strong><button type="button" class="toc-close" aria-label="목록 닫기">닫기</button></div>'+parts.map(([label,start],k)=>{const end=parts[k+1]?.[1] ?? slides.length;return `<section><h3>${escapeHTML(label)}</h3><ol>${slides.slice(start,end).map((slide,j)=>`<li><button type="button" data-goto="${start+j}"><span>${String(start+j+1).padStart(2,'0')}</span>${escapeHTML(slide.title)}</button></li>`).join('')}</ol></section>`;}).join('');
+  const backdrop=document.createElement('div');backdrop.className='toc-backdrop';
+  document.body.append(backdrop,toc);
+  const toggle=document.createElement('button');toggle.type='button';toggle.id='toc-toggle';toggle.className='toc-toggle';toggle.setAttribute('aria-controls','viewer-toc');toggle.setAttribute('aria-expanded','false');toggle.innerHTML='<span aria-hidden="true">☰</span> 목차';
+  $('.participant-dock').prepend(toggle);
+  const setOpen=open=>{document.body.classList.toggle('toc-open',open);toggle.setAttribute('aria-expanded',String(open));if(open){toc.querySelector('[aria-current]')?.scrollIntoView({block:'center'});toc.querySelector('[aria-current]')?.focus({preventScroll:true});}};
+  toggle.onclick=()=>setOpen(!document.body.classList.contains('toc-open'));
+  backdrop.onclick=()=>setOpen(false);toc.querySelector('.toc-close').onclick=()=>{setOpen(false);toggle.focus();};
+  addEventListener('keydown',e=>{if(e.key==='Escape' && document.body.classList.contains('toc-open')){setOpen(false);toggle.focus();}});
+  toc.addEventListener('click',e=>{const b=e.target.closest('[data-goto]');if(!b)return;viewIndex=Number(b.dataset.goto);renderCurrent();setOpen(false);});
   addEventListener('hashchange',()=>{const next=Number(location.hash.slice(1))-1;if(Number.isInteger(next) && next>=0 && next<slides.length && next!==viewIndex){viewIndex=next;renderCurrent();}});
   renderCurrent();
 }
@@ -336,7 +348,7 @@ function renderCurrent() {
     }
   });
   $('#slide-counter').textContent=`${String(index+1).padStart(2,'0')} / ${String(slides.length).padStart(2,'0')}`;
-  if(viewer && location.hash!=='#'+(index+1))history.replaceState(null,'','#'+(index+1));
+  if(viewer){if(location.hash!=='#'+(index+1))history.replaceState(null,'','#'+(index+1));document.querySelectorAll('#viewer-toc [data-goto]').forEach(b=>{if(Number(b.dataset.goto)===index){b.setAttribute('aria-current','page');if(!document.body.classList.contains('toc-open'))b.scrollIntoView({block:'nearest'});}else b.removeAttribute('aria-current');});}
   $('#prev').disabled=index===0 || (role==='host'&&!connected);
   $('#next').disabled=index>=(role==='host'?slides.length-1:room.maxVisited) || (role==='host'&&!connected);
   if(role==='student') {
