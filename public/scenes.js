@@ -274,7 +274,7 @@ export function mountScenes(root, reduced=false, options={}) {
         const steps=stepTimeline([3.7,1.5,1.5,1.8]);
         const hint=document.createElement('span');hint.className='demo-step-hint';hint.textContent='→ 또는 Space로 다음 단계';scene.append(hint);hint.hidden=!reduced;
         for(let i=0;i<4;i++)tl.addPause(steps.endAt(i),()=>{scene.dataset.playing='final';hint.hidden=false;});
-        const player={element:scene,advance(direction){const p=tl.time(),exit=steps.boundary(p,direction);if(exit)return exit;const i=Math.max(0,Math.min(3,steps.indexAt(p)+direction));if(reduced)tl.time(steps.endAt(i),true).pause();else{hint.hidden=true;scene.dataset.playing='playing';tl.play(steps.starts[i]);}draw();return 0;},sync(){}};
+        const player={element:scene,advance(direction){const p=tl.time(),exit=steps.boundary(p,direction)||(direction>0&&steps.indexAt(p)===3?1:0);if(exit)return exit;const i=Math.max(0,Math.min(3,steps.indexAt(p)+direction));if(reduced)tl.time(steps.endAt(i),true).pause();else{hint.hidden=true;scene.dataset.playing='playing';tl.play(steps.starts[i]);}draw();return 0;},sync(){}};
         demos.push(player);cleanups.push(()=>{hint.remove();const i=demos.indexOf(player);if(i>=0)demos.splice(i,1);});
 
         const observer=new ResizeObserver(draw);observer.observe(scene);layoutObservers.set(scene,observer);

@@ -143,5 +143,5 @@ export function mountDemo(scene, reduced, options={}) {
     if(reduced){seek(timeline.staticPosition(s.position,opening),false);return;}
     const now=options.now?.() || Date.now(),p=timeline.sample(s.position,s.playing?Math.max(0,now-s.at)/1000:0,s.speed);seek(p,s.playing&&p<endAt(indexAt(s.position)));
   }
-  return {element:scene,sync,advance(direction){const exit=timeline.boundary(position,direction);if(exit)return exit;action(direction<0?'previous':'next');return 0;},restart:()=>action('restart'),dispose(){disposed=true;cancelAnimationFrame(raf);observer.disconnect();el.removeEventListener('click',click);}};
+  return {element:scene,sync,advance(direction){const exit=timeline.boundary(position,direction)||(direction>0&&indexAt(position)===durations.length-1?1:0);if(exit)return exit;action(direction<0?'previous':'next');return 0;},restart:()=>action('restart'),dispose(){disposed=true;cancelAnimationFrame(raf);observer.disconnect();el.removeEventListener('click',click);}};
 }

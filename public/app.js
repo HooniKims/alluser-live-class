@@ -445,9 +445,11 @@ window.addEventListener('pagehide',()=>{finished=true;closeDemo();clearTimeout(r
 document.addEventListener('keydown',event=>{
   if(!room || finished || $('#end-dialog')?.open)return;
   const modal=document.querySelector('.demo-modal[open]'),controller=modal?modalController:sceneController;
-  const demo=controller?.demos.find(d=>d.advance&&d.element.checkVisibility({checkVisibilityCSS:true})&&d.element.getBoundingClientRect().height>0);
+  const visibleDemos=(controller?.demos||[]).filter(d=>d.advance&&d.element.checkVisibility({checkVisibilityCSS:true})&&d.element.getBoundingClientRect().height>0);
+  const demo=visibleDemos[0];
   const direction=demoKeyDirection(event);
-  if(demo&&direction){event.preventDefault();const exit=demo.advance(direction);if(exit){if(modal)closeDemo();navigate(exit);}return;}
+  // Several stepped scenes can share one slide: a finished scene hands the key to the next one, and only the last exit leaves the slide.
+  if(demo&&direction){event.preventDefault();const ordered=direction>0?visibleDemos:[...visibleDemos].reverse();let exit=0;for(const d of ordered){exit=d.advance(direction);if(!exit)break;}if(exit){if(modal)closeDemo();navigate(exit);}return;}
   if(demo&&['ArrowLeft','ArrowRight',' '].includes(event.key))return;
   if(event.altKey || event.ctrlKey || event.metaKey || event.shiftKey || event.target.closest('input,textarea,select,[contenteditable="true"]') || modal || event.target.closest('.demo-controls,[role=tab],.anatomy-tools'))return;
   if(role==='host' && event.key.toLowerCase()==='p'){event.preventDefault();togglePresentation();return;}
