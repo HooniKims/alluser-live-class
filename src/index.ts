@@ -83,7 +83,7 @@ export default {
       if(request.method!=='GET' && request.method!=='HEAD') return fail('지원하지 않는 요청입니다.',405);
       if(path==='/museum' || path.startsWith('/museum/'))return museumResponse(path,securityHeaders,request.method);
       if(path==='/samples' || path.startsWith('/samples/')) return sampleResponse(path,await verifyToken(cookieToken(request),env.HOST_PASSWORD),securityHeaders,request.method);
-      const isPage = path==='/' || path==='/host' || /^\/(c|host)\/[A-HJ-NP-Z2-9]{6}$/.test(path);
+      const isPage = path==='/' || path==='/host' || path==='/view' || /^\/(c|host)\/[A-HJ-NP-Z2-9]{6}$/.test(path);
       const assetURL = new URL(isPage?'/index.html':path,url.origin);
       const asset=await env.ASSETS.fetch(new Request(assetURL,request));
       const response=new Response(asset.body,asset);

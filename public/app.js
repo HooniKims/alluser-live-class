@@ -5,7 +5,7 @@ import { mountScenes } from './scenes.js';
 const $ = selector => document.querySelector(selector);
 const app = $('#app');
 let slides=[], room=null, socket=null, reconnectTimer, heartbeat, toastTimer, attempt=0;
-let uiTimer=0, lastUiSent='', replayCount=0, replayTarget=0, appliedReplay='', appliedUi='';
+let viewer=false, uiTimer=0, lastUiSent='', replayCount=0, replayTarget=0, appliedReplay='', appliedUi='';
 let code='', role='', identity=null, connected=false, finished=false, following=true, viewIndex=0;
 let modalController=null, modalOpener=null;
 let renderedIndex=-1, lastPointer=0, lastPong=Date.now(), sceneController=null, clockInterval, serverOffset=0;
@@ -48,7 +48,7 @@ function joinScreen(prefill='') {
 }
 async function hostScreen() {
   const session=await api('/api/session');
-  app.innerHTML=header('<a class="quiet-link" href="/">참가자로 입장 ↗</a>')+`<main id="main" class="host-entry"><h1>함께할 수업을<br><strong>열어 볼까요.</strong></h1><p class="muted">수업을 만들고 코드를 나눠 주세요.</p><section class="entry-panel compact">${session.authenticated?'<span class="pill">강사 로그인됨</span><h2>오늘의 수업</h2><button id="create-class" class="primary wide">새 수업 만들기 <span>＋</span></button><div class="divider"><span>또는 이어서 진행</span></div><form id="resume-form"><label for="resume-code">기존 수업 코드</label><div class="input-row"><input id="resume-code" maxlength="6" minlength="6" placeholder="ABC234" autocomplete="off" required><button type="submit">이어 하기</button></div></form><button id="logout" class="text-button">로그아웃</button>':'<h2>강사 로그인</h2><form id="login-form"><label for="password">강사 비밀번호</label><input id="password" type="password" autocomplete="current-password" required><p class="field-hint">운영자가 설정한 비밀번호를 입력해 주세요.</p><button type="submit" class="primary wide">로그인 <span>→</span></button></form>'}<p id="form-error" class="error" role="alert"></p></section><p class="field-hint">수업은 생성 후 최대 24시간 동안 이어갈 수 있어요.</p></main>`+footer();
+  app.innerHTML=header('<a class="quiet-link" href="/">참가자로 입장 ↗</a>')+`<main id="main" class="host-entry"><h1>함께할 수업을<br><strong>열어 볼까요.</strong></h1><p class="muted">수업을 만들고 코드를 나눠 주세요.</p><p class="view-link"><a class="button" href="/view" target="_blank" rel="noopener">상설 강의 페이지 열기 <span aria-hidden="true">↗</span></a><span class="field-hint">강의 뒤에 나눌 주소예요. 코드 없이 강의 전체와 실습 자료를 언제든 볼 수 있어요.</span></p><section class="entry-panel compact">${session.authenticated?'<span class="pill">강사 로그인됨</span><h2>오늘의 수업</h2><button id="create-class" class="primary wide">새 수업 만들기 <span>＋</span></button><div class="divider"><span>또는 이어서 진행</span></div><form id="resume-form"><label for="resume-code">기존 수업 코드</label><div class="input-row"><input id="resume-code" maxlength="6" minlength="6" placeholder="ABC234" autocomplete="off" required><button type="submit">이어 하기</button></div></form><button id="logout" class="text-button">로그아웃</button>':'<h2>강사 로그인</h2><form id="login-form"><label for="password">강사 비밀번호</label><input id="password" type="password" autocomplete="current-password" required><p class="field-hint">운영자가 설정한 비밀번호를 입력해 주세요.</p><button type="submit" class="primary wide">로그인 <span>→</span></button></form>'}<p id="form-error" class="error" role="alert"></p></section><p class="field-hint">수업은 생성 후 최대 24시간 동안 이어갈 수 있어요.</p></main>`+footer();
   $('#login-form')?.addEventListener('submit',async event=>{
     event.preventDefault();event.submitter.disabled=true;
     try{await api('/api/login',{password:$('#password').value});await hostScreen();}catch(error){formError(error.message);event.submitter.disabled=false;}
@@ -63,6 +63,18 @@ async function hostScreen() {
     try{await api(`/api/rooms/${value}`);location.assign(`/host/${value}`);}catch(error){formError(error.message);}
   });
   $('#logout')?.addEventListener('click',async()=>{await api('/api/logout',{});await hostScreen();});
+}
+// Permanent read-only copy of the whole lecture: no class code, no socket, free navigation.
+function viewerScreen() {
+  viewer=true;role='student';code='VIEW';following=false;
+  room={index:-1,reveal:0,revealEnabled:false,maxVisited:slides.length-1,pointer:null,timer:null,demo:null,demoView:null,anatomy:null,ui:null,checks:{}};
+  viewIndex=Math.min(slides.length-1,Math.max(0,(Number(location.hash.slice(1)) || 1)-1));
+  document.body.classList.add('is-viewer');
+  roomScreen();
+  $('.room-header').innerHTML='<span class="quiet">언제든 다시 보는 강의</span>';
+  $('#mode-label').textContent='내 속도로 다시 보는 중';
+  addEventListener('hashchange',()=>{const next=Number(location.hash.slice(1))-1;if(Number.isInteger(next) && next>=0 && next<slides.length && next!==viewIndex){viewIndex=next;renderCurrent();}});
+  renderCurrent();
 }
 function roomScreen() {
   document.body.classList.add('in-room',role==='host'?'is-host':'is-student');
@@ -324,6 +336,7 @@ function renderCurrent() {
     }
   });
   $('#slide-counter').textContent=`${String(index+1).padStart(2,'0')} / ${String(slides.length).padStart(2,'0')}`;
+  if(viewer && location.hash!=='#'+(index+1))history.replaceState(null,'','#'+(index+1));
   $('#prev').disabled=index===0 || (role==='host'&&!connected);
   $('#next').disabled=index>=(role==='host'?slides.length-1:room.maxVisited) || (role==='host'&&!connected);
   if(role==='student') {
@@ -395,6 +408,7 @@ function renderStats() {
 }
 function updateConnection(value) {
   connected=value;
+  if(viewer){renderCurrent();return;}
   const el=$('#connection');if(!el)return;
   el.textContent=value?'연결됨':'다시 연결 중';el.classList.toggle('online',value);
   $('#connection-banner').hidden=value;
@@ -498,6 +512,7 @@ try {
   const content=await api(`/api/content${/^\/host\//.test(location.pathname)?'?role=host':''}`);slides=splitSlides(content.markdown,{origin:location.origin,samples:content.samples});
   const path=location.pathname,match=path.match(/^\/(host|c)\/([A-HJ-NP-Z2-9]{6})$/);
   if(path==='/')joinScreen();
+  else if(path==='/view')viewerScreen();
   else if(path==='/host')await hostScreen();
   else if(match){
     role=match[1]==='host'?'host':'student';code=match[2];
