@@ -721,3 +721,23 @@ body:not([data-slide-kind="practice"]) .participant-dock #completion-hint:empty 
 /* Slide 15: opened use cases grow the slide downward instead of overflowing over the title and the C download link. */
 #slide:not([data-slide-kind="practice"]) > .slide-block:has(> .scene-usecases) { flex: 1 0 auto; min-height: auto; }
 #slide:not([data-slide-kind="practice"]) > .slide-block > .scene-usecases { flex: 1 0 auto; min-height: auto; justify-content: safe center; }
+
+/* Wide screens: the participant controls become a right rail so the slide keeps the full height. */
+@media (min-width: 1000px) {
+  body.is-student .student-layout { padding-bottom: 16px; padding-right: 196px; }
+  body.is-student .participant-dock {
+    top: 72px; bottom: 16px; left: auto; right: 12px; width: 172px; min-height: 0;
+    flex-direction: column; flex-wrap: nowrap; justify-content: flex-start; align-items: stretch;
+    gap: 12px; padding: 14px 12px; border-radius: 16px; border: 1px solid var(--line); overflow-y: auto;
+  }
+  body.is-student .participant-dock .slide-controls { display: flex; gap: 6px; justify-content: space-between; }
+  body.is-student .participant-dock .slide-controls button { flex: 1; padding: 7px 6px; }
+  body.is-student .participant-dock .follow-state { width: 100%; }
+  body.is-student .participant-dock .checkin-group { flex-direction: column; align-items: stretch; max-width: none; gap: 10px; }
+  body.is-student .participant-dock .checkin-actions { display: flex; flex-direction: column; gap: 8px; }
+  body.is-student .participant-dock .checkin-actions button { width: 100%; }
+  body.is-student .participant-dock #completion-hint { max-width: none; font-size: 12px; }
+  body.is-student .participant-dock .timer-display { align-self: center; }
+  body.is-student .participant-dock .help-reasons { position: static; display: flex; flex-direction: column; gap: 6px; }
+  body.is-student .participant-dock .help-reasons[hidden] { display: none; }
+}
