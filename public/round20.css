@@ -717,3 +717,7 @@ body:not([data-slide-kind="practice"]) .participant-dock #completion-hint:empty 
   #slide .decision-row { grid-template-columns: 36px 1fr auto; }
   #slide .decision-row > b { white-space: nowrap; }
 }
+
+/* Slide 15: opened use cases grow the slide downward instead of overflowing over the title and the C download link. */
+#slide:not([data-slide-kind="practice"]) > .slide-block:has(> .scene-usecases) { flex: 1 0 auto; min-height: auto; }
+#slide:not([data-slide-kind="practice"]) > .slide-block > .scene-usecases { flex: 1 0 auto; min-height: auto; justify-content: safe center; }
