@@ -176,3 +176,11 @@
 @media(min-width:901px) {
  #slide[data-slide="25"] .scene-taskpick .work-sheet {padding-top:4px;padding-bottom:4px;}
 }
+/* Native scroll containers remain usable in host, presentation and replay. */
+.classroom.host-layout {grid-template-rows:minmax(0,1fr);}
+.slide-frame,.slide-scroll {min-height:0;}
+.slide-scroll,.demo-modal {overflow-y:auto;touch-action:pan-y;}
+.demo-modal .scene-demo {overflow:visible;}
+.demo-step-hint {font-size:14px;color:var(--muted);white-space:nowrap;}
+.demo-controls {flex-wrap:wrap;}
+.demo-scroll-cue {position:sticky;bottom:0;z-index:4;width:max-content;max-width:100%;margin:8px auto 0;padding:4px 12px;border:1px solid var(--line);border-radius:20px;background:var(--surface);color:var(--ink);font-size:14px;pointer-events:none;}

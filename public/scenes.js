@@ -2,6 +2,7 @@ import { escapeHTML as e, inline, promptHTML, flowText } from './markdown.js';
 import { parseBlock, value } from './block-data.js';
 import { folders } from './folders.js';
 import { demoHTML, mountDemo } from './demo.js';
+import {stepTimeline} from './demo-steps.js';
 import { introHTML, mountIntro } from './intro.js';
 import { round22HTML } from './round22-markup.js';
 import { wowHTML, wrapMeme } from './wow20-markup.js';
@@ -134,6 +135,7 @@ export function mountScenes(root, reduced=false, options={}) {
     if(!keepMeme)memeState(scene,'meme');
     if(['demo','everyday','personalize'].includes(scene.dataset.scene)){demos.find(x=>x.element===scene)?.restart();return;}
     layoutObservers.get(scene)?.disconnect();layoutObservers.delete(scene);
+    if(scene.dataset.scene==='windows'){const i=demos.findIndex(d=>d.element===scene);if(i>=0)demos.splice(i,1);scene.querySelector('.demo-step-hint')?.remove();}
     contexts.get(scene)?.revert();
     scene.dataset.playing=reduced?'final':'playing';
     const ctx=gsap.context(()=>{
@@ -269,6 +271,12 @@ export function mountScenes(root, reduced=false, options={}) {
           scene.dataset.cursorTarget=targets[index];scene.dataset.cursorTime=time.toFixed(3);
         };
         tl.to({},{duration:6.3},2.2);tl.eventCallback('onUpdate',draw);
+        const steps=stepTimeline([3.7,1.5,1.5,1.8]);
+        const hint=document.createElement('span');hint.className='demo-step-hint';hint.textContent='→ 또는 Space로 다음 단계';scene.append(hint);hint.hidden=!reduced;
+        for(let i=0;i<4;i++)tl.addPause(steps.endAt(i),()=>{scene.dataset.playing='final';hint.hidden=false;});
+        const player={element:scene,advance(direction){const p=tl.time(),exit=steps.boundary(p,direction);if(exit)return exit;const i=Math.max(0,Math.min(3,steps.indexAt(p)+direction));if(reduced)tl.time(steps.endAt(i),true).pause();else{hint.hidden=true;scene.dataset.playing='playing';tl.play(steps.starts[i]);}draw();return 0;},sync(){}};
+        demos.push(player);cleanups.push(()=>{hint.remove();const i=demos.indexOf(player);if(i>=0)demos.splice(i,1);});
+
         const observer=new ResizeObserver(draw);observer.observe(scene);layoutObservers.set(scene,observer);
       }
       if(k==='break')enter('.break-clock',0,{scale:.95});

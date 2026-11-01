@@ -1,3 +1,4 @@
+import {stepTimeline} from './demo-steps.js';
 import {escapeHTML as e, inline} from './markdown.js';
 import {value, demoLength} from './block-data.js';
 
@@ -13,7 +14,9 @@ export function introHTML(kind, data) {
 export function mountIntro(scene,reduced,options={}) {
   const gsap=globalThis.gsap, el=scene.querySelector('.intro-player'), data=JSON.parse(el.dataset.intro);
   const id=value(data,'id'), duration=demoLength(data), q=s=>[...el.querySelectorAll(s)], now=options.now || Date.now;
-  let remote=null, detached=!!options.local, anchor=now(), disposed=false, frame, lastFocus='';
+  const steps=stepTimeline(scene.dataset.scene==='everyday'?[4,1.5,4,4.1,4.4]:[3.5,2,2,2,5.5]);
+  let remote=null, detached=!!options.local, anchor=now(), anchorPosition=reduced?duration:0, playing=!reduced, disposed=false, frame, lastFocus='',lastRevision='',lastViewRevision;
+  const hint=document.createElement('span');hint.className='demo-step-hint';hint.textContent='→ 또는 Space로 다음 단계';el.append(hint);
   const tl=gsap.timeline({paused:true,defaults:{duration:.85,ease:'power3.out'}});
   const enter=(selector,at,extra={})=>tl.from(q(selector),{autoAlpha:0,y:18,...extra},at);
   if(scene.dataset.scene==='everyday') {
@@ -38,14 +41,13 @@ export function mountIntro(scene,reduced,options={}) {
     enter('.intro-core-title',9,{scale:.8});enter('.intro-explanation',10,{stagger:.4});enter('.intro-next',12.5);
   }
   tl.to({},{duration:.01},duration-.01);
-  function position() {
-    if(reduced)return duration;
-    if(!detached&&remote)return Math.min(duration,remote.position+(remote.playing?Math.max(0,now()-remote.at)/1000*remote.speed:0));
-    return Math.min(duration,Math.max(0,now()-anchor)/1000);
-  }
+  function position() {return steps.sample(anchorPosition,playing?Math.max(0,now()-anchor)/1000:0,remote?.speed||1);}
+  function publish(){if(options.role==='host'&&!options.local)options.onControl?.({type:'demo',id,position:anchorPosition,playing,speed:remote?.speed||1});}
+  function seek(p,run){anchorPosition=p;anchor=now();playing=!reduced&&run;render();}
   function render() {
-    const p=position();tl.time(p,false);el.dataset.position=p.toFixed(3);
-    scene.dataset.playing=p>=duration?'final':'playing';
+    const p=position();if(playing&&p>=steps.endAt(steps.indexAt(anchorPosition))){playing=false;anchorPosition=p;publish();}
+    tl.time(p,false);el.dataset.position=p.toFixed(3);el.dataset.shot=String(steps.indexAt(p));hint.hidden=playing;
+    scene.dataset.playing=playing?'playing':'final';
     el.dataset.laps=String(scene.dataset.scene==='everyday'?Math.min(2,Math.max(0,Math.floor((p-5.5)/4))):0);
     const lap=el.querySelector('.intro-lap');
     if(scene.dataset.scene==='everyday')lap.hidden=p>=13.6;
@@ -68,11 +70,9 @@ export function mountIntro(scene,reduced,options={}) {
     }
   }
   function tick(){if(disposed)return;render();if(!reduced)frame=requestAnimationFrame(tick);}
-  function restart(){
-    if(options.role==='host'&&!options.local){options.onControl?.({type:'demo',id,position:0,playing:true,speed:1});return;}
-    detached=true;anchor=now();lastFocus='';render();
-  }
-  const follow=()=>{detached=false;render();};el.querySelector('.intro-follow').addEventListener('click',follow);
+  function restart(){if(options.role==='student')detached=true;lastFocus='';seek(reduced?duration:0,!reduced);publish();}
+  function sync(room){const s=room.demo;if(!s||s.id!==id)return;remote=s;if(detached)return;const revision=JSON.stringify(s);if(revision===lastRevision)return;lastRevision=revision;const viewRevision=room.demoView?.revision??0,opening=s.position===0&&viewRevision!==lastViewRevision;lastViewRevision=viewRevision;const p=reduced?steps.staticPosition(s.position,opening):steps.sample(s.position,s.playing?Math.max(0,now()-s.at)/1000:0,s.speed);seek(p,s.playing&&p<steps.endAt(steps.indexAt(s.position)));}
+  const follow=()=>{detached=false;lastRevision='';if(remote)sync({demo:remote});};el.querySelector('.intro-follow').addEventListener('click',follow);
   tick();
-  return {element:scene,restart,sync(room){if(room.demo?.id===id){remote=room.demo;render();}},dispose(){disposed=true;cancelAnimationFrame(frame);tl.revert();el.querySelector('.intro-follow').removeEventListener('click',follow);}};
+  return {element:scene,restart,sync,advance(direction){const p=position(),exit=steps.boundary(p,direction);if(exit)return exit;const i=Math.max(0,Math.min(steps.starts.length-1,steps.indexAt(p)+direction));if(options.role==='student')detached=true;seek(reduced?steps.endAt(i):steps.starts[i],!reduced);publish();return 0;},dispose(){disposed=true;cancelAnimationFrame(frame);tl.revert();el.querySelector('.intro-follow').removeEventListener('click',follow);}};
 }

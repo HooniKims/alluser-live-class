@@ -1,3 +1,4 @@
+import {demoKeyDirection} from './demo-steps.js';
 import { splitSlides, escapeHTML, flowText } from './markdown.js';
 import { mountScenes } from './scenes.js';
 
@@ -30,7 +31,7 @@ function header(extra='') {
 function footer() {return '<footer class="site-footer"><span>이전 장도 다시 볼 수 있어요.</span><a href="/host">강사 입장 ↗</a></footer>';}
 function formError(message) {$('#form-error').textContent=message;}
 function joinScreen(prefill='') {
-  app.innerHTML=header('<span class="header-note">수업 화면을 함께 봐요</span>')+`<main id="main" class="entry-layout"><section class="entry-intro"><h1>같이 보고<br>내 속도로<br><strong>배워요.</strong></h1><p class="intro-copy">강사와 같은 슬라이드를 봐요.<br>필요하면 이전 장을 다시 볼 수 있어요.</p><div class="entry-steps"><span><b>01</b> 코드 입력</span><span><b>02</b> 이름 적기</span><span><b>03</b> 함께 시작</span></div></section><section class="entry-panel"><h2>반가워요.</h2><p class="muted">강사에게 받은 수업 코드로 들어오세요.</p><form id="join-form"><label for="class-code">수업 코드</label><input id="class-code" name="code" class="code-input" maxlength="6" minlength="6" pattern="[A-HJ-NP-Z2-9]{6}" autocomplete="off" autocapitalize="characters" spellcheck="false" placeholder="ABC234" value="${escapeHTML(prefill)}" required><p class="field-hint">영문과 숫자 6자리 · 0, O, 1, I 제외</p><label for="student-name">이름 또는 별명</label><input id="student-name" name="name" maxlength="20" autocomplete="off" placeholder="예: 김선생" required><p class="field-hint">강사가 알아볼 수 있는 이름으로 적어 주세요.</p><p id="form-error" class="error" role="alert"></p><button type="submit" class="primary wide">수업 들어가기 <span aria-hidden="true">↗</span></button></form><div class="privacy-note"><span aria-hidden="true">ⓘ</span><p>이름 외의 개인정보는 입력하지 않아요.<br>수업 기록은 종료 후 또는 24시간 뒤 정리돼요.</p></div></section></main>`+footer();
+  app.innerHTML=header('<span class="header-note">수업 화면을 함께 봐요</span>')+`<main id="main" class="entry-layout"><section class="entry-intro"><h1>한 걸음 내딛는<br><strong>에이전트</strong><br>시간</h1><p class="intro-copy">수업 코드를 넣으면 선생님 화면을 함께 봐요.<br>지난 장은 언제든 다시 볼 수 있어요.</p><div class="entry-steps"><span><b>01</b> 코드 입력</span><span><b>02</b> 이름 적기</span><span><b>03</b> 함께 시작</span></div></section><section class="entry-panel"><h2>반가워요.</h2><p class="muted">강사에게 받은 수업 코드로 들어오세요.</p><form id="join-form"><label for="class-code">수업 코드</label><input id="class-code" name="code" class="code-input" maxlength="6" minlength="6" pattern="[A-HJ-NP-Z2-9]{6}" autocomplete="off" autocapitalize="characters" spellcheck="false" placeholder="ABC234" value="${escapeHTML(prefill)}" required><p class="field-hint">영문과 숫자 6자리 · 0, O, 1, I 제외</p><label for="student-name">이름 또는 별명</label><input id="student-name" name="name" maxlength="20" autocomplete="off" placeholder="예: 김선생" required><p class="field-hint">강사가 알아볼 수 있는 이름으로 적어 주세요.</p><p id="form-error" class="error" role="alert"></p><button type="submit" class="primary wide">수업 들어가기 <span aria-hidden="true">↗</span></button></form><div class="privacy-note"><span aria-hidden="true">ⓘ</span><p>이름 외의 개인정보는 입력하지 않아요.<br>수업 기록은 종료 후 또는 24시간 뒤 정리돼요.</p></div></section></main>`+footer();
   $('#class-code').addEventListener('input',event=>{event.target.value=event.target.value.toUpperCase().replace(/\s/g,'');});
   $('#join-form').addEventListener('submit',async event=> {
     event.preventDefault();const button=event.submitter;button.disabled=true;formError('');
@@ -139,7 +140,8 @@ function openDemo(id,opener){
   const dialog=document.createElement('dialog');dialog.className='demo-modal';dialog.setAttribute('aria-label','시연 다시 보기');
   const temp=document.createElement('div');temp.innerHTML=slide.html;
   dialog.innerHTML='<div class="demo-modal-header"><h2>시연 다시 보기</h2><button class="close-demo" aria-label="시연 닫기">닫기</button></div>';
-  dialog.append(temp.querySelector('[data-scene=demo]'));document.body.append(dialog);dialog.showModal();
+  dialog.append(temp.querySelector('[data-scene=demo]'));const cue=document.createElement('div');cue.className='demo-scroll-cue';cue.textContent='아래에 더 있어요 ↓';dialog.append(cue);document.body.append(dialog);dialog.showModal();
+  const update=()=>cue.hidden=dialog.scrollHeight-dialog.clientHeight-dialog.scrollTop<12;dialog.addEventListener('scroll',update,{passive:true});dialog.addEventListener('toggle',()=>requestAnimationFrame(update),true);const observer=new ResizeObserver(update);observer.observe(dialog);observer.observe(dialog.querySelector('.scene-demo'));dialog.addEventListener('close',()=>observer.disconnect(),{once:true});requestAnimationFrame(update);
   modalController=mountScenes(dialog,reduceMotion.matches,{role,local:true});
   dialog.querySelector('.close-demo').onclick=closeDemo;dialog.addEventListener('cancel',e=>{e.preventDefault();closeDemo();});
 }
@@ -441,7 +443,13 @@ window.addEventListener('offline',()=>{socket?.close();updateConnection(false);}
 window.addEventListener('online',()=>{if(role && !finished && socket?.readyState!==WebSocket.OPEN)connect();});
 window.addEventListener('pagehide',()=>{finished=true;closeDemo();clearTimeout(reconnectTimer);clearInterval(heartbeat);clearInterval(clockInterval);sceneController?.dispose();socket?.close();document.body.classList.remove('in-room','is-host','is-student','presenting','desk-open');});
 document.addEventListener('keydown',event=>{
-  if(!room || finished || event.altKey || event.ctrlKey || event.metaKey || event.shiftKey || event.target.closest('input,textarea,select,[contenteditable="true"]') || $('#end-dialog')?.open || document.querySelector('.demo-modal[open]') || event.target.closest('.demo-controls,[role=tab],.anatomy-tools'))return;
+  if(!room || finished || $('#end-dialog')?.open)return;
+  const modal=document.querySelector('.demo-modal[open]'),controller=modal?modalController:sceneController;
+  const demo=controller?.demos.find(d=>d.advance&&d.element.checkVisibility({checkVisibilityCSS:true})&&d.element.getBoundingClientRect().height>0);
+  const direction=demoKeyDirection(event);
+  if(demo&&direction){event.preventDefault();const exit=demo.advance(direction);if(exit){if(modal)closeDemo();navigate(exit);}return;}
+  if(demo&&['ArrowLeft','ArrowRight',' '].includes(event.key))return;
+  if(event.altKey || event.ctrlKey || event.metaKey || event.shiftKey || event.target.closest('input,textarea,select,[contenteditable="true"]') || modal || event.target.closest('.demo-controls,[role=tab],.anatomy-tools'))return;
   if(role==='host' && event.key.toLowerCase()==='p'){event.preventDefault();togglePresentation();return;}
   if(event.key==='Escape' && $('#help-reasons')){$('#help-reasons').hidden=true;$('#check-help').setAttribute('aria-expanded','false');}
   if(['ArrowLeft','ArrowRight'].includes(event.key)){event.preventDefault();navigate(event.key==='ArrowRight'?1:-1);}
