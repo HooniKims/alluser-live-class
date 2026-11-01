@@ -5,6 +5,7 @@ import { mountScenes } from './scenes.js';
 const $ = selector => document.querySelector(selector);
 const app = $('#app');
 let slides=[], room=null, socket=null, reconnectTimer, heartbeat, toastTimer, attempt=0;
+let uiTimer=0, lastUiSent='', replayCount=0, replayTarget=0, appliedReplay='', appliedUi='';
 let code='', role='', identity=null, connected=false, finished=false, following=true, viewIndex=0;
 let modalController=null, modalOpener=null;
 let renderedIndex=-1, lastPointer=0, lastPong=Date.now(), sceneController=null, clockInterval, serverOffset=0;
@@ -131,6 +132,7 @@ function roomScreen() {
     if(flip){const pressed=flip.getAttribute('aria-pressed')!=='true';flip.setAttribute('aria-pressed',String(pressed));flip.querySelector('.flip-front').hidden=pressed;flip.querySelector('.flip-back').hidden=!pressed;return;}
     if(role==='host' && !event.target.closest('a,button,input,textarea,select,label,summary') && (!event.target.closest('[data-scene]') || event.target.closest('.rule-card'))){const el=event.target.closest('[data-element]');if(el)send({type:'pointer',element:el.dataset.element});}
   });
+  if(role==='host'){const queue=()=>{clearTimeout(uiTimer);uiTimer=setTimeout(sendUi,150);};document.addEventListener('click',event=>{const replay=event.target.closest('#slide .replay-scene');if(replay){replayCount++;replayTarget=[...$('#slide').querySelectorAll('.replay-scene')].indexOf(replay);}queue();});$('#slide').addEventListener('toggle',queue,true);$('#slide').addEventListener('input',queue);}
   $('#slide').addEventListener('change',event=>{if(event.target.matches('[data-check],[data-watch]')){const card=event.target.closest('.practice-card');const values=[...card.querySelectorAll('[data-check],[data-watch]')].map(c=>c.checked);stored.set(`practice:${code}:${viewIndex}:${card.dataset.practiceIndex}`,values);updatePracticeReady();}});
   clearInterval(clockInterval);clockInterval=setInterval(updateClock,250);updateConnection(false);
 }
@@ -290,7 +292,7 @@ function renderCurrent() {
   if(renderedIndex!==index) {
     const direction=index<renderedIndex?-1:1;
     closeDemo();sceneController?.dispose();
-    $('#slide').innerHTML=slides[index].html;
+    $('#slide').innerHTML=slides[index].html;appliedUi='';
     $('#slide').dataset.slide=String(index+1);$('#slide').dataset.demoView='wow';lastSharedDemoView='';
     if($('#slide [data-scene=assembly],#slide [data-scene=reuse]')){
       const demo=$('#slide [data-scene=demo]');if(demo){const back=document.createElement('button');back.type='button';back.className='wow-back';back.textContent='← 큰 그림으로 돌아가기';demo.prepend(back);}
@@ -350,6 +352,7 @@ function renderCurrent() {
   // Reveal the shared surface before the existing player measures and synchronizes it.
   applySharedDemoView();
   if(index===room.index)sceneController?.sync(room);
+  if(role==='student' && following && index===room.index && room.ui?.index===index && appliedUi!==index+':'+room.ui.at){appliedUi=index+':'+room.ui.at;applyUi(room.ui.state);}
   updateClock();updatePracticeReady();requestAnimationFrame(updateScrollCue);
   if(room.pointer && room.pointer.at!==lastPointer && index===room.index && Date.now()-room.pointer.at<2200) {
     lastPointer=room.pointer.at;const element=$(`#slide [data-element="${room.pointer.element}"]`);
@@ -418,7 +421,7 @@ function connect() {
     if(data.type==='error'){toast(data.message);return;}
     if(data.type==='state') {
       if(initialSnapshot){lastSharedDemoView='';initialSnapshot=false;}
-      const moved=room && data.index!==room.index;room=data;serverOffset=data.serverNow-Date.now();
+      const moved=room && data.index!==room.index;if(moved){lastUiSent='';replayCount=0;}room=data;serverOffset=data.serverNow-Date.now();
       if(role==='host' || following)viewIndex=room.index;
       renderCurrent();renderStats();
       if(moved && role==='student')toast(following?'선생님이 넘겼어요':'선생님이 넘겼어요. 준비되면 돌아오세요.');
@@ -435,6 +438,39 @@ function connect() {
     if(!finished && current===socket)reconnectTimer=setTimeout(connect,Math.min(1000*2**attempt++,10000)+Math.random()*300);
   };
   current.onerror=()=>{if(current===socket)updateConnection(false);};
+}
+// Snapshot of in-slide UI the host changed: open panels, chosen tab, flipped cards, level, meme side.
+function uiSnapshot() {
+  const slide=$('#slide');if(!slide)return '';
+  const bits=list=>list.map(x=>x?1:0).join('');
+  const parts=['d'+bits([...slide.querySelectorAll('details:not(.demo-transcript)')].map(x=>x.open)),'f'+bits([...slide.querySelectorAll('.flip-card')].map(x=>x.getAttribute('aria-pressed')==='true'))];
+  const tabs=[...slide.querySelectorAll('[data-work]')],tab=tabs.findIndex(x=>x.getAttribute('aria-selected')==='true');if(tab>=0)parts.push('w'+tab);
+  const level=slide.querySelector('[data-scene=autonomy] input');if(level)parts.push('l'+Number(level.value));
+  const meme=slide.querySelector('[data-meme-id]');if(meme)parts.push('m'+(meme.dataset.memeState==='concept'?1:0));
+  const cards=[...slide.querySelectorAll('.practice-card')];if(cards.length)parts.push('p'+cards.map(x=>Number(x.dataset.view)||0).join(''),'h'+cards.map(x=>{const c=x.querySelector('.practice-help')?.dataset.choice;return c===undefined?9:Number(c);}).join(''));
+  const modal=document.querySelector('.demo-modal[open]'),openers=[...slide.querySelectorAll('.open-demo')];if(openers.length)parts.push('o'+(modal?Math.max(0,openers.indexOf(modalOpener)):'x'));
+  if(replayCount)parts.push('r'+replayCount+'x'+replayTarget);
+  return parts.join('.');
+}
+function sendUi() {
+  if(role!=='host' || !room || viewIndex!==room.index)return;
+  const state=uiSnapshot(),key=room.index+':'+state;if(key===lastUiSent)return;lastUiSent=key;
+  send({type:'ui',index:room.index,state});
+}
+function applyUi(state) {
+  const slide=$('#slide');if(!slide || !state)return;
+  for(const part of state.split('.')){
+    const kind=part[0],value=part.slice(1);
+    if(kind==='d')slide.querySelectorAll('details:not(.demo-transcript)').forEach((x,i)=>{const open=value[i]==='1';if(i<value.length && x.open!==open)x.open=open;});
+    if(kind==='f')slide.querySelectorAll('.flip-card').forEach((x,i)=>{if(i<value.length && (x.getAttribute('aria-pressed')==='true')!==(value[i]==='1'))x.click();});
+    if(kind==='w'){const tab=slide.querySelectorAll('[data-work]')[Number(value)];if(tab && tab.getAttribute('aria-selected')!=='true')tab.click();}
+    if(kind==='l'){const input=slide.querySelector('[data-scene=autonomy] input');if(input && input.value!==value){input.value=value;input.dispatchEvent(new Event('input',{bubbles:true}));}}
+    if(kind==='p')slide.querySelectorAll('.practice-card').forEach((card,i)=>{if(i<value.length && card.dataset.view!==value[i])card.querySelector(`.practice-sections button[data-panel="${value[i]}"]`)?.click();});
+    if(kind==='h')slide.querySelectorAll('.practice-card').forEach((card,i)=>{const help=card.querySelector('.practice-help');if(i<value.length && value[i]!=='9' && help && help.dataset.choice!==value[i])card.querySelectorAll('.practice-help-choices button')[Number(value[i])]?.click();});
+    if(kind==='o'){const open=document.querySelector('.demo-modal[open]');if(value==='x'){if(open)closeDemo();}else if(!open){const opener=slide.querySelectorAll('.open-demo')[Number(value)];if(opener)openDemo(opener.dataset.demoId,opener);}}
+    if(kind==='r'){const key=room.index+':'+value;if(appliedReplay!==key){appliedReplay=key;slide.querySelectorAll('.replay-scene')[Number(value.split('x')[1])]?.click();}}
+    if(kind==='m'){const meme=slide.querySelector('[data-meme-id]');if(meme && (meme.dataset.memeState==='concept')!==(value==='1'))slide.querySelector(value==='1'?'[data-meme-action=reveal]':'[data-meme-action=replay]')?.click();}
+  }
 }
 async function copyText(text,message) {
   try{await navigator.clipboard.writeText(text);if(message)toast(message);return true;}
