@@ -1,0 +1,12 @@
+[ego-browser:notice] Ego Lite update is available (current 0.6.1.13). Finish the current browser task, then ask the user before running `ego-browser upgrade`; re-read the ego-browser Skill afterward.
+{ width: 1366, height: 768, role: 'host' } light 29 0
+{ width: 1366, height: 768, role: 'host' } dark 58 0
+{ width: 1366, height: 768, role: 'student' } light 87 0
+{ width: 1366, height: 768, role: 'student' } dark 116 0
+{ width: 1366, height: 768, role: 'presentation' } light 145 0
+{ width: 1366, height: 768, role: 'presentation' } dark 174 0
+{ width: 760, height: 860, role: 'host' } light 203 0
+{ width: 760, height: 860, role: 'host' } dark 232 0
+{ width: 390, height: 844, role: 'student' } light 261 0
+{ width: 390, height: 844, role: 'student' } dark 290 0
+{ checks: 290, failures: 0 }

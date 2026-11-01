@@ -1,0 +1,40 @@
+{
+  "generatedImages": [
+    {
+      "name": "agent-studio.webp",
+      "bytes": 74574
+    },
+    {
+      "name": "approval-tray.webp",
+      "bytes": 60154
+    },
+    {
+      "name": "changed-calendar.webp",
+      "bytes": 69712
+    },
+    {
+      "name": "new-colleague.webp",
+      "bytes": 59512
+    },
+    {
+      "name": "reuse-kit.webp",
+      "bytes": 53214
+    },
+    {
+      "name": "unchecked-notice.webp",
+      "bytes": 73726
+    },
+    {
+      "name": "worn-manual.webp",
+      "bytes": 85966
+    }
+  ],
+  "allUnder300KB": true,
+  "retainedPlaywrightFiles": [],
+  "packageMentionsPlaywright": false,
+  "lectureTitles": 37,
+  "slides": 37,
+  "totalMinutes": 124,
+  "branch": "backup",
+  "timelineContiguous": true
+}

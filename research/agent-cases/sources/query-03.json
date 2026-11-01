@@ -1,0 +1,50 @@
+{
+  "query_id": "Q03",
+  "query": "ChatGPT agent mode teacher 2025",
+  "searched_at": "2026-10-28T14:42:46.884719+00:00",
+  "method": "yt-dlp ytsearch5 flat-playlist",
+  "returncode": 0,
+  "error": "",
+  "results": [
+    {
+      "id": "k50ZVChTLo8",
+      "title": "How to Use ChatGPT Agent Mode (Step-by-Step Tutorial)",
+      "channel": "Hostinger Academy",
+      "duration": 871,
+      "view_count": 96093,
+      "url": "https://www.youtube.com/watch?v=k50ZVChTLo8"
+    },
+    {
+      "id": "KmcTu2EigTs",
+      "title": "Learn 95% of ChatGPT Work in Under 20 Minutes",
+      "channel": "Jeff Su",
+      "duration": 1175,
+      "view_count": 485253,
+      "url": "https://www.youtube.com/watch?v=KmcTu2EigTs"
+    },
+    {
+      "id": "zE2MJ3_muNQ",
+      "title": "How to Build AI Agent with ChatGPT (Beginner Tutorial)",
+      "channel": "AI Master",
+      "duration": 1170,
+      "view_count": 103989,
+      "url": "https://www.youtube.com/watch?v=zE2MJ3_muNQ"
+    },
+    {
+      "id": "qBJ7NFjrC6A",
+      "title": " How to Use Agent Mode in ChatGPT (2025 Full Guide)",
+      "channel": "AI With Mahboob Ali",
+      "duration": 245,
+      "view_count": 15,
+      "url": "https://www.youtube.com/watch?v=qBJ7NFjrC6A"
+    },
+    {
+      "id": "gGpFB3ms6rU",
+      "title": "Three Ai agents realize they're all AI, then switch to a Secret Language...",
+      "channel": "Ai Convo",
+      "duration": 110,
+      "view_count": 4720872,
+      "url": "https://www.youtube.com/watch?v=gGpFB3ms6rU"
+    }
+  ]
+}

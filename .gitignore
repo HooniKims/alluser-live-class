@@ -4,8 +4,6 @@ node_modules/
 .dev.vars.*
 !.dev.vars.example
 .env*
-test-results/
-playwright-report/
 verification/
 _workspace/
 .DS_Store
@@ -17,7 +15,4 @@ CONTENT-REVIEW.md
 REPORT.md
 content/*backup*.md
 content/samples/archive/
-# 테스트 (저장소에 올리지 않음)
-tests/
-playwright.config.js
 scripts/contact-*.mjs

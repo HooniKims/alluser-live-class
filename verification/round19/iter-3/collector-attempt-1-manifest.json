@@ -1,0 +1,1048 @@
+{
+  "iteration": 3,
+  "started": "2026-10-31T16:47:39.890Z",
+  "space": 2,
+  "checks": [
+    {
+      "name": "host creates a live class",
+      "ok": true
+    },
+    {
+      "name": "participant joins and host roster updates",
+      "ok": true
+    },
+    {
+      "name": "UI navigation synchronizes",
+      "ok": true
+    },
+    {
+      "name": "UI check-in synchronizes",
+      "ok": true
+    },
+    {
+      "name": "participant reconnect preserves class and check-in",
+      "ok": true
+    },
+    {
+      "name": "lecture has 37 slides",
+      "ok": true,
+      "total": 37
+    }
+  ],
+  "layouts": [
+    {
+      "slide": 1,
+      "width": 1366,
+      "theme": "light",
+      "role": "host",
+      "failures": [],
+      "clipped": [],
+      "contrast": [],
+      "imageErrors": [],
+      "occluded": [],
+      "pseudoTextNodes": 0,
+      "textNodes": 58,
+      "title": "ChatGPT 앱의 Codex로 내 업무 에이전트 만들기",
+      "scrollable": false,
+      "practiceCards": 0,
+      "stability": {
+        "fonts": "loaded",
+        "pendingImages": [],
+        "geometry": {
+          "samples": 3,
+          "matches": 2,
+          "dockReady": true,
+          "demoReady": true,
+          "demos": [],
+          "dockHeight": 0,
+          "cssDock": null,
+          "elapsed": 69.7999999821186
+        }
+      }
+    },
+    {
+      "slide": 2,
+      "width": 1366,
+      "theme": "light",
+      "role": "host",
+      "failures": [],
+      "clipped": [],
+      "contrast": [],
+      "imageErrors": [],
+      "occluded": [],
+      "pseudoTextNodes": 0,
+      "textNodes": 54,
+      "title": "1부. 에이전트란 무엇인가",
+      "scrollable": false,
+      "practiceCards": 0,
+      "stability": {
+        "fonts": "loaded",
+        "pendingImages": [],
+        "geometry": {
+          "samples": 3,
+          "matches": 2,
+          "dockReady": true,
+          "demoReady": true,
+          "demos": [],
+          "dockHeight": 0,
+          "cssDock": null,
+          "elapsed": 70
+        }
+      }
+    },
+    {
+      "slide": 3,
+      "width": 1366,
+      "theme": "light",
+      "role": "host",
+      "failures": [],
+      "clipped": [],
+      "contrast": [],
+      "imageErrors": [],
+      "occluded": [],
+      "pseudoTextNodes": 0,
+      "textNodes": 77,
+      "title": "매일 쓰는 그 창, 안에서는",
+      "scrollable": false,
+      "practiceCards": 0,
+      "stability": {
+        "fonts": "loaded",
+        "pendingImages": [],
+        "geometry": {
+          "samples": 3,
+          "matches": 2,
+          "dockReady": true,
+          "demoReady": true,
+          "demos": [],
+          "dockHeight": 0,
+          "cssDock": null,
+          "elapsed": 69.80000001192093
+        }
+      }
+    },
+    {
+      "slide": 4,
+      "width": 1366,
+      "theme": "light",
+      "role": "host",
+      "failures": [],
+      "clipped": [],
+      "contrast": [],
+      "imageErrors": [],
+      "occluded": [],
+      "pseudoTextNodes": 0,
+      "textNodes": 72,
+      "title": "우리만의 에이전트",
+      "scrollable": false,
+      "practiceCards": 0,
+      "stability": {
+        "fonts": "loaded",
+        "pendingImages": [],
+        "geometry": {
+          "samples": 3,
+          "matches": 2,
+          "dockReady": true,
+          "demoReady": true,
+          "demos": [],
+          "dockHeight": 0,
+          "cssDock": null,
+          "elapsed": 65.90000000596046
+        }
+      }
+    },
+    {
+      "slide": 5,
+      "width": 1366,
+      "theme": "light",
+      "role": "host",
+      "failures": [],
+      "clipped": [],
+      "contrast": [],
+      "imageErrors": [],
+      "occluded": [],
+      "pseudoTextNodes": 0,
+      "textNodes": 66,
+      "title": "나의 완벽한 비서처럼",
+      "scrollable": false,
+      "practiceCards": 0,
+      "stability": {
+        "fonts": "loaded",
+        "pendingImages": [],
+        "geometry": {
+          "samples": 3,
+          "matches": 2,
+          "dockReady": true,
+          "demoReady": true,
+          "demos": [],
+          "dockHeight": 0,
+          "cssDock": null,
+          "elapsed": 68.5
+        }
+      }
+    },
+    {
+      "slide": 6,
+      "width": 1366,
+      "theme": "light",
+      "role": "host",
+      "failures": [],
+      "clipped": [],
+      "contrast": [],
+      "imageErrors": [],
+      "occluded": [],
+      "pseudoTextNodes": 0,
+      "textNodes": 68,
+      "title": "같은 부탁, 다른 반응",
+      "scrollable": false,
+      "practiceCards": 0,
+      "stability": {
+        "fonts": "loaded",
+        "pendingImages": [],
+        "geometry": {
+          "samples": 3,
+          "matches": 2,
+          "dockReady": true,
+          "demoReady": true,
+          "demos": [],
+          "dockHeight": 0,
+          "cssDock": null,
+          "elapsed": 69.19999998807907
+        }
+      }
+    },
+    {
+      "slide": 7,
+      "width": 1366,
+      "theme": "light",
+      "role": "host",
+      "failures": [],
+      "clipped": [],
+      "contrast": [],
+      "imageErrors": [],
+      "occluded": [],
+      "pseudoTextNodes": 0,
+      "textNodes": 60,
+      "title": "에이전트를 한 문장으로",
+      "scrollable": false,
+      "practiceCards": 0,
+      "stability": {
+        "fonts": "loaded",
+        "pendingImages": [],
+        "geometry": {
+          "samples": 3,
+          "matches": 2,
+          "dockReady": true,
+          "demoReady": true,
+          "demos": [],
+          "dockHeight": 0,
+          "cssDock": null,
+          "elapsed": 69.69999998807907
+        }
+      }
+    },
+    {
+      "slide": 8,
+      "width": 1366,
+      "theme": "light",
+      "role": "host",
+      "failures": [],
+      "clipped": [],
+      "contrast": [],
+      "imageErrors": [],
+      "occluded": [],
+      "pseudoTextNodes": 0,
+      "textNodes": 68,
+      "title": "검색창에서 에이전트까지",
+      "scrollable": false,
+      "practiceCards": 0,
+      "stability": {
+        "fonts": "loaded",
+        "pendingImages": [],
+        "geometry": {
+          "samples": 3,
+          "matches": 2,
+          "dockReady": true,
+          "demoReady": true,
+          "demos": [],
+          "dockHeight": 0,
+          "cssDock": null,
+          "elapsed": 66
+        }
+      }
+    },
+    {
+      "slide": 9,
+      "width": 1366,
+      "theme": "light",
+      "role": "host",
+      "failures": [],
+      "clipped": [],
+      "contrast": [],
+      "imageErrors": [],
+      "occluded": [],
+      "pseudoTextNodes": 0,
+      "textNodes": 68,
+      "title": "에이전트를 분해해 보면",
+      "scrollable": false,
+      "practiceCards": 0,
+      "stability": {
+        "fonts": "loaded",
+        "pendingImages": [],
+        "geometry": {
+          "samples": 3,
+          "matches": 2,
+          "dockReady": true,
+          "demoReady": true,
+          "demos": [],
+          "dockHeight": 0,
+          "cssDock": null,
+          "elapsed": 69
+        }
+      }
+    },
+    {
+      "slide": 10,
+      "width": 1366,
+      "theme": "light",
+      "role": "host",
+      "failures": [],
+      "clipped": [],
+      "contrast": [],
+      "imageErrors": [],
+      "occluded": [],
+      "pseudoTextNodes": 0,
+      "textNodes": 85,
+      "title": "에이전트는 이렇게 일해요",
+      "scrollable": false,
+      "practiceCards": 0,
+      "stability": {
+        "fonts": "loaded",
+        "pendingImages": [],
+        "geometry": {
+          "samples": 3,
+          "matches": 2,
+          "dockReady": true,
+          "demoReady": true,
+          "demos": [],
+          "dockHeight": 0,
+          "cssDock": null,
+          "elapsed": 69.40000000596046
+        }
+      }
+    },
+    {
+      "slide": 11,
+      "width": 1366,
+      "theme": "light",
+      "role": "host",
+      "failures": [],
+      "clipped": [],
+      "contrast": [],
+      "imageErrors": [],
+      "occluded": [],
+      "pseudoTextNodes": 0,
+      "textNodes": 79,
+      "title": "일이 여러 개면 AI도 여러 명일까",
+      "scrollable": false,
+      "practiceCards": 0,
+      "stability": {
+        "fonts": "loaded",
+        "pendingImages": [],
+        "geometry": {
+          "samples": 3,
+          "matches": 2,
+          "dockReady": true,
+          "demoReady": true,
+          "demos": [],
+          "dockHeight": 0,
+          "cssDock": null,
+          "elapsed": 69
+        }
+      }
+    },
+    {
+      "slide": 12,
+      "width": 1366,
+      "theme": "light",
+      "role": "host",
+      "failures": [],
+      "clipped": [],
+      "contrast": [],
+      "imageErrors": [],
+      "occluded": [],
+      "pseudoTextNodes": 0,
+      "textNodes": 65,
+      "title": "얼마나 맡길까",
+      "scrollable": false,
+      "practiceCards": 0,
+      "stability": {
+        "fonts": "loaded",
+        "pendingImages": [],
+        "geometry": {
+          "samples": 3,
+          "matches": 2,
+          "dockReady": true,
+          "demoReady": true,
+          "demos": [],
+          "dockHeight": 0,
+          "cssDock": null,
+          "elapsed": 67.59999999403954
+        }
+      }
+    },
+    {
+      "slide": 13,
+      "width": 1366,
+      "theme": "light",
+      "role": "host",
+      "failures": [],
+      "clipped": [],
+      "contrast": [],
+      "imageErrors": [],
+      "occluded": [],
+      "pseudoTextNodes": 0,
+      "textNodes": 56,
+      "title": "오해와 진실",
+      "scrollable": false,
+      "practiceCards": 0,
+      "stability": {
+        "fonts": "loaded",
+        "pendingImages": [],
+        "geometry": {
+          "samples": 3,
+          "matches": 2,
+          "dockReady": true,
+          "demoReady": true,
+          "demos": [],
+          "dockHeight": 0,
+          "cssDock": null,
+          "elapsed": 69.69999998807907
+        }
+      }
+    },
+    {
+      "slide": 14,
+      "width": 1366,
+      "theme": "light",
+      "role": "host",
+      "failures": [],
+      "clipped": [],
+      "contrast": [],
+      "imageErrors": [],
+      "occluded": [],
+      "pseudoTextNodes": 0,
+      "textNodes": 63,
+      "title": "잘하는 일, 아직 어려운 일",
+      "scrollable": false,
+      "practiceCards": 0,
+      "stability": {
+        "fonts": "loaded",
+        "pendingImages": [],
+        "geometry": {
+          "samples": 3,
+          "matches": 2,
+          "dockReady": true,
+          "demoReady": true,
+          "demos": [],
+          "dockHeight": 0,
+          "cssDock": null,
+          "elapsed": 67.7999999821186
+        }
+      }
+    },
+    {
+      "slide": 15,
+      "width": 1366,
+      "theme": "light",
+      "role": "host",
+      "failures": [],
+      "clipped": [],
+      "contrast": [],
+      "imageErrors": [],
+      "occluded": [],
+      "pseudoTextNodes": 0,
+      "textNodes": 67,
+      "title": "학교에서는 어디에 쓸까",
+      "scrollable": false,
+      "practiceCards": 0,
+      "stability": {
+        "fonts": "loaded",
+        "pendingImages": [],
+        "geometry": {
+          "samples": 3,
+          "matches": 2,
+          "dockReady": true,
+          "demoReady": true,
+          "demos": [],
+          "dockHeight": 0,
+          "cssDock": null,
+          "elapsed": 68.2999999821186
+        }
+      }
+    },
+    {
+      "slide": 16,
+      "width": 1366,
+      "theme": "light",
+      "role": "host",
+      "failures": [],
+      "clipped": [],
+      "contrast": [],
+      "imageErrors": [],
+      "occluded": [],
+      "pseudoTextNodes": 0,
+      "textNodes": 55,
+      "title": "2부. 일을 맡기는 기본기",
+      "scrollable": false,
+      "practiceCards": 0,
+      "stability": {
+        "fonts": "loaded",
+        "pendingImages": [],
+        "geometry": {
+          "samples": 3,
+          "matches": 2,
+          "dockReady": true,
+          "demoReady": true,
+          "demos": [],
+          "dockHeight": 0,
+          "cssDock": null,
+          "elapsed": 72.30000001192093
+        }
+      }
+    },
+    {
+      "slide": 17,
+      "width": 1366,
+      "theme": "light",
+      "role": "host",
+      "failures": [],
+      "clipped": [],
+      "contrast": [],
+      "imageErrors": [],
+      "occluded": [],
+      "pseudoTextNodes": 0,
+      "textNodes": 66,
+      "title": "맡길 때는 다섯 가지만",
+      "scrollable": false,
+      "practiceCards": 0,
+      "stability": {
+        "fonts": "loaded",
+        "pendingImages": [],
+        "geometry": {
+          "samples": 3,
+          "matches": 2,
+          "dockReady": true,
+          "demoReady": true,
+          "demos": [],
+          "dockHeight": 0,
+          "cssDock": null,
+          "elapsed": 66.40000000596046
+        }
+      }
+    },
+    {
+      "slide": 18,
+      "width": 1366,
+      "theme": "light",
+      "role": "host",
+      "failures": [],
+      "clipped": [],
+      "contrast": [],
+      "imageErrors": [],
+      "occluded": [],
+      "pseudoTextNodes": 0,
+      "textNodes": 68,
+      "title": "오늘은 ChatGPT 앱의 Codex로",
+      "scrollable": false,
+      "practiceCards": 0,
+      "stability": {
+        "fonts": "loaded",
+        "pendingImages": [],
+        "geometry": {
+          "samples": 3,
+          "matches": 2,
+          "dockReady": true,
+          "demoReady": true,
+          "demos": [],
+          "dockHeight": 0,
+          "cssDock": null,
+          "elapsed": 66.09999999403954
+        }
+      }
+    },
+    {
+      "slide": 19,
+      "width": 1366,
+      "theme": "light",
+      "role": "host",
+      "failures": [],
+      "clipped": [],
+      "contrast": [],
+      "imageErrors": [],
+      "occluded": [],
+      "pseudoTextNodes": 0,
+      "textNodes": 65,
+      "title": "지켜보다가 끼어들기",
+      "scrollable": false,
+      "practiceCards": 0,
+      "stability": {
+        "fonts": "loaded",
+        "pendingImages": [],
+        "geometry": {
+          "samples": 3,
+          "matches": 2,
+          "dockReady": true,
+          "demoReady": true,
+          "demos": [],
+          "dockHeight": 0,
+          "cssDock": null,
+          "elapsed": 66.80000001192093
+        }
+      }
+    },
+    {
+      "slide": 20,
+      "width": 1366,
+      "theme": "light",
+      "role": "host",
+      "failures": [],
+      "clipped": [],
+      "contrast": [],
+      "imageErrors": [],
+      "occluded": [],
+      "pseudoTextNodes": 0,
+      "textNodes": 63,
+      "title": "실습 전에 지킬 것",
+      "scrollable": false,
+      "practiceCards": 0,
+      "stability": {
+        "fonts": "loaded",
+        "pendingImages": [],
+        "geometry": {
+          "samples": 3,
+          "matches": 2,
+          "dockReady": true,
+          "demoReady": true,
+          "demos": [],
+          "dockHeight": 0,
+          "cssDock": null,
+          "elapsed": 69.40000000596046
+        }
+      }
+    },
+    {
+      "slide": 21,
+      "width": 1366,
+      "theme": "light",
+      "role": "host",
+      "failures": [],
+      "clipped": [],
+      "contrast": [],
+      "imageErrors": [],
+      "occluded": [],
+      "pseudoTextNodes": 0,
+      "textNodes": 61,
+      "title": "업무 폴더를 열고, 내 기준 만들기",
+      "scrollable": false,
+      "practiceCards": 1,
+      "stability": {
+        "fonts": "loaded",
+        "pendingImages": [],
+        "geometry": {
+          "samples": 3,
+          "matches": 2,
+          "dockReady": true,
+          "demoReady": true,
+          "demos": [],
+          "dockHeight": 0,
+          "cssDock": null,
+          "elapsed": 66.40000000596046
+        }
+      }
+    },
+    {
+      "slide": 22,
+      "width": 1366,
+      "theme": "light",
+      "role": "host",
+      "failures": [],
+      "clipped": [],
+      "contrast": [],
+      "imageErrors": [],
+      "occluded": [],
+      "pseudoTextNodes": 0,
+      "textNodes": 55,
+      "title": "3부. 직접 맡겨 보기",
+      "scrollable": false,
+      "practiceCards": 0,
+      "stability": {
+        "fonts": "loaded",
+        "pendingImages": [],
+        "geometry": {
+          "samples": 3,
+          "matches": 2,
+          "dockReady": true,
+          "demoReady": true,
+          "demos": [],
+          "dockHeight": 0,
+          "cssDock": null,
+          "elapsed": 68.69999998807907
+        }
+      }
+    },
+    {
+      "slide": 23,
+      "width": 1366,
+      "theme": "light",
+      "role": "host",
+      "failures": [],
+      "clipped": [],
+      "contrast": [],
+      "imageErrors": [],
+      "occluded": [],
+      "pseudoTextNodes": 0,
+      "textNodes": 70,
+      "title": "먼저, 끝나면 남을 것",
+      "scrollable": false,
+      "practiceCards": 0,
+      "stability": {
+        "fonts": "loaded",
+        "pendingImages": [],
+        "geometry": {
+          "samples": 3,
+          "matches": 2,
+          "dockReady": true,
+          "demoReady": true,
+          "demos": [],
+          "dockHeight": 0,
+          "cssDock": null,
+          "elapsed": 68.59999999403954
+        }
+      }
+    }
+  ],
+  "practiceLayouts": [
+    {
+      "slide": 21,
+      "width": 1366,
+      "theme": "light",
+      "role": "host",
+      "cardIndex": 0,
+      "panelIndex": 0,
+      "card": "setup",
+      "view": "지시문",
+      "failures": [],
+      "clipped": [],
+      "contrast": [],
+      "imageErrors": [],
+      "occluded": [],
+      "pseudoTextNodes": 0,
+      "textNodes": 61,
+      "title": "업무 폴더를 열고, 내 기준 만들기",
+      "scrollable": false,
+      "practiceCards": 1,
+      "stability": {
+        "fonts": "loaded",
+        "pendingImages": [],
+        "geometry": {
+          "samples": 3,
+          "matches": 2,
+          "dockReady": true,
+          "demoReady": true,
+          "demos": [],
+          "dockHeight": 0,
+          "cssDock": null,
+          "elapsed": 67.2000000178814
+        }
+      }
+    },
+    {
+      "slide": 21,
+      "width": 1366,
+      "theme": "light",
+      "role": "host",
+      "cardIndex": 0,
+      "panelIndex": 1,
+      "card": "setup",
+      "view": "순서·자료",
+      "failures": [],
+      "clipped": [],
+      "contrast": [],
+      "imageErrors": [],
+      "occluded": [],
+      "pseudoTextNodes": 0,
+      "textNodes": 70,
+      "title": "업무 폴더를 열고, 내 기준 만들기",
+      "scrollable": false,
+      "practiceCards": 1,
+      "stability": {
+        "fonts": "loaded",
+        "pendingImages": [],
+        "geometry": {
+          "samples": 3,
+          "matches": 2,
+          "dockReady": true,
+          "demoReady": true,
+          "demos": [],
+          "dockHeight": 0,
+          "cssDock": null,
+          "elapsed": 67
+        }
+      }
+    },
+    {
+      "slide": 21,
+      "width": 1366,
+      "theme": "light",
+      "role": "host",
+      "cardIndex": 0,
+      "panelIndex": 1,
+      "card": "setup",
+      "view": "순서·자료",
+      "expandedFolders": true,
+      "failures": [],
+      "clipped": [],
+      "contrast": [],
+      "imageErrors": [],
+      "occluded": [],
+      "pseudoTextNodes": 0,
+      "textNodes": 81,
+      "title": "업무 폴더를 열고, 내 기준 만들기",
+      "scrollable": true,
+      "practiceCards": 1,
+      "stability": {
+        "fonts": "loaded",
+        "pendingImages": [],
+        "geometry": {
+          "samples": 3,
+          "matches": 2,
+          "dockReady": true,
+          "demoReady": true,
+          "demos": [],
+          "dockHeight": 0,
+          "cssDock": null,
+          "elapsed": 68.09999999403954
+        }
+      }
+    },
+    {
+      "slide": 21,
+      "width": 1366,
+      "theme": "light",
+      "role": "host",
+      "cardIndex": 0,
+      "panelIndex": 2,
+      "card": "setup",
+      "view": "확인",
+      "failures": [],
+      "clipped": [],
+      "contrast": [],
+      "imageErrors": [],
+      "occluded": [],
+      "pseudoTextNodes": 0,
+      "textNodes": 66,
+      "title": "업무 폴더를 열고, 내 기준 만들기",
+      "scrollable": false,
+      "practiceCards": 1,
+      "stability": {
+        "fonts": "loaded",
+        "pendingImages": [],
+        "geometry": {
+          "samples": 3,
+          "matches": 2,
+          "dockReady": true,
+          "demoReady": true,
+          "demos": [],
+          "dockHeight": 0,
+          "cssDock": null,
+          "elapsed": 69.10000002384186
+        }
+      }
+    },
+    {
+      "slide": 21,
+      "width": 1366,
+      "theme": "light",
+      "role": "host",
+      "cardIndex": 0,
+      "panelIndex": 3,
+      "card": "setup",
+      "view": "도움",
+      "failures": [],
+      "clipped": [],
+      "contrast": [],
+      "imageErrors": [],
+      "occluded": [],
+      "pseudoTextNodes": 0,
+      "textNodes": 59,
+      "title": "업무 폴더를 열고, 내 기준 만들기",
+      "scrollable": false,
+      "practiceCards": 1,
+      "stability": {
+        "fonts": "loaded",
+        "pendingImages": [],
+        "geometry": {
+          "samples": 3,
+          "matches": 2,
+          "dockReady": true,
+          "demoReady": true,
+          "demos": [],
+          "dockHeight": 0,
+          "cssDock": null,
+          "elapsed": 68.5
+        }
+      }
+    },
+    {
+      "slide": 21,
+      "width": 1366,
+      "theme": "light",
+      "role": "host",
+      "cardIndex": 0,
+      "panelIndex": 3,
+      "card": "setup",
+      "view": "도움",
+      "helpIndex": 0,
+      "help": "업무 폴더가 안 보이나요?",
+      "failures": [],
+      "clipped": [],
+      "contrast": [],
+      "imageErrors": [],
+      "occluded": [],
+      "pseudoTextNodes": 0,
+      "textNodes": 67,
+      "title": "업무 폴더를 열고, 내 기준 만들기",
+      "scrollable": false,
+      "practiceCards": 1,
+      "stability": {
+        "fonts": "loaded",
+        "pendingImages": [],
+        "geometry": {
+          "samples": 3,
+          "matches": 2,
+          "dockReady": true,
+          "demoReady": true,
+          "demos": [],
+          "dockHeight": 0,
+          "cssDock": null,
+          "elapsed": 66.69999998807907
+        }
+      }
+    },
+    {
+      "slide": 21,
+      "width": 1366,
+      "theme": "light",
+      "role": "host",
+      "cardIndex": 0,
+      "panelIndex": 3,
+      "card": "setup",
+      "view": "도움",
+      "helpIndex": 1,
+      "help": "추가 질문이나 권한 요청이 왔나요?",
+      "failures": [],
+      "clipped": [],
+      "contrast": [],
+      "imageErrors": [],
+      "occluded": [],
+      "pseudoTextNodes": 0,
+      "textNodes": 67,
+      "title": "업무 폴더를 열고, 내 기준 만들기",
+      "scrollable": false,
+      "practiceCards": 1,
+      "stability": {
+        "fonts": "loaded",
+        "pendingImages": [],
+        "geometry": {
+          "samples": 3,
+          "matches": 2,
+          "dockReady": true,
+          "demoReady": true,
+          "demos": [],
+          "dockHeight": 0,
+          "cssDock": null,
+          "elapsed": 68.09999999403954
+        }
+      }
+    },
+    {
+      "slide": 21,
+      "width": 1366,
+      "theme": "light",
+      "role": "host",
+      "cardIndex": 0,
+      "panelIndex": 3,
+      "card": "setup",
+      "view": "도움",
+      "helpIndex": 2,
+      "help": "파일이 열리지 않나요?",
+      "failures": [],
+      "clipped": [],
+      "contrast": [],
+      "imageErrors": [],
+      "occluded": [],
+      "pseudoTextNodes": 0,
+      "textNodes": 67,
+      "title": "업무 폴더를 열고, 내 기준 만들기",
+      "scrollable": false,
+      "practiceCards": 1,
+      "stability": {
+        "fonts": "loaded",
+        "pendingImages": [],
+        "geometry": {
+          "samples": 3,
+          "matches": 2,
+          "dockReady": true,
+          "demoReady": true,
+          "demos": [],
+          "dockHeight": 0,
+          "cssDock": null,
+          "elapsed": 70.40000000596046
+        }
+      }
+    }
+  ],
+  "cursors": [],
+  "midpoints": [],
+  "scrolls": [
+    {
+      "slide": 21,
+      "width": 1366,
+      "theme": "light",
+      "role": "host",
+      "card": "setup",
+      "scrolls": [
+        {
+          "element": "host-sidebar",
+          "axis": "y",
+          "overflow": "auto",
+          "max": 419,
+          "end": 419,
+          "start": 0,
+          "reachable": true
+        }
+      ]
+    }
+  ],
+  "failures": [
+    {
+      "name": "fatal",
+      "message": "JavaScript evaluation failed at line 0, column 0: Error: UI settling deadline: {\"stage\":\"layout-sampling\",\"elapsed\":8000.699999988079,\"visibility\":\"visible\",\"fonts\":\"loaded\",\"geometry\":{\"samples\":232,\"matches\":0,\"dockReady\":true,\"demoReady\":false,\"demos\":[{\"stage\":\"result\",\"sizeReady\":true,\"camera\":[904,532],\"viewport\":[904,532],\"cursorOutside\":357.63821662979564,\"pulseOffset\":0,\"ready\":false}],\"dockHeight\":0,\"cssDock\":null,\"elapsed\":7977.399999976158}}\n    at failure (<anonymous>:6:23)\n    at <anonymous>:9:95; expression: async function settleLayout({entry=false}={}){\\n const started=performance.now(),deadline=started+8000;\\n const state=window.__auditStep?.state||null;window...."
+    }
+  ],
+  "screens": [],
+  "completed": "2026-10-31T16:48:04.263Z",
+  "contact": "contact.jpg",
+  "summary": {
+    "layoutCases": 23,
+    "practicePanelCases": 8,
+    "cursorCases": 0,
+    "midpointCases": 0,
+    "interactionCases": 0,
+    "modalCases": 0,
+    "shellCases": 0,
+    "scrollCases": 1,
+    "checks": 6,
+    "failures": 1
+  }
+}

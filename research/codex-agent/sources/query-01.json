@@ -1,0 +1,55 @@
+{
+  "query_id": "Q01",
+  "query": "코덱스 에이전트 만들기",
+  "searched_at": "2026-10-31T15:19:54.130164+00:00",
+  "method": "yt-dlp ytsearch5 flat-playlist",
+  "returncode": 0,
+  "error": "",
+  "results": [
+    {
+      "id": "VJMPZwhtu3A",
+      "title": "\"Even absolute beginners can do it\": How to create an AI employee with a Codex AI agent | From in...",
+      "channel": "돈버는하마",
+      "duration": 1084,
+      "view_count": 20477,
+      "url": "https://www.youtube.com/watch?v=VJMPZwhtu3A",
+      "description": "⭐ Apply for the Money-Making Hippo x Growth Course http://bit.ly/46mtai5\n\n⭐ Course Reviews https://bit.ly/3LgdZT6\n\n⭐ Download ..."
+    },
+    {
+      "id": "3lYjaPm5FwA",
+      "title": "왕초보도 따라할 수 있는 AI 에이전트 비서 만들기 | 클로드코드, 코덱스 유저 모두 가능 #codex #claude",
+      "channel": "윤자동",
+      "duration": 4768,
+      "view_count": 15309,
+      "url": "https://www.youtube.com/watch?v=3lYjaPm5FwA",
+      "description": "무료자료 신청하기 링크: https://yunjadong-live-class.vercel.app/resources/agent-bootstrap 윤자동 공식 홈페이지 ..."
+    },
+    {
+      "id": "fW7axMVPnQQ",
+      "title": "AI 에이전트, 어렵게 생각했는데 직접 만들어보니",
+      "channel": "생존AI",
+      "duration": 1413,
+      "view_count": 264782,
+      "url": "https://www.youtube.com/watch?v=fW7axMVPnQQ",
+      "description": "AI 에이전트, 어렵게 느껴지셨나요? 채팅창 비유로 초보자도 쉽게 이해할 수 있도록 설명합니다. 싱글·멀티 에이전트부터 서브 ..."
+    },
+    {
+      "id": "CGDibbwGfvk",
+      "title": "AI에게 맡기는 주식 자동매매 - Codex와 NH투자증권 API로 투자 에이전트 만들기",
+      "channel": "조코딩 JoCoding",
+      "duration": 1294,
+      "view_count": 98560,
+      "url": "https://www.youtube.com/watch?v=CGDibbwGfvk",
+      "description": "이번 영상은 NH투자증권 Namuh PLUG API와 Codex를 연결해 모의투자부터 실제 매매까지 전 과정을 구현하는 튜토리얼입니다."
+    },
+    {
+      "id": "_qwow5Zy6dQ",
+      "title": "Codex isn't just a coding tool. It's the ultimate automation tool for working professionals.",
+      "channel": "일잘러 장피엠",
+      "duration": 2795,
+      "view_count": 47515,
+      "url": "https://www.youtube.com/watch?v=_qwow5Zy6dQ",
+      "description": "Is a coding agent just a tool for developers? No. Codex, an AI agent for coding, is actually a more useful automation tool for ..."
+    }
+  ]
+}

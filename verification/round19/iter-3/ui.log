@@ -1,0 +1,305 @@
+npm warn Unknown env config "store-dir". This will stop working in the next major version of npm. See `npm help npmrc` for supported config options.
+npm warn Unknown user config "store-dir". This will stop working in the next major version of npm. See `npm help npmrc` for supported config options.
+
+> alluser-live-class@1.0.0 test:ui
+> node tests/ego/run.mjs --space 2 --iter 3
+
+[ego-browser:notice] Ego Lite update is available (current 0.6.1.13). Finish the current browser task, then ask the user before running `ego-browser upgrade`; re-read the ego-browser Skill afterward.
+{ space: 2, host: 'p1', student: 'p3', iteration: 3 }
+[p1 "올유저 라이브 클래스" | space "NEXT-TASK-19"(2): 3 managed, 0 untracked — p1* "올유저 라이브 클래스", p2 "올유저 라이브 클래스", p3 "올유저 라이브 클래스"]
+root
+  container
+    container
+      anchor [ref=82, url=http://127.0.0.1:8787/]
+        text "올유저"
+        text "라이브 클래스"
+      anchor [ref=83, url=http://127.0.0.1:8787/]
+        text "참가자로 입장 ↗"
+    container
+      paragraph
+        text "강사 화면"
+      heading
+        text "함께할 수업을"
+        text "열어 볼까요."
+      paragraph
+        text "수업을 만들고 코드를 나눠 주세요."
+      container
+        text "강사 로그인됨"
+        heading
+          text "오늘의 수업"
+        button [ref=84]
+          text "새 수업 만들기"
+          text "＋"
+        text "또는 이어서 진행"
+        form
+          text "기존 수업 코드"
+          container
+            textbox [ref=85, loc=css:input[placeholder="ABC234"]]
+              text "ABC234"
+            button [ref=86]
+              text "이어 하기"
+        button [ref=87]
+          text "로그아웃"
+        alert
+      paragraph
+        text "수업은 생성 후 최대 24시간 동안 이어갈 수 있어요."
+  anchor [ref=88]
+    image
+
+[p3 "올유저 라이브 클래스" | space "NEXT-TASK-19"(2): 3 managed, 0 untracked — p1 "올유저 라이브 클래스", p2 "올유저 라이브 클래스", p3* "올유저 라이브 클래스"]
+root
+  container
+    container
+      anchor [ref=141, loc=href:/, url=http://127.0.0.1:8787/]
+        text "올유저"
+        text "라이브 클래스"
+      text "수업 화면을 함께 봐요"
+    container
+      container
+        paragraph
+          text "올유저 라이브 클래스"
+        heading
+          text "같이 보고"
+          text "내 속도로"
+          text "배워요."
+        paragraph
+          text "강사와 같은 슬라이드를 봐요."
+          text "필요하면 이전 장을 다시 볼 수 있어요."
+        container
+          container
+            text "01"
+            text "코드 입력"
+          container
+            text "02"
+            text "이름 적기"
+          container
+            text "03"
+            text "함께 시작"
+      container
+        container
+          text "수업 참여"
+          text "준비되셨나요?"
+        heading
+          text "반가워요."
+        paragraph
+          text "강사에게 받은 수업 코드로 들어오세요."
+        form
+          text "수업 코드"
+          textbox [ref=142, loc=css:input[name="code"]]
+            text "ABC234"
+          paragraph
+            text "영문과 숫자 6자리 · 0, O, 1, I 제외"
+          text "이름 또는 별명"
+          textbox [ref=143, loc=css:input[name="name"]]
+            text "예: 김선생"
+          paragraph
+            text "강사가 알아볼 수 있는 이름으로 적어 주세요."
+          alert
+          button [ref=144]
+            text "수업 들어가기"
+            text "↗"
+        container
+          text "ⓘ"
+          paragraph
+            text "이름 외의 개인정보는 입력하지 않아요."
+            text "수업 기록은 종료 후 또는 24시간 뒤 정리돼요."
+  anchor [ref=145]
+    image
+
+layout 1366 light host: 37 slides
+layout 1366 light student: 37 slides
+layout 1366 light presentation: 37 slides
+layout 1366 dark host: 37 slides
+layout 1366 dark student: 37 slides
+layout 1366 dark presentation: 37 slides
+layout 760 light host: 37 slides
+layout 760 light student: 37 slides
+layout 760 light presentation: 37 slides
+layout 760 dark host: 37 slides
+layout 760 dark student: 37 slides
+layout 760 dark presentation: 37 slides
+layout 390 light host: 37 slides
+layout 390 light student: 37 slides
+layout 390 light presentation: 37 slides
+layout 390 dark host: 37 slides
+layout 390 dark student: 37 slides
+layout 390 dark presentation: 37 slides
+[p3 "올유저 라이브 클래스" | space "NEXT-TASK-19"(2): 3 managed, 0 untracked — p1 "올유저 라이브 클래스", p2 "올유저 라이브 클래스", p3* "올유저 라이브 클래스"]
+root
+  container
+    container
+      anchor [ref=146, loc=href:/, url=http://127.0.0.1:8787/]
+        text "올유저"
+        text "라이브 클래스"
+      container
+        text "수업 코드"
+        button "수업 코드 복사" [ref=147, loc=css:button[aria-label="수업 코드 복사"]]
+          text "Q7VW9A"
+        status
+          text "연결됨"
+    container
+      container
+        text "선생님 화면 따라가는 중"
+        text "33 / 37"
+      container
+        container [ref=148]
+          container "현재 슬라이드"
+            heading
+              text "수업"
+              text "준비"
+              text "·"
+              text "내"
+              text "트랙을"
+              text "골라요"
+            container
+              container
+                text "내 수업 준비 트랙"
+                paragraph
+                  text "선택과 메모는 이 탭에만 저장돼요. 강사에게 보내지 않아요."
+              container "수업 준비 트랙 선택"
+                button [ref=149]
+                  text "초등 담임"
+                button [ref=150]
+                  text "중등 교과"
+            container
+              container "실습 단계"
+                button [ref=151]
+                  text "지시문"
+                button [ref=152]
+                  text "순서·자료"
+                button [ref=153]
+                  text "확인"
+                button [ref=154]
+                  text "도움"
+              container
+                container
+                  container
+                    text "복사해서 앱에 붙여넣기"
+                    button [ref=155]
+                      text "복사"
+                  text "이 폴더에 원본 보존·근거 표시·미정 구별 기준을 AGENTS.md로 적어 줘. inputs의 교사 조건과 창작 표로 3차시 계획·A4 활동지·기본/도전 과제·예시 답안�..."
+                container
+                  container
+                    text "복사해서 앱에 붙여넣기"
+                    button [ref=156]
+                      text "복사"
+                  text "$skill-creator 내가 검토한 수업 준비 절차를 .agents/skills/elementary-unit/SKILL.md에 지침 중심 스킬로 만들어 줘. 파일 맨 앞 YAML 메타데이터에 name: elementary-unit�..."
+        text "아래에 더 있어요"
+        text "↓"
+    container
+      container "슬라이드 이동"
+        button "이전 슬라이드" [ref=157, loc=css:button[aria-label="이전 슬라이드"]]
+          text "←"
+          text "이전"
+        button "다음 슬라이드" [ref=158, loc=css:button[aria-label="다음 슬라이드"]]
+          text "다음"
+          text "→"
+      button [ref=159]
+        text "● 따라가는 중"
+      container
+        paragraph
+          text "완료 기준: 각 차시가 40분이다 · 월44·화35·감소9를 검산했다 · 성취기준을 지어내지 않았다 · next 조건에서 2차시 80분으로 바뀐 이유를 확인했다. 모�..."
+        container
+          button [ref=160]
+            text "✅ 완료"
+          button [ref=161]
+            text "🙋 도움 필요"
+  text "선생님이 넘겼어요"
+  anchor [ref=162]
+    image
+
+[p3 "올유저 라이브 클래스" | space "NEXT-TASK-19"(2): 3 managed, 0 untracked — p1 "올유저 라이브 클래스", p2 "올유저 라이브 클래스", p3* "올유저 라이브 클래스"]
+root
+  container
+    container
+      anchor [ref=163, loc=href:/, url=http://127.0.0.1:8787/]
+        text "올유저"
+        text "라이브 클래스"
+      container
+        text "수업 코드"
+        button "수업 코드 복사" [ref=164, loc=css:button[aria-label="수업 코드 복사"]]
+          text "Q7VW9A"
+        status
+          text "연결됨"
+    container
+      container
+        text "선생님 화면 따라가는 중"
+        text "25 / 37"
+      container "현재 슬라이드"
+        heading
+          text "실습"
+          text "1"
+          text "·"
+          text "매주"
+          text "회의"
+          text "정리를"
+          text "맡기기"
+        container "실습 업무 선택"
+          button [ref=165]
+            text "A · 회의록에서 할 일·기한표 만들기"
+          button [ref=166]
+            text "B · 설문 집계가 익숙하면 대신 선택"
+        container
+          container
+            button [ref=167]
+              text "시연 다시 보기"
+            container "실습 단계"
+              button [ref=168]
+                text "지시문"
+              button [ref=169]
+                text "순서·자료"
+              button [ref=170]
+                text "확인"
+              button [ref=171]
+                text "도움"
+          container
+            ordered_list
+              list_item
+                text "1"
+                text "21장에서 연 업무 폴더와 지침 확인"
+              list_item
+                text "2"
+                text "지시문을 보내고 진행 기록 보기"
+              list_item
+                text "3"
+                text "outputs의 파일 세 개 열기"
+              list_item
+                text "4"
+                text "시작·끝 시각과 검토 시간 적기"
+            container
+              heading
+                text "자료"
+              container [ref=172]
+                container
+                  text "연수_회의록_에이전트"
+                  text "8개 파일 · 연수용 가상 자료"
+                text "＋"
+    container
+      container "슬라이드 이동"
+        button "이전 슬라이드" [ref=173, loc=css:button[aria-label="이전 슬라이드"]]
+          text "←"
+          text "이전"
+        button "다음 슬라이드" [ref=174, loc=css:button[aria-label="다음 슬라이드"]]
+          text "다음"
+          text "→"
+      button [ref=175]
+        text "● 따라가는 중"
+      container
+        paragraph
+          text "완료 기준: 파일 세 개를 직접 열었다 · 11월 8일과 부족 18부의 근거를 찾았다 · 미정 담당과 도서관 제안을 구별했다. 모두 확인했으면 눌러 주세요."
+        container
+          button [ref=176]
+            text "✅ 완료"
+          button [ref=177]
+            text "🙋 도움 필요"
+  text "선생님이 넘겼어요"
+  anchor [ref=178]
+    image
+
+cursor 1366 light
+cursor 1366 dark
+cursor 760 light
+cursor 760 dark
+cursor 390 light
+cursor 390 dark
+{ layoutCases: 666, practicePanelCases: 1170, cursorCases: 576, midpointCases: 54, interactionCases: 57, modalCases: 4, shellCases: 4, scrollCases: 144, checks: 1005, failures: 0 }

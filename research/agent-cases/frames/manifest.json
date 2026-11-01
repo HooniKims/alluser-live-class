@@ -1,0 +1,52 @@
+[
+  {
+    "video_id": "zoBq-W46Fz8",
+    "seconds": 220,
+    "file": "frames/zoBq-W46Fz8-0220.jpg",
+    "source_url": "https://www.youtube.com/watch?v=zoBq-W46Fz8&t=220s",
+    "method": "yt-dlp video-only download + ffmpeg exact seek; no generated or recreated UI",
+    "sha256": "292f7d0174a2bffbea6f5b487473a4ddee20ccda20caff67cdcb3ac9387b2b64",
+    "visual_review": "inspected",
+    "observation": "왼쪽 요청·완료 파일과 오른쪽 담당자/할 일/마감일 표가 나란히 보인다. 결과 표 테두리가 노란색으로 강조된다. 교사 카드에서는 근거와 미정 칸을 추가한다."
+  },
+  {
+    "video_id": "zoBq-W46Fz8",
+    "seconds": 580,
+    "file": "frames/zoBq-W46Fz8-0580.jpg",
+    "source_url": "https://www.youtube.com/watch?v=zoBq-W46Fz8&t=580s",
+    "method": "yt-dlp video-only download + ffmpeg exact seek; no generated or recreated UI",
+    "sha256": "9e63a17bc129e584a88d2134f4529157051cc386252303d770b8f3ef9a63179d",
+    "visual_review": "inspected",
+    "observation": "반복 조건을 적은 요청 아래 예약 완료 설명과 예약 카드가 보이고, 오른쪽 패널에도 주간 예약이 표시된다. 강의는 주기와 시간대를 확대해서 보여 줄 수 있다."
+  },
+  {
+    "video_id": "-LMN51M4AOo",
+    "seconds": 293,
+    "file": "frames/-LMN51M4AOo-0293.jpg",
+    "source_url": "https://www.youtube.com/watch?v=-LMN51M4AOo&t=293s",
+    "method": "yt-dlp video-only download + ffmpeg exact seek; no generated or recreated UI",
+    "sha256": "8cf5e2e9cff7571c511a9733e42d998ec2e3a63bcbd5138895f20f4a4cf65621",
+    "visual_review": "inspected",
+    "observation": "1분 뒤 뉴스 요약 요청, 실행 시각이 있는 카드, 그 아래 생성된 요약이 한 화면에 보인다. 모바일 푸시 알림 자체는 이 프레임으로 확인되지 않는다."
+  },
+  {
+    "video_id": "zNqlVUUFwTk",
+    "seconds": 263,
+    "file": "frames/zNqlVUUFwTk-0263.jpg",
+    "source_url": "https://www.youtube.com/watch?v=zNqlVUUFwTk&t=263s",
+    "method": "yt-dlp video-only download + ffmpeg exact seek; no generated or recreated UI",
+    "sha256": "4717243b01c37ab3c0526177043763a7cab7f0be382bcc42dc05342d64696600",
+    "visual_review": "inspected",
+    "observation": "설문 문항 결과가 크게 확대되어 평균·표준편차·분포를 읽을 수 있다. 수업에서는 분모와 처리 전후 응답 수를 같은 위치에 둔다."
+  },
+  {
+    "video_id": "8bAtx3WuRZw",
+    "seconds": 78,
+    "file": "frames/8bAtx3WuRZw-0078.jpg",
+    "source_url": "https://www.youtube.com/watch?v=8bAtx3WuRZw&t=78s",
+    "method": "yt-dlp video-only download + ffmpeg exact seek; no generated or recreated UI",
+    "sha256": "ca6694b6c68d4a233d1867a7b701a63a323d1a41fc84632a4fa64943ee280855",
+    "visual_review": "inspected",
+    "observation": "프로젝트 현황 답변에 작은 출처 아이콘이 있고 하단 상태줄에 Drive 링크가 보인다. 수업은 인용을 열어 원문과 비교하는 장면까지 포함한다."
+  }
+]

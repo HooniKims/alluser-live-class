@@ -1,0 +1,55 @@
+{
+  "query_id": "Q02",
+  "query": "Codex 앱 비개발자",
+  "searched_at": "2026-10-31T15:19:54.360157+00:00",
+  "method": "yt-dlp ytsearch5 flat-playlist",
+  "returncode": 0,
+  "error": "",
+  "results": [
+    {
+      "id": "iupJvraoVow",
+      "title": "Codex 2026 Basic Guide | Key Features Explained, Follow Along with Practice",
+      "channel": "이동훈의 루트AI",
+      "duration": 683,
+      "view_count": 203372,
+      "url": "https://www.youtube.com/watch?v=iupJvraoVow",
+      "description": "#Codex #Claude\n\nYou must use the Codex now! Here is the basic guide right away.\n\n⏰Timeline\n\n00:00 Intro\n\n01:45 Chapter 1 ..."
+    },
+    {
+      "id": "Q6S9L8hCWok",
+      "title": "[Full] How Non-Developers Can Use Codex for Beginners | Codex Tutorial",
+      "channel": "감자나라ai",
+      "duration": 6634,
+      "view_count": 27573,
+      "url": "https://www.youtube.com/watch?v=Q6S9L8hCWok",
+      "description": "📚 Purchase 10,000 Won Lecture Materials: https://oc-archive.kr/classes/303762\n\n✅ Watch Potato Friend lectures for 12,000 Won ..."
+    },
+    {
+      "id": "VImGrQOwOL4",
+      "title": "[H/L] ChatGPT vs. Codex for Non-Developers: What’s the Key Difference?",
+      "channel": "감자나라ai",
+      "duration": 543,
+      "view_count": 5434,
+      "url": "https://www.youtube.com/watch?v=VImGrQOwOL4",
+      "description": "📺 Watch the full lecture: https://youtu.be/Q6S9L8hCWok\n\n📚 Purchase lecture materials for 10,000 KRW: https://oc-archive.kr ..."
+    },
+    {
+      "id": "wG5Uot1cMv0",
+      "title": "고품질 코덱스 초보자 가이드 (2026)",
+      "channel": "그린코끼리 AI",
+      "duration": 1310,
+      "view_count": 70305,
+      "url": "https://www.youtube.com/watch?v=wG5Uot1cMv0",
+      "description": "코덱스 바로가기: https://chatgpt.com/ko-KR/codex/ 그린코끼리포럼 바로가기: https://greenkokki.com/forum 00:30 코덱스 데스크톱 ..."
+    },
+    {
+      "id": "ZDfNfEGo7Fc",
+      "title": "Testing the Rumor That Codex Is the Best: The Full Process from Setup to Real-World App Developme...",
+      "channel": "빌더 조쉬 Builder Josh",
+      "duration": 3871,
+      "view_count": 49318,
+      "url": "https://www.youtube.com/watch?v=ZDfNfEGo7Fc",
+      "description": "✨ If you're curious, try Codex yourself: https://openai.com/ko-KR/codex/\n\n(26.05.13 Live Edit)\n\n🤖 VIVE Coding Review Using ..."
+    }
+  ]
+}

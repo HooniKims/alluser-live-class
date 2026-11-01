@@ -1,0 +1,18 @@
+Error: page.waitForFunction timed out after 10000ms on page p2; last URL was "http://127.0.0.1:8787/c/D298PA"; last title was "올유저 라이브 클래스".
+    at waitForFunctionTimeoutError (file:////[eval1]:19509:12)
+    at file:////[eval1]:18834:19
+    at async file:////[eval1]:16940:28
+[ego-browser:notice] Ego Lite update is available (current 0.6.1.13). Finish the current browser task, then ask the user before running `ego-browser upgrade`; re-read the ego-browser Skill afterward.
+{"slide":27,"available":[1326,598],"slideHeight":596,"scroll":0,"kind":"practice","defects":0}
+{"slide":28,"available":[1326,598],"slideHeight":596,"scroll":0,"kind":"concept","defects":0}
+{"slide":29,"available":[1326,598],"slideHeight":596,"scroll":0,"kind":"meme","defects":0}
+{"slide":30,"available":[1326,594.4375],"slideHeight":826,"scroll":234,"kind":"practice","defects":0}
+{"slide":31,"available":[1326,598],"slideHeight":596,"scroll":0,"kind":"meme","defects":0}
+{"slide":32,"available":[1326,598],"slideHeight":596,"scroll":0,"kind":"wow","defects":0}
+{"slide":33,"available":[1326,594.4375],"slideHeight":592,"scroll":0,"kind":"practice","defects":0}
+[error] PREFLIGHT ERROR Error: page.waitForFunction timed out after 10000ms on page p2; last URL was "http://127.0.0.1:8787/c/D298PA"; last title was "올유저 라이브 클래스". Error: page.waitForFunction timed out after 10000ms on page p2; last URL was "http://127.0.0.1:8787/c/D298PA"; last title was "올유저 라이브 클래스".
+    at waitForFunctionTimeoutError (file:////[eval1]:19509:12)
+    at file:////[eval1]:18834:19
+    at async file:////[eval1]:16940:28
+
+ego's nodejs process exited with code 1.

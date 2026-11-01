@@ -1,0 +1,41 @@
+{
+  "retained": [
+    "result-visual/result-760x860-student-light-24-workspace.jpg",
+    "result-visual/result-760x860-student-light-24-frame.jpg",
+    "result-visual/result-760x860-student-light-32-workspace.jpg",
+    "result-visual/result-760x860-student-light-32-frame.jpg"
+  ],
+  "discarded": [
+    {
+      "file": "result-visual/result-1366x768-student-light-32-workspace.jpg",
+      "sha256": "349fbfe854bb5340fd59469b0294194429965bcb531ad445b239275a59269ed2",
+      "reason": "Reference or redundant right-scroll capture; retain only actual defect frame/workspace pairs."
+    },
+    {
+      "file": "result-visual/result-760x860-student-light-32-workspace-right.jpg",
+      "sha256": "2730d6e377774a9d132d4ee88158e34bfaf50b83096eb0a29c29e4ef4c3c7f1e",
+      "reason": "Reference or redundant right-scroll capture; retain only actual defect frame/workspace pairs."
+    },
+    {
+      "file": "result-visual/result-760x860-student-light-24-workspace-right.jpg",
+      "sha256": "c833c5dc0f266e41544a60deea8b953cda7239ad467e18f5ebc53533e5651d98",
+      "reason": "Reference or redundant right-scroll capture; retain only actual defect frame/workspace pairs."
+    },
+    {
+      "file": "result-visual/result-1366x768-student-light-24-frame.jpg",
+      "sha256": "46b428caa7b67a91017d1946ff18d6f1ebe8df002bbd4ae9a4be17cf08533567",
+      "reason": "Reference or redundant right-scroll capture; retain only actual defect frame/workspace pairs."
+    },
+    {
+      "file": "result-visual/result-1366x768-student-light-24-workspace.jpg",
+      "sha256": "fca486e52a436b02e63fc5ab0a386a325ba0619a8e01cbc4204a83b78cdba8fa",
+      "reason": "Reference or redundant right-scroll capture; retain only actual defect frame/workspace pairs."
+    },
+    {
+      "file": "result-visual/result-1366x768-student-light-32-frame.jpg",
+      "sha256": "a2ad15363a03610ccd7144bd517bfd3c5a310af6ac6fc380c541410ff0d5f3aa",
+      "reason": "Reference or redundant right-scroll capture; retain only actual defect frame/workspace pairs."
+    }
+  ],
+  "originalProbeManifestUnchanged": true
+}

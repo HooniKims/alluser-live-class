@@ -1,0 +1,38 @@
+{
+  "measurements": 2880,
+  "click_screens": 792,
+  "max_outside_px": 0,
+  "max_pulse_offset_px": 0,
+  "roles": [
+    "host",
+    "presentation",
+    "student"
+  ],
+  "themes": [
+    "dark",
+    "light"
+  ],
+  "speeds": [
+    1,
+    2
+  ],
+  "base_widths": [
+    1366,
+    760,
+    390
+  ],
+  "phases": [
+    "click",
+    "next",
+    "previous",
+    "resize"
+  ],
+  "slides": [
+    21,
+    24,
+    25,
+    32,
+    33
+  ],
+  "status": "passed"
+}

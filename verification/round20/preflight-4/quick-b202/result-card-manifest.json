@@ -1,0 +1,1938 @@
+{
+  "started": "2026-10-31T20:29:28.244Z",
+  "space": 4,
+  "scope": "760 and 1366 student / light / reduced / actual final results",
+  "checks": [
+    {
+      "name": "final result state uses requested viewport",
+      "ok": true,
+      "width": 760,
+      "slide": 24
+    },
+    {
+      "name": "three result cards are natively visible and measured",
+      "ok": true,
+      "width": 760,
+      "slide": 24,
+      "cards": 3
+    },
+    {
+      "name": "existing layout and whole-token audits",
+      "ok": true,
+      "width": 760,
+      "slide": 24,
+      "defects": 0
+    },
+    {
+      "name": "intentional scrolling remains reachable",
+      "ok": true,
+      "width": 760,
+      "slide": 24
+    },
+    {
+      "name": "final result state uses requested viewport",
+      "ok": true,
+      "width": 760,
+      "slide": 32
+    },
+    {
+      "name": "three result cards are natively visible and measured",
+      "ok": true,
+      "width": 760,
+      "slide": 32,
+      "cards": 3
+    },
+    {
+      "name": "existing layout and whole-token audits",
+      "ok": true,
+      "width": 760,
+      "slide": 32,
+      "defects": 0
+    },
+    {
+      "name": "intentional scrolling remains reachable",
+      "ok": true,
+      "width": 760,
+      "slide": 32
+    },
+    {
+      "name": "final result state uses requested viewport",
+      "ok": true,
+      "width": 1366,
+      "slide": 24
+    },
+    {
+      "name": "three result cards are natively visible and measured",
+      "ok": true,
+      "width": 1366,
+      "slide": 24,
+      "cards": 3
+    },
+    {
+      "name": "existing layout and whole-token audits",
+      "ok": true,
+      "width": 1366,
+      "slide": 24,
+      "defects": 0
+    },
+    {
+      "name": "intentional scrolling remains reachable",
+      "ok": true,
+      "width": 1366,
+      "slide": 24
+    },
+    {
+      "name": "primary slide has no outer overflow",
+      "ok": true,
+      "slide": 24,
+      "outer": {
+        "bounds": {
+          "left": 20,
+          "top": 98,
+          "right": 1346,
+          "bottom": 696,
+          "width": 1326,
+          "height": 598
+        },
+        "scrollTop": 0,
+        "maxX": 0,
+        "maxY": 0
+      }
+    },
+    {
+      "name": "final result state uses requested viewport",
+      "ok": true,
+      "width": 1366,
+      "slide": 32
+    },
+    {
+      "name": "three result cards are natively visible and measured",
+      "ok": true,
+      "width": 1366,
+      "slide": 32,
+      "cards": 3
+    },
+    {
+      "name": "existing layout and whole-token audits",
+      "ok": true,
+      "width": 1366,
+      "slide": 32,
+      "defects": 0
+    },
+    {
+      "name": "intentional scrolling remains reachable",
+      "ok": true,
+      "width": 1366,
+      "slide": 32
+    },
+    {
+      "name": "primary slide has no outer overflow",
+      "ok": true,
+      "slide": 32,
+      "outer": {
+        "bounds": {
+          "left": 20,
+          "top": 98,
+          "right": 1346,
+          "bottom": 696,
+          "width": 1326,
+          "height": 598
+        },
+        "scrollTop": 0,
+        "maxX": 0,
+        "maxY": 0
+      }
+    },
+    {
+      "name": "only probe-created class closed",
+      "ok": true
+    }
+  ],
+  "failures": [],
+  "states": [
+    {
+      "width": 760,
+      "height": 860,
+      "role": "student",
+      "theme": "light",
+      "slide": 24,
+      "id": "practice1",
+      "stability": {
+        "fonts": "loaded",
+        "pendingImages": [],
+        "geometry": {
+          "samples": 3,
+          "matches": 2,
+          "dockReady": true,
+          "demoReady": true,
+          "animationsReady": true,
+          "activeFiniteAnimations": [],
+          "demos": [
+            {
+              "stage": "result",
+              "reduced": true,
+              "cursorVisible": false,
+              "pulseOpacity": 0,
+              "cursorPolicyReady": true,
+              "cursorAligned": true,
+              "sizeReady": true,
+              "camera": [
+                673,
+                397
+              ],
+              "viewport": [
+                673,
+                397
+              ],
+              "cursorOutside": null,
+              "pulseOffset": null,
+              "ready": true
+            }
+          ],
+          "dockHeight": 105,
+          "cssDock": 105,
+          "elapsed": 71.5
+        },
+        "renderedDemoFrame": true,
+        "renderedFrames": 1
+      },
+      "initial": {
+        "viewport": {
+          "width": 760,
+          "height": 860
+        },
+        "compact": "false",
+        "stage": "result",
+        "playing": "false",
+        "workspace": {
+          "bounds": {
+            "left": 48,
+            "top": 322.390625,
+            "right": 697,
+            "bottom": 603.390625,
+            "width": 649,
+            "height": 281
+          },
+          "style": {
+            "fontFamily": "Paperlogy, sans-serif",
+            "fontSize": "18px",
+            "fontWeight": "400",
+            "letterSpacing": "normal",
+            "whiteSpace": "normal",
+            "overflowX": "auto",
+            "overflowY": "auto",
+            "gridTemplateColumns": "none",
+            "paddingLeft": "8px",
+            "paddingRight": "8px"
+          },
+          "clientWidth": 649,
+          "scrollWidth": 649,
+          "scrollLeft": 0,
+          "maxX": 0,
+          "clientHeight": 281,
+          "scrollHeight": 281,
+          "scrollTop": 0,
+          "maxY": 0
+        },
+        "gridStyle": {
+          "fontFamily": "Paperlogy, sans-serif",
+          "fontSize": "18px",
+          "fontWeight": "400",
+          "letterSpacing": "normal",
+          "whiteSpace": "normal",
+          "overflowX": "visible",
+          "overflowY": "visible",
+          "gridTemplateColumns": "205.656px 205.672px 205.672px",
+          "paddingLeft": "0px",
+          "paddingRight": "0px"
+        },
+        "outer": {
+          "bounds": {
+            "left": 12,
+            "top": 98,
+            "right": 748,
+            "bottom": 745,
+            "width": 736,
+            "height": 647
+          },
+          "scrollTop": 37,
+          "maxX": 0,
+          "maxY": 37
+        },
+        "cards": [
+          {
+            "index": 0,
+            "text": "actions.csv",
+            "nativeVisible": true,
+            "card": {
+              "left": 56,
+              "top": 338.390625,
+              "right": 261.65625,
+              "bottom": 444.578125,
+              "width": 205.65625,
+              "height": 106.1875
+            },
+            "label": {
+              "left": 67,
+              "top": 403.78125,
+              "right": 198.109375,
+              "bottom": 429.78125,
+              "width": 131.109375,
+              "height": 26
+            },
+            "textBounds": {
+              "left": 67,
+              "top": 403.78125,
+              "right": 198.109375,
+              "bottom": 429.78125,
+              "width": 131.109375,
+              "height": 26
+            },
+            "textRects": [
+              {
+                "left": 67,
+                "top": 403.78125,
+                "right": 198.109375,
+                "bottom": 429.78125,
+                "width": 131.109375,
+                "height": 26
+              },
+              {
+                "left": 67,
+                "top": 403.78125,
+                "right": 198.109375,
+                "bottom": 429.78125,
+                "width": 131.109375,
+                "height": 26
+              }
+            ],
+            "style": {
+              "fontFamily": "Paperlogy, sans-serif",
+              "fontSize": "22px",
+              "fontWeight": "800",
+              "letterSpacing": "normal",
+              "whiteSpace": "normal",
+              "overflowX": "visible",
+              "overflowY": "visible",
+              "gridTemplateColumns": "none",
+              "paddingLeft": "0px",
+              "paddingRight": "0px"
+            },
+            "cardStyle": {
+              "fontFamily": "Paperlogy, sans-serif",
+              "fontSize": "18px",
+              "fontWeight": "400",
+              "letterSpacing": "normal",
+              "whiteSpace": "normal",
+              "overflowX": "visible",
+              "overflowY": "visible",
+              "gridTemplateColumns": "none",
+              "paddingLeft": "10px",
+              "paddingRight": "10px"
+            },
+            "content": {
+              "left": 67,
+              "right": 250.65625
+            },
+            "outsideCardPx": 0,
+            "overlapsOtherCards": []
+          },
+          {
+            "index": 1,
+            "text": "questions.md",
+            "nativeVisible": true,
+            "card": {
+              "left": 269.65625,
+              "top": 338.390625,
+              "right": 475.328125,
+              "bottom": 444.578125,
+              "width": 205.671875,
+              "height": 106.1875
+            },
+            "label": {
+              "left": 280.65625,
+              "top": 403.78125,
+              "right": 442.703125,
+              "bottom": 429.78125,
+              "width": 162.046875,
+              "height": 26
+            },
+            "textBounds": {
+              "left": 280.65625,
+              "top": 403.78125,
+              "right": 442.703125,
+              "bottom": 429.78125,
+              "width": 162.046875,
+              "height": 26
+            },
+            "textRects": [
+              {
+                "left": 280.65625,
+                "top": 403.78125,
+                "right": 442.703125,
+                "bottom": 429.78125,
+                "width": 162.046875,
+                "height": 26
+              },
+              {
+                "left": 280.65625,
+                "top": 403.78125,
+                "right": 442.703125,
+                "bottom": 429.78125,
+                "width": 162.046875,
+                "height": 26
+              }
+            ],
+            "style": {
+              "fontFamily": "Paperlogy, sans-serif",
+              "fontSize": "22px",
+              "fontWeight": "800",
+              "letterSpacing": "normal",
+              "whiteSpace": "normal",
+              "overflowX": "visible",
+              "overflowY": "visible",
+              "gridTemplateColumns": "none",
+              "paddingLeft": "0px",
+              "paddingRight": "0px"
+            },
+            "cardStyle": {
+              "fontFamily": "Paperlogy, sans-serif",
+              "fontSize": "18px",
+              "fontWeight": "400",
+              "letterSpacing": "normal",
+              "whiteSpace": "normal",
+              "overflowX": "visible",
+              "overflowY": "visible",
+              "gridTemplateColumns": "none",
+              "paddingLeft": "10px",
+              "paddingRight": "10px"
+            },
+            "content": {
+              "left": 280.65625,
+              "right": 464.328125
+            },
+            "outsideCardPx": 0,
+            "overlapsOtherCards": []
+          },
+          {
+            "index": 2,
+            "text": "change-log.md",
+            "nativeVisible": true,
+            "card": {
+              "left": 483.328125,
+              "top": 338.390625,
+              "right": 689,
+              "bottom": 444.578125,
+              "width": 205.671875,
+              "height": 106.1875
+            },
+            "label": {
+              "left": 494.328125,
+              "top": 403.78125,
+              "right": 673.703125,
+              "bottom": 429.78125,
+              "width": 179.375,
+              "height": 26
+            },
+            "textBounds": {
+              "left": 494.328125,
+              "top": 403.78125,
+              "right": 673.703125,
+              "bottom": 429.78125,
+              "width": 179.375,
+              "height": 26
+            },
+            "textRects": [
+              {
+                "left": 494.328125,
+                "top": 403.78125,
+                "right": 673.703125,
+                "bottom": 429.78125,
+                "width": 179.375,
+                "height": 26
+              },
+              {
+                "left": 494.328125,
+                "top": 403.78125,
+                "right": 673.703125,
+                "bottom": 429.78125,
+                "width": 179.375,
+                "height": 26
+              }
+            ],
+            "style": {
+              "fontFamily": "Paperlogy, sans-serif",
+              "fontSize": "22px",
+              "fontWeight": "800",
+              "letterSpacing": "normal",
+              "whiteSpace": "normal",
+              "overflowX": "visible",
+              "overflowY": "visible",
+              "gridTemplateColumns": "none",
+              "paddingLeft": "0px",
+              "paddingRight": "0px"
+            },
+            "cardStyle": {
+              "fontFamily": "Paperlogy, sans-serif",
+              "fontSize": "18px",
+              "fontWeight": "400",
+              "letterSpacing": "normal",
+              "whiteSpace": "normal",
+              "overflowX": "visible",
+              "overflowY": "visible",
+              "gridTemplateColumns": "none",
+              "paddingLeft": "10px",
+              "paddingRight": "10px"
+            },
+            "content": {
+              "left": 494.328125,
+              "right": 678
+            },
+            "outsideCardPx": 0,
+            "overlapsOtherCards": []
+          }
+        ],
+        "clip": {
+          "x": 48,
+          "y": 323,
+          "width": 649,
+          "height": 280,
+          "scale": 1
+        }
+      },
+      "layout": {
+        "failures": [],
+        "clipped": [],
+        "contrast": [],
+        "imageErrors": [],
+        "occluded": [],
+        "pseudoTextNodes": 0,
+        "textNodes": 42,
+        "title": "실습 1 미리 보기",
+        "scrollable": true,
+        "practiceCards": 0
+      },
+      "typography": {
+        "failures": [],
+        "tokensMeasured": 80,
+        "pseudoTokens": 0,
+        "flowRuns": 41,
+        "textNodes": 52,
+        "candidateTokens": 0
+      },
+      "scrolls": [
+        {
+          "element": "slide-scroll",
+          "axis": "y",
+          "overflow": "auto",
+          "max": 37,
+          "end": 37,
+          "start": 0,
+          "reachable": true
+        }
+      ],
+      "frame": "result-760x860-student-light-24-frame.jpg",
+      "workspaceImage": "result-760x860-student-light-24-workspace.jpg"
+    },
+    {
+      "width": 760,
+      "height": 860,
+      "role": "student",
+      "theme": "light",
+      "slide": 32,
+      "id": "practice3b",
+      "stability": {
+        "fonts": "loaded",
+        "pendingImages": [],
+        "geometry": {
+          "samples": 3,
+          "matches": 2,
+          "dockReady": true,
+          "demoReady": true,
+          "animationsReady": true,
+          "activeFiniteAnimations": [],
+          "demos": [
+            {
+              "stage": "result",
+              "reduced": true,
+              "cursorVisible": false,
+              "pulseOpacity": 0,
+              "cursorPolicyReady": true,
+              "cursorAligned": true,
+              "sizeReady": true,
+              "camera": [
+                673,
+                397
+              ],
+              "viewport": [
+                673,
+                397
+              ],
+              "cursorOutside": null,
+              "pulseOffset": null,
+              "ready": true
+            }
+          ],
+          "dockHeight": 105,
+          "cssDock": 105,
+          "elapsed": 285.90000000596046
+        },
+        "renderedDemoFrame": true,
+        "renderedFrames": 1
+      },
+      "initial": {
+        "viewport": {
+          "width": 760,
+          "height": 860
+        },
+        "compact": "false",
+        "stage": "result",
+        "playing": "false",
+        "workspace": {
+          "bounds": {
+            "left": 48,
+            "top": 322.390625,
+            "right": 697,
+            "bottom": 603.390625,
+            "width": 649,
+            "height": 281
+          },
+          "style": {
+            "fontFamily": "Paperlogy, sans-serif",
+            "fontSize": "18px",
+            "fontWeight": "400",
+            "letterSpacing": "normal",
+            "whiteSpace": "normal",
+            "overflowX": "auto",
+            "overflowY": "auto",
+            "gridTemplateColumns": "none",
+            "paddingLeft": "8px",
+            "paddingRight": "8px"
+          },
+          "clientWidth": 649,
+          "scrollWidth": 649,
+          "scrollLeft": 0,
+          "maxX": 0,
+          "clientHeight": 281,
+          "scrollHeight": 281,
+          "scrollTop": 0,
+          "maxY": 0
+        },
+        "gridStyle": {
+          "fontFamily": "Paperlogy, sans-serif",
+          "fontSize": "18px",
+          "fontWeight": "400",
+          "letterSpacing": "normal",
+          "whiteSpace": "normal",
+          "overflowX": "visible",
+          "overflowY": "visible",
+          "gridTemplateColumns": "205.656px 205.672px 205.672px",
+          "paddingLeft": "0px",
+          "paddingRight": "0px"
+        },
+        "outer": {
+          "bounds": {
+            "left": 12,
+            "top": 98,
+            "right": 748,
+            "bottom": 745,
+            "width": 736,
+            "height": 647
+          },
+          "scrollTop": 37,
+          "maxX": 0,
+          "maxY": 37
+        },
+        "cards": [
+          {
+            "index": 0,
+            "text": "outputs/next/actions.csv",
+            "nativeVisible": true,
+            "card": {
+              "left": 56,
+              "top": 338.390625,
+              "right": 261.65625,
+              "bottom": 476.375,
+              "width": 205.65625,
+              "height": 137.984375
+            },
+            "label": {
+              "left": 67,
+              "top": 403.78125,
+              "right": 228.1875,
+              "bottom": 461.578125,
+              "width": 161.1875,
+              "height": 57.796875
+            },
+            "textBounds": {
+              "left": 67,
+              "top": 403.78125,
+              "right": 228.1875,
+              "bottom": 461.578125,
+              "width": 161.1875,
+              "height": 57.796875
+            },
+            "textRects": [
+              {
+                "left": 67,
+                "top": 403.78125,
+                "right": 167.40625,
+                "bottom": 429.78125,
+                "width": 100.40625,
+                "height": 26
+              },
+              {
+                "left": 167.40625,
+                "top": 403.78125,
+                "right": 167.40625,
+                "bottom": 429.78125,
+                "width": 0,
+                "height": 26
+              },
+              {
+                "left": 167.40625,
+                "top": 403.78125,
+                "right": 228.1875,
+                "bottom": 429.78125,
+                "width": 60.78125,
+                "height": 26
+              },
+              {
+                "left": 228.1875,
+                "top": 403.78125,
+                "right": 228.1875,
+                "bottom": 429.78125,
+                "width": 0,
+                "height": 26
+              },
+              {
+                "left": 67,
+                "top": 435.578125,
+                "right": 198.109375,
+                "bottom": 461.578125,
+                "width": 131.109375,
+                "height": 26
+              },
+              {
+                "left": 67,
+                "top": 435.578125,
+                "right": 198.109375,
+                "bottom": 461.578125,
+                "width": 131.109375,
+                "height": 26
+              }
+            ],
+            "style": {
+              "fontFamily": "Paperlogy, sans-serif",
+              "fontSize": "22px",
+              "fontWeight": "800",
+              "letterSpacing": "normal",
+              "whiteSpace": "normal",
+              "overflowX": "visible",
+              "overflowY": "visible",
+              "gridTemplateColumns": "none",
+              "paddingLeft": "0px",
+              "paddingRight": "0px"
+            },
+            "cardStyle": {
+              "fontFamily": "Paperlogy, sans-serif",
+              "fontSize": "18px",
+              "fontWeight": "400",
+              "letterSpacing": "normal",
+              "whiteSpace": "normal",
+              "overflowX": "visible",
+              "overflowY": "visible",
+              "gridTemplateColumns": "none",
+              "paddingLeft": "10px",
+              "paddingRight": "10px"
+            },
+            "content": {
+              "left": 67,
+              "right": 250.65625
+            },
+            "outsideCardPx": 0,
+            "overlapsOtherCards": []
+          },
+          {
+            "index": 1,
+            "text": "outputs/next/questions.md",
+            "nativeVisible": true,
+            "card": {
+              "left": 269.65625,
+              "top": 338.390625,
+              "right": 475.328125,
+              "bottom": 476.375,
+              "width": 205.671875,
+              "height": 137.984375
+            },
+            "label": {
+              "left": 280.65625,
+              "top": 403.78125,
+              "right": 442.703125,
+              "bottom": 461.578125,
+              "width": 162.046875,
+              "height": 57.796875
+            },
+            "textBounds": {
+              "left": 280.65625,
+              "top": 403.78125,
+              "right": 442.703125,
+              "bottom": 461.578125,
+              "width": 162.046875,
+              "height": 57.796875
+            },
+            "textRects": [
+              {
+                "left": 280.65625,
+                "top": 403.78125,
+                "right": 381.0625,
+                "bottom": 429.78125,
+                "width": 100.40625,
+                "height": 26
+              },
+              {
+                "left": 381.0625,
+                "top": 403.78125,
+                "right": 381.0625,
+                "bottom": 429.78125,
+                "width": 0,
+                "height": 26
+              },
+              {
+                "left": 381.0625,
+                "top": 403.78125,
+                "right": 441.84375,
+                "bottom": 429.78125,
+                "width": 60.78125,
+                "height": 26
+              },
+              {
+                "left": 441.84375,
+                "top": 403.78125,
+                "right": 441.84375,
+                "bottom": 429.78125,
+                "width": 0,
+                "height": 26
+              },
+              {
+                "left": 280.65625,
+                "top": 435.578125,
+                "right": 442.703125,
+                "bottom": 461.578125,
+                "width": 162.046875,
+                "height": 26
+              },
+              {
+                "left": 280.65625,
+                "top": 435.578125,
+                "right": 442.703125,
+                "bottom": 461.578125,
+                "width": 162.046875,
+                "height": 26
+              }
+            ],
+            "style": {
+              "fontFamily": "Paperlogy, sans-serif",
+              "fontSize": "22px",
+              "fontWeight": "800",
+              "letterSpacing": "normal",
+              "whiteSpace": "normal",
+              "overflowX": "visible",
+              "overflowY": "visible",
+              "gridTemplateColumns": "none",
+              "paddingLeft": "0px",
+              "paddingRight": "0px"
+            },
+            "cardStyle": {
+              "fontFamily": "Paperlogy, sans-serif",
+              "fontSize": "18px",
+              "fontWeight": "400",
+              "letterSpacing": "normal",
+              "whiteSpace": "normal",
+              "overflowX": "visible",
+              "overflowY": "visible",
+              "gridTemplateColumns": "none",
+              "paddingLeft": "10px",
+              "paddingRight": "10px"
+            },
+            "content": {
+              "left": 280.65625,
+              "right": 464.328125
+            },
+            "outsideCardPx": 0,
+            "overlapsOtherCards": []
+          },
+          {
+            "index": 2,
+            "text": "outputs/next/change-log.md",
+            "nativeVisible": true,
+            "card": {
+              "left": 483.328125,
+              "top": 338.390625,
+              "right": 689,
+              "bottom": 476.375,
+              "width": 205.671875,
+              "height": 137.984375
+            },
+            "label": {
+              "left": 494.328125,
+              "top": 403.78125,
+              "right": 673.703125,
+              "bottom": 461.578125,
+              "width": 179.375,
+              "height": 57.796875
+            },
+            "textBounds": {
+              "left": 494.328125,
+              "top": 403.78125,
+              "right": 673.703125,
+              "bottom": 461.578125,
+              "width": 179.375,
+              "height": 57.796875
+            },
+            "textRects": [
+              {
+                "left": 494.328125,
+                "top": 403.78125,
+                "right": 594.734375,
+                "bottom": 429.78125,
+                "width": 100.40625,
+                "height": 26
+              },
+              {
+                "left": 594.734375,
+                "top": 403.78125,
+                "right": 594.734375,
+                "bottom": 429.78125,
+                "width": 0,
+                "height": 26
+              },
+              {
+                "left": 594.734375,
+                "top": 403.78125,
+                "right": 655.515625,
+                "bottom": 429.78125,
+                "width": 60.78125,
+                "height": 26
+              },
+              {
+                "left": 655.515625,
+                "top": 403.78125,
+                "right": 655.515625,
+                "bottom": 429.78125,
+                "width": 0,
+                "height": 26
+              },
+              {
+                "left": 494.328125,
+                "top": 435.578125,
+                "right": 673.703125,
+                "bottom": 461.578125,
+                "width": 179.375,
+                "height": 26
+              },
+              {
+                "left": 494.328125,
+                "top": 435.578125,
+                "right": 673.703125,
+                "bottom": 461.578125,
+                "width": 179.375,
+                "height": 26
+              }
+            ],
+            "style": {
+              "fontFamily": "Paperlogy, sans-serif",
+              "fontSize": "22px",
+              "fontWeight": "800",
+              "letterSpacing": "normal",
+              "whiteSpace": "normal",
+              "overflowX": "visible",
+              "overflowY": "visible",
+              "gridTemplateColumns": "none",
+              "paddingLeft": "0px",
+              "paddingRight": "0px"
+            },
+            "cardStyle": {
+              "fontFamily": "Paperlogy, sans-serif",
+              "fontSize": "18px",
+              "fontWeight": "400",
+              "letterSpacing": "normal",
+              "whiteSpace": "normal",
+              "overflowX": "visible",
+              "overflowY": "visible",
+              "gridTemplateColumns": "none",
+              "paddingLeft": "10px",
+              "paddingRight": "10px"
+            },
+            "content": {
+              "left": 494.328125,
+              "right": 678
+            },
+            "outsideCardPx": 0,
+            "overlapsOtherCards": []
+          }
+        ],
+        "clip": {
+          "x": 48,
+          "y": 323,
+          "width": 649,
+          "height": 280,
+          "scale": 1
+        }
+      },
+      "layout": {
+        "failures": [],
+        "clipped": [],
+        "contrast": [],
+        "imageErrors": [],
+        "occluded": [],
+        "pseudoTextNodes": 0,
+        "textNodes": 48,
+        "title": "같은 스킬, 새 자료로 다시",
+        "scrollable": true,
+        "practiceCards": 0
+      },
+      "typography": {
+        "failures": [],
+        "tokensMeasured": 87,
+        "pseudoTokens": 0,
+        "flowRuns": 41,
+        "textNodes": 59,
+        "candidateTokens": 0
+      },
+      "scrolls": [
+        {
+          "element": "slide-scroll",
+          "axis": "y",
+          "overflow": "auto",
+          "max": 37,
+          "end": 37,
+          "start": 0,
+          "reachable": true
+        }
+      ],
+      "frame": "result-760x860-student-light-32-frame.jpg",
+      "workspaceImage": "result-760x860-student-light-32-workspace.jpg"
+    },
+    {
+      "width": 1366,
+      "height": 768,
+      "role": "student",
+      "theme": "light",
+      "slide": 24,
+      "id": "practice1",
+      "stability": {
+        "fonts": "loaded",
+        "pendingImages": [],
+        "geometry": {
+          "samples": 3,
+          "matches": 2,
+          "dockReady": true,
+          "demoReady": true,
+          "animationsReady": true,
+          "activeFiniteAnimations": [],
+          "demos": [
+            {
+              "stage": "result",
+              "reduced": true,
+              "cursorVisible": false,
+              "pulseOpacity": 0,
+              "cursorPolicyReady": true,
+              "cursorAligned": true,
+              "sizeReady": true,
+              "camera": [
+                1274,
+                348
+              ],
+              "viewport": [
+                1274,
+                348
+              ],
+              "cursorOutside": null,
+              "pulseOffset": null,
+              "ready": true
+            }
+          ],
+          "dockHeight": 62,
+          "cssDock": 62,
+          "elapsed": 67.5
+        },
+        "renderedDemoFrame": true,
+        "renderedFrames": 1
+      },
+      "initial": {
+        "viewport": {
+          "width": 1366,
+          "height": 768
+        },
+        "compact": "false",
+        "stage": "result",
+        "playing": "false",
+        "workspace": {
+          "bounds": {
+            "left": 58,
+            "top": 327.1875,
+            "right": 1308,
+            "bottom": 559.1875,
+            "width": 1250,
+            "height": 232
+          },
+          "style": {
+            "fontFamily": "Paperlogy, sans-serif",
+            "fontSize": "18px",
+            "fontWeight": "400",
+            "letterSpacing": "normal",
+            "whiteSpace": "normal",
+            "overflowX": "auto",
+            "overflowY": "auto",
+            "gridTemplateColumns": "none",
+            "paddingLeft": "8px",
+            "paddingRight": "8px"
+          },
+          "clientWidth": 1250,
+          "scrollWidth": 1250,
+          "scrollLeft": 0,
+          "maxX": 0,
+          "clientHeight": 232,
+          "scrollHeight": 232,
+          "scrollTop": 0,
+          "maxY": 0
+        },
+        "gridStyle": {
+          "fontFamily": "Paperlogy, sans-serif",
+          "fontSize": "18px",
+          "fontWeight": "400",
+          "letterSpacing": "normal",
+          "whiteSpace": "normal",
+          "overflowX": "visible",
+          "overflowY": "visible",
+          "gridTemplateColumns": "406px 406px 406px",
+          "paddingLeft": "0px",
+          "paddingRight": "0px"
+        },
+        "outer": {
+          "bounds": {
+            "left": 20,
+            "top": 98,
+            "right": 1346,
+            "bottom": 696,
+            "width": 1326,
+            "height": 598
+          },
+          "scrollTop": 0,
+          "maxX": 0,
+          "maxY": 0
+        },
+        "cards": [
+          {
+            "index": 0,
+            "text": "actions.csv",
+            "nativeVisible": true,
+            "card": {
+              "left": 66,
+              "top": 343.1875,
+              "right": 472,
+              "bottom": 453.96875,
+              "width": 406,
+              "height": 110.78125
+            },
+            "label": {
+              "left": 77,
+              "top": 409.578125,
+              "right": 231.9375,
+              "bottom": 439.578125,
+              "width": 154.9375,
+              "height": 30
+            },
+            "textBounds": {
+              "left": 77,
+              "top": 409.578125,
+              "right": 231.9375,
+              "bottom": 439.578125,
+              "width": 154.9375,
+              "height": 30
+            },
+            "textRects": [
+              {
+                "left": 77,
+                "top": 409.578125,
+                "right": 231.9375,
+                "bottom": 439.578125,
+                "width": 154.9375,
+                "height": 30
+              },
+              {
+                "left": 77,
+                "top": 409.578125,
+                "right": 231.9375,
+                "bottom": 439.578125,
+                "width": 154.9375,
+                "height": 30
+              }
+            ],
+            "style": {
+              "fontFamily": "Paperlogy, sans-serif",
+              "fontSize": "26px",
+              "fontWeight": "800",
+              "letterSpacing": "normal",
+              "whiteSpace": "normal",
+              "overflowX": "visible",
+              "overflowY": "visible",
+              "gridTemplateColumns": "none",
+              "paddingLeft": "0px",
+              "paddingRight": "0px"
+            },
+            "cardStyle": {
+              "fontFamily": "Paperlogy, sans-serif",
+              "fontSize": "18px",
+              "fontWeight": "400",
+              "letterSpacing": "normal",
+              "whiteSpace": "normal",
+              "overflowX": "visible",
+              "overflowY": "visible",
+              "gridTemplateColumns": "none",
+              "paddingLeft": "10px",
+              "paddingRight": "10px"
+            },
+            "content": {
+              "left": 77,
+              "right": 461
+            },
+            "outsideCardPx": 0,
+            "overlapsOtherCards": []
+          },
+          {
+            "index": 1,
+            "text": "questions.md",
+            "nativeVisible": true,
+            "card": {
+              "left": 480,
+              "top": 343.1875,
+              "right": 886,
+              "bottom": 453.96875,
+              "width": 406,
+              "height": 110.78125
+            },
+            "label": {
+              "left": 491,
+              "top": 409.578125,
+              "right": 682.515625,
+              "bottom": 439.578125,
+              "width": 191.515625,
+              "height": 30
+            },
+            "textBounds": {
+              "left": 491,
+              "top": 409.578125,
+              "right": 682.515625,
+              "bottom": 439.578125,
+              "width": 191.515625,
+              "height": 30
+            },
+            "textRects": [
+              {
+                "left": 491,
+                "top": 409.578125,
+                "right": 682.515625,
+                "bottom": 439.578125,
+                "width": 191.515625,
+                "height": 30
+              },
+              {
+                "left": 491,
+                "top": 409.578125,
+                "right": 682.515625,
+                "bottom": 439.578125,
+                "width": 191.515625,
+                "height": 30
+              }
+            ],
+            "style": {
+              "fontFamily": "Paperlogy, sans-serif",
+              "fontSize": "26px",
+              "fontWeight": "800",
+              "letterSpacing": "normal",
+              "whiteSpace": "normal",
+              "overflowX": "visible",
+              "overflowY": "visible",
+              "gridTemplateColumns": "none",
+              "paddingLeft": "0px",
+              "paddingRight": "0px"
+            },
+            "cardStyle": {
+              "fontFamily": "Paperlogy, sans-serif",
+              "fontSize": "18px",
+              "fontWeight": "400",
+              "letterSpacing": "normal",
+              "whiteSpace": "normal",
+              "overflowX": "visible",
+              "overflowY": "visible",
+              "gridTemplateColumns": "none",
+              "paddingLeft": "10px",
+              "paddingRight": "10px"
+            },
+            "content": {
+              "left": 491,
+              "right": 875
+            },
+            "outsideCardPx": 0,
+            "overlapsOtherCards": []
+          },
+          {
+            "index": 2,
+            "text": "change-log.md",
+            "nativeVisible": true,
+            "card": {
+              "left": 894,
+              "top": 343.1875,
+              "right": 1300,
+              "bottom": 453.96875,
+              "width": 406,
+              "height": 110.78125
+            },
+            "label": {
+              "left": 905,
+              "top": 409.578125,
+              "right": 1117,
+              "bottom": 439.578125,
+              "width": 212,
+              "height": 30
+            },
+            "textBounds": {
+              "left": 905,
+              "top": 409.578125,
+              "right": 1117,
+              "bottom": 439.578125,
+              "width": 212,
+              "height": 30
+            },
+            "textRects": [
+              {
+                "left": 905,
+                "top": 409.578125,
+                "right": 1117,
+                "bottom": 439.578125,
+                "width": 212,
+                "height": 30
+              },
+              {
+                "left": 905,
+                "top": 409.578125,
+                "right": 1117,
+                "bottom": 439.578125,
+                "width": 212,
+                "height": 30
+              }
+            ],
+            "style": {
+              "fontFamily": "Paperlogy, sans-serif",
+              "fontSize": "26px",
+              "fontWeight": "800",
+              "letterSpacing": "normal",
+              "whiteSpace": "normal",
+              "overflowX": "visible",
+              "overflowY": "visible",
+              "gridTemplateColumns": "none",
+              "paddingLeft": "0px",
+              "paddingRight": "0px"
+            },
+            "cardStyle": {
+              "fontFamily": "Paperlogy, sans-serif",
+              "fontSize": "18px",
+              "fontWeight": "400",
+              "letterSpacing": "normal",
+              "whiteSpace": "normal",
+              "overflowX": "visible",
+              "overflowY": "visible",
+              "gridTemplateColumns": "none",
+              "paddingLeft": "10px",
+              "paddingRight": "10px"
+            },
+            "content": {
+              "left": 905,
+              "right": 1289
+            },
+            "outsideCardPx": 0,
+            "overlapsOtherCards": []
+          }
+        ],
+        "clip": {
+          "x": 58,
+          "y": 328,
+          "width": 1250,
+          "height": 231,
+          "scale": 1
+        }
+      },
+      "layout": {
+        "failures": [],
+        "clipped": [],
+        "contrast": [],
+        "imageErrors": [],
+        "occluded": [],
+        "pseudoTextNodes": 0,
+        "textNodes": 42,
+        "title": "실습 1 미리 보기",
+        "scrollable": false,
+        "practiceCards": 0
+      },
+      "typography": {
+        "failures": [],
+        "tokensMeasured": 80,
+        "pseudoTokens": 0,
+        "flowRuns": 41,
+        "textNodes": 52,
+        "candidateTokens": 0
+      },
+      "scrolls": [],
+      "frame": "result-1366x768-student-light-24-frame.jpg",
+      "workspaceImage": "result-1366x768-student-light-24-workspace.jpg"
+    },
+    {
+      "width": 1366,
+      "height": 768,
+      "role": "student",
+      "theme": "light",
+      "slide": 32,
+      "id": "practice3b",
+      "stability": {
+        "fonts": "loaded",
+        "pendingImages": [],
+        "geometry": {
+          "samples": 3,
+          "matches": 2,
+          "dockReady": true,
+          "demoReady": true,
+          "animationsReady": true,
+          "activeFiniteAnimations": [],
+          "demos": [
+            {
+              "stage": "result",
+              "reduced": true,
+              "cursorVisible": false,
+              "pulseOpacity": 0,
+              "cursorPolicyReady": true,
+              "cursorAligned": true,
+              "sizeReady": true,
+              "camera": [
+                1274,
+                348
+              ],
+              "viewport": [
+                1274,
+                348
+              ],
+              "cursorOutside": null,
+              "pulseOffset": null,
+              "ready": true
+            }
+          ],
+          "dockHeight": 62,
+          "cssDock": 62,
+          "elapsed": 84.30000001192093
+        },
+        "renderedDemoFrame": true,
+        "renderedFrames": 1
+      },
+      "initial": {
+        "viewport": {
+          "width": 1366,
+          "height": 768
+        },
+        "compact": "false",
+        "stage": "result",
+        "playing": "false",
+        "workspace": {
+          "bounds": {
+            "left": 58,
+            "top": 327.1875,
+            "right": 1308,
+            "bottom": 559.1875,
+            "width": 1250,
+            "height": 232
+          },
+          "style": {
+            "fontFamily": "Paperlogy, sans-serif",
+            "fontSize": "18px",
+            "fontWeight": "400",
+            "letterSpacing": "normal",
+            "whiteSpace": "normal",
+            "overflowX": "auto",
+            "overflowY": "auto",
+            "gridTemplateColumns": "none",
+            "paddingLeft": "8px",
+            "paddingRight": "8px"
+          },
+          "clientWidth": 1239,
+          "scrollWidth": 1239,
+          "scrollLeft": 0,
+          "maxX": 0,
+          "clientHeight": 232,
+          "scrollHeight": 255,
+          "scrollTop": 0,
+          "maxY": 23
+        },
+        "gridStyle": {
+          "fontFamily": "Paperlogy, sans-serif",
+          "fontSize": "18px",
+          "fontWeight": "400",
+          "letterSpacing": "normal",
+          "whiteSpace": "normal",
+          "overflowX": "visible",
+          "overflowY": "visible",
+          "gridTemplateColumns": "402.328px 402.328px 402.344px",
+          "paddingLeft": "0px",
+          "paddingRight": "0px"
+        },
+        "outer": {
+          "bounds": {
+            "left": 20,
+            "top": 98,
+            "right": 1346,
+            "bottom": 696,
+            "width": 1326,
+            "height": 598
+          },
+          "scrollTop": 0,
+          "maxX": 0,
+          "maxY": 0
+        },
+        "cards": [
+          {
+            "index": 0,
+            "text": "outputs/next/actions.csv",
+            "nativeVisible": true,
+            "card": {
+              "left": 66,
+              "top": 343.1875,
+              "right": 468.328125,
+              "bottom": 490.359375,
+              "width": 402.328125,
+              "height": 147.171875
+            },
+            "label": {
+              "left": 77,
+              "top": 409.578125,
+              "right": 422.421875,
+              "bottom": 439.578125,
+              "width": 345.421875,
+              "height": 30
+            },
+            "textBounds": {
+              "left": 77,
+              "top": 409.578125,
+              "right": 422.421875,
+              "bottom": 439.578125,
+              "width": 345.421875,
+              "height": 30
+            },
+            "textRects": [
+              {
+                "left": 77,
+                "top": 409.578125,
+                "right": 195.65625,
+                "bottom": 439.578125,
+                "width": 118.65625,
+                "height": 30
+              },
+              {
+                "left": 195.65625,
+                "top": 409.578125,
+                "right": 195.65625,
+                "bottom": 439.578125,
+                "width": 0,
+                "height": 30
+              },
+              {
+                "left": 195.65625,
+                "top": 409.578125,
+                "right": 267.484375,
+                "bottom": 439.578125,
+                "width": 71.828125,
+                "height": 30
+              },
+              {
+                "left": 267.484375,
+                "top": 409.578125,
+                "right": 267.484375,
+                "bottom": 439.578125,
+                "width": 0,
+                "height": 30
+              },
+              {
+                "left": 267.484375,
+                "top": 409.578125,
+                "right": 422.421875,
+                "bottom": 439.578125,
+                "width": 154.9375,
+                "height": 30
+              },
+              {
+                "left": 267.484375,
+                "top": 409.578125,
+                "right": 422.421875,
+                "bottom": 439.578125,
+                "width": 154.9375,
+                "height": 30
+              }
+            ],
+            "style": {
+              "fontFamily": "Paperlogy, sans-serif",
+              "fontSize": "26px",
+              "fontWeight": "800",
+              "letterSpacing": "normal",
+              "whiteSpace": "normal",
+              "overflowX": "visible",
+              "overflowY": "visible",
+              "gridTemplateColumns": "none",
+              "paddingLeft": "0px",
+              "paddingRight": "0px"
+            },
+            "cardStyle": {
+              "fontFamily": "Paperlogy, sans-serif",
+              "fontSize": "18px",
+              "fontWeight": "400",
+              "letterSpacing": "normal",
+              "whiteSpace": "normal",
+              "overflowX": "visible",
+              "overflowY": "visible",
+              "gridTemplateColumns": "none",
+              "paddingLeft": "10px",
+              "paddingRight": "10px"
+            },
+            "content": {
+              "left": 77,
+              "right": 457.328125
+            },
+            "outsideCardPx": 0,
+            "overlapsOtherCards": []
+          },
+          {
+            "index": 1,
+            "text": "outputs/next/questions.md",
+            "nativeVisible": true,
+            "card": {
+              "left": 476.328125,
+              "top": 343.1875,
+              "right": 878.65625,
+              "bottom": 490.359375,
+              "width": 402.328125,
+              "height": 147.171875
+            },
+            "label": {
+              "left": 487.328125,
+              "top": 409.578125,
+              "right": 678.84375,
+              "bottom": 475.96875,
+              "width": 191.515625,
+              "height": 66.390625
+            },
+            "textBounds": {
+              "left": 487.328125,
+              "top": 409.578125,
+              "right": 678.84375,
+              "bottom": 475.96875,
+              "width": 191.515625,
+              "height": 66.390625
+            },
+            "textRects": [
+              {
+                "left": 487.328125,
+                "top": 409.578125,
+                "right": 605.984375,
+                "bottom": 439.578125,
+                "width": 118.65625,
+                "height": 30
+              },
+              {
+                "left": 605.984375,
+                "top": 409.578125,
+                "right": 605.984375,
+                "bottom": 439.578125,
+                "width": 0,
+                "height": 30
+              },
+              {
+                "left": 605.984375,
+                "top": 409.578125,
+                "right": 677.8125,
+                "bottom": 439.578125,
+                "width": 71.828125,
+                "height": 30
+              },
+              {
+                "left": 677.8125,
+                "top": 409.578125,
+                "right": 677.8125,
+                "bottom": 439.578125,
+                "width": 0,
+                "height": 30
+              },
+              {
+                "left": 487.328125,
+                "top": 445.96875,
+                "right": 678.84375,
+                "bottom": 475.96875,
+                "width": 191.515625,
+                "height": 30
+              },
+              {
+                "left": 487.328125,
+                "top": 445.96875,
+                "right": 678.84375,
+                "bottom": 475.96875,
+                "width": 191.515625,
+                "height": 30
+              }
+            ],
+            "style": {
+              "fontFamily": "Paperlogy, sans-serif",
+              "fontSize": "26px",
+              "fontWeight": "800",
+              "letterSpacing": "normal",
+              "whiteSpace": "normal",
+              "overflowX": "visible",
+              "overflowY": "visible",
+              "gridTemplateColumns": "none",
+              "paddingLeft": "0px",
+              "paddingRight": "0px"
+            },
+            "cardStyle": {
+              "fontFamily": "Paperlogy, sans-serif",
+              "fontSize": "18px",
+              "fontWeight": "400",
+              "letterSpacing": "normal",
+              "whiteSpace": "normal",
+              "overflowX": "visible",
+              "overflowY": "visible",
+              "gridTemplateColumns": "none",
+              "paddingLeft": "10px",
+              "paddingRight": "10px"
+            },
+            "content": {
+              "left": 487.328125,
+              "right": 867.65625
+            },
+            "outsideCardPx": 0,
+            "overlapsOtherCards": []
+          },
+          {
+            "index": 2,
+            "text": "outputs/next/change-log.md",
+            "nativeVisible": true,
+            "card": {
+              "left": 886.65625,
+              "top": 343.1875,
+              "right": 1289,
+              "bottom": 490.359375,
+              "width": 402.34375,
+              "height": 147.171875
+            },
+            "label": {
+              "left": 897.65625,
+              "top": 409.578125,
+              "right": 1109.65625,
+              "bottom": 475.96875,
+              "width": 212,
+              "height": 66.390625
+            },
+            "textBounds": {
+              "left": 897.65625,
+              "top": 409.578125,
+              "right": 1109.65625,
+              "bottom": 475.96875,
+              "width": 212,
+              "height": 66.390625
+            },
+            "textRects": [
+              {
+                "left": 897.65625,
+                "top": 409.578125,
+                "right": 1016.3125,
+                "bottom": 439.578125,
+                "width": 118.65625,
+                "height": 30
+              },
+              {
+                "left": 1016.3125,
+                "top": 409.578125,
+                "right": 1016.3125,
+                "bottom": 439.578125,
+                "width": 0,
+                "height": 30
+              },
+              {
+                "left": 1016.3125,
+                "top": 409.578125,
+                "right": 1088.140625,
+                "bottom": 439.578125,
+                "width": 71.828125,
+                "height": 30
+              },
+              {
+                "left": 1088.140625,
+                "top": 409.578125,
+                "right": 1088.140625,
+                "bottom": 439.578125,
+                "width": 0,
+                "height": 30
+              },
+              {
+                "left": 897.65625,
+                "top": 445.96875,
+                "right": 1109.65625,
+                "bottom": 475.96875,
+                "width": 212,
+                "height": 30
+              },
+              {
+                "left": 897.65625,
+                "top": 445.96875,
+                "right": 1109.65625,
+                "bottom": 475.96875,
+                "width": 212,
+                "height": 30
+              }
+            ],
+            "style": {
+              "fontFamily": "Paperlogy, sans-serif",
+              "fontSize": "26px",
+              "fontWeight": "800",
+              "letterSpacing": "normal",
+              "whiteSpace": "normal",
+              "overflowX": "visible",
+              "overflowY": "visible",
+              "gridTemplateColumns": "none",
+              "paddingLeft": "0px",
+              "paddingRight": "0px"
+            },
+            "cardStyle": {
+              "fontFamily": "Paperlogy, sans-serif",
+              "fontSize": "18px",
+              "fontWeight": "400",
+              "letterSpacing": "normal",
+              "whiteSpace": "normal",
+              "overflowX": "visible",
+              "overflowY": "visible",
+              "gridTemplateColumns": "none",
+              "paddingLeft": "10px",
+              "paddingRight": "10px"
+            },
+            "content": {
+              "left": 897.65625,
+              "right": 1278
+            },
+            "outsideCardPx": 0,
+            "overlapsOtherCards": []
+          }
+        ],
+        "clip": {
+          "x": 58,
+          "y": 328,
+          "width": 1239,
+          "height": 231,
+          "scale": 1
+        }
+      },
+      "layout": {
+        "failures": [],
+        "clipped": [],
+        "contrast": [],
+        "imageErrors": [],
+        "occluded": [],
+        "pseudoTextNodes": 0,
+        "textNodes": 48,
+        "title": "같은 스킬, 새 자료로 다시",
+        "scrollable": false,
+        "practiceCards": 0
+      },
+      "typography": {
+        "failures": [],
+        "tokensMeasured": 87,
+        "pseudoTokens": 0,
+        "flowRuns": 41,
+        "textNodes": 59,
+        "candidateTokens": 0
+      },
+      "scrolls": [
+        {
+          "element": "demo-workspace",
+          "axis": "y",
+          "overflow": "auto",
+          "max": 23,
+          "end": 23,
+          "start": 0,
+          "reachable": true
+        }
+      ],
+      "frame": "result-1366x768-student-light-32-frame.jpg",
+      "workspaceImage": "result-1366x768-student-light-32-workspace.jpg"
+    }
+  ],
+  "screens": [
+    {
+      "file": "result-760x860-student-light-24-frame.jpg",
+      "clip": null
+    },
+    {
+      "file": "result-760x860-student-light-24-workspace.jpg",
+      "clip": {
+        "x": 48,
+        "y": 323,
+        "width": 649,
+        "height": 280,
+        "scale": 1
+      }
+    },
+    {
+      "file": "result-760x860-student-light-32-frame.jpg",
+      "clip": null
+    },
+    {
+      "file": "result-760x860-student-light-32-workspace.jpg",
+      "clip": {
+        "x": 48,
+        "y": 323,
+        "width": 649,
+        "height": 280,
+        "scale": 1
+      }
+    },
+    {
+      "file": "result-1366x768-student-light-24-frame.jpg",
+      "clip": null
+    },
+    {
+      "file": "result-1366x768-student-light-24-workspace.jpg",
+      "clip": {
+        "x": 58,
+        "y": 328,
+        "width": 1250,
+        "height": 231,
+        "scale": 1
+      }
+    },
+    {
+      "file": "result-1366x768-student-light-32-frame.jpg",
+      "clip": null
+    },
+    {
+      "file": "result-1366x768-student-light-32-workspace.jpg",
+      "clip": {
+        "x": 58,
+        "y": 328,
+        "width": 1239,
+        "height": 231,
+        "scale": 1
+      }
+    }
+  ],
+  "classCode": "P2J9FP",
+  "completed": "2026-10-31T20:29:40.499Z",
+  "summary": {
+    "states": 4,
+    "checks": 19,
+    "failures": 0,
+    "screens": 8
+  }
+}

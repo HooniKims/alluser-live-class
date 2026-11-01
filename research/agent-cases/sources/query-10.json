@@ -1,0 +1,50 @@
+{
+  "query_id": "Q10",
+  "query": "ChatGPT Work 교사",
+  "searched_at": "2026-10-28T14:42:51.375665+00:00",
+  "method": "yt-dlp ytsearch5 flat-playlist",
+  "returncode": 0,
+  "error": "",
+  "results": [
+    {
+      "id": "02esZkttfzE",
+      "title": "99% of People Don't Know About ChatGPT Work: 100% Automation Through Screen Recording",
+      "channel": "빌더 조쉬 Builder Josh",
+      "duration": 2187,
+      "view_count": 119390,
+      "url": "https://www.youtube.com/watch?v=02esZkttfzE"
+    },
+    {
+      "id": "uoGCZIsVda8",
+      "title": "(Free Resources Included) Master ChatGPT in 15 Minutes (2026 Version)",
+      "channel": "신영선의 AI탐구",
+      "duration": 901,
+      "view_count": 92102,
+      "url": "https://www.youtube.com/watch?v=uoGCZIsVda8"
+    },
+    {
+      "id": "hxOgDgcDXAc",
+      "title": "강사님들을 위한 chatGPT 노하우 공유하기 (work 사용법 포함) -강릉 codex 연구회-",
+      "channel": "여기클릭",
+      "duration": 1947,
+      "view_count": 288,
+      "url": "https://www.youtube.com/watch?v=hxOgDgcDXAc"
+    },
+    {
+      "id": "5eVurtxDNt0",
+      "title": "챗지피티 워크 실전 활용법｜ChatGPT Work 초보자 가이드 (엑셀,PPT,웹사이트까지)",
+      "channel": "디지털거북이",
+      "duration": 1775,
+      "view_count": 108579,
+      "url": "https://www.youtube.com/watch?v=5eVurtxDNt0"
+    },
+    {
+      "id": "ESOsyhL3Hps",
+      "title": "Why I went back to ChatGPT after only using Claude (Tried GPT-4o Astra myself)",
+      "channel": "유튜브신쌤",
+      "duration": 384,
+      "view_count": 128390,
+      "url": "https://www.youtube.com/watch?v=ESOsyhL3Hps"
+    }
+  ]
+}

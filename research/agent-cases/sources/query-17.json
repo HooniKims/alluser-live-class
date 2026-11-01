@@ -1,0 +1,50 @@
+{
+  "query_id": "Q17",
+  "query": "ChatGPT custom GPT teachers rubric 2025",
+  "searched_at": "2026-10-28T14:42:54.341419+00:00",
+  "method": "yt-dlp ytsearch5 flat-playlist",
+  "returncode": 0,
+  "error": "",
+  "results": [
+    {
+      "id": "wi8WQPqhD_Y",
+      "title": "Create Rubrics in Seconds with Chat GPT",
+      "channel": "Joe Dally",
+      "duration": 434,
+      "view_count": 196,
+      "url": "https://www.youtube.com/watch?v=wi8WQPqhD_Y"
+    },
+    {
+      "id": "nthkR9oyT0I",
+      "title": "Creating Custom GPTs for Teaching Writing by Fazilat Jahan",
+      "channel": "TESOL Conferences (previously TESOL Arabia)",
+      "duration": 1693,
+      "view_count": 60,
+      "url": "https://www.youtube.com/watch?v=nthkR9oyT0I"
+    },
+    {
+      "id": "RHLD0XuqYXA",
+      "title": "How I Use ChatGPT to Write Rubrics in Seconds",
+      "channel": "AI Lesson Lab",
+      "duration": 96,
+      "view_count": 27,
+      "url": "https://www.youtube.com/watch?v=RHLD0XuqYXA"
+    },
+    {
+      "id": "nevVIlZjhjQ",
+      "title": "How ChatGPT Saved Me HOURS of Work! | Creating a Perfect Rubric with AI 📚💡",
+      "channel": "Dr. Val Perry SLP",
+      "duration": 742,
+      "view_count": 15,
+      "url": "https://www.youtube.com/watch?v=nevVIlZjhjQ"
+    },
+    {
+      "id": "FDrk4DxVGw0",
+      "title": "How My IB GPT Transforms Teaching & Learning — 100 Powerful Tasks Demonstrated",
+      "channel": "Chandra Nath",
+      "duration": 320,
+      "view_count": 17,
+      "url": "https://www.youtube.com/watch?v=FDrk4DxVGw0"
+    }
+  ]
+}

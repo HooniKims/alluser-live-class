@@ -1,0 +1,216 @@
+/* Large objects that assemble, transform and connect. Round20 owns the page shell. */
+[data-wow-id]{isolation:isolate;perspective:1000px}
+.hero-word{display:inline-block;transform-style:preserve-3d;backface-visibility:hidden}
+.secretary-layout{position:relative;isolation:isolate}
+.secretary-connections{position:absolute;inset:0;width:100%;height:100%;pointer-events:none;z-index:0;overflow:visible}
+.secretary-link{fill:none;stroke:var(--teal-text,#0b7973);stroke-width:3;stroke-linecap:round;stroke-dasharray:1;stroke-dashoffset:0;vector-effect:non-scaling-stroke}
+.secretary-poster,.secretary-cards{position:relative;z-index:1}
+.secretary-role-number{font-variant-numeric:tabular-nums}
+.scene-anatomy .anatomy-device{isolation:isolate;max-width:1100px;margin-inline:auto}
+.scene-anatomy .part-plate{filter:drop-shadow(0 5px 3px #063e3920)}
+.scene-anatomy .part-plate b{font-weight:850}
+.scene-anatomy .anatomy-core{background:#07534d;color:#fff;box-shadow:0 12px 32px #063e3922}
+.assembly-stage{position:relative;height:clamp(260px,41cqh,420px);isolation:isolate;perspective:1100px}
+.assembly-folder{position:absolute;left:5%;right:5%;bottom:0;height:65%;border-radius:10px 26px 26px 26px;background:#0c7771;box-shadow:0 20px 30px #064e4a20;transform-style:preserve-3d}
+.assembly-folder-tab{position:absolute;top:-24px;left:0;height:30px;padding:6px 28px 2px;border-radius:12px 18px 0 0;background:#0c7771;font-size:14px;font-weight:850;letter-spacing:.1em;color:#fff}
+.assembly-folder-face{position:absolute;inset:25px -2px -2px;padding:20px 24px 16px;border:2px solid #064f4b;border-radius:8px 18px 24px 24px;background:linear-gradient(135deg,#08645f,#064b47);color:#fff;display:flex;align-items:flex-end;justify-content:space-between;gap:18px;z-index:3}
+.assembly-folder-face small{align-self:flex-start;font-size:16px!important;color:#fff}
+.assembly-folder-face strong{font-size:clamp(38px,5.1vw,76px);line-height:1;font-weight:900;letter-spacing:-.05em}
+.assembly-complete{padding:10px 15px;background:#f8df9c;color:#392a13;font-size:18px;font-weight:850;white-space:nowrap;border:2px solid #ecd08c;border-radius:999px;transform-origin:center}
+.assembly-parts{position:absolute;inset:0 9% auto;display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:14px;z-index:2}
+.assembly-part{min-width:0;min-height:152px;background:#fff7e8;border:2px solid #064f4b;border-radius:12px;padding:16px 20px 50px;box-shadow:0 8px 0 #052f2c14;transform-origin:50% 100%;color:#173b37}
+.assembly-part:nth-child(2){background:#ffe0d4;border-color:#9d3824}
+.assembly-part:nth-child(3){background:#daf0ed;border-color:#09645c}
+.assembly-part>span{display:block;font-size:14px;font-weight:800;color:#385b54;margin-bottom:8px}
+.assembly-part b{display:block;font-size:clamp(20px,2.25vw,34px);white-space:nowrap;font-weight:850;letter-spacing:-.04em}
+.slide .assembly-part p{font-size:15px!important;line-height:1.4;margin:8px 0 0;color:#244b43}
+.wow-footer{display:flex;align-items:center;justify-content:space-between;gap:14px;margin-top:16px}
+.slide .wow-footer p{margin:0;font-size:19px!important;font-weight:750;line-height:1.4}
+.wow-open-demo{flex:none;min-height:42px;border:2px solid currentColor;background:transparent;font-weight:800;border-radius:999px;padding:8px 17px}
+.reuse-stage{display:grid;grid-template-columns:minmax(155px,.8fr) minmax(0,2.7fr);grid-template-rows:1fr auto;gap:14px 26px;min-height:280px;align-items:center}
+.reuse-skill{display:flex;flex-direction:column;justify-content:center;gap:12px;min-height:190px;padding:24px 22px;border-radius:24px;background:#07534d;color:#fff;border:2px solid #063e39;box-shadow:10px 10px 0 #0d7e7422}
+.reuse-skill>span{font-size:18px;font-weight:650}.reuse-skill strong{font-size:32px;line-height:1.2;font-weight:900}
+.reuse-skill code{color:#fff;background:#063f3a;font-size:15px;white-space:nowrap;padding:6px 8px;align-self:flex-start}
+.reuse-calculation{display:grid;grid-template-columns:1fr auto 1fr;align-items:center;gap:20px;perspective:800px}
+.reuse-before,.reuse-after{min-width:0;display:flex;flex-direction:column;align-items:center;text-align:center;gap:4px;transform-origin:50% 65%}
+.reuse-calculation small{font-size:17px!important;font-weight:750;white-space:nowrap}
+.reuse-calculation strong{display:block;line-height:1;font-size:clamp(88px,10.5vw,170px);font-weight:900;letter-spacing:-.07em;font-variant-numeric:tabular-nums}
+.reuse-before strong{color:var(--ink)}
+.reuse-after strong{color:#b43b27}
+.reuse-calculation strong span{font-size:.23em;letter-spacing:0;margin-left:4px}
+.reuse-bridge{font-size:clamp(36px,6vw,80px);font-weight:800;line-height:1;color:#0b736b}
+.reuse-input{grid-column:1/-1;display:flex;align-items:center;gap:15px;background:#ffe0d4;color:#5e2016;border-left:8px solid #b43b27;border-radius:8px;padding:12px 18px}
+.reuse-input>span{font-weight:850;white-space:nowrap}.reuse-input b{font-size:20px;white-space:nowrap}
+.slide .reuse-input p{font-size:16px!important;line-height:1.4;margin:0}
+.journey-heading{display:flex;align-items:center;gap:24px}
+.journey-heading>strong{font-size:clamp(84px,9vw,142px);line-height:.85;letter-spacing:-.08em;color:#08736c;font-weight:900}
+.journey-heading>div{display:grid;gap:7px}.journey-heading span{font-size:19px;font-weight:700}.journey-heading b{font-size:38px;font-weight:900;line-height:1.1}
+.journey-map{position:relative;isolation:isolate;display:grid;grid-template-columns:repeat(6,minmax(0,1fr));gap:12px;padding:36px 0 4px;min-height:186px}
+.journey-map svg{position:absolute;inset:0;width:100%;height:100%;z-index:0;pointer-events:none;overflow:visible}
+.journey-road{fill:none;stroke:var(--teal-text,#0b7973);stroke-width:10;stroke-linecap:round;stroke-dasharray:1;stroke-dashoffset:0;vector-effect:non-scaling-stroke}
+.journey-step{position:relative;z-index:1;min-width:0;text-align:center;transform-origin:50% 24px}
+.journey-step>span{width:48px;height:48px;display:grid;place-items:center;margin:0 auto 12px;border-radius:50%;background:#07534d;color:#fff;border:3px solid #fff;font-size:18px;font-weight:850;box-shadow:0 0 0 3px #0b7973}
+.journey-step:nth-of-type(3n)>span{background:#a93423;box-shadow:0 0 0 3px #c34b37}
+.journey-step b{display:block;font-size:28px;font-weight:900;letter-spacing:-.04em}
+.slide .journey-step p{font-size:16px!important;line-height:1.4;margin:7px 0 0;word-break:keep-all;overflow-wrap:normal}
+.slide .journey-ending{font-size:23px!important;font-weight:850;text-align:center;margin:20px 0 0;border-top:2px solid var(--line);padding-top:14px}
+.finale-layout{display:grid;grid-template-columns:minmax(0,.9fr) minmax(0,1.2fr);gap:30px;align-items:center}
+.finale-emblem{min-width:0;display:grid;gap:17px}
+.finale-six{display:flex;align-items:center;gap:14px;font-size:clamp(90px,11vw,158px);line-height:.88;letter-spacing:-.08em;color:#0a6d65;font-weight:900}
+.finale-six>span{font-size:26px;line-height:1.25;letter-spacing:-.04em;color:var(--ink)}
+.finale-loop{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:8px}
+.finale-step{display:flex;align-items:center;gap:7px;padding:9px 7px;border-radius:8px;background:#daf0ed;color:#16443b;font-size:17px;font-weight:850;white-space:nowrap}
+.finale-step small{font-size:13px!important;letter-spacing:0}
+.finale-promise{display:block;font-size:clamp(28px,3.2vw,44px);line-height:1.15;letter-spacing:-.05em;color:#a93423;font-weight:900}
+.finale-layout .work-sheet{min-width:0;margin:0;padding:16px 20px;border:2px solid #0b736b;border-radius:16px;background:var(--surface)}
+.slide .finale-layout .work-sheet h2{font-size:22px!important;margin:0;line-height:1.3}
+.finale-layout .work-sheet header{gap:8px;align-items:start;flex-wrap:wrap}
+.finale-layout .work-sheet header>span{font-size:13px}
+.slide .finale-layout .sheet-intro{font-size:15px!important;margin:10px 0;line-height:1.4}
+.finale-layout .sheet-fields{gap:6px}
+.finale-layout .sheet-row{padding:8px 0;gap:8px;grid-template-columns:70px minmax(0,1fr)}
+.finale-layout .sheet-label{font-size:15px!important;font-weight:850}
+.finale-layout .sheet-question{font-size:13px!important;line-height:1.35}
+.finale-layout .sheet-answer{gap:5px}.finale-layout input{min-width:0;font-size:15px;min-height:34px;padding:7px}
+@media(prefers-color-scheme:dark){
+ .secretary-link,.journey-road{stroke:var(--teal-text,#61cec0)}.reuse-after strong,.finale-promise{color:#ff9b80}.reuse-bridge,.journey-heading>strong,.finale-six{color:#61cec0}
+ .assembly-part{box-shadow:0 8px 0 #0003}.reuse-input{background:#ffe0d4;color:#5e2016}
+}
+@media(max-width:800px){
+ .assembly-folder-face{padding:16px;gap:10px;flex-wrap:wrap}.assembly-folder-face small{display:none}
+ .assembly-folder-face strong{font-size:48px}.assembly-complete{font-size:16px;padding:8px 10px}.assembly-part{padding:12px 12px 45px}.assembly-part b{font-size:23px}
+ .reuse-stage{gap:14px;grid-template-columns:minmax(145px,.9fr) minmax(0,2.2fr)}.reuse-skill{padding:18px 14px}.reuse-skill strong{font-size:27px}.reuse-skill code{font-size:13px}
+ .reuse-calculation{gap:12px}.reuse-calculation small{font-size:15px!important}.reuse-calculation strong{font-size:96px}.reuse-input{flex-wrap:wrap;gap:8px 14px}.reuse-input p{flex-basis:100%}
+ .journey-map{gap:8px}.journey-step b{font-size:23px}.slide .journey-step p{font-size:14px!important}
+ .finale-layout{gap:18px;grid-template-columns:minmax(0,.8fr) minmax(0,1.2fr)}.finale-six{font-size:100px}.finale-six>span{font-size:21px}.finale-step{font-size:14px;padding:8px 5px;gap:4px}.finale-step small{font-size:11px!important}
+ .finale-layout .work-sheet{padding:12px}.finale-layout .sheet-row{grid-template-columns:58px minmax(0,1fr)}
+}
+@media(max-width:600px){
+ .assembly-stage{height:320px}.assembly-folder{left:0;right:0;height:55%}.assembly-parts{inset:8px 0 auto;gap:7px}.assembly-part{padding:12px 8px 42px;min-height:152px}.assembly-part b{font-size:16px}.slide .assembly-part p{font-size:13px!important}.assembly-part>span{font-size:13px}.assembly-folder-face{justify-content:center;align-content:center;gap:14px}.assembly-folder-face strong{font-size:46px}
+ .wow-footer{align-items:stretch;flex-direction:column;margin-top:14px}.slide .wow-footer p{font-size:18px!important;text-align:center}.wow-open-demo{align-self:center;white-space:normal}
+ .reuse-stage{grid-template-columns:1fr;gap:18px;min-height:0}.reuse-skill{min-height:0;display:grid;grid-template-columns:auto 1fr;gap:6px 12px;padding:14px 18px;box-shadow:5px 5px 0 #0d7e7422}.reuse-skill>span{font-size:15px;grid-row:1}.reuse-skill strong{font-size:28px;grid-row:2}.reuse-skill code{grid-column:2;grid-row:1/3;font-size:13px;justify-self:end;align-self:center}
+ .reuse-calculation{gap:9px}.reuse-calculation strong{font-size:100px}.reuse-calculation small{font-size:13px!important}.reuse-bridge{font-size:38px}.reuse-input{padding:12px}.reuse-input b{font-size:17px}
+ .journey-heading{gap:16px}.journey-heading>strong{font-size:100px}.journey-heading span{font-size:16px}.journey-heading b{font-size:30px}
+ .journey-map{grid-template-columns:repeat(2,minmax(0,1fr));gap:24px 16px;padding-top:26px}.journey-step>span{width:40px;height:40px;font-size:16px}.journey-step b{font-size:24px}.slide .journey-step p{font-size:15px!important}.journey-road{stroke-width:6}.slide .journey-ending{font-size:20px!important}
+ .finale-layout{grid-template-columns:1fr;gap:24px}.finale-emblem{grid-template-columns:auto 1fr;gap:16px}.finale-six{font-size:86px;gap:10px;grid-row:1}.finale-six>span{font-size:18px}.finale-loop{grid-column:1/-1;grid-row:2}.finale-step{font-size:16px;justify-content:center}.finale-promise{font-size:29px;align-self:center;grid-column:2;grid-row:1}.finale-layout .sheet-row{grid-template-columns:66px minmax(0,1fr)}
+}
+@media(prefers-reduced-motion:reduce){[data-wow-id] .hero-word{backface-visibility:visible}.secretary-link,.journey-road{stroke-dashoffset:0}}
+
+/* The assembled device uses the whole stage: three modules, a hub, three modules. */
+.scene-anatomy .anatomy-device{max-width:none;perspective:1000px}
+.scene-anatomy .anatomy-core{clip-path:none;border-radius:28px;border:3px solid #0d8075;display:flex;align-items:center;justify-content:center;gap:14px;padding:18px;text-align:center;transform-style:preserve-3d}
+.scene-anatomy .anatomy-core small{font-size:18px!important;line-height:1.4;color:#fff;white-space:normal}
+.scene-anatomy .anatomy-core b{font-size:clamp(32px,4.2vw,58px);font-weight:900;line-height:1.1;color:#fff;white-space:nowrap}
+.scene-anatomy .anatomy-core-foot{font-size:16px;line-height:1.35;color:#fff;white-space:nowrap}
+.scene-anatomy .anatomy-part{height:var(--part-height);width:var(--part-width);border-radius:16px;z-index:2;transform-origin:center}
+.scene-anatomy .part-plate{clip-path:none;border:2px solid #0b736b;border-radius:16px;background:#e0f2ee;filter:none;display:grid;grid-template-columns:42px minmax(0,1fr);grid-template-rows:auto auto;gap:3px 12px;align-content:center;align-items:center;justify-items:start;padding:12px 20px;color:#123e37}
+.scene-anatomy .part-plate:before{content:none}
+.scene-anatomy .part-plate small{grid-column:1;grid-row:1/3;font-size:29px!important;font-weight:900;color:#0b6259}
+.scene-anatomy .part-plate b{grid-column:2;grid-row:1;font-size:27px;font-weight:900;line-height:1.15;color:#123e37;white-space:nowrap}
+.scene-anatomy .anatomy-summary{grid-column:2;grid-row:2;font-size:17px;line-height:1.3;color:#28554c;white-space:nowrap}
+.scene-anatomy .anatomy-part[aria-pressed=true] .part-plate{background:#07534d;border-color:#07534d;box-shadow:0 7px 0 #063e391a}
+.scene-anatomy .anatomy-part[aria-pressed=true] .part-plate :is(small,b,.anatomy-summary){color:#fff}
+.scene-anatomy .anatomy-leaders{z-index:0}
+.scene-anatomy .anatomy-leaders path{stroke:var(--teal-text,#0b736b);stroke-width:5;stroke-linecap:round}
+/* Labels belong to the painted plate; subtract its 2px border to retain the same outer insets. */
+.scene-anatomy .anatomy-part .part-label{top:auto;bottom:7px;left:13px;right:13px;width:auto;translate:none;text-align:left;display:block;line-height:1.3}
+.scene-anatomy .part-label b{display:none}
+.scene-anatomy .part-label>span{font-size:14px;line-height:1.35;color:#28554c}
+.scene-anatomy .anatomy-part[aria-pressed=true] .part-label>span{color:#fff}
+.scene-anatomy [data-expanded=true] .part-plate{align-content:start;grid-template-columns:32px minmax(0,1fr);padding:10px 15px;gap:0 10px}
+.scene-anatomy [data-expanded=true] .part-plate small{font-size:21px!important;grid-row:1}
+.scene-anatomy [data-expanded=true] .part-plate b{font-size:23px}
+.scene-anatomy [data-expanded=true] .anatomy-summary{visibility:hidden}
+@media(max-width:900px){
+ .scene-anatomy .part-plate{grid-template-columns:26px minmax(0,1fr);padding:10px;gap:5px 8px}
+ .scene-anatomy .part-plate small{font-size:22px!important}.scene-anatomy .part-plate b{font-size:23px}.scene-anatomy .anatomy-summary{font-size:14px}
+ .scene-anatomy .anatomy-core{padding:12px;gap:10px;border-radius:20px}.scene-anatomy .anatomy-core small{font-size:15px!important}.scene-anatomy .anatomy-core b{font-size:32px}.scene-anatomy .anatomy-core-foot{font-size:13px;white-space:normal}
+ .scene-anatomy .part-label>span{font-size:13px}.scene-anatomy .anatomy-part .part-label{left:10px;right:10px;bottom:6px}
+}
+@media(max-width:600px){
+ .scene-anatomy .anatomy-core{gap:6px;padding:10px}.scene-anatomy .anatomy-core small{font-size:14px!important}.scene-anatomy .anatomy-core b{font-size:34px}.scene-anatomy .anatomy-core-foot{font-size:13px}
+ .scene-anatomy .part-plate{grid-template-columns:22px minmax(0,1fr);padding:9px;gap:5px 6px}.scene-anatomy .part-plate small{font-size:19px!important}.scene-anatomy .part-plate b{font-size:21px}.scene-anatomy .anatomy-summary{font-size:12px;white-space:normal}
+ .scene-anatomy [data-expanded=true] .part-plate{grid-template-columns:22px minmax(0,1fr);padding:9px;gap:0 6px}.scene-anatomy [data-expanded=true] .part-plate b{font-size:21px}.scene-anatomy [data-expanded=true] .part-plate small{font-size:18px!important}
+ .scene-anatomy .part-label>span{font-size:12px;line-height:1.3}.scene-anatomy .anatomy-part .part-label{left:8px;right:8px;bottom:5px}
+}
+
+/* A projector has more room, but its actual slide height still sets the scale.
+   This layer changes only the wide presentation view, not the teaching rail. */
+@media (min-width:1600px) and (min-height:900px) {
+ .presenting #slide .scene-secretary .secretary-layout{grid-template-columns:minmax(330px,.55fr) minmax(0,1.45fr);gap:64px}
+ .presenting #slide .scene-secretary .secretary-poster img{height:clamp(360px,54cqh,460px)}
+ .presenting #slide .scene-secretary .secretary-poster figcaption{font-size:16px;line-height:1.5;margin-top:14px}
+ .presenting #slide .scene-secretary .secretary-context{font-size:clamp(18px,2.6cqh,22px)!important;line-height:1.4;margin:0 0 18px}
+ .presenting #slide .scene-secretary .secretary-cards article{display:grid;grid-template-columns:56px minmax(0,1fr) auto;align-items:center;gap:24px;padding:clamp(10px,1.6cqh,14px) 0;font-size:clamp(22px,3.3cqh,28px);line-height:1.3}
+ .presenting #slide .scene-secretary .secretary-role-number{font-size:clamp(26px,4.2cqh,36px);font-weight:900;color:var(--teal-text)}
+ .presenting #slide .scene-secretary .scene-caption{font-size:clamp(18px,2.6cqh,22px)!important;margin:18px 0 0!important}
+ .presenting #slide .scene-secretary .secretary-link{stroke-width:4}
+
+ .presenting #slide .scene-anatomy .anatomy-tools{font-size:18px;gap:22px}
+ .presenting #slide .scene-anatomy .anatomy-toggle{min-width:104px;min-height:46px;font-size:18px}
+ .presenting #slide .scene-anatomy .anatomy-detail{font-size:clamp(19px,2.7cqh,23px);line-height:1.5;min-height:60px;padding:14px 22px}
+ .presenting #slide .anatomy-device[data-projection=large] .anatomy-core{border-radius:36px;gap:calc(14px * var(--projection-scale));padding:calc(18px * var(--projection-scale))}
+ .presenting #slide .anatomy-device[data-projection=large] .anatomy-core small{font-size:calc(18px * var(--projection-scale))!important}
+ .presenting #slide .anatomy-device[data-projection=large] .anatomy-core b{font-size:calc(58px * var(--projection-scale))}
+ .presenting #slide .anatomy-device[data-projection=large] .anatomy-core-foot{font-size:calc(16px * var(--projection-scale))}
+ .presenting #slide .anatomy-device[data-projection=large] .part-plate{grid-template-columns:calc(42px * var(--projection-scale)) minmax(0,1fr);gap:calc(3px * var(--projection-scale)) calc(12px * var(--projection-scale));padding:calc(12px * var(--projection-scale)) calc(20px * var(--projection-scale));border-radius:22px}
+ .presenting #slide .anatomy-device[data-projection=large] .part-plate small{font-size:calc(29px * var(--projection-scale))!important}
+ .presenting #slide .anatomy-device[data-projection=large] .part-plate b{font-size:calc(27px * var(--projection-scale))}
+ .presenting #slide .anatomy-device[data-projection=large] .anatomy-summary{font-size:calc(17px * var(--projection-scale))}
+ .presenting #slide .anatomy-device[data-projection=large] .anatomy-part .part-label{left:calc(15px * var(--projection-scale) - 2px);right:calc(15px * var(--projection-scale) - 2px);bottom:calc(9px * var(--projection-scale) - 2px)}
+ .presenting #slide .anatomy-device[data-projection=large] .part-label>span{font-size:calc(14px * var(--projection-scale))}
+ .presenting #slide .anatomy-device[data-projection=large] .anatomy-leaders path{stroke-width:7}
+ .presenting #slide .anatomy-device[data-projection=large][data-expanded=true] .part-plate{grid-template-columns:calc(32px * var(--projection-scale)) minmax(0,1fr);padding:calc(10px * var(--projection-scale)) calc(15px * var(--projection-scale));gap:0 calc(10px * var(--projection-scale))}
+ .presenting #slide .anatomy-device[data-projection=large][data-expanded=true] .part-plate small{font-size:calc(21px * var(--projection-scale))!important}
+ .presenting #slide .anatomy-device[data-projection=large][data-expanded=true] .part-plate b{font-size:calc(23px * var(--projection-scale))}
+
+ .presenting #slide .scene-reuse .reuse-stage{min-height:clamp(360px,52cqh,460px);grid-template-columns:minmax(270px,.9fr) minmax(0,3.1fr);gap:24px 40px}
+ .presenting #slide .scene-reuse .reuse-skill{min-height:clamp(230px,34cqh,300px);padding:28px;gap:18px}
+ .presenting #slide .scene-reuse .reuse-skill>span{font-size:24px}
+ .presenting #slide .scene-reuse .reuse-skill strong{font-size:44px}
+ .presenting #slide .scene-reuse .reuse-skill code{font-size:20px}
+ .presenting #slide .scene-reuse .reuse-calculation{gap:28px}
+ .presenting #slide .scene-reuse .reuse-calculation small{font-size:24px!important}
+ .presenting #slide .scene-reuse .reuse-calculation strong{font-size:clamp(200px,30cqh,280px)}
+ .presenting #slide .scene-reuse .reuse-bridge{font-size:clamp(84px,12cqh,108px)}
+ .presenting #slide .scene-reuse .reuse-input{padding:18px 24px;gap:22px}
+ .presenting #slide .scene-reuse .reuse-input>span{font-size:22px}
+ .presenting #slide .scene-reuse .reuse-input b{font-size:28px}
+ .presenting #slide .scene-reuse .reuse-input p{font-size:22px!important}
+ .presenting #slide .scene-reuse .wow-footer{margin-top:20px}
+ .presenting #slide .scene-reuse .wow-footer p{font-size:24px!important}
+ .presenting #slide .scene-reuse .wow-open-demo{font-size:21px;min-height:52px;padding:10px 22px}
+
+ .presenting #slide .scene-journey .journey-heading{gap:32px}
+ .presenting #slide .scene-journey .journey-heading>strong{font-size:clamp(170px,26cqh,240px)}
+ .presenting #slide .scene-journey .journey-heading span{font-size:26px}
+ .presenting #slide .scene-journey .journey-heading b{font-size:54px}
+ .presenting #slide .scene-journey .journey-map{--journey-dot:clamp(52px,8cqh,72px);--journey-rise:clamp(30px,6cqh,52px);min-height:clamp(220px,34cqh,300px);padding-top:var(--journey-rise);gap:18px}
+ .presenting #slide .scene-journey .journey-map svg{height:calc(var(--journey-rise) * 2 + var(--journey-dot))}
+ .presenting #slide .scene-journey .journey-road{stroke-width:14}
+ .presenting #slide .scene-journey .journey-step>span{width:var(--journey-dot);height:var(--journey-dot);font-size:clamp(22px,3.2cqh,28px);margin-bottom:16px}
+ .presenting #slide .scene-journey .journey-step b{font-size:clamp(30px,4.8cqh,42px);line-height:1.2}
+ .presenting #slide .scene-journey .journey-step p{font-size:clamp(18px,2.6cqh,23px)!important;line-height:1.4;margin-top:9px}
+ .presenting #slide .scene-journey .journey-ending{font-size:clamp(26px,3.3cqh,30px)!important;line-height:1.3;margin-top:16px;padding-top:14px}
+
+ .presenting #slide .scene-finale .finale-layout{gap:44px;grid-template-columns:minmax(0,.9fr) minmax(0,1.2fr)}
+ .presenting #slide .scene-finale .finale-emblem{gap:22px}
+ .presenting #slide .scene-finale .finale-six{font-size:clamp(170px,27cqh,250px);gap:22px}
+ .presenting #slide .scene-finale .finale-six>span{font-size:clamp(30px,4.4cqh,40px)}
+ .presenting #slide .scene-finale .finale-loop{gap:12px}
+ .presenting #slide .scene-finale .finale-step{min-height:clamp(46px,7cqh,62px);font-size:clamp(20px,2.8cqh,26px);padding:10px 12px;gap:10px}
+ .presenting #slide .scene-finale .finale-step small{font-size:17px!important}
+ .presenting #slide .scene-finale .finale-promise{font-size:clamp(48px,7cqh,68px)}
+ .presenting #slide .scene-finale .work-sheet{padding:clamp(16px,2.6cqh,22px) 26px}
+ .presenting #slide .scene-finale .work-sheet h2{font-size:clamp(26px,3.6cqh,34px)!important}
+ .presenting #slide .scene-finale .work-sheet header>span{font-size:16px}
+ .presenting #slide .scene-finale .sheet-intro{font-size:clamp(18px,2.4cqh,21px)!important;margin:14px 0}
+ .presenting #slide .scene-finale .sheet-fields{gap:10px}
+ .presenting #slide .scene-finale .sheet-row{grid-template-columns:110px minmax(0,1fr);padding:clamp(8px,1.4cqh,12px) 0;gap:14px}
+ .presenting #slide .scene-finale .sheet-label{font-size:clamp(20px,2.6cqh,23px)!important}
+ .presenting #slide .scene-finale .sheet-question{font-size:clamp(17px,2.3cqh,20px)!important}
+ .presenting #slide .scene-finale .sheet-answer{gap:8px}
+ .presenting #slide .scene-finale input{font-size:clamp(20px,2.6cqh,22px);line-height:1.3;min-height:48px;padding:10px 12px}
+ .presenting #slide .scene-finale input::placeholder{font-size:inherit}
+ .presenting #slide .scene-finale>.scene-caption{font-size:clamp(18px,2.4cqh,21px)!important;margin-top:12px!important}
+}

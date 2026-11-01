@@ -1,0 +1,914 @@
+{
+  "started": "2026-10-31T19:32:46.975Z",
+  "space": 4,
+  "checks": [
+    {
+      "name": "fresh synthetic class has one participant",
+      "ok": true,
+      "code": "27NES8"
+    },
+    {
+      "name": "real help submission reaches host and participant",
+      "ok": true
+    },
+    {
+      "name": "requested mobile help state is painted",
+      "ok": true,
+      "theme": "light",
+      "active": true
+    },
+    {
+      "name": "mobile active-help layout and typography",
+      "ok": true,
+      "theme": "light",
+      "defects": 0
+    },
+    {
+      "name": "mobile active-help scroll content remains reachable",
+      "ok": true,
+      "theme": "light"
+    },
+    {
+      "name": "requested mobile help state is painted",
+      "ok": true,
+      "theme": "dark",
+      "active": true
+    },
+    {
+      "name": "mobile active-help layout and typography",
+      "ok": true,
+      "theme": "dark",
+      "defects": 0
+    },
+    {
+      "name": "mobile active-help scroll content remains reachable",
+      "ok": true,
+      "theme": "dark"
+    },
+    {
+      "name": "only probe-created class was closed",
+      "ok": true,
+      "code": "27NES8"
+    }
+  ],
+  "failures": [],
+  "states": [
+    {
+      "kind": "help",
+      "role": "student",
+      "width": 390,
+      "height": 844,
+      "theme": "light",
+      "slide": 1,
+      "stability": {
+        "fonts": "loaded",
+        "pendingImages": [],
+        "geometry": {
+          "samples": 3,
+          "matches": 2,
+          "dockReady": true,
+          "demoReady": true,
+          "animationsReady": true,
+          "activeFiniteAnimations": [],
+          "demos": [],
+          "dockHeight": 136.390625,
+          "cssDock": 136.390625,
+          "elapsed": 68.09999999403954
+        },
+        "renderedDemoFrame": false,
+        "renderedFrames": 1
+      },
+      "geometry": {
+        "viewport": {
+          "width": 390,
+          "height": 844
+        },
+        "theme": "light",
+        "explicitTheme": null,
+        "motion": "reduce",
+        "slide": "01 / 37",
+        "helpPressed": "true",
+        "elements": [
+          {
+            "selector": ".participant-dock",
+            "text": "← 이전다음 →● 따라가는 중이 장을 다 봤으면 완료를 눌러 주세요.✅ 완료🙋 도움 필요강사에게 도움 요청을 보냈어요요청 취소실습 타이머대기어디에서 막혔나요?자료실행파일스킬×",
+            "hidden": false,
+            "visible": true,
+            "bounds": {
+              "left": 0,
+              "top": 707.609375,
+              "right": 390,
+              "bottom": 844,
+              "width": 390,
+              "height": 136.390625
+            },
+            "clientWidth": 390,
+            "scrollWidth": 390,
+            "nativeAncestors": [],
+            "style": {
+              "display": "flex",
+              "visibility": "visible",
+              "opacity": "1",
+              "flex": "0 1 auto",
+              "flexWrap": "wrap",
+              "gap": "7px",
+              "minWidth": "0px",
+              "fontSize": "16px",
+              "lineHeight": "25.6px",
+              "wordBreak": "keep-all",
+              "overflowWrap": "anywhere"
+            }
+          },
+          {
+            "selector": ".checkin-group",
+            "text": "이 장을 다 봤으면 완료를 눌러 주세요.✅ 완료🙋 도움 필요강사에게 도움 요청을 보냈어요요청 취소",
+            "hidden": false,
+            "visible": true,
+            "bounds": {
+              "left": 8,
+              "top": 759.609375,
+              "right": 382,
+              "bottom": 837,
+              "width": 374,
+              "height": 77.390625
+            },
+            "clientWidth": 374,
+            "scrollWidth": 374,
+            "nativeAncestors": [],
+            "style": {
+              "display": "flex",
+              "visibility": "visible",
+              "opacity": "1",
+              "flex": "1 1 100%",
+              "flexWrap": "wrap",
+              "gap": "7px",
+              "minWidth": "0px",
+              "fontSize": "16px",
+              "lineHeight": "25.6px",
+              "wordBreak": "keep-all",
+              "overflowWrap": "anywhere"
+            }
+          },
+          {
+            "selector": "#completion-hint",
+            "text": "이 장을 다 봤으면 완료를 눌러 주세요.",
+            "hidden": false,
+            "visible": true,
+            "bounds": {
+              "left": 8,
+              "top": 772.453125,
+              "right": 205.8125,
+              "bottom": 786.75,
+              "width": 197.8125,
+              "height": 14.296875
+            },
+            "clientWidth": 198,
+            "scrollWidth": 198,
+            "nativeAncestors": [],
+            "style": {
+              "display": "block",
+              "visibility": "visible",
+              "opacity": "1",
+              "flex": "1 1 0%",
+              "flexWrap": "nowrap",
+              "gap": "normal",
+              "minWidth": "auto",
+              "fontSize": "11px",
+              "lineHeight": "14.3px",
+              "wordBreak": "keep-all",
+              "overflowWrap": "anywhere"
+            },
+            "textRects": [
+              {
+                "left": 8,
+                "top": 772.453125,
+                "right": 170.34375,
+                "bottom": 785.453125,
+                "width": 162.34375,
+                "height": 13
+              }
+            ]
+          },
+          {
+            "selector": ".checkin-actions",
+            "text": "✅ 완료🙋 도움 필요",
+            "hidden": false,
+            "visible": true,
+            "bounds": {
+              "left": 212.8125,
+              "top": 759.609375,
+              "right": 382,
+              "bottom": 799.609375,
+              "width": 169.1875,
+              "height": 40
+            },
+            "clientWidth": 169,
+            "scrollWidth": 169,
+            "nativeAncestors": [],
+            "style": {
+              "display": "flex",
+              "visibility": "visible",
+              "opacity": "1",
+              "flex": "0 0 auto",
+              "flexWrap": "nowrap",
+              "gap": "6px",
+              "minWidth": "auto",
+              "fontSize": "16px",
+              "lineHeight": "25.6px",
+              "wordBreak": "keep-all",
+              "overflowWrap": "anywhere"
+            }
+          },
+          {
+            "selector": "#check-done",
+            "text": "✅ 완료",
+            "hidden": false,
+            "visible": true,
+            "bounds": {
+              "left": 212.8125,
+              "top": 759.609375,
+              "right": 280.546875,
+              "bottom": 799.609375,
+              "width": 67.734375,
+              "height": 40
+            },
+            "clientWidth": 66,
+            "scrollWidth": 66,
+            "nativeAncestors": [],
+            "style": {
+              "display": "flex",
+              "visibility": "visible",
+              "opacity": "1",
+              "flex": "1 1 0%",
+              "flexWrap": "nowrap",
+              "gap": "10px",
+              "minWidth": "auto",
+              "fontSize": "14px",
+              "lineHeight": "22.4px",
+              "wordBreak": "keep-all",
+              "overflowWrap": "anywhere"
+            }
+          },
+          {
+            "selector": "#check-help",
+            "text": "🙋 도움 필요",
+            "hidden": false,
+            "visible": true,
+            "bounds": {
+              "left": 286.546875,
+              "top": 759.609375,
+              "right": 382,
+              "bottom": 799.609375,
+              "width": 95.453125,
+              "height": 40
+            },
+            "clientWidth": 93,
+            "scrollWidth": 93,
+            "nativeAncestors": [],
+            "style": {
+              "display": "flex",
+              "visibility": "visible",
+              "opacity": "1",
+              "flex": "1 1 0%",
+              "flexWrap": "nowrap",
+              "gap": "10px",
+              "minWidth": "auto",
+              "fontSize": "14px",
+              "lineHeight": "22.4px",
+              "wordBreak": "keep-all",
+              "overflowWrap": "anywhere"
+            }
+          },
+          {
+            "selector": "#help-sent",
+            "text": "강사에게 도움 요청을 보냈어요요청 취소",
+            "hidden": false,
+            "visible": true,
+            "bounds": {
+              "left": 8,
+              "top": 806.609375,
+              "right": 382,
+              "bottom": 837,
+              "width": 374,
+              "height": 30.390625
+            },
+            "clientWidth": 374,
+            "scrollWidth": 374,
+            "nativeAncestors": [],
+            "style": {
+              "display": "flex",
+              "visibility": "visible",
+              "opacity": "1",
+              "flex": "0 0 100%",
+              "flexWrap": "nowrap",
+              "gap": "8px",
+              "minWidth": "auto",
+              "fontSize": "14px",
+              "lineHeight": "22.4px",
+              "wordBreak": "keep-all",
+              "overflowWrap": "anywhere"
+            }
+          },
+          {
+            "selector": "#help-sent > span",
+            "text": "강사에게 도움 요청을 보냈어요",
+            "hidden": false,
+            "visible": true,
+            "bounds": {
+              "left": 71.109375,
+              "top": 810.609375,
+              "right": 240.515625,
+              "bottom": 833,
+              "width": 169.40625,
+              "height": 22.390625
+            },
+            "clientWidth": 169,
+            "scrollWidth": 169,
+            "nativeAncestors": [],
+            "style": {
+              "display": "block",
+              "visibility": "visible",
+              "opacity": "1",
+              "flex": "0 1 auto",
+              "flexWrap": "nowrap",
+              "gap": "normal",
+              "minWidth": "auto",
+              "fontSize": "14px",
+              "lineHeight": "22.4px",
+              "wordBreak": "keep-all",
+              "overflowWrap": "anywhere"
+            }
+          },
+          {
+            "selector": "#withdraw-help",
+            "text": "요청 취소",
+            "hidden": false,
+            "visible": true,
+            "bounds": {
+              "left": 248.515625,
+              "top": 806.609375,
+              "right": 318.890625,
+              "bottom": 837,
+              "width": 70.375,
+              "height": 30.390625
+            },
+            "clientWidth": 68,
+            "scrollWidth": 68,
+            "nativeAncestors": [],
+            "style": {
+              "display": "flex",
+              "visibility": "visible",
+              "opacity": "1",
+              "flex": "0 1 auto",
+              "flexWrap": "nowrap",
+              "gap": "10px",
+              "minWidth": "auto",
+              "fontSize": "14px",
+              "lineHeight": "22.4px",
+              "wordBreak": "keep-all",
+              "overflowWrap": "anywhere"
+            }
+          },
+          {
+            "selector": "#help-reasons",
+            "text": "어디에서 막혔나요?자료실행파일스킬×",
+            "hidden": true,
+            "visible": false,
+            "bounds": {
+              "left": 0,
+              "top": 0,
+              "right": 0,
+              "bottom": 0,
+              "width": 0,
+              "height": 0
+            },
+            "clientWidth": 0,
+            "scrollWidth": 0,
+            "nativeAncestors": [
+              {
+                "element": "div#help-reasons.help-reasons",
+                "hidden": true,
+                "open": null,
+                "popover": null
+              }
+            ],
+            "style": {
+              "display": "none",
+              "visibility": "visible",
+              "opacity": "1",
+              "flex": "0 1 auto",
+              "flexWrap": "wrap",
+              "gap": "6px",
+              "minWidth": "0px",
+              "fontSize": "16px",
+              "lineHeight": "25.6px",
+              "wordBreak": "keep-all",
+              "overflowWrap": "anywhere"
+            }
+          },
+          {
+            "selector": "#end-dialog",
+            "text": "수업을 마칠까요?수업을 마치고 기록을 정리해요.계속 진행수업 종료하기",
+            "hidden": false,
+            "visible": false,
+            "bounds": {
+              "left": 0,
+              "top": 0,
+              "right": 0,
+              "bottom": 0,
+              "width": 0,
+              "height": 0
+            },
+            "clientWidth": 0,
+            "scrollWidth": 0,
+            "nativeAncestors": [
+              {
+                "element": "dialog#end-dialog",
+                "hidden": false,
+                "open": false,
+                "popover": null
+              }
+            ],
+            "style": {
+              "display": "none",
+              "visibility": "visible",
+              "opacity": "1",
+              "flex": "0 1 auto",
+              "flexWrap": "nowrap",
+              "gap": "normal",
+              "minWidth": "0px",
+              "fontSize": "16px",
+              "lineHeight": "25.6px",
+              "wordBreak": "keep-all",
+              "overflowWrap": "anywhere"
+            }
+          }
+        ]
+      },
+      "layout": {
+        "failures": [],
+        "clipped": [],
+        "contrast": [],
+        "imageErrors": [],
+        "occluded": [],
+        "pseudoTextNodes": 0,
+        "textNodes": 29,
+        "title": "ChatGPT 앱의 Codex로 내 업무 에이전트 만들기",
+        "scrollable": true,
+        "practiceCards": 0
+      },
+      "typography": {
+        "failures": [],
+        "tokensMeasured": 56,
+        "pseudoTokens": 0,
+        "flowRuns": 28,
+        "textNodes": 37,
+        "candidateTokens": 0
+      },
+      "scrolls": [
+        {
+          "element": "slide-scroll",
+          "axis": "y",
+          "overflow": "auto",
+          "max": 136,
+          "end": 136,
+          "start": 0,
+          "reachable": true
+        }
+      ]
+    },
+    {
+      "kind": "help",
+      "role": "student",
+      "width": 390,
+      "height": 844,
+      "theme": "dark",
+      "slide": 1,
+      "stability": {
+        "fonts": "loaded",
+        "pendingImages": [],
+        "geometry": {
+          "samples": 3,
+          "matches": 2,
+          "dockReady": true,
+          "demoReady": true,
+          "animationsReady": true,
+          "activeFiniteAnimations": [],
+          "demos": [],
+          "dockHeight": 136.390625,
+          "cssDock": 136.390625,
+          "elapsed": 70.19999998807907
+        },
+        "renderedDemoFrame": false,
+        "renderedFrames": 1
+      },
+      "geometry": {
+        "viewport": {
+          "width": 390,
+          "height": 844
+        },
+        "theme": "dark",
+        "explicitTheme": null,
+        "motion": "reduce",
+        "slide": "01 / 37",
+        "helpPressed": "true",
+        "elements": [
+          {
+            "selector": ".participant-dock",
+            "text": "← 이전다음 →● 따라가는 중이 장을 다 봤으면 완료를 눌러 주세요.✅ 완료🙋 도움 필요강사에게 도움 요청을 보냈어요요청 취소실습 타이머대기어디에서 막혔나요?자료실행파일스킬×",
+            "hidden": false,
+            "visible": true,
+            "bounds": {
+              "left": 0,
+              "top": 707.609375,
+              "right": 390,
+              "bottom": 844,
+              "width": 390,
+              "height": 136.390625
+            },
+            "clientWidth": 390,
+            "scrollWidth": 390,
+            "nativeAncestors": [],
+            "style": {
+              "display": "flex",
+              "visibility": "visible",
+              "opacity": "1",
+              "flex": "0 1 auto",
+              "flexWrap": "wrap",
+              "gap": "7px",
+              "minWidth": "0px",
+              "fontSize": "16px",
+              "lineHeight": "25.6px",
+              "wordBreak": "keep-all",
+              "overflowWrap": "anywhere"
+            }
+          },
+          {
+            "selector": ".checkin-group",
+            "text": "이 장을 다 봤으면 완료를 눌러 주세요.✅ 완료🙋 도움 필요강사에게 도움 요청을 보냈어요요청 취소",
+            "hidden": false,
+            "visible": true,
+            "bounds": {
+              "left": 8,
+              "top": 759.609375,
+              "right": 382,
+              "bottom": 837,
+              "width": 374,
+              "height": 77.390625
+            },
+            "clientWidth": 374,
+            "scrollWidth": 374,
+            "nativeAncestors": [],
+            "style": {
+              "display": "flex",
+              "visibility": "visible",
+              "opacity": "1",
+              "flex": "1 1 100%",
+              "flexWrap": "wrap",
+              "gap": "7px",
+              "minWidth": "0px",
+              "fontSize": "16px",
+              "lineHeight": "25.6px",
+              "wordBreak": "keep-all",
+              "overflowWrap": "anywhere"
+            }
+          },
+          {
+            "selector": "#completion-hint",
+            "text": "이 장을 다 봤으면 완료를 눌러 주세요.",
+            "hidden": false,
+            "visible": true,
+            "bounds": {
+              "left": 8,
+              "top": 772.453125,
+              "right": 205.8125,
+              "bottom": 786.75,
+              "width": 197.8125,
+              "height": 14.296875
+            },
+            "clientWidth": 198,
+            "scrollWidth": 198,
+            "nativeAncestors": [],
+            "style": {
+              "display": "block",
+              "visibility": "visible",
+              "opacity": "1",
+              "flex": "1 1 0%",
+              "flexWrap": "nowrap",
+              "gap": "normal",
+              "minWidth": "auto",
+              "fontSize": "11px",
+              "lineHeight": "14.3px",
+              "wordBreak": "keep-all",
+              "overflowWrap": "anywhere"
+            },
+            "textRects": [
+              {
+                "left": 8,
+                "top": 772.453125,
+                "right": 170.34375,
+                "bottom": 785.453125,
+                "width": 162.34375,
+                "height": 13
+              }
+            ]
+          },
+          {
+            "selector": ".checkin-actions",
+            "text": "✅ 완료🙋 도움 필요",
+            "hidden": false,
+            "visible": true,
+            "bounds": {
+              "left": 212.8125,
+              "top": 759.609375,
+              "right": 382,
+              "bottom": 799.609375,
+              "width": 169.1875,
+              "height": 40
+            },
+            "clientWidth": 169,
+            "scrollWidth": 169,
+            "nativeAncestors": [],
+            "style": {
+              "display": "flex",
+              "visibility": "visible",
+              "opacity": "1",
+              "flex": "0 0 auto",
+              "flexWrap": "nowrap",
+              "gap": "6px",
+              "minWidth": "auto",
+              "fontSize": "16px",
+              "lineHeight": "25.6px",
+              "wordBreak": "keep-all",
+              "overflowWrap": "anywhere"
+            }
+          },
+          {
+            "selector": "#check-done",
+            "text": "✅ 완료",
+            "hidden": false,
+            "visible": true,
+            "bounds": {
+              "left": 212.8125,
+              "top": 759.609375,
+              "right": 280.546875,
+              "bottom": 799.609375,
+              "width": 67.734375,
+              "height": 40
+            },
+            "clientWidth": 66,
+            "scrollWidth": 66,
+            "nativeAncestors": [],
+            "style": {
+              "display": "flex",
+              "visibility": "visible",
+              "opacity": "1",
+              "flex": "1 1 0%",
+              "flexWrap": "nowrap",
+              "gap": "10px",
+              "minWidth": "auto",
+              "fontSize": "14px",
+              "lineHeight": "22.4px",
+              "wordBreak": "keep-all",
+              "overflowWrap": "anywhere"
+            }
+          },
+          {
+            "selector": "#check-help",
+            "text": "🙋 도움 필요",
+            "hidden": false,
+            "visible": true,
+            "bounds": {
+              "left": 286.546875,
+              "top": 759.609375,
+              "right": 382,
+              "bottom": 799.609375,
+              "width": 95.453125,
+              "height": 40
+            },
+            "clientWidth": 93,
+            "scrollWidth": 93,
+            "nativeAncestors": [],
+            "style": {
+              "display": "flex",
+              "visibility": "visible",
+              "opacity": "1",
+              "flex": "1 1 0%",
+              "flexWrap": "nowrap",
+              "gap": "10px",
+              "minWidth": "auto",
+              "fontSize": "14px",
+              "lineHeight": "22.4px",
+              "wordBreak": "keep-all",
+              "overflowWrap": "anywhere"
+            }
+          },
+          {
+            "selector": "#help-sent",
+            "text": "강사에게 도움 요청을 보냈어요요청 취소",
+            "hidden": false,
+            "visible": true,
+            "bounds": {
+              "left": 8,
+              "top": 806.609375,
+              "right": 382,
+              "bottom": 837,
+              "width": 374,
+              "height": 30.390625
+            },
+            "clientWidth": 374,
+            "scrollWidth": 374,
+            "nativeAncestors": [],
+            "style": {
+              "display": "flex",
+              "visibility": "visible",
+              "opacity": "1",
+              "flex": "0 0 100%",
+              "flexWrap": "nowrap",
+              "gap": "8px",
+              "minWidth": "auto",
+              "fontSize": "14px",
+              "lineHeight": "22.4px",
+              "wordBreak": "keep-all",
+              "overflowWrap": "anywhere"
+            }
+          },
+          {
+            "selector": "#help-sent > span",
+            "text": "강사에게 도움 요청을 보냈어요",
+            "hidden": false,
+            "visible": true,
+            "bounds": {
+              "left": 71.109375,
+              "top": 810.609375,
+              "right": 240.515625,
+              "bottom": 833,
+              "width": 169.40625,
+              "height": 22.390625
+            },
+            "clientWidth": 169,
+            "scrollWidth": 169,
+            "nativeAncestors": [],
+            "style": {
+              "display": "block",
+              "visibility": "visible",
+              "opacity": "1",
+              "flex": "0 1 auto",
+              "flexWrap": "nowrap",
+              "gap": "normal",
+              "minWidth": "auto",
+              "fontSize": "14px",
+              "lineHeight": "22.4px",
+              "wordBreak": "keep-all",
+              "overflowWrap": "anywhere"
+            }
+          },
+          {
+            "selector": "#withdraw-help",
+            "text": "요청 취소",
+            "hidden": false,
+            "visible": true,
+            "bounds": {
+              "left": 248.515625,
+              "top": 806.609375,
+              "right": 318.890625,
+              "bottom": 837,
+              "width": 70.375,
+              "height": 30.390625
+            },
+            "clientWidth": 68,
+            "scrollWidth": 68,
+            "nativeAncestors": [],
+            "style": {
+              "display": "flex",
+              "visibility": "visible",
+              "opacity": "1",
+              "flex": "0 1 auto",
+              "flexWrap": "nowrap",
+              "gap": "10px",
+              "minWidth": "auto",
+              "fontSize": "14px",
+              "lineHeight": "22.4px",
+              "wordBreak": "keep-all",
+              "overflowWrap": "anywhere"
+            }
+          },
+          {
+            "selector": "#help-reasons",
+            "text": "어디에서 막혔나요?자료실행파일스킬×",
+            "hidden": true,
+            "visible": false,
+            "bounds": {
+              "left": 0,
+              "top": 0,
+              "right": 0,
+              "bottom": 0,
+              "width": 0,
+              "height": 0
+            },
+            "clientWidth": 0,
+            "scrollWidth": 0,
+            "nativeAncestors": [
+              {
+                "element": "div#help-reasons.help-reasons",
+                "hidden": true,
+                "open": null,
+                "popover": null
+              }
+            ],
+            "style": {
+              "display": "none",
+              "visibility": "visible",
+              "opacity": "1",
+              "flex": "0 1 auto",
+              "flexWrap": "wrap",
+              "gap": "6px",
+              "minWidth": "0px",
+              "fontSize": "16px",
+              "lineHeight": "25.6px",
+              "wordBreak": "keep-all",
+              "overflowWrap": "anywhere"
+            }
+          },
+          {
+            "selector": "#end-dialog",
+            "text": "수업을 마칠까요?수업을 마치고 기록을 정리해요.계속 진행수업 종료하기",
+            "hidden": false,
+            "visible": false,
+            "bounds": {
+              "left": 0,
+              "top": 0,
+              "right": 0,
+              "bottom": 0,
+              "width": 0,
+              "height": 0
+            },
+            "clientWidth": 0,
+            "scrollWidth": 0,
+            "nativeAncestors": [
+              {
+                "element": "dialog#end-dialog",
+                "hidden": false,
+                "open": false,
+                "popover": null
+              }
+            ],
+            "style": {
+              "display": "none",
+              "visibility": "visible",
+              "opacity": "1",
+              "flex": "0 1 auto",
+              "flexWrap": "nowrap",
+              "gap": "normal",
+              "minWidth": "0px",
+              "fontSize": "16px",
+              "lineHeight": "25.6px",
+              "wordBreak": "keep-all",
+              "overflowWrap": "anywhere"
+            }
+          }
+        ]
+      },
+      "layout": {
+        "failures": [],
+        "clipped": [],
+        "contrast": [],
+        "imageErrors": [],
+        "occluded": [],
+        "pseudoTextNodes": 0,
+        "textNodes": 29,
+        "title": "ChatGPT 앱의 Codex로 내 업무 에이전트 만들기",
+        "scrollable": true,
+        "practiceCards": 0
+      },
+      "typography": {
+        "failures": [],
+        "tokensMeasured": 56,
+        "pseudoTokens": 0,
+        "flowRuns": 28,
+        "textNodes": 37,
+        "candidateTokens": 0
+      },
+      "scrolls": [
+        {
+          "element": "slide-scroll",
+          "axis": "y",
+          "overflow": "auto",
+          "max": 136,
+          "end": 136,
+          "start": 0,
+          "reachable": true
+        }
+      ]
+    }
+  ],
+  "screens": [],
+  "classCode": "27NES8",
+  "completed": "2026-10-31T19:32:55.688Z",
+  "summary": {
+    "states": 2,
+    "checks": 9,
+    "failures": 0,
+    "problemScreens": 0
+  }
+}

@@ -1,0 +1,50 @@
+{
+  "query_id": "Q12",
+  "query": "ChatGPT canvas teachers 2025",
+  "searched_at": "2026-10-28T14:42:51.322952+00:00",
+  "method": "yt-dlp ytsearch5 flat-playlist",
+  "returncode": 0,
+  "error": "",
+  "results": [
+    {
+      "id": "fG3kb9SsPWw",
+      "title": "ChatGPT Just Changed How I Build Canvas Courses",
+      "channel": "Angie Teaches Canvas",
+      "duration": 563,
+      "view_count": 1881,
+      "url": "https://www.youtube.com/watch?v=fG3kb9SsPWw"
+    },
+    {
+      "id": "Uvmc39WKFd0",
+      "title": "ChatGPT Canvas is a Game Changer for Teachers",
+      "channel": "Russell Stannard (TTVideos)",
+      "duration": 716,
+      "view_count": 2088,
+      "url": "https://www.youtube.com/watch?v=Uvmc39WKFd0"
+    },
+    {
+      "id": "nxGbylt4zlo",
+      "title": "New Language Learning Options in ChatGPT- Teachers & Learners",
+      "channel": "Russell Stannard (TTVideos)",
+      "duration": 964,
+      "view_count": 2697,
+      "url": "https://www.youtube.com/watch?v=nxGbylt4zlo"
+    },
+    {
+      "id": "UUN8b9rKzX8",
+      "title": "Use ChatGPT + Canva to Create Designs in Seconds",
+      "channel": "Jeff Evans",
+      "duration": 506,
+      "view_count": 19630,
+      "url": "https://www.youtube.com/watch?v=UUN8b9rKzX8"
+    },
+    {
+      "id": "poM2n8fBcag",
+      "title": "ChatGPT Tutorial for Beginners: How to Actually Get Work Done with AI",
+      "channel": "Kevin Stratvert",
+      "duration": 871,
+      "view_count": 111601,
+      "url": "https://www.youtube.com/watch?v=poM2n8fBcag"
+    }
+  ]
+}

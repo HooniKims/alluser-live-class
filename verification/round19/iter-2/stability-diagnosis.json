@@ -1,0 +1,295 @@
+{
+  "causeObserved": "Native requestAnimationFrame two-frame wait intermittently took about 1027 ms despite visible foreground tab; fonts 1–3 ms and inspect 1–4 ms. Full-suite 15 s stall was not reproduced in isolated slide 33 tests.",
+  "baselineExample": {
+    "fontsMs": 1.2,
+    "imagesMs": 0.1,
+    "framesMs": 1027.5,
+    "inspectMs": 3.2
+  },
+  "replacement": "Three equal geometry samples at >=32 ms intervals, with actual dock height and ResizeObserver CSS height agreement; fonts and images awaited; 8 s explicit deadline.",
+  "records": [
+    {
+      "state": {
+        "cardIndex": 0,
+        "panelIndex": 3,
+        "helpIndex": 3
+      },
+      "ms": 75,
+      "stability": {
+        "fonts": "loaded",
+        "pendingImages": [],
+        "geometry": {
+          "samples": 3,
+          "matches": 2,
+          "dockReady": true,
+          "dockHeight": 0,
+          "cssDock": null,
+          "elapsed": 69
+        }
+      },
+      "clipped": 0,
+      "overflow": 0,
+      "trace": [
+        {
+          "phase": "fonts-wait",
+          "at": 217452.59999999404,
+          "state": {
+            "cardIndex": 0,
+            "panelIndex": 3,
+            "helpIndex": 3
+          },
+          "fontStatus": "loading"
+        },
+        {
+          "phase": "fonts-ready",
+          "at": 217452.90000000596,
+          "state": {
+            "cardIndex": 0,
+            "panelIndex": 3,
+            "helpIndex": 3
+          },
+          "fontStatus": "loaded"
+        },
+        {
+          "phase": "images-wait",
+          "at": 217453,
+          "state": {
+            "cardIndex": 0,
+            "panelIndex": 3,
+            "helpIndex": 3
+          },
+          "fontStatus": "loaded"
+        },
+        {
+          "phase": "images-ready",
+          "at": 217453,
+          "state": {
+            "cardIndex": 0,
+            "panelIndex": 3,
+            "helpIndex": 3
+          },
+          "fontStatus": "loaded"
+        },
+        {
+          "phase": "layout-stability-wait",
+          "at": 217453,
+          "state": {
+            "cardIndex": 0,
+            "panelIndex": 3,
+            "helpIndex": 3
+          },
+          "fontStatus": "loaded"
+        },
+        {
+          "phase": "layout-sampling",
+          "at": 217453.09999999404,
+          "state": {
+            "cardIndex": 0,
+            "panelIndex": 3,
+            "helpIndex": 3
+          },
+          "fontStatus": "loaded"
+        },
+        {
+          "phase": "layout-sampling",
+          "at": 217487.30000001192,
+          "state": {
+            "cardIndex": 0,
+            "panelIndex": 3,
+            "helpIndex": 3
+          },
+          "fontStatus": "loaded"
+        },
+        {
+          "phase": "layout-stable",
+          "at": 217521.5,
+          "state": {
+            "cardIndex": 0,
+            "panelIndex": 3,
+            "helpIndex": 3
+          },
+          "fontStatus": "loaded"
+        },
+        {
+          "phase": "inspect-start",
+          "at": 217523.30000001192,
+          "state": {
+            "cardIndex": 0,
+            "panelIndex": 3,
+            "helpIndex": 3
+          },
+          "fontStatus": "loaded"
+        },
+        {
+          "phase": "inspect-complete",
+          "at": 217524.80000001192,
+          "state": {
+            "cardIndex": 0,
+            "panelIndex": 3,
+            "helpIndex": 3
+          },
+          "fontStatus": "loaded"
+        }
+      ]
+    },
+    {
+      "state": {
+        "cardIndex": 1,
+        "panelIndex": 0
+      },
+      "ms": 74,
+      "stability": {
+        "fonts": "loaded",
+        "pendingImages": [],
+        "geometry": {
+          "samples": 3,
+          "matches": 2,
+          "dockReady": true,
+          "dockHeight": 0,
+          "cssDock": null,
+          "elapsed": 69.30000001192093
+        }
+      },
+      "clipped": 0,
+      "overflow": 0,
+      "trace": [
+        {
+          "phase": "fonts-wait",
+          "at": 217528.30000001192,
+          "state": {
+            "cardIndex": 1,
+            "panelIndex": 0
+          },
+          "fontStatus": "loaded"
+        },
+        {
+          "phase": "fonts-ready",
+          "at": 217528.40000000596,
+          "state": {
+            "cardIndex": 1,
+            "panelIndex": 0
+          },
+          "fontStatus": "loaded"
+        },
+        {
+          "phase": "images-wait",
+          "at": 217528.40000000596,
+          "state": {
+            "cardIndex": 1,
+            "panelIndex": 0
+          },
+          "fontStatus": "loaded"
+        },
+        {
+          "phase": "images-ready",
+          "at": 217528.40000000596,
+          "state": {
+            "cardIndex": 1,
+            "panelIndex": 0
+          },
+          "fontStatus": "loaded"
+        },
+        {
+          "phase": "layout-stability-wait",
+          "at": 217528.40000000596,
+          "state": {
+            "cardIndex": 1,
+            "panelIndex": 0
+          },
+          "fontStatus": "loaded"
+        },
+        {
+          "phase": "layout-sampling",
+          "at": 217528.5,
+          "state": {
+            "cardIndex": 1,
+            "panelIndex": 0
+          },
+          "fontStatus": "loaded"
+        },
+        {
+          "phase": "layout-sampling",
+          "at": 217562.30000001192,
+          "state": {
+            "cardIndex": 1,
+            "panelIndex": 0
+          },
+          "fontStatus": "loaded"
+        },
+        {
+          "phase": "layout-stable",
+          "at": 217596.5,
+          "state": {
+            "cardIndex": 1,
+            "panelIndex": 0
+          },
+          "fontStatus": "loaded"
+        },
+        {
+          "phase": "inspect-start",
+          "at": 217597.80000001192,
+          "state": {
+            "cardIndex": 1,
+            "panelIndex": 0
+          },
+          "fontStatus": "loaded"
+        },
+        {
+          "phase": "inspect-complete",
+          "at": 217599.5,
+          "state": {
+            "cardIndex": 1,
+            "panelIndex": 0
+          },
+          "fontStatus": "loaded"
+        }
+      ]
+    }
+  ],
+  "participantDock": {
+    "positive": {
+      "fonts": "loaded",
+      "pendingImages": [],
+      "geometry": {
+        "samples": 3,
+        "matches": 2,
+        "dockReady": true,
+        "dockHeight": 111.984375,
+        "cssDock": 111.984375,
+        "elapsed": 70.2999999821186
+      }
+    },
+    "negative": {
+      "method": "Temporary CSSOM rule forces a persistent 999px mismatch against measured dock; rule removed in finally and original CSS var restored",
+      "rejected": true,
+      "ms": 8003,
+      "message": "Error: JavaScript evaluation failed at line 0, column 0: Error: UI settling deadline: {\"stage\":\"layout-sampling\",\"elapsed\":8001.4000000059605,\"visibility\":\"visible\",\"fonts\":\"loaded\",\"geometry\":{\"samples\":235,\"matches\":0,\"dockReady\":false,\"dockHeight\":111.984375,\"cssDock\":999,\"elapsed\":7991.0999999940395}}\n    at failure (<anonymous>:6:23)\n    at <anonymous>:9:95; expression: async function settleLayout({entry=false}={}){\\n const started=performance.now(),deadline=started+8000;\\n const state=window.__auditStep?.state||null;window....",
+      "precondition": "999px",
+      "geometry": {
+        "samples": 235,
+        "matches": 0,
+        "dockReady": false,
+        "dockHeight": 111.984375,
+        "cssDock": 999,
+        "elapsed": 7991.0999999940395
+      }
+    },
+    "restored": {
+      "fonts": "loaded",
+      "pendingImages": [],
+      "geometry": {
+        "samples": 3,
+        "matches": 2,
+        "dockReady": true,
+        "dockHeight": 111.984375,
+        "cssDock": 111.984375,
+        "elapsed": 70.19999998807907
+      }
+    },
+    "clipped": 0,
+    "overflow": 0,
+    "transientMismatch": {
+      "rejected": false
+    }
+  }
+}

@@ -1,0 +1,4315 @@
+{
+  "checks": [
+    {
+      "name": "critical layout",
+      "ok": true,
+      "width": 1366,
+      "height": 768,
+      "role": "host",
+      "theme": "light",
+      "slide": 21,
+      "state": "initial",
+      "failures": []
+    },
+    {
+      "name": "critical layout",
+      "ok": true,
+      "width": 1366,
+      "height": 768,
+      "role": "host",
+      "theme": "light",
+      "slide": 21,
+      "state": {
+        "cardIndex": 0,
+        "panelIndex": 1,
+        "card": "setup",
+        "view": "순서·자료"
+      },
+      "failures": []
+    },
+    {
+      "name": "critical layout",
+      "ok": true,
+      "width": 1366,
+      "height": 768,
+      "role": "host",
+      "theme": "light",
+      "slide": 21,
+      "state": {
+        "cardIndex": 0,
+        "panelIndex": 1,
+        "card": "setup",
+        "view": "순서·자료",
+        "expandedFolders": true
+      },
+      "failures": []
+    },
+    {
+      "name": "critical layout",
+      "ok": true,
+      "width": 1366,
+      "height": 768,
+      "role": "host",
+      "theme": "light",
+      "slide": 21,
+      "state": {
+        "cardIndex": 0,
+        "panelIndex": 2,
+        "card": "setup",
+        "view": "확인"
+      },
+      "failures": []
+    },
+    {
+      "name": "critical layout",
+      "ok": true,
+      "width": 1366,
+      "height": 768,
+      "role": "host",
+      "theme": "light",
+      "slide": 25,
+      "state": "initial",
+      "failures": []
+    },
+    {
+      "name": "critical layout",
+      "ok": true,
+      "width": 1366,
+      "height": 768,
+      "role": "host",
+      "theme": "light",
+      "slide": 25,
+      "state": {
+        "cardIndex": 0,
+        "panelIndex": 1,
+        "card": "A",
+        "view": "순서·자료"
+      },
+      "failures": []
+    },
+    {
+      "name": "critical layout",
+      "ok": true,
+      "width": 1366,
+      "height": 768,
+      "role": "host",
+      "theme": "light",
+      "slide": 25,
+      "state": {
+        "cardIndex": 0,
+        "panelIndex": 1,
+        "card": "A",
+        "view": "순서·자료",
+        "expandedFolders": true
+      },
+      "failures": []
+    },
+    {
+      "name": "critical layout",
+      "ok": true,
+      "width": 1366,
+      "height": 768,
+      "role": "host",
+      "theme": "light",
+      "slide": 25,
+      "state": {
+        "cardIndex": 0,
+        "panelIndex": 2,
+        "card": "A",
+        "view": "확인"
+      },
+      "failures": []
+    },
+    {
+      "name": "critical layout",
+      "ok": true,
+      "width": 1366,
+      "height": 768,
+      "role": "host",
+      "theme": "light",
+      "slide": 25,
+      "state": {
+        "cardIndex": 1,
+        "panelIndex": 1,
+        "card": "B",
+        "view": "순서·자료"
+      },
+      "failures": []
+    },
+    {
+      "name": "critical layout",
+      "ok": true,
+      "width": 1366,
+      "height": 768,
+      "role": "host",
+      "theme": "light",
+      "slide": 25,
+      "state": {
+        "cardIndex": 1,
+        "panelIndex": 1,
+        "card": "B",
+        "view": "순서·자료",
+        "expandedFolders": true
+      },
+      "failures": []
+    },
+    {
+      "name": "critical layout",
+      "ok": true,
+      "width": 1366,
+      "height": 768,
+      "role": "host",
+      "theme": "light",
+      "slide": 25,
+      "state": {
+        "cardIndex": 1,
+        "panelIndex": 2,
+        "card": "B",
+        "view": "확인"
+      },
+      "failures": []
+    },
+    {
+      "name": "critical layout",
+      "ok": true,
+      "width": 1366,
+      "height": 768,
+      "role": "host",
+      "theme": "light",
+      "slide": 29,
+      "state": "initial",
+      "failures": []
+    },
+    {
+      "name": "critical layout",
+      "ok": true,
+      "width": 1366,
+      "height": 768,
+      "role": "host",
+      "theme": "light",
+      "slide": 30,
+      "state": "initial",
+      "failures": []
+    },
+    {
+      "name": "critical layout",
+      "ok": true,
+      "width": 1366,
+      "height": 768,
+      "role": "host",
+      "theme": "light",
+      "slide": 30,
+      "state": {
+        "cardIndex": 0,
+        "panelIndex": 1,
+        "card": "skill",
+        "view": "순서·자료"
+      },
+      "failures": []
+    },
+    {
+      "name": "critical layout",
+      "ok": true,
+      "width": 1366,
+      "height": 768,
+      "role": "host",
+      "theme": "light",
+      "slide": 30,
+      "state": {
+        "cardIndex": 0,
+        "panelIndex": 1,
+        "card": "skill",
+        "view": "순서·자료",
+        "expandedFolders": true
+      },
+      "failures": []
+    },
+    {
+      "name": "critical layout",
+      "ok": true,
+      "width": 1366,
+      "height": 768,
+      "role": "host",
+      "theme": "light",
+      "slide": 30,
+      "state": {
+        "cardIndex": 0,
+        "panelIndex": 2,
+        "card": "skill",
+        "view": "확인"
+      },
+      "failures": []
+    },
+    {
+      "name": "critical layout",
+      "ok": true,
+      "width": 1366,
+      "height": 768,
+      "role": "host",
+      "theme": "light",
+      "slide": 30,
+      "state": {
+        "cardIndex": 1,
+        "panelIndex": 1,
+        "card": "skill-survey",
+        "view": "순서·자료"
+      },
+      "failures": []
+    },
+    {
+      "name": "critical layout",
+      "ok": true,
+      "width": 1366,
+      "height": 768,
+      "role": "host",
+      "theme": "light",
+      "slide": 30,
+      "state": {
+        "cardIndex": 1,
+        "panelIndex": 1,
+        "card": "skill-survey",
+        "view": "순서·자료",
+        "expandedFolders": true
+      },
+      "failures": []
+    },
+    {
+      "name": "critical layout",
+      "ok": true,
+      "width": 1366,
+      "height": 768,
+      "role": "host",
+      "theme": "light",
+      "slide": 30,
+      "state": {
+        "cardIndex": 1,
+        "panelIndex": 2,
+        "card": "skill-survey",
+        "view": "확인"
+      },
+      "failures": []
+    },
+    {
+      "name": "critical layout",
+      "ok": true,
+      "width": 1366,
+      "height": 768,
+      "role": "host",
+      "theme": "light",
+      "slide": 32,
+      "state": "initial",
+      "failures": []
+    },
+    {
+      "name": "critical layout",
+      "ok": true,
+      "width": 1366,
+      "height": 768,
+      "role": "host",
+      "theme": "light",
+      "slide": 33,
+      "state": "initial",
+      "failures": []
+    },
+    {
+      "name": "critical layout",
+      "ok": true,
+      "width": 1366,
+      "height": 768,
+      "role": "host",
+      "theme": "light",
+      "slide": 33,
+      "state": {
+        "cardIndex": 0,
+        "panelIndex": 1,
+        "card": "E1",
+        "view": "순서·자료"
+      },
+      "failures": []
+    },
+    {
+      "name": "critical layout",
+      "ok": true,
+      "width": 1366,
+      "height": 768,
+      "role": "host",
+      "theme": "light",
+      "slide": 33,
+      "state": {
+        "cardIndex": 0,
+        "panelIndex": 1,
+        "card": "E1",
+        "view": "순서·자료",
+        "expandedFolders": true
+      },
+      "failures": []
+    },
+    {
+      "name": "critical layout",
+      "ok": true,
+      "width": 1366,
+      "height": 768,
+      "role": "host",
+      "theme": "light",
+      "slide": 33,
+      "state": {
+        "cardIndex": 0,
+        "panelIndex": 2,
+        "card": "E1",
+        "view": "확인"
+      },
+      "failures": []
+    },
+    {
+      "name": "critical layout",
+      "ok": true,
+      "width": 1366,
+      "height": 768,
+      "role": "host",
+      "theme": "light",
+      "slide": 33,
+      "state": {
+        "cardIndex": 1,
+        "panelIndex": 1,
+        "card": "M1",
+        "view": "순서·자료"
+      },
+      "failures": []
+    },
+    {
+      "name": "critical layout",
+      "ok": true,
+      "width": 1366,
+      "height": 768,
+      "role": "host",
+      "theme": "light",
+      "slide": 33,
+      "state": {
+        "cardIndex": 1,
+        "panelIndex": 1,
+        "card": "M1",
+        "view": "순서·자료",
+        "expandedFolders": true
+      },
+      "failures": []
+    },
+    {
+      "name": "critical layout",
+      "ok": true,
+      "width": 1366,
+      "height": 768,
+      "role": "host",
+      "theme": "light",
+      "slide": 33,
+      "state": {
+        "cardIndex": 1,
+        "panelIndex": 2,
+        "card": "M1",
+        "view": "확인"
+      },
+      "failures": []
+    },
+    {
+      "name": "critical layout",
+      "ok": true,
+      "width": 1366,
+      "height": 768,
+      "role": "host",
+      "theme": "light",
+      "slide": 26,
+      "state": "concept",
+      "failures": []
+    },
+    {
+      "name": "critical layout",
+      "ok": true,
+      "width": 1366,
+      "height": 768,
+      "role": "host",
+      "theme": "light",
+      "slide": 26,
+      "state": "replay",
+      "failures": []
+    },
+    {
+      "name": "critical layout",
+      "ok": true,
+      "width": 1366,
+      "height": 768,
+      "role": "host",
+      "theme": "dark",
+      "slide": 21,
+      "state": "initial",
+      "failures": []
+    },
+    {
+      "name": "critical layout",
+      "ok": true,
+      "width": 1366,
+      "height": 768,
+      "role": "host",
+      "theme": "dark",
+      "slide": 21,
+      "state": {
+        "cardIndex": 0,
+        "panelIndex": 1,
+        "card": "setup",
+        "view": "순서·자료"
+      },
+      "failures": []
+    },
+    {
+      "name": "critical layout",
+      "ok": true,
+      "width": 1366,
+      "height": 768,
+      "role": "host",
+      "theme": "dark",
+      "slide": 21,
+      "state": {
+        "cardIndex": 0,
+        "panelIndex": 1,
+        "card": "setup",
+        "view": "순서·자료",
+        "expandedFolders": true
+      },
+      "failures": []
+    },
+    {
+      "name": "critical layout",
+      "ok": true,
+      "width": 1366,
+      "height": 768,
+      "role": "host",
+      "theme": "dark",
+      "slide": 21,
+      "state": {
+        "cardIndex": 0,
+        "panelIndex": 2,
+        "card": "setup",
+        "view": "확인"
+      },
+      "failures": []
+    },
+    {
+      "name": "critical layout",
+      "ok": true,
+      "width": 1366,
+      "height": 768,
+      "role": "host",
+      "theme": "dark",
+      "slide": 25,
+      "state": "initial",
+      "failures": []
+    },
+    {
+      "name": "critical layout",
+      "ok": true,
+      "width": 1366,
+      "height": 768,
+      "role": "host",
+      "theme": "dark",
+      "slide": 25,
+      "state": {
+        "cardIndex": 0,
+        "panelIndex": 1,
+        "card": "A",
+        "view": "순서·자료"
+      },
+      "failures": []
+    },
+    {
+      "name": "critical layout",
+      "ok": true,
+      "width": 1366,
+      "height": 768,
+      "role": "host",
+      "theme": "dark",
+      "slide": 25,
+      "state": {
+        "cardIndex": 0,
+        "panelIndex": 1,
+        "card": "A",
+        "view": "순서·자료",
+        "expandedFolders": true
+      },
+      "failures": []
+    },
+    {
+      "name": "critical layout",
+      "ok": true,
+      "width": 1366,
+      "height": 768,
+      "role": "host",
+      "theme": "dark",
+      "slide": 25,
+      "state": {
+        "cardIndex": 0,
+        "panelIndex": 2,
+        "card": "A",
+        "view": "확인"
+      },
+      "failures": []
+    },
+    {
+      "name": "critical layout",
+      "ok": true,
+      "width": 1366,
+      "height": 768,
+      "role": "host",
+      "theme": "dark",
+      "slide": 25,
+      "state": {
+        "cardIndex": 1,
+        "panelIndex": 1,
+        "card": "B",
+        "view": "순서·자료"
+      },
+      "failures": []
+    },
+    {
+      "name": "critical layout",
+      "ok": true,
+      "width": 1366,
+      "height": 768,
+      "role": "host",
+      "theme": "dark",
+      "slide": 25,
+      "state": {
+        "cardIndex": 1,
+        "panelIndex": 1,
+        "card": "B",
+        "view": "순서·자료",
+        "expandedFolders": true
+      },
+      "failures": []
+    },
+    {
+      "name": "critical layout",
+      "ok": true,
+      "width": 1366,
+      "height": 768,
+      "role": "host",
+      "theme": "dark",
+      "slide": 25,
+      "state": {
+        "cardIndex": 1,
+        "panelIndex": 2,
+        "card": "B",
+        "view": "확인"
+      },
+      "failures": []
+    },
+    {
+      "name": "critical layout",
+      "ok": true,
+      "width": 1366,
+      "height": 768,
+      "role": "host",
+      "theme": "dark",
+      "slide": 29,
+      "state": "initial",
+      "failures": []
+    },
+    {
+      "name": "critical layout",
+      "ok": true,
+      "width": 1366,
+      "height": 768,
+      "role": "host",
+      "theme": "dark",
+      "slide": 30,
+      "state": "initial",
+      "failures": []
+    },
+    {
+      "name": "critical layout",
+      "ok": true,
+      "width": 1366,
+      "height": 768,
+      "role": "host",
+      "theme": "dark",
+      "slide": 30,
+      "state": {
+        "cardIndex": 0,
+        "panelIndex": 1,
+        "card": "skill",
+        "view": "순서·자료"
+      },
+      "failures": []
+    },
+    {
+      "name": "critical layout",
+      "ok": true,
+      "width": 1366,
+      "height": 768,
+      "role": "host",
+      "theme": "dark",
+      "slide": 30,
+      "state": {
+        "cardIndex": 0,
+        "panelIndex": 1,
+        "card": "skill",
+        "view": "순서·자료",
+        "expandedFolders": true
+      },
+      "failures": []
+    },
+    {
+      "name": "critical layout",
+      "ok": true,
+      "width": 1366,
+      "height": 768,
+      "role": "host",
+      "theme": "dark",
+      "slide": 30,
+      "state": {
+        "cardIndex": 0,
+        "panelIndex": 2,
+        "card": "skill",
+        "view": "확인"
+      },
+      "failures": []
+    },
+    {
+      "name": "critical layout",
+      "ok": true,
+      "width": 1366,
+      "height": 768,
+      "role": "host",
+      "theme": "dark",
+      "slide": 30,
+      "state": {
+        "cardIndex": 1,
+        "panelIndex": 1,
+        "card": "skill-survey",
+        "view": "순서·자료"
+      },
+      "failures": []
+    },
+    {
+      "name": "critical layout",
+      "ok": true,
+      "width": 1366,
+      "height": 768,
+      "role": "host",
+      "theme": "dark",
+      "slide": 30,
+      "state": {
+        "cardIndex": 1,
+        "panelIndex": 1,
+        "card": "skill-survey",
+        "view": "순서·자료",
+        "expandedFolders": true
+      },
+      "failures": []
+    },
+    {
+      "name": "critical layout",
+      "ok": true,
+      "width": 1366,
+      "height": 768,
+      "role": "host",
+      "theme": "dark",
+      "slide": 30,
+      "state": {
+        "cardIndex": 1,
+        "panelIndex": 2,
+        "card": "skill-survey",
+        "view": "확인"
+      },
+      "failures": []
+    },
+    {
+      "name": "critical layout",
+      "ok": true,
+      "width": 1366,
+      "height": 768,
+      "role": "host",
+      "theme": "dark",
+      "slide": 32,
+      "state": "initial",
+      "failures": []
+    },
+    {
+      "name": "critical layout",
+      "ok": true,
+      "width": 1366,
+      "height": 768,
+      "role": "host",
+      "theme": "dark",
+      "slide": 33,
+      "state": "initial",
+      "failures": []
+    },
+    {
+      "name": "critical layout",
+      "ok": true,
+      "width": 1366,
+      "height": 768,
+      "role": "host",
+      "theme": "dark",
+      "slide": 33,
+      "state": {
+        "cardIndex": 0,
+        "panelIndex": 1,
+        "card": "E1",
+        "view": "순서·자료"
+      },
+      "failures": []
+    },
+    {
+      "name": "critical layout",
+      "ok": true,
+      "width": 1366,
+      "height": 768,
+      "role": "host",
+      "theme": "dark",
+      "slide": 33,
+      "state": {
+        "cardIndex": 0,
+        "panelIndex": 1,
+        "card": "E1",
+        "view": "순서·자료",
+        "expandedFolders": true
+      },
+      "failures": []
+    },
+    {
+      "name": "critical layout",
+      "ok": true,
+      "width": 1366,
+      "height": 768,
+      "role": "host",
+      "theme": "dark",
+      "slide": 33,
+      "state": {
+        "cardIndex": 0,
+        "panelIndex": 2,
+        "card": "E1",
+        "view": "확인"
+      },
+      "failures": []
+    },
+    {
+      "name": "critical layout",
+      "ok": true,
+      "width": 1366,
+      "height": 768,
+      "role": "host",
+      "theme": "dark",
+      "slide": 33,
+      "state": {
+        "cardIndex": 1,
+        "panelIndex": 1,
+        "card": "M1",
+        "view": "순서·자료"
+      },
+      "failures": []
+    },
+    {
+      "name": "critical layout",
+      "ok": true,
+      "width": 1366,
+      "height": 768,
+      "role": "host",
+      "theme": "dark",
+      "slide": 33,
+      "state": {
+        "cardIndex": 1,
+        "panelIndex": 1,
+        "card": "M1",
+        "view": "순서·자료",
+        "expandedFolders": true
+      },
+      "failures": []
+    },
+    {
+      "name": "critical layout",
+      "ok": true,
+      "width": 1366,
+      "height": 768,
+      "role": "host",
+      "theme": "dark",
+      "slide": 33,
+      "state": {
+        "cardIndex": 1,
+        "panelIndex": 2,
+        "card": "M1",
+        "view": "확인"
+      },
+      "failures": []
+    },
+    {
+      "name": "critical layout",
+      "ok": true,
+      "width": 1366,
+      "height": 768,
+      "role": "host",
+      "theme": "dark",
+      "slide": 26,
+      "state": "concept",
+      "failures": []
+    },
+    {
+      "name": "critical layout",
+      "ok": true,
+      "width": 1366,
+      "height": 768,
+      "role": "host",
+      "theme": "dark",
+      "slide": 26,
+      "state": "replay",
+      "failures": []
+    },
+    {
+      "name": "critical layout",
+      "ok": true,
+      "width": 1366,
+      "height": 768,
+      "role": "student",
+      "theme": "light",
+      "slide": 21,
+      "state": "initial",
+      "failures": []
+    },
+    {
+      "name": "critical layout",
+      "ok": true,
+      "width": 1366,
+      "height": 768,
+      "role": "student",
+      "theme": "light",
+      "slide": 21,
+      "state": {
+        "cardIndex": 0,
+        "panelIndex": 1,
+        "card": "setup",
+        "view": "순서·자료"
+      },
+      "failures": []
+    },
+    {
+      "name": "critical layout",
+      "ok": true,
+      "width": 1366,
+      "height": 768,
+      "role": "student",
+      "theme": "light",
+      "slide": 21,
+      "state": {
+        "cardIndex": 0,
+        "panelIndex": 1,
+        "card": "setup",
+        "view": "순서·자료",
+        "expandedFolders": true
+      },
+      "failures": []
+    },
+    {
+      "name": "critical layout",
+      "ok": true,
+      "width": 1366,
+      "height": 768,
+      "role": "student",
+      "theme": "light",
+      "slide": 21,
+      "state": {
+        "cardIndex": 0,
+        "panelIndex": 2,
+        "card": "setup",
+        "view": "확인"
+      },
+      "failures": []
+    },
+    {
+      "name": "critical layout",
+      "ok": true,
+      "width": 1366,
+      "height": 768,
+      "role": "student",
+      "theme": "light",
+      "slide": 25,
+      "state": "initial",
+      "failures": []
+    },
+    {
+      "name": "critical layout",
+      "ok": true,
+      "width": 1366,
+      "height": 768,
+      "role": "student",
+      "theme": "light",
+      "slide": 25,
+      "state": {
+        "cardIndex": 0,
+        "panelIndex": 1,
+        "card": "A",
+        "view": "순서·자료"
+      },
+      "failures": []
+    },
+    {
+      "name": "critical layout",
+      "ok": true,
+      "width": 1366,
+      "height": 768,
+      "role": "student",
+      "theme": "light",
+      "slide": 25,
+      "state": {
+        "cardIndex": 0,
+        "panelIndex": 1,
+        "card": "A",
+        "view": "순서·자료",
+        "expandedFolders": true
+      },
+      "failures": []
+    },
+    {
+      "name": "critical layout",
+      "ok": true,
+      "width": 1366,
+      "height": 768,
+      "role": "student",
+      "theme": "light",
+      "slide": 25,
+      "state": {
+        "cardIndex": 0,
+        "panelIndex": 2,
+        "card": "A",
+        "view": "확인"
+      },
+      "failures": []
+    },
+    {
+      "name": "critical layout",
+      "ok": true,
+      "width": 1366,
+      "height": 768,
+      "role": "student",
+      "theme": "light",
+      "slide": 25,
+      "state": {
+        "cardIndex": 1,
+        "panelIndex": 1,
+        "card": "B",
+        "view": "순서·자료"
+      },
+      "failures": []
+    },
+    {
+      "name": "critical layout",
+      "ok": true,
+      "width": 1366,
+      "height": 768,
+      "role": "student",
+      "theme": "light",
+      "slide": 25,
+      "state": {
+        "cardIndex": 1,
+        "panelIndex": 1,
+        "card": "B",
+        "view": "순서·자료",
+        "expandedFolders": true
+      },
+      "failures": []
+    },
+    {
+      "name": "critical layout",
+      "ok": true,
+      "width": 1366,
+      "height": 768,
+      "role": "student",
+      "theme": "light",
+      "slide": 25,
+      "state": {
+        "cardIndex": 1,
+        "panelIndex": 2,
+        "card": "B",
+        "view": "확인"
+      },
+      "failures": []
+    },
+    {
+      "name": "critical layout",
+      "ok": true,
+      "width": 1366,
+      "height": 768,
+      "role": "student",
+      "theme": "light",
+      "slide": 29,
+      "state": "initial",
+      "failures": []
+    },
+    {
+      "name": "critical layout",
+      "ok": true,
+      "width": 1366,
+      "height": 768,
+      "role": "student",
+      "theme": "light",
+      "slide": 30,
+      "state": "initial",
+      "failures": []
+    },
+    {
+      "name": "critical layout",
+      "ok": true,
+      "width": 1366,
+      "height": 768,
+      "role": "student",
+      "theme": "light",
+      "slide": 30,
+      "state": {
+        "cardIndex": 0,
+        "panelIndex": 1,
+        "card": "skill",
+        "view": "순서·자료"
+      },
+      "failures": []
+    },
+    {
+      "name": "critical layout",
+      "ok": true,
+      "width": 1366,
+      "height": 768,
+      "role": "student",
+      "theme": "light",
+      "slide": 30,
+      "state": {
+        "cardIndex": 0,
+        "panelIndex": 1,
+        "card": "skill",
+        "view": "순서·자료",
+        "expandedFolders": true
+      },
+      "failures": []
+    },
+    {
+      "name": "critical layout",
+      "ok": true,
+      "width": 1366,
+      "height": 768,
+      "role": "student",
+      "theme": "light",
+      "slide": 30,
+      "state": {
+        "cardIndex": 0,
+        "panelIndex": 2,
+        "card": "skill",
+        "view": "확인"
+      },
+      "failures": []
+    },
+    {
+      "name": "critical layout",
+      "ok": true,
+      "width": 1366,
+      "height": 768,
+      "role": "student",
+      "theme": "light",
+      "slide": 30,
+      "state": {
+        "cardIndex": 1,
+        "panelIndex": 1,
+        "card": "skill-survey",
+        "view": "순서·자료"
+      },
+      "failures": []
+    },
+    {
+      "name": "critical layout",
+      "ok": true,
+      "width": 1366,
+      "height": 768,
+      "role": "student",
+      "theme": "light",
+      "slide": 30,
+      "state": {
+        "cardIndex": 1,
+        "panelIndex": 1,
+        "card": "skill-survey",
+        "view": "순서·자료",
+        "expandedFolders": true
+      },
+      "failures": []
+    },
+    {
+      "name": "critical layout",
+      "ok": true,
+      "width": 1366,
+      "height": 768,
+      "role": "student",
+      "theme": "light",
+      "slide": 30,
+      "state": {
+        "cardIndex": 1,
+        "panelIndex": 2,
+        "card": "skill-survey",
+        "view": "확인"
+      },
+      "failures": []
+    },
+    {
+      "name": "critical layout",
+      "ok": true,
+      "width": 1366,
+      "height": 768,
+      "role": "student",
+      "theme": "light",
+      "slide": 32,
+      "state": "initial",
+      "failures": []
+    },
+    {
+      "name": "critical layout",
+      "ok": true,
+      "width": 1366,
+      "height": 768,
+      "role": "student",
+      "theme": "light",
+      "slide": 33,
+      "state": "initial",
+      "failures": []
+    },
+    {
+      "name": "critical layout",
+      "ok": true,
+      "width": 1366,
+      "height": 768,
+      "role": "student",
+      "theme": "light",
+      "slide": 33,
+      "state": {
+        "cardIndex": 0,
+        "panelIndex": 1,
+        "card": "E1",
+        "view": "순서·자료"
+      },
+      "failures": []
+    },
+    {
+      "name": "critical layout",
+      "ok": true,
+      "width": 1366,
+      "height": 768,
+      "role": "student",
+      "theme": "light",
+      "slide": 33,
+      "state": {
+        "cardIndex": 0,
+        "panelIndex": 1,
+        "card": "E1",
+        "view": "순서·자료",
+        "expandedFolders": true
+      },
+      "failures": []
+    },
+    {
+      "name": "critical layout",
+      "ok": true,
+      "width": 1366,
+      "height": 768,
+      "role": "student",
+      "theme": "light",
+      "slide": 33,
+      "state": {
+        "cardIndex": 0,
+        "panelIndex": 2,
+        "card": "E1",
+        "view": "확인"
+      },
+      "failures": []
+    },
+    {
+      "name": "critical layout",
+      "ok": true,
+      "width": 1366,
+      "height": 768,
+      "role": "student",
+      "theme": "light",
+      "slide": 33,
+      "state": {
+        "cardIndex": 1,
+        "panelIndex": 1,
+        "card": "M1",
+        "view": "순서·자료"
+      },
+      "failures": []
+    },
+    {
+      "name": "critical layout",
+      "ok": true,
+      "width": 1366,
+      "height": 768,
+      "role": "student",
+      "theme": "light",
+      "slide": 33,
+      "state": {
+        "cardIndex": 1,
+        "panelIndex": 1,
+        "card": "M1",
+        "view": "순서·자료",
+        "expandedFolders": true
+      },
+      "failures": []
+    },
+    {
+      "name": "critical layout",
+      "ok": true,
+      "width": 1366,
+      "height": 768,
+      "role": "student",
+      "theme": "light",
+      "slide": 33,
+      "state": {
+        "cardIndex": 1,
+        "panelIndex": 2,
+        "card": "M1",
+        "view": "확인"
+      },
+      "failures": []
+    },
+    {
+      "name": "critical layout",
+      "ok": true,
+      "width": 1366,
+      "height": 768,
+      "role": "student",
+      "theme": "light",
+      "slide": 26,
+      "state": "concept",
+      "failures": []
+    },
+    {
+      "name": "critical layout",
+      "ok": true,
+      "width": 1366,
+      "height": 768,
+      "role": "student",
+      "theme": "light",
+      "slide": 26,
+      "state": "replay",
+      "failures": []
+    },
+    {
+      "name": "critical layout",
+      "ok": true,
+      "width": 1366,
+      "height": 768,
+      "role": "student",
+      "theme": "dark",
+      "slide": 21,
+      "state": "initial",
+      "failures": []
+    },
+    {
+      "name": "critical layout",
+      "ok": true,
+      "width": 1366,
+      "height": 768,
+      "role": "student",
+      "theme": "dark",
+      "slide": 21,
+      "state": {
+        "cardIndex": 0,
+        "panelIndex": 1,
+        "card": "setup",
+        "view": "순서·자료"
+      },
+      "failures": []
+    },
+    {
+      "name": "critical layout",
+      "ok": true,
+      "width": 1366,
+      "height": 768,
+      "role": "student",
+      "theme": "dark",
+      "slide": 21,
+      "state": {
+        "cardIndex": 0,
+        "panelIndex": 1,
+        "card": "setup",
+        "view": "순서·자료",
+        "expandedFolders": true
+      },
+      "failures": []
+    },
+    {
+      "name": "critical layout",
+      "ok": true,
+      "width": 1366,
+      "height": 768,
+      "role": "student",
+      "theme": "dark",
+      "slide": 21,
+      "state": {
+        "cardIndex": 0,
+        "panelIndex": 2,
+        "card": "setup",
+        "view": "확인"
+      },
+      "failures": []
+    },
+    {
+      "name": "critical layout",
+      "ok": true,
+      "width": 1366,
+      "height": 768,
+      "role": "student",
+      "theme": "dark",
+      "slide": 25,
+      "state": "initial",
+      "failures": []
+    },
+    {
+      "name": "critical layout",
+      "ok": true,
+      "width": 1366,
+      "height": 768,
+      "role": "student",
+      "theme": "dark",
+      "slide": 25,
+      "state": {
+        "cardIndex": 0,
+        "panelIndex": 1,
+        "card": "A",
+        "view": "순서·자료"
+      },
+      "failures": []
+    },
+    {
+      "name": "critical layout",
+      "ok": true,
+      "width": 1366,
+      "height": 768,
+      "role": "student",
+      "theme": "dark",
+      "slide": 25,
+      "state": {
+        "cardIndex": 0,
+        "panelIndex": 1,
+        "card": "A",
+        "view": "순서·자료",
+        "expandedFolders": true
+      },
+      "failures": []
+    },
+    {
+      "name": "critical layout",
+      "ok": true,
+      "width": 1366,
+      "height": 768,
+      "role": "student",
+      "theme": "dark",
+      "slide": 25,
+      "state": {
+        "cardIndex": 0,
+        "panelIndex": 2,
+        "card": "A",
+        "view": "확인"
+      },
+      "failures": []
+    },
+    {
+      "name": "critical layout",
+      "ok": true,
+      "width": 1366,
+      "height": 768,
+      "role": "student",
+      "theme": "dark",
+      "slide": 25,
+      "state": {
+        "cardIndex": 1,
+        "panelIndex": 1,
+        "card": "B",
+        "view": "순서·자료"
+      },
+      "failures": []
+    },
+    {
+      "name": "critical layout",
+      "ok": true,
+      "width": 1366,
+      "height": 768,
+      "role": "student",
+      "theme": "dark",
+      "slide": 25,
+      "state": {
+        "cardIndex": 1,
+        "panelIndex": 1,
+        "card": "B",
+        "view": "순서·자료",
+        "expandedFolders": true
+      },
+      "failures": []
+    },
+    {
+      "name": "critical layout",
+      "ok": true,
+      "width": 1366,
+      "height": 768,
+      "role": "student",
+      "theme": "dark",
+      "slide": 25,
+      "state": {
+        "cardIndex": 1,
+        "panelIndex": 2,
+        "card": "B",
+        "view": "확인"
+      },
+      "failures": []
+    },
+    {
+      "name": "critical layout",
+      "ok": true,
+      "width": 1366,
+      "height": 768,
+      "role": "student",
+      "theme": "dark",
+      "slide": 29,
+      "state": "initial",
+      "failures": []
+    },
+    {
+      "name": "critical layout",
+      "ok": true,
+      "width": 1366,
+      "height": 768,
+      "role": "student",
+      "theme": "dark",
+      "slide": 30,
+      "state": "initial",
+      "failures": []
+    },
+    {
+      "name": "critical layout",
+      "ok": true,
+      "width": 1366,
+      "height": 768,
+      "role": "student",
+      "theme": "dark",
+      "slide": 30,
+      "state": {
+        "cardIndex": 0,
+        "panelIndex": 1,
+        "card": "skill",
+        "view": "순서·자료"
+      },
+      "failures": []
+    },
+    {
+      "name": "critical layout",
+      "ok": true,
+      "width": 1366,
+      "height": 768,
+      "role": "student",
+      "theme": "dark",
+      "slide": 30,
+      "state": {
+        "cardIndex": 0,
+        "panelIndex": 1,
+        "card": "skill",
+        "view": "순서·자료",
+        "expandedFolders": true
+      },
+      "failures": []
+    },
+    {
+      "name": "critical layout",
+      "ok": true,
+      "width": 1366,
+      "height": 768,
+      "role": "student",
+      "theme": "dark",
+      "slide": 30,
+      "state": {
+        "cardIndex": 0,
+        "panelIndex": 2,
+        "card": "skill",
+        "view": "확인"
+      },
+      "failures": []
+    },
+    {
+      "name": "critical layout",
+      "ok": true,
+      "width": 1366,
+      "height": 768,
+      "role": "student",
+      "theme": "dark",
+      "slide": 30,
+      "state": {
+        "cardIndex": 1,
+        "panelIndex": 1,
+        "card": "skill-survey",
+        "view": "순서·자료"
+      },
+      "failures": []
+    },
+    {
+      "name": "critical layout",
+      "ok": true,
+      "width": 1366,
+      "height": 768,
+      "role": "student",
+      "theme": "dark",
+      "slide": 30,
+      "state": {
+        "cardIndex": 1,
+        "panelIndex": 1,
+        "card": "skill-survey",
+        "view": "순서·자료",
+        "expandedFolders": true
+      },
+      "failures": []
+    },
+    {
+      "name": "critical layout",
+      "ok": true,
+      "width": 1366,
+      "height": 768,
+      "role": "student",
+      "theme": "dark",
+      "slide": 30,
+      "state": {
+        "cardIndex": 1,
+        "panelIndex": 2,
+        "card": "skill-survey",
+        "view": "확인"
+      },
+      "failures": []
+    },
+    {
+      "name": "critical layout",
+      "ok": true,
+      "width": 1366,
+      "height": 768,
+      "role": "student",
+      "theme": "dark",
+      "slide": 32,
+      "state": "initial",
+      "failures": []
+    },
+    {
+      "name": "critical layout",
+      "ok": true,
+      "width": 1366,
+      "height": 768,
+      "role": "student",
+      "theme": "dark",
+      "slide": 33,
+      "state": "initial",
+      "failures": []
+    },
+    {
+      "name": "critical layout",
+      "ok": true,
+      "width": 1366,
+      "height": 768,
+      "role": "student",
+      "theme": "dark",
+      "slide": 33,
+      "state": {
+        "cardIndex": 0,
+        "panelIndex": 1,
+        "card": "E1",
+        "view": "순서·자료"
+      },
+      "failures": []
+    },
+    {
+      "name": "critical layout",
+      "ok": true,
+      "width": 1366,
+      "height": 768,
+      "role": "student",
+      "theme": "dark",
+      "slide": 33,
+      "state": {
+        "cardIndex": 0,
+        "panelIndex": 1,
+        "card": "E1",
+        "view": "순서·자료",
+        "expandedFolders": true
+      },
+      "failures": []
+    },
+    {
+      "name": "critical layout",
+      "ok": true,
+      "width": 1366,
+      "height": 768,
+      "role": "student",
+      "theme": "dark",
+      "slide": 33,
+      "state": {
+        "cardIndex": 0,
+        "panelIndex": 2,
+        "card": "E1",
+        "view": "확인"
+      },
+      "failures": []
+    },
+    {
+      "name": "critical layout",
+      "ok": true,
+      "width": 1366,
+      "height": 768,
+      "role": "student",
+      "theme": "dark",
+      "slide": 33,
+      "state": {
+        "cardIndex": 1,
+        "panelIndex": 1,
+        "card": "M1",
+        "view": "순서·자료"
+      },
+      "failures": []
+    },
+    {
+      "name": "critical layout",
+      "ok": true,
+      "width": 1366,
+      "height": 768,
+      "role": "student",
+      "theme": "dark",
+      "slide": 33,
+      "state": {
+        "cardIndex": 1,
+        "panelIndex": 1,
+        "card": "M1",
+        "view": "순서·자료",
+        "expandedFolders": true
+      },
+      "failures": []
+    },
+    {
+      "name": "critical layout",
+      "ok": true,
+      "width": 1366,
+      "height": 768,
+      "role": "student",
+      "theme": "dark",
+      "slide": 33,
+      "state": {
+        "cardIndex": 1,
+        "panelIndex": 2,
+        "card": "M1",
+        "view": "확인"
+      },
+      "failures": []
+    },
+    {
+      "name": "critical layout",
+      "ok": true,
+      "width": 1366,
+      "height": 768,
+      "role": "student",
+      "theme": "dark",
+      "slide": 26,
+      "state": "concept",
+      "failures": []
+    },
+    {
+      "name": "critical layout",
+      "ok": true,
+      "width": 1366,
+      "height": 768,
+      "role": "student",
+      "theme": "dark",
+      "slide": 26,
+      "state": "replay",
+      "failures": []
+    },
+    {
+      "name": "critical layout",
+      "ok": true,
+      "width": 1366,
+      "height": 768,
+      "role": "presentation",
+      "theme": "light",
+      "slide": 21,
+      "state": "initial",
+      "failures": []
+    },
+    {
+      "name": "critical layout",
+      "ok": true,
+      "width": 1366,
+      "height": 768,
+      "role": "presentation",
+      "theme": "light",
+      "slide": 21,
+      "state": {
+        "cardIndex": 0,
+        "panelIndex": 1,
+        "card": "setup",
+        "view": "순서·자료"
+      },
+      "failures": []
+    },
+    {
+      "name": "critical layout",
+      "ok": true,
+      "width": 1366,
+      "height": 768,
+      "role": "presentation",
+      "theme": "light",
+      "slide": 21,
+      "state": {
+        "cardIndex": 0,
+        "panelIndex": 1,
+        "card": "setup",
+        "view": "순서·자료",
+        "expandedFolders": true
+      },
+      "failures": []
+    },
+    {
+      "name": "critical layout",
+      "ok": true,
+      "width": 1366,
+      "height": 768,
+      "role": "presentation",
+      "theme": "light",
+      "slide": 21,
+      "state": {
+        "cardIndex": 0,
+        "panelIndex": 2,
+        "card": "setup",
+        "view": "확인"
+      },
+      "failures": []
+    },
+    {
+      "name": "critical layout",
+      "ok": true,
+      "width": 1366,
+      "height": 768,
+      "role": "presentation",
+      "theme": "light",
+      "slide": 25,
+      "state": "initial",
+      "failures": []
+    },
+    {
+      "name": "critical layout",
+      "ok": true,
+      "width": 1366,
+      "height": 768,
+      "role": "presentation",
+      "theme": "light",
+      "slide": 25,
+      "state": {
+        "cardIndex": 0,
+        "panelIndex": 1,
+        "card": "A",
+        "view": "순서·자료"
+      },
+      "failures": []
+    },
+    {
+      "name": "critical layout",
+      "ok": true,
+      "width": 1366,
+      "height": 768,
+      "role": "presentation",
+      "theme": "light",
+      "slide": 25,
+      "state": {
+        "cardIndex": 0,
+        "panelIndex": 1,
+        "card": "A",
+        "view": "순서·자료",
+        "expandedFolders": true
+      },
+      "failures": []
+    },
+    {
+      "name": "critical layout",
+      "ok": true,
+      "width": 1366,
+      "height": 768,
+      "role": "presentation",
+      "theme": "light",
+      "slide": 25,
+      "state": {
+        "cardIndex": 0,
+        "panelIndex": 2,
+        "card": "A",
+        "view": "확인"
+      },
+      "failures": []
+    },
+    {
+      "name": "critical layout",
+      "ok": true,
+      "width": 1366,
+      "height": 768,
+      "role": "presentation",
+      "theme": "light",
+      "slide": 25,
+      "state": {
+        "cardIndex": 1,
+        "panelIndex": 1,
+        "card": "B",
+        "view": "순서·자료"
+      },
+      "failures": []
+    },
+    {
+      "name": "critical layout",
+      "ok": true,
+      "width": 1366,
+      "height": 768,
+      "role": "presentation",
+      "theme": "light",
+      "slide": 25,
+      "state": {
+        "cardIndex": 1,
+        "panelIndex": 1,
+        "card": "B",
+        "view": "순서·자료",
+        "expandedFolders": true
+      },
+      "failures": []
+    },
+    {
+      "name": "critical layout",
+      "ok": true,
+      "width": 1366,
+      "height": 768,
+      "role": "presentation",
+      "theme": "light",
+      "slide": 25,
+      "state": {
+        "cardIndex": 1,
+        "panelIndex": 2,
+        "card": "B",
+        "view": "확인"
+      },
+      "failures": []
+    },
+    {
+      "name": "critical layout",
+      "ok": true,
+      "width": 1366,
+      "height": 768,
+      "role": "presentation",
+      "theme": "light",
+      "slide": 29,
+      "state": "initial",
+      "failures": []
+    },
+    {
+      "name": "critical layout",
+      "ok": true,
+      "width": 1366,
+      "height": 768,
+      "role": "presentation",
+      "theme": "light",
+      "slide": 30,
+      "state": "initial",
+      "failures": []
+    },
+    {
+      "name": "critical layout",
+      "ok": true,
+      "width": 1366,
+      "height": 768,
+      "role": "presentation",
+      "theme": "light",
+      "slide": 30,
+      "state": {
+        "cardIndex": 0,
+        "panelIndex": 1,
+        "card": "skill",
+        "view": "순서·자료"
+      },
+      "failures": []
+    },
+    {
+      "name": "critical layout",
+      "ok": true,
+      "width": 1366,
+      "height": 768,
+      "role": "presentation",
+      "theme": "light",
+      "slide": 30,
+      "state": {
+        "cardIndex": 0,
+        "panelIndex": 1,
+        "card": "skill",
+        "view": "순서·자료",
+        "expandedFolders": true
+      },
+      "failures": []
+    },
+    {
+      "name": "critical layout",
+      "ok": true,
+      "width": 1366,
+      "height": 768,
+      "role": "presentation",
+      "theme": "light",
+      "slide": 30,
+      "state": {
+        "cardIndex": 0,
+        "panelIndex": 2,
+        "card": "skill",
+        "view": "확인"
+      },
+      "failures": []
+    },
+    {
+      "name": "critical layout",
+      "ok": true,
+      "width": 1366,
+      "height": 768,
+      "role": "presentation",
+      "theme": "light",
+      "slide": 30,
+      "state": {
+        "cardIndex": 1,
+        "panelIndex": 1,
+        "card": "skill-survey",
+        "view": "순서·자료"
+      },
+      "failures": []
+    },
+    {
+      "name": "critical layout",
+      "ok": true,
+      "width": 1366,
+      "height": 768,
+      "role": "presentation",
+      "theme": "light",
+      "slide": 30,
+      "state": {
+        "cardIndex": 1,
+        "panelIndex": 1,
+        "card": "skill-survey",
+        "view": "순서·자료",
+        "expandedFolders": true
+      },
+      "failures": []
+    },
+    {
+      "name": "critical layout",
+      "ok": true,
+      "width": 1366,
+      "height": 768,
+      "role": "presentation",
+      "theme": "light",
+      "slide": 30,
+      "state": {
+        "cardIndex": 1,
+        "panelIndex": 2,
+        "card": "skill-survey",
+        "view": "확인"
+      },
+      "failures": []
+    },
+    {
+      "name": "critical layout",
+      "ok": true,
+      "width": 1366,
+      "height": 768,
+      "role": "presentation",
+      "theme": "light",
+      "slide": 32,
+      "state": "initial",
+      "failures": []
+    },
+    {
+      "name": "critical layout",
+      "ok": true,
+      "width": 1366,
+      "height": 768,
+      "role": "presentation",
+      "theme": "light",
+      "slide": 33,
+      "state": "initial",
+      "failures": []
+    },
+    {
+      "name": "critical layout",
+      "ok": true,
+      "width": 1366,
+      "height": 768,
+      "role": "presentation",
+      "theme": "light",
+      "slide": 33,
+      "state": {
+        "cardIndex": 0,
+        "panelIndex": 1,
+        "card": "E1",
+        "view": "순서·자료"
+      },
+      "failures": []
+    },
+    {
+      "name": "critical layout",
+      "ok": true,
+      "width": 1366,
+      "height": 768,
+      "role": "presentation",
+      "theme": "light",
+      "slide": 33,
+      "state": {
+        "cardIndex": 0,
+        "panelIndex": 1,
+        "card": "E1",
+        "view": "순서·자료",
+        "expandedFolders": true
+      },
+      "failures": []
+    },
+    {
+      "name": "critical layout",
+      "ok": true,
+      "width": 1366,
+      "height": 768,
+      "role": "presentation",
+      "theme": "light",
+      "slide": 33,
+      "state": {
+        "cardIndex": 0,
+        "panelIndex": 2,
+        "card": "E1",
+        "view": "확인"
+      },
+      "failures": []
+    },
+    {
+      "name": "critical layout",
+      "ok": true,
+      "width": 1366,
+      "height": 768,
+      "role": "presentation",
+      "theme": "light",
+      "slide": 33,
+      "state": {
+        "cardIndex": 1,
+        "panelIndex": 1,
+        "card": "M1",
+        "view": "순서·자료"
+      },
+      "failures": []
+    },
+    {
+      "name": "critical layout",
+      "ok": true,
+      "width": 1366,
+      "height": 768,
+      "role": "presentation",
+      "theme": "light",
+      "slide": 33,
+      "state": {
+        "cardIndex": 1,
+        "panelIndex": 1,
+        "card": "M1",
+        "view": "순서·자료",
+        "expandedFolders": true
+      },
+      "failures": []
+    },
+    {
+      "name": "critical layout",
+      "ok": true,
+      "width": 1366,
+      "height": 768,
+      "role": "presentation",
+      "theme": "light",
+      "slide": 33,
+      "state": {
+        "cardIndex": 1,
+        "panelIndex": 2,
+        "card": "M1",
+        "view": "확인"
+      },
+      "failures": []
+    },
+    {
+      "name": "critical layout",
+      "ok": true,
+      "width": 1366,
+      "height": 768,
+      "role": "presentation",
+      "theme": "light",
+      "slide": 26,
+      "state": "concept",
+      "failures": []
+    },
+    {
+      "name": "critical layout",
+      "ok": true,
+      "width": 1366,
+      "height": 768,
+      "role": "presentation",
+      "theme": "light",
+      "slide": 26,
+      "state": "replay",
+      "failures": []
+    },
+    {
+      "name": "critical layout",
+      "ok": true,
+      "width": 1366,
+      "height": 768,
+      "role": "presentation",
+      "theme": "dark",
+      "slide": 21,
+      "state": "initial",
+      "failures": []
+    },
+    {
+      "name": "critical layout",
+      "ok": true,
+      "width": 1366,
+      "height": 768,
+      "role": "presentation",
+      "theme": "dark",
+      "slide": 21,
+      "state": {
+        "cardIndex": 0,
+        "panelIndex": 1,
+        "card": "setup",
+        "view": "순서·자료"
+      },
+      "failures": []
+    },
+    {
+      "name": "critical layout",
+      "ok": true,
+      "width": 1366,
+      "height": 768,
+      "role": "presentation",
+      "theme": "dark",
+      "slide": 21,
+      "state": {
+        "cardIndex": 0,
+        "panelIndex": 1,
+        "card": "setup",
+        "view": "순서·자료",
+        "expandedFolders": true
+      },
+      "failures": []
+    },
+    {
+      "name": "critical layout",
+      "ok": true,
+      "width": 1366,
+      "height": 768,
+      "role": "presentation",
+      "theme": "dark",
+      "slide": 21,
+      "state": {
+        "cardIndex": 0,
+        "panelIndex": 2,
+        "card": "setup",
+        "view": "확인"
+      },
+      "failures": []
+    },
+    {
+      "name": "critical layout",
+      "ok": true,
+      "width": 1366,
+      "height": 768,
+      "role": "presentation",
+      "theme": "dark",
+      "slide": 25,
+      "state": "initial",
+      "failures": []
+    },
+    {
+      "name": "critical layout",
+      "ok": true,
+      "width": 1366,
+      "height": 768,
+      "role": "presentation",
+      "theme": "dark",
+      "slide": 25,
+      "state": {
+        "cardIndex": 0,
+        "panelIndex": 1,
+        "card": "A",
+        "view": "순서·자료"
+      },
+      "failures": []
+    },
+    {
+      "name": "critical layout",
+      "ok": true,
+      "width": 1366,
+      "height": 768,
+      "role": "presentation",
+      "theme": "dark",
+      "slide": 25,
+      "state": {
+        "cardIndex": 0,
+        "panelIndex": 1,
+        "card": "A",
+        "view": "순서·자료",
+        "expandedFolders": true
+      },
+      "failures": []
+    },
+    {
+      "name": "critical layout",
+      "ok": true,
+      "width": 1366,
+      "height": 768,
+      "role": "presentation",
+      "theme": "dark",
+      "slide": 25,
+      "state": {
+        "cardIndex": 0,
+        "panelIndex": 2,
+        "card": "A",
+        "view": "확인"
+      },
+      "failures": []
+    },
+    {
+      "name": "critical layout",
+      "ok": true,
+      "width": 1366,
+      "height": 768,
+      "role": "presentation",
+      "theme": "dark",
+      "slide": 25,
+      "state": {
+        "cardIndex": 1,
+        "panelIndex": 1,
+        "card": "B",
+        "view": "순서·자료"
+      },
+      "failures": []
+    },
+    {
+      "name": "critical layout",
+      "ok": true,
+      "width": 1366,
+      "height": 768,
+      "role": "presentation",
+      "theme": "dark",
+      "slide": 25,
+      "state": {
+        "cardIndex": 1,
+        "panelIndex": 1,
+        "card": "B",
+        "view": "순서·자료",
+        "expandedFolders": true
+      },
+      "failures": []
+    },
+    {
+      "name": "critical layout",
+      "ok": true,
+      "width": 1366,
+      "height": 768,
+      "role": "presentation",
+      "theme": "dark",
+      "slide": 25,
+      "state": {
+        "cardIndex": 1,
+        "panelIndex": 2,
+        "card": "B",
+        "view": "확인"
+      },
+      "failures": []
+    },
+    {
+      "name": "critical layout",
+      "ok": true,
+      "width": 1366,
+      "height": 768,
+      "role": "presentation",
+      "theme": "dark",
+      "slide": 29,
+      "state": "initial",
+      "failures": []
+    },
+    {
+      "name": "critical layout",
+      "ok": true,
+      "width": 1366,
+      "height": 768,
+      "role": "presentation",
+      "theme": "dark",
+      "slide": 30,
+      "state": "initial",
+      "failures": []
+    },
+    {
+      "name": "critical layout",
+      "ok": true,
+      "width": 1366,
+      "height": 768,
+      "role": "presentation",
+      "theme": "dark",
+      "slide": 30,
+      "state": {
+        "cardIndex": 0,
+        "panelIndex": 1,
+        "card": "skill",
+        "view": "순서·자료"
+      },
+      "failures": []
+    },
+    {
+      "name": "critical layout",
+      "ok": true,
+      "width": 1366,
+      "height": 768,
+      "role": "presentation",
+      "theme": "dark",
+      "slide": 30,
+      "state": {
+        "cardIndex": 0,
+        "panelIndex": 1,
+        "card": "skill",
+        "view": "순서·자료",
+        "expandedFolders": true
+      },
+      "failures": []
+    },
+    {
+      "name": "critical layout",
+      "ok": true,
+      "width": 1366,
+      "height": 768,
+      "role": "presentation",
+      "theme": "dark",
+      "slide": 30,
+      "state": {
+        "cardIndex": 0,
+        "panelIndex": 2,
+        "card": "skill",
+        "view": "확인"
+      },
+      "failures": []
+    },
+    {
+      "name": "critical layout",
+      "ok": true,
+      "width": 1366,
+      "height": 768,
+      "role": "presentation",
+      "theme": "dark",
+      "slide": 30,
+      "state": {
+        "cardIndex": 1,
+        "panelIndex": 1,
+        "card": "skill-survey",
+        "view": "순서·자료"
+      },
+      "failures": []
+    },
+    {
+      "name": "critical layout",
+      "ok": true,
+      "width": 1366,
+      "height": 768,
+      "role": "presentation",
+      "theme": "dark",
+      "slide": 30,
+      "state": {
+        "cardIndex": 1,
+        "panelIndex": 1,
+        "card": "skill-survey",
+        "view": "순서·자료",
+        "expandedFolders": true
+      },
+      "failures": []
+    },
+    {
+      "name": "critical layout",
+      "ok": true,
+      "width": 1366,
+      "height": 768,
+      "role": "presentation",
+      "theme": "dark",
+      "slide": 30,
+      "state": {
+        "cardIndex": 1,
+        "panelIndex": 2,
+        "card": "skill-survey",
+        "view": "확인"
+      },
+      "failures": []
+    },
+    {
+      "name": "critical layout",
+      "ok": true,
+      "width": 1366,
+      "height": 768,
+      "role": "presentation",
+      "theme": "dark",
+      "slide": 32,
+      "state": "initial",
+      "failures": []
+    },
+    {
+      "name": "critical layout",
+      "ok": true,
+      "width": 1366,
+      "height": 768,
+      "role": "presentation",
+      "theme": "dark",
+      "slide": 33,
+      "state": "initial",
+      "failures": []
+    },
+    {
+      "name": "critical layout",
+      "ok": true,
+      "width": 1366,
+      "height": 768,
+      "role": "presentation",
+      "theme": "dark",
+      "slide": 33,
+      "state": {
+        "cardIndex": 0,
+        "panelIndex": 1,
+        "card": "E1",
+        "view": "순서·자료"
+      },
+      "failures": []
+    },
+    {
+      "name": "critical layout",
+      "ok": true,
+      "width": 1366,
+      "height": 768,
+      "role": "presentation",
+      "theme": "dark",
+      "slide": 33,
+      "state": {
+        "cardIndex": 0,
+        "panelIndex": 1,
+        "card": "E1",
+        "view": "순서·자료",
+        "expandedFolders": true
+      },
+      "failures": []
+    },
+    {
+      "name": "critical layout",
+      "ok": true,
+      "width": 1366,
+      "height": 768,
+      "role": "presentation",
+      "theme": "dark",
+      "slide": 33,
+      "state": {
+        "cardIndex": 0,
+        "panelIndex": 2,
+        "card": "E1",
+        "view": "확인"
+      },
+      "failures": []
+    },
+    {
+      "name": "critical layout",
+      "ok": true,
+      "width": 1366,
+      "height": 768,
+      "role": "presentation",
+      "theme": "dark",
+      "slide": 33,
+      "state": {
+        "cardIndex": 1,
+        "panelIndex": 1,
+        "card": "M1",
+        "view": "순서·자료"
+      },
+      "failures": []
+    },
+    {
+      "name": "critical layout",
+      "ok": true,
+      "width": 1366,
+      "height": 768,
+      "role": "presentation",
+      "theme": "dark",
+      "slide": 33,
+      "state": {
+        "cardIndex": 1,
+        "panelIndex": 1,
+        "card": "M1",
+        "view": "순서·자료",
+        "expandedFolders": true
+      },
+      "failures": []
+    },
+    {
+      "name": "critical layout",
+      "ok": true,
+      "width": 1366,
+      "height": 768,
+      "role": "presentation",
+      "theme": "dark",
+      "slide": 33,
+      "state": {
+        "cardIndex": 1,
+        "panelIndex": 2,
+        "card": "M1",
+        "view": "확인"
+      },
+      "failures": []
+    },
+    {
+      "name": "critical layout",
+      "ok": true,
+      "width": 1366,
+      "height": 768,
+      "role": "presentation",
+      "theme": "dark",
+      "slide": 26,
+      "state": "concept",
+      "failures": []
+    },
+    {
+      "name": "critical layout",
+      "ok": true,
+      "width": 1366,
+      "height": 768,
+      "role": "presentation",
+      "theme": "dark",
+      "slide": 26,
+      "state": "replay",
+      "failures": []
+    },
+    {
+      "name": "critical layout",
+      "ok": true,
+      "width": 760,
+      "height": 860,
+      "role": "host",
+      "theme": "light",
+      "slide": 21,
+      "state": "initial",
+      "failures": []
+    },
+    {
+      "name": "critical layout",
+      "ok": true,
+      "width": 760,
+      "height": 860,
+      "role": "host",
+      "theme": "light",
+      "slide": 21,
+      "state": {
+        "cardIndex": 0,
+        "panelIndex": 1,
+        "card": "setup",
+        "view": "순서·자료"
+      },
+      "failures": []
+    },
+    {
+      "name": "critical layout",
+      "ok": true,
+      "width": 760,
+      "height": 860,
+      "role": "host",
+      "theme": "light",
+      "slide": 21,
+      "state": {
+        "cardIndex": 0,
+        "panelIndex": 1,
+        "card": "setup",
+        "view": "순서·자료",
+        "expandedFolders": true
+      },
+      "failures": []
+    },
+    {
+      "name": "critical layout",
+      "ok": true,
+      "width": 760,
+      "height": 860,
+      "role": "host",
+      "theme": "light",
+      "slide": 21,
+      "state": {
+        "cardIndex": 0,
+        "panelIndex": 2,
+        "card": "setup",
+        "view": "확인"
+      },
+      "failures": []
+    },
+    {
+      "name": "critical layout",
+      "ok": true,
+      "width": 760,
+      "height": 860,
+      "role": "host",
+      "theme": "light",
+      "slide": 25,
+      "state": "initial",
+      "failures": []
+    },
+    {
+      "name": "critical layout",
+      "ok": true,
+      "width": 760,
+      "height": 860,
+      "role": "host",
+      "theme": "light",
+      "slide": 25,
+      "state": {
+        "cardIndex": 0,
+        "panelIndex": 1,
+        "card": "A",
+        "view": "순서·자료"
+      },
+      "failures": []
+    },
+    {
+      "name": "critical layout",
+      "ok": true,
+      "width": 760,
+      "height": 860,
+      "role": "host",
+      "theme": "light",
+      "slide": 25,
+      "state": {
+        "cardIndex": 0,
+        "panelIndex": 1,
+        "card": "A",
+        "view": "순서·자료",
+        "expandedFolders": true
+      },
+      "failures": []
+    },
+    {
+      "name": "critical layout",
+      "ok": true,
+      "width": 760,
+      "height": 860,
+      "role": "host",
+      "theme": "light",
+      "slide": 25,
+      "state": {
+        "cardIndex": 0,
+        "panelIndex": 2,
+        "card": "A",
+        "view": "확인"
+      },
+      "failures": []
+    },
+    {
+      "name": "critical layout",
+      "ok": true,
+      "width": 760,
+      "height": 860,
+      "role": "host",
+      "theme": "light",
+      "slide": 25,
+      "state": {
+        "cardIndex": 1,
+        "panelIndex": 1,
+        "card": "B",
+        "view": "순서·자료"
+      },
+      "failures": []
+    },
+    {
+      "name": "critical layout",
+      "ok": true,
+      "width": 760,
+      "height": 860,
+      "role": "host",
+      "theme": "light",
+      "slide": 25,
+      "state": {
+        "cardIndex": 1,
+        "panelIndex": 1,
+        "card": "B",
+        "view": "순서·자료",
+        "expandedFolders": true
+      },
+      "failures": []
+    },
+    {
+      "name": "critical layout",
+      "ok": true,
+      "width": 760,
+      "height": 860,
+      "role": "host",
+      "theme": "light",
+      "slide": 25,
+      "state": {
+        "cardIndex": 1,
+        "panelIndex": 2,
+        "card": "B",
+        "view": "확인"
+      },
+      "failures": []
+    },
+    {
+      "name": "critical layout",
+      "ok": true,
+      "width": 760,
+      "height": 860,
+      "role": "host",
+      "theme": "light",
+      "slide": 29,
+      "state": "initial",
+      "failures": []
+    },
+    {
+      "name": "critical layout",
+      "ok": true,
+      "width": 760,
+      "height": 860,
+      "role": "host",
+      "theme": "light",
+      "slide": 30,
+      "state": "initial",
+      "failures": []
+    },
+    {
+      "name": "critical layout",
+      "ok": true,
+      "width": 760,
+      "height": 860,
+      "role": "host",
+      "theme": "light",
+      "slide": 30,
+      "state": {
+        "cardIndex": 0,
+        "panelIndex": 1,
+        "card": "skill",
+        "view": "순서·자료"
+      },
+      "failures": []
+    },
+    {
+      "name": "critical layout",
+      "ok": true,
+      "width": 760,
+      "height": 860,
+      "role": "host",
+      "theme": "light",
+      "slide": 30,
+      "state": {
+        "cardIndex": 0,
+        "panelIndex": 1,
+        "card": "skill",
+        "view": "순서·자료",
+        "expandedFolders": true
+      },
+      "failures": []
+    },
+    {
+      "name": "critical layout",
+      "ok": true,
+      "width": 760,
+      "height": 860,
+      "role": "host",
+      "theme": "light",
+      "slide": 30,
+      "state": {
+        "cardIndex": 0,
+        "panelIndex": 2,
+        "card": "skill",
+        "view": "확인"
+      },
+      "failures": []
+    },
+    {
+      "name": "critical layout",
+      "ok": true,
+      "width": 760,
+      "height": 860,
+      "role": "host",
+      "theme": "light",
+      "slide": 30,
+      "state": {
+        "cardIndex": 1,
+        "panelIndex": 1,
+        "card": "skill-survey",
+        "view": "순서·자료"
+      },
+      "failures": []
+    },
+    {
+      "name": "critical layout",
+      "ok": true,
+      "width": 760,
+      "height": 860,
+      "role": "host",
+      "theme": "light",
+      "slide": 30,
+      "state": {
+        "cardIndex": 1,
+        "panelIndex": 1,
+        "card": "skill-survey",
+        "view": "순서·자료",
+        "expandedFolders": true
+      },
+      "failures": []
+    },
+    {
+      "name": "critical layout",
+      "ok": true,
+      "width": 760,
+      "height": 860,
+      "role": "host",
+      "theme": "light",
+      "slide": 30,
+      "state": {
+        "cardIndex": 1,
+        "panelIndex": 2,
+        "card": "skill-survey",
+        "view": "확인"
+      },
+      "failures": []
+    },
+    {
+      "name": "critical layout",
+      "ok": true,
+      "width": 760,
+      "height": 860,
+      "role": "host",
+      "theme": "light",
+      "slide": 32,
+      "state": "initial",
+      "failures": []
+    },
+    {
+      "name": "critical layout",
+      "ok": true,
+      "width": 760,
+      "height": 860,
+      "role": "host",
+      "theme": "light",
+      "slide": 33,
+      "state": "initial",
+      "failures": []
+    },
+    {
+      "name": "critical layout",
+      "ok": true,
+      "width": 760,
+      "height": 860,
+      "role": "host",
+      "theme": "light",
+      "slide": 33,
+      "state": {
+        "cardIndex": 0,
+        "panelIndex": 1,
+        "card": "E1",
+        "view": "순서·자료"
+      },
+      "failures": []
+    },
+    {
+      "name": "critical layout",
+      "ok": true,
+      "width": 760,
+      "height": 860,
+      "role": "host",
+      "theme": "light",
+      "slide": 33,
+      "state": {
+        "cardIndex": 0,
+        "panelIndex": 1,
+        "card": "E1",
+        "view": "순서·자료",
+        "expandedFolders": true
+      },
+      "failures": []
+    },
+    {
+      "name": "critical layout",
+      "ok": true,
+      "width": 760,
+      "height": 860,
+      "role": "host",
+      "theme": "light",
+      "slide": 33,
+      "state": {
+        "cardIndex": 0,
+        "panelIndex": 2,
+        "card": "E1",
+        "view": "확인"
+      },
+      "failures": []
+    },
+    {
+      "name": "critical layout",
+      "ok": true,
+      "width": 760,
+      "height": 860,
+      "role": "host",
+      "theme": "light",
+      "slide": 33,
+      "state": {
+        "cardIndex": 1,
+        "panelIndex": 1,
+        "card": "M1",
+        "view": "순서·자료"
+      },
+      "failures": []
+    },
+    {
+      "name": "critical layout",
+      "ok": true,
+      "width": 760,
+      "height": 860,
+      "role": "host",
+      "theme": "light",
+      "slide": 33,
+      "state": {
+        "cardIndex": 1,
+        "panelIndex": 1,
+        "card": "M1",
+        "view": "순서·자료",
+        "expandedFolders": true
+      },
+      "failures": []
+    },
+    {
+      "name": "critical layout",
+      "ok": true,
+      "width": 760,
+      "height": 860,
+      "role": "host",
+      "theme": "light",
+      "slide": 33,
+      "state": {
+        "cardIndex": 1,
+        "panelIndex": 2,
+        "card": "M1",
+        "view": "확인"
+      },
+      "failures": []
+    },
+    {
+      "name": "critical layout",
+      "ok": true,
+      "width": 760,
+      "height": 860,
+      "role": "host",
+      "theme": "light",
+      "slide": 26,
+      "state": "concept",
+      "failures": []
+    },
+    {
+      "name": "critical layout",
+      "ok": true,
+      "width": 760,
+      "height": 860,
+      "role": "host",
+      "theme": "light",
+      "slide": 26,
+      "state": "replay",
+      "failures": []
+    },
+    {
+      "name": "critical layout",
+      "ok": true,
+      "width": 760,
+      "height": 860,
+      "role": "host",
+      "theme": "dark",
+      "slide": 21,
+      "state": "initial",
+      "failures": []
+    },
+    {
+      "name": "critical layout",
+      "ok": true,
+      "width": 760,
+      "height": 860,
+      "role": "host",
+      "theme": "dark",
+      "slide": 21,
+      "state": {
+        "cardIndex": 0,
+        "panelIndex": 1,
+        "card": "setup",
+        "view": "순서·자료"
+      },
+      "failures": []
+    },
+    {
+      "name": "critical layout",
+      "ok": true,
+      "width": 760,
+      "height": 860,
+      "role": "host",
+      "theme": "dark",
+      "slide": 21,
+      "state": {
+        "cardIndex": 0,
+        "panelIndex": 1,
+        "card": "setup",
+        "view": "순서·자료",
+        "expandedFolders": true
+      },
+      "failures": []
+    },
+    {
+      "name": "critical layout",
+      "ok": true,
+      "width": 760,
+      "height": 860,
+      "role": "host",
+      "theme": "dark",
+      "slide": 21,
+      "state": {
+        "cardIndex": 0,
+        "panelIndex": 2,
+        "card": "setup",
+        "view": "확인"
+      },
+      "failures": []
+    },
+    {
+      "name": "critical layout",
+      "ok": true,
+      "width": 760,
+      "height": 860,
+      "role": "host",
+      "theme": "dark",
+      "slide": 25,
+      "state": "initial",
+      "failures": []
+    },
+    {
+      "name": "critical layout",
+      "ok": true,
+      "width": 760,
+      "height": 860,
+      "role": "host",
+      "theme": "dark",
+      "slide": 25,
+      "state": {
+        "cardIndex": 0,
+        "panelIndex": 1,
+        "card": "A",
+        "view": "순서·자료"
+      },
+      "failures": []
+    },
+    {
+      "name": "critical layout",
+      "ok": true,
+      "width": 760,
+      "height": 860,
+      "role": "host",
+      "theme": "dark",
+      "slide": 25,
+      "state": {
+        "cardIndex": 0,
+        "panelIndex": 1,
+        "card": "A",
+        "view": "순서·자료",
+        "expandedFolders": true
+      },
+      "failures": []
+    },
+    {
+      "name": "critical layout",
+      "ok": true,
+      "width": 760,
+      "height": 860,
+      "role": "host",
+      "theme": "dark",
+      "slide": 25,
+      "state": {
+        "cardIndex": 0,
+        "panelIndex": 2,
+        "card": "A",
+        "view": "확인"
+      },
+      "failures": []
+    },
+    {
+      "name": "critical layout",
+      "ok": true,
+      "width": 760,
+      "height": 860,
+      "role": "host",
+      "theme": "dark",
+      "slide": 25,
+      "state": {
+        "cardIndex": 1,
+        "panelIndex": 1,
+        "card": "B",
+        "view": "순서·자료"
+      },
+      "failures": []
+    },
+    {
+      "name": "critical layout",
+      "ok": true,
+      "width": 760,
+      "height": 860,
+      "role": "host",
+      "theme": "dark",
+      "slide": 25,
+      "state": {
+        "cardIndex": 1,
+        "panelIndex": 1,
+        "card": "B",
+        "view": "순서·자료",
+        "expandedFolders": true
+      },
+      "failures": []
+    },
+    {
+      "name": "critical layout",
+      "ok": true,
+      "width": 760,
+      "height": 860,
+      "role": "host",
+      "theme": "dark",
+      "slide": 25,
+      "state": {
+        "cardIndex": 1,
+        "panelIndex": 2,
+        "card": "B",
+        "view": "확인"
+      },
+      "failures": []
+    },
+    {
+      "name": "critical layout",
+      "ok": true,
+      "width": 760,
+      "height": 860,
+      "role": "host",
+      "theme": "dark",
+      "slide": 29,
+      "state": "initial",
+      "failures": []
+    },
+    {
+      "name": "critical layout",
+      "ok": true,
+      "width": 760,
+      "height": 860,
+      "role": "host",
+      "theme": "dark",
+      "slide": 30,
+      "state": "initial",
+      "failures": []
+    },
+    {
+      "name": "critical layout",
+      "ok": true,
+      "width": 760,
+      "height": 860,
+      "role": "host",
+      "theme": "dark",
+      "slide": 30,
+      "state": {
+        "cardIndex": 0,
+        "panelIndex": 1,
+        "card": "skill",
+        "view": "순서·자료"
+      },
+      "failures": []
+    },
+    {
+      "name": "critical layout",
+      "ok": true,
+      "width": 760,
+      "height": 860,
+      "role": "host",
+      "theme": "dark",
+      "slide": 30,
+      "state": {
+        "cardIndex": 0,
+        "panelIndex": 1,
+        "card": "skill",
+        "view": "순서·자료",
+        "expandedFolders": true
+      },
+      "failures": []
+    },
+    {
+      "name": "critical layout",
+      "ok": true,
+      "width": 760,
+      "height": 860,
+      "role": "host",
+      "theme": "dark",
+      "slide": 30,
+      "state": {
+        "cardIndex": 0,
+        "panelIndex": 2,
+        "card": "skill",
+        "view": "확인"
+      },
+      "failures": []
+    },
+    {
+      "name": "critical layout",
+      "ok": true,
+      "width": 760,
+      "height": 860,
+      "role": "host",
+      "theme": "dark",
+      "slide": 30,
+      "state": {
+        "cardIndex": 1,
+        "panelIndex": 1,
+        "card": "skill-survey",
+        "view": "순서·자료"
+      },
+      "failures": []
+    },
+    {
+      "name": "critical layout",
+      "ok": true,
+      "width": 760,
+      "height": 860,
+      "role": "host",
+      "theme": "dark",
+      "slide": 30,
+      "state": {
+        "cardIndex": 1,
+        "panelIndex": 1,
+        "card": "skill-survey",
+        "view": "순서·자료",
+        "expandedFolders": true
+      },
+      "failures": []
+    },
+    {
+      "name": "critical layout",
+      "ok": true,
+      "width": 760,
+      "height": 860,
+      "role": "host",
+      "theme": "dark",
+      "slide": 30,
+      "state": {
+        "cardIndex": 1,
+        "panelIndex": 2,
+        "card": "skill-survey",
+        "view": "확인"
+      },
+      "failures": []
+    },
+    {
+      "name": "critical layout",
+      "ok": true,
+      "width": 760,
+      "height": 860,
+      "role": "host",
+      "theme": "dark",
+      "slide": 32,
+      "state": "initial",
+      "failures": []
+    },
+    {
+      "name": "critical layout",
+      "ok": true,
+      "width": 760,
+      "height": 860,
+      "role": "host",
+      "theme": "dark",
+      "slide": 33,
+      "state": "initial",
+      "failures": []
+    },
+    {
+      "name": "critical layout",
+      "ok": true,
+      "width": 760,
+      "height": 860,
+      "role": "host",
+      "theme": "dark",
+      "slide": 33,
+      "state": {
+        "cardIndex": 0,
+        "panelIndex": 1,
+        "card": "E1",
+        "view": "순서·자료"
+      },
+      "failures": []
+    },
+    {
+      "name": "critical layout",
+      "ok": true,
+      "width": 760,
+      "height": 860,
+      "role": "host",
+      "theme": "dark",
+      "slide": 33,
+      "state": {
+        "cardIndex": 0,
+        "panelIndex": 1,
+        "card": "E1",
+        "view": "순서·자료",
+        "expandedFolders": true
+      },
+      "failures": []
+    },
+    {
+      "name": "critical layout",
+      "ok": true,
+      "width": 760,
+      "height": 860,
+      "role": "host",
+      "theme": "dark",
+      "slide": 33,
+      "state": {
+        "cardIndex": 0,
+        "panelIndex": 2,
+        "card": "E1",
+        "view": "확인"
+      },
+      "failures": []
+    },
+    {
+      "name": "critical layout",
+      "ok": true,
+      "width": 760,
+      "height": 860,
+      "role": "host",
+      "theme": "dark",
+      "slide": 33,
+      "state": {
+        "cardIndex": 1,
+        "panelIndex": 1,
+        "card": "M1",
+        "view": "순서·자료"
+      },
+      "failures": []
+    },
+    {
+      "name": "critical layout",
+      "ok": true,
+      "width": 760,
+      "height": 860,
+      "role": "host",
+      "theme": "dark",
+      "slide": 33,
+      "state": {
+        "cardIndex": 1,
+        "panelIndex": 1,
+        "card": "M1",
+        "view": "순서·자료",
+        "expandedFolders": true
+      },
+      "failures": []
+    },
+    {
+      "name": "critical layout",
+      "ok": true,
+      "width": 760,
+      "height": 860,
+      "role": "host",
+      "theme": "dark",
+      "slide": 33,
+      "state": {
+        "cardIndex": 1,
+        "panelIndex": 2,
+        "card": "M1",
+        "view": "확인"
+      },
+      "failures": []
+    },
+    {
+      "name": "critical layout",
+      "ok": true,
+      "width": 760,
+      "height": 860,
+      "role": "host",
+      "theme": "dark",
+      "slide": 26,
+      "state": "concept",
+      "failures": []
+    },
+    {
+      "name": "critical layout",
+      "ok": true,
+      "width": 760,
+      "height": 860,
+      "role": "host",
+      "theme": "dark",
+      "slide": 26,
+      "state": "replay",
+      "failures": []
+    },
+    {
+      "name": "critical layout",
+      "ok": true,
+      "width": 390,
+      "height": 844,
+      "role": "student",
+      "theme": "light",
+      "slide": 21,
+      "state": "initial",
+      "failures": []
+    },
+    {
+      "name": "critical layout",
+      "ok": true,
+      "width": 390,
+      "height": 844,
+      "role": "student",
+      "theme": "light",
+      "slide": 21,
+      "state": {
+        "cardIndex": 0,
+        "panelIndex": 1,
+        "card": "setup",
+        "view": "순서·자료"
+      },
+      "failures": []
+    },
+    {
+      "name": "critical layout",
+      "ok": true,
+      "width": 390,
+      "height": 844,
+      "role": "student",
+      "theme": "light",
+      "slide": 21,
+      "state": {
+        "cardIndex": 0,
+        "panelIndex": 1,
+        "card": "setup",
+        "view": "순서·자료",
+        "expandedFolders": true
+      },
+      "failures": []
+    },
+    {
+      "name": "critical layout",
+      "ok": true,
+      "width": 390,
+      "height": 844,
+      "role": "student",
+      "theme": "light",
+      "slide": 21,
+      "state": {
+        "cardIndex": 0,
+        "panelIndex": 2,
+        "card": "setup",
+        "view": "확인"
+      },
+      "failures": []
+    },
+    {
+      "name": "critical layout",
+      "ok": true,
+      "width": 390,
+      "height": 844,
+      "role": "student",
+      "theme": "light",
+      "slide": 25,
+      "state": "initial",
+      "failures": []
+    },
+    {
+      "name": "critical layout",
+      "ok": true,
+      "width": 390,
+      "height": 844,
+      "role": "student",
+      "theme": "light",
+      "slide": 25,
+      "state": {
+        "cardIndex": 0,
+        "panelIndex": 1,
+        "card": "A",
+        "view": "순서·자료"
+      },
+      "failures": []
+    },
+    {
+      "name": "critical layout",
+      "ok": true,
+      "width": 390,
+      "height": 844,
+      "role": "student",
+      "theme": "light",
+      "slide": 25,
+      "state": {
+        "cardIndex": 0,
+        "panelIndex": 1,
+        "card": "A",
+        "view": "순서·자료",
+        "expandedFolders": true
+      },
+      "failures": []
+    },
+    {
+      "name": "critical layout",
+      "ok": true,
+      "width": 390,
+      "height": 844,
+      "role": "student",
+      "theme": "light",
+      "slide": 25,
+      "state": {
+        "cardIndex": 0,
+        "panelIndex": 2,
+        "card": "A",
+        "view": "확인"
+      },
+      "failures": []
+    },
+    {
+      "name": "critical layout",
+      "ok": true,
+      "width": 390,
+      "height": 844,
+      "role": "student",
+      "theme": "light",
+      "slide": 25,
+      "state": {
+        "cardIndex": 1,
+        "panelIndex": 1,
+        "card": "B",
+        "view": "순서·자료"
+      },
+      "failures": []
+    },
+    {
+      "name": "critical layout",
+      "ok": true,
+      "width": 390,
+      "height": 844,
+      "role": "student",
+      "theme": "light",
+      "slide": 25,
+      "state": {
+        "cardIndex": 1,
+        "panelIndex": 1,
+        "card": "B",
+        "view": "순서·자료",
+        "expandedFolders": true
+      },
+      "failures": []
+    },
+    {
+      "name": "critical layout",
+      "ok": true,
+      "width": 390,
+      "height": 844,
+      "role": "student",
+      "theme": "light",
+      "slide": 25,
+      "state": {
+        "cardIndex": 1,
+        "panelIndex": 2,
+        "card": "B",
+        "view": "확인"
+      },
+      "failures": []
+    },
+    {
+      "name": "critical layout",
+      "ok": true,
+      "width": 390,
+      "height": 844,
+      "role": "student",
+      "theme": "light",
+      "slide": 29,
+      "state": "initial",
+      "failures": []
+    },
+    {
+      "name": "critical layout",
+      "ok": true,
+      "width": 390,
+      "height": 844,
+      "role": "student",
+      "theme": "light",
+      "slide": 30,
+      "state": "initial",
+      "failures": []
+    },
+    {
+      "name": "critical layout",
+      "ok": true,
+      "width": 390,
+      "height": 844,
+      "role": "student",
+      "theme": "light",
+      "slide": 30,
+      "state": {
+        "cardIndex": 0,
+        "panelIndex": 1,
+        "card": "skill",
+        "view": "순서·자료"
+      },
+      "failures": []
+    },
+    {
+      "name": "critical layout",
+      "ok": true,
+      "width": 390,
+      "height": 844,
+      "role": "student",
+      "theme": "light",
+      "slide": 30,
+      "state": {
+        "cardIndex": 0,
+        "panelIndex": 1,
+        "card": "skill",
+        "view": "순서·자료",
+        "expandedFolders": true
+      },
+      "failures": []
+    },
+    {
+      "name": "critical layout",
+      "ok": true,
+      "width": 390,
+      "height": 844,
+      "role": "student",
+      "theme": "light",
+      "slide": 30,
+      "state": {
+        "cardIndex": 0,
+        "panelIndex": 2,
+        "card": "skill",
+        "view": "확인"
+      },
+      "failures": []
+    },
+    {
+      "name": "critical layout",
+      "ok": true,
+      "width": 390,
+      "height": 844,
+      "role": "student",
+      "theme": "light",
+      "slide": 30,
+      "state": {
+        "cardIndex": 1,
+        "panelIndex": 1,
+        "card": "skill-survey",
+        "view": "순서·자료"
+      },
+      "failures": []
+    },
+    {
+      "name": "critical layout",
+      "ok": true,
+      "width": 390,
+      "height": 844,
+      "role": "student",
+      "theme": "light",
+      "slide": 30,
+      "state": {
+        "cardIndex": 1,
+        "panelIndex": 1,
+        "card": "skill-survey",
+        "view": "순서·자료",
+        "expandedFolders": true
+      },
+      "failures": []
+    },
+    {
+      "name": "critical layout",
+      "ok": true,
+      "width": 390,
+      "height": 844,
+      "role": "student",
+      "theme": "light",
+      "slide": 30,
+      "state": {
+        "cardIndex": 1,
+        "panelIndex": 2,
+        "card": "skill-survey",
+        "view": "확인"
+      },
+      "failures": []
+    },
+    {
+      "name": "critical layout",
+      "ok": true,
+      "width": 390,
+      "height": 844,
+      "role": "student",
+      "theme": "light",
+      "slide": 32,
+      "state": "initial",
+      "failures": []
+    },
+    {
+      "name": "critical layout",
+      "ok": true,
+      "width": 390,
+      "height": 844,
+      "role": "student",
+      "theme": "light",
+      "slide": 33,
+      "state": "initial",
+      "failures": []
+    },
+    {
+      "name": "critical layout",
+      "ok": true,
+      "width": 390,
+      "height": 844,
+      "role": "student",
+      "theme": "light",
+      "slide": 33,
+      "state": {
+        "cardIndex": 0,
+        "panelIndex": 1,
+        "card": "E1",
+        "view": "순서·자료"
+      },
+      "failures": []
+    },
+    {
+      "name": "critical layout",
+      "ok": true,
+      "width": 390,
+      "height": 844,
+      "role": "student",
+      "theme": "light",
+      "slide": 33,
+      "state": {
+        "cardIndex": 0,
+        "panelIndex": 1,
+        "card": "E1",
+        "view": "순서·자료",
+        "expandedFolders": true
+      },
+      "failures": []
+    },
+    {
+      "name": "critical layout",
+      "ok": true,
+      "width": 390,
+      "height": 844,
+      "role": "student",
+      "theme": "light",
+      "slide": 33,
+      "state": {
+        "cardIndex": 0,
+        "panelIndex": 2,
+        "card": "E1",
+        "view": "확인"
+      },
+      "failures": []
+    },
+    {
+      "name": "critical layout",
+      "ok": true,
+      "width": 390,
+      "height": 844,
+      "role": "student",
+      "theme": "light",
+      "slide": 33,
+      "state": {
+        "cardIndex": 1,
+        "panelIndex": 1,
+        "card": "M1",
+        "view": "순서·자료"
+      },
+      "failures": []
+    },
+    {
+      "name": "critical layout",
+      "ok": true,
+      "width": 390,
+      "height": 844,
+      "role": "student",
+      "theme": "light",
+      "slide": 33,
+      "state": {
+        "cardIndex": 1,
+        "panelIndex": 1,
+        "card": "M1",
+        "view": "순서·자료",
+        "expandedFolders": true
+      },
+      "failures": []
+    },
+    {
+      "name": "critical layout",
+      "ok": true,
+      "width": 390,
+      "height": 844,
+      "role": "student",
+      "theme": "light",
+      "slide": 33,
+      "state": {
+        "cardIndex": 1,
+        "panelIndex": 2,
+        "card": "M1",
+        "view": "확인"
+      },
+      "failures": []
+    },
+    {
+      "name": "critical layout",
+      "ok": true,
+      "width": 390,
+      "height": 844,
+      "role": "student",
+      "theme": "light",
+      "slide": 26,
+      "state": "concept",
+      "failures": []
+    },
+    {
+      "name": "critical layout",
+      "ok": true,
+      "width": 390,
+      "height": 844,
+      "role": "student",
+      "theme": "light",
+      "slide": 26,
+      "state": "replay",
+      "failures": []
+    },
+    {
+      "name": "critical layout",
+      "ok": true,
+      "width": 390,
+      "height": 844,
+      "role": "student",
+      "theme": "dark",
+      "slide": 21,
+      "state": "initial",
+      "failures": []
+    },
+    {
+      "name": "critical layout",
+      "ok": true,
+      "width": 390,
+      "height": 844,
+      "role": "student",
+      "theme": "dark",
+      "slide": 21,
+      "state": {
+        "cardIndex": 0,
+        "panelIndex": 1,
+        "card": "setup",
+        "view": "순서·자료"
+      },
+      "failures": []
+    },
+    {
+      "name": "critical layout",
+      "ok": true,
+      "width": 390,
+      "height": 844,
+      "role": "student",
+      "theme": "dark",
+      "slide": 21,
+      "state": {
+        "cardIndex": 0,
+        "panelIndex": 1,
+        "card": "setup",
+        "view": "순서·자료",
+        "expandedFolders": true
+      },
+      "failures": []
+    },
+    {
+      "name": "critical layout",
+      "ok": true,
+      "width": 390,
+      "height": 844,
+      "role": "student",
+      "theme": "dark",
+      "slide": 21,
+      "state": {
+        "cardIndex": 0,
+        "panelIndex": 2,
+        "card": "setup",
+        "view": "확인"
+      },
+      "failures": []
+    },
+    {
+      "name": "critical layout",
+      "ok": true,
+      "width": 390,
+      "height": 844,
+      "role": "student",
+      "theme": "dark",
+      "slide": 25,
+      "state": "initial",
+      "failures": []
+    },
+    {
+      "name": "critical layout",
+      "ok": true,
+      "width": 390,
+      "height": 844,
+      "role": "student",
+      "theme": "dark",
+      "slide": 25,
+      "state": {
+        "cardIndex": 0,
+        "panelIndex": 1,
+        "card": "A",
+        "view": "순서·자료"
+      },
+      "failures": []
+    },
+    {
+      "name": "critical layout",
+      "ok": true,
+      "width": 390,
+      "height": 844,
+      "role": "student",
+      "theme": "dark",
+      "slide": 25,
+      "state": {
+        "cardIndex": 0,
+        "panelIndex": 1,
+        "card": "A",
+        "view": "순서·자료",
+        "expandedFolders": true
+      },
+      "failures": []
+    },
+    {
+      "name": "critical layout",
+      "ok": true,
+      "width": 390,
+      "height": 844,
+      "role": "student",
+      "theme": "dark",
+      "slide": 25,
+      "state": {
+        "cardIndex": 0,
+        "panelIndex": 2,
+        "card": "A",
+        "view": "확인"
+      },
+      "failures": []
+    },
+    {
+      "name": "critical layout",
+      "ok": true,
+      "width": 390,
+      "height": 844,
+      "role": "student",
+      "theme": "dark",
+      "slide": 25,
+      "state": {
+        "cardIndex": 1,
+        "panelIndex": 1,
+        "card": "B",
+        "view": "순서·자료"
+      },
+      "failures": []
+    },
+    {
+      "name": "critical layout",
+      "ok": true,
+      "width": 390,
+      "height": 844,
+      "role": "student",
+      "theme": "dark",
+      "slide": 25,
+      "state": {
+        "cardIndex": 1,
+        "panelIndex": 1,
+        "card": "B",
+        "view": "순서·자료",
+        "expandedFolders": true
+      },
+      "failures": []
+    },
+    {
+      "name": "critical layout",
+      "ok": true,
+      "width": 390,
+      "height": 844,
+      "role": "student",
+      "theme": "dark",
+      "slide": 25,
+      "state": {
+        "cardIndex": 1,
+        "panelIndex": 2,
+        "card": "B",
+        "view": "확인"
+      },
+      "failures": []
+    },
+    {
+      "name": "critical layout",
+      "ok": true,
+      "width": 390,
+      "height": 844,
+      "role": "student",
+      "theme": "dark",
+      "slide": 29,
+      "state": "initial",
+      "failures": []
+    },
+    {
+      "name": "critical layout",
+      "ok": true,
+      "width": 390,
+      "height": 844,
+      "role": "student",
+      "theme": "dark",
+      "slide": 30,
+      "state": "initial",
+      "failures": []
+    },
+    {
+      "name": "critical layout",
+      "ok": true,
+      "width": 390,
+      "height": 844,
+      "role": "student",
+      "theme": "dark",
+      "slide": 30,
+      "state": {
+        "cardIndex": 0,
+        "panelIndex": 1,
+        "card": "skill",
+        "view": "순서·자료"
+      },
+      "failures": []
+    },
+    {
+      "name": "critical layout",
+      "ok": true,
+      "width": 390,
+      "height": 844,
+      "role": "student",
+      "theme": "dark",
+      "slide": 30,
+      "state": {
+        "cardIndex": 0,
+        "panelIndex": 1,
+        "card": "skill",
+        "view": "순서·자료",
+        "expandedFolders": true
+      },
+      "failures": []
+    },
+    {
+      "name": "critical layout",
+      "ok": true,
+      "width": 390,
+      "height": 844,
+      "role": "student",
+      "theme": "dark",
+      "slide": 30,
+      "state": {
+        "cardIndex": 0,
+        "panelIndex": 2,
+        "card": "skill",
+        "view": "확인"
+      },
+      "failures": []
+    },
+    {
+      "name": "critical layout",
+      "ok": true,
+      "width": 390,
+      "height": 844,
+      "role": "student",
+      "theme": "dark",
+      "slide": 30,
+      "state": {
+        "cardIndex": 1,
+        "panelIndex": 1,
+        "card": "skill-survey",
+        "view": "순서·자료"
+      },
+      "failures": []
+    },
+    {
+      "name": "critical layout",
+      "ok": true,
+      "width": 390,
+      "height": 844,
+      "role": "student",
+      "theme": "dark",
+      "slide": 30,
+      "state": {
+        "cardIndex": 1,
+        "panelIndex": 1,
+        "card": "skill-survey",
+        "view": "순서·자료",
+        "expandedFolders": true
+      },
+      "failures": []
+    },
+    {
+      "name": "critical layout",
+      "ok": true,
+      "width": 390,
+      "height": 844,
+      "role": "student",
+      "theme": "dark",
+      "slide": 30,
+      "state": {
+        "cardIndex": 1,
+        "panelIndex": 2,
+        "card": "skill-survey",
+        "view": "확인"
+      },
+      "failures": []
+    },
+    {
+      "name": "critical layout",
+      "ok": true,
+      "width": 390,
+      "height": 844,
+      "role": "student",
+      "theme": "dark",
+      "slide": 32,
+      "state": "initial",
+      "failures": []
+    },
+    {
+      "name": "critical layout",
+      "ok": true,
+      "width": 390,
+      "height": 844,
+      "role": "student",
+      "theme": "dark",
+      "slide": 33,
+      "state": "initial",
+      "failures": []
+    },
+    {
+      "name": "critical layout",
+      "ok": true,
+      "width": 390,
+      "height": 844,
+      "role": "student",
+      "theme": "dark",
+      "slide": 33,
+      "state": {
+        "cardIndex": 0,
+        "panelIndex": 1,
+        "card": "E1",
+        "view": "순서·자료"
+      },
+      "failures": []
+    },
+    {
+      "name": "critical layout",
+      "ok": true,
+      "width": 390,
+      "height": 844,
+      "role": "student",
+      "theme": "dark",
+      "slide": 33,
+      "state": {
+        "cardIndex": 0,
+        "panelIndex": 1,
+        "card": "E1",
+        "view": "순서·자료",
+        "expandedFolders": true
+      },
+      "failures": []
+    },
+    {
+      "name": "critical layout",
+      "ok": true,
+      "width": 390,
+      "height": 844,
+      "role": "student",
+      "theme": "dark",
+      "slide": 33,
+      "state": {
+        "cardIndex": 0,
+        "panelIndex": 2,
+        "card": "E1",
+        "view": "확인"
+      },
+      "failures": []
+    },
+    {
+      "name": "critical layout",
+      "ok": true,
+      "width": 390,
+      "height": 844,
+      "role": "student",
+      "theme": "dark",
+      "slide": 33,
+      "state": {
+        "cardIndex": 1,
+        "panelIndex": 1,
+        "card": "M1",
+        "view": "순서·자료"
+      },
+      "failures": []
+    },
+    {
+      "name": "critical layout",
+      "ok": true,
+      "width": 390,
+      "height": 844,
+      "role": "student",
+      "theme": "dark",
+      "slide": 33,
+      "state": {
+        "cardIndex": 1,
+        "panelIndex": 1,
+        "card": "M1",
+        "view": "순서·자료",
+        "expandedFolders": true
+      },
+      "failures": []
+    },
+    {
+      "name": "critical layout",
+      "ok": true,
+      "width": 390,
+      "height": 844,
+      "role": "student",
+      "theme": "dark",
+      "slide": 33,
+      "state": {
+        "cardIndex": 1,
+        "panelIndex": 2,
+        "card": "M1",
+        "view": "확인"
+      },
+      "failures": []
+    },
+    {
+      "name": "critical layout",
+      "ok": true,
+      "width": 390,
+      "height": 844,
+      "role": "student",
+      "theme": "dark",
+      "slide": 26,
+      "state": "concept",
+      "failures": []
+    },
+    {
+      "name": "critical layout",
+      "ok": true,
+      "width": 390,
+      "height": 844,
+      "role": "student",
+      "theme": "dark",
+      "slide": 26,
+      "state": "replay",
+      "failures": []
+    }
+  ],
+  "failures": []
+}

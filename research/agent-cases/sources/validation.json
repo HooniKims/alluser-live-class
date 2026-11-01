@@ -1,0 +1,11 @@
+{
+  "candidate_count": 74,
+  "query_count": 18,
+  "reviewed_segment_count": 18,
+  "complete_metadata_count": 74,
+  "frame_count": 5,
+  "protected_files_unchanged": 71,
+  "missing_local_links": [],
+  "validation": "passed",
+  "scope": "research files and report only; no app exercise runtime validation"
+}

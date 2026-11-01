@@ -1,0 +1,11 @@
+{
+  "at": "2026-10-31T20:27:24.484694+00:00",
+  "branch": "backup",
+  "stagedSecretMatches": 0,
+  "forbiddenStagedPaths": 0,
+  "nonLogDiffCheck": "passed",
+  "rawLogWhitespaceNote": "git diff --check reports only new blank lines at EOF in ten raw capture/build logs. Original bytes are preserved, including archive-receipt hashes. No product or documentation whitespace errors.",
+  "expectedMain": "4c43672908c0658ae5f9ea44a34f3bab1596afe8",
+  "formalScore": 80,
+  "consecutive95": 0
+}

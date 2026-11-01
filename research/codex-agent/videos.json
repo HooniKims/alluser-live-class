@@ -1,0 +1,3936 @@
+{
+  "collected_at": "2026-10-31T15:19:58.545197+00:00",
+  "queries": [
+    {
+      "query_id": "Q01",
+      "query": "코덱스 에이전트 만들기",
+      "searched_at": "2026-10-31T15:19:54.130164+00:00",
+      "method": "yt-dlp ytsearch5 flat-playlist",
+      "returncode": 0,
+      "error": ""
+    },
+    {
+      "query_id": "Q02",
+      "query": "Codex 앱 비개발자",
+      "searched_at": "2026-10-31T15:19:54.360157+00:00",
+      "method": "yt-dlp ytsearch5 flat-playlist",
+      "returncode": 0,
+      "error": ""
+    },
+    {
+      "query_id": "Q03",
+      "query": "AGENTS.md 업무 자동화",
+      "searched_at": "2026-10-31T15:19:54.185823+00:00",
+      "method": "yt-dlp ytsearch5 flat-playlist",
+      "returncode": 0,
+      "error": ""
+    },
+    {
+      "query_id": "Q04",
+      "query": "Codex skills 만들기",
+      "searched_at": "2026-10-31T15:19:55.561042+00:00",
+      "method": "yt-dlp ytsearch5 flat-playlist",
+      "returncode": 0,
+      "error": ""
+    },
+    {
+      "query_id": "Q05",
+      "query": "Codex 교사",
+      "searched_at": "2026-10-31T15:19:55.539088+00:00",
+      "method": "yt-dlp ytsearch5 flat-playlist",
+      "returncode": 0,
+      "error": ""
+    },
+    {
+      "query_id": "Q06",
+      "query": "Codex desktop non developer workflow",
+      "searched_at": "2026-10-31T15:19:55.664128+00:00",
+      "method": "yt-dlp ytsearch5 flat-playlist",
+      "returncode": 0,
+      "error": ""
+    },
+    {
+      "query_id": "Q07",
+      "query": "Codex personal assistant agent",
+      "searched_at": "2026-10-31T15:19:56.829795+00:00",
+      "method": "yt-dlp ytsearch5 flat-playlist",
+      "returncode": 0,
+      "error": ""
+    },
+    {
+      "query_id": "Q08",
+      "query": "Codex skills document automation",
+      "searched_at": "2026-10-31T15:19:56.867751+00:00",
+      "method": "yt-dlp ytsearch5 flat-playlist",
+      "returncode": 0,
+      "error": ""
+    },
+    {
+      "query_id": "Q09",
+      "query": "Codex AGENTS.md tutorial",
+      "searched_at": "2026-10-31T15:19:57.029667+00:00",
+      "method": "yt-dlp ytsearch5 flat-playlist",
+      "returncode": 0,
+      "error": ""
+    },
+    {
+      "query_id": "Q10",
+      "query": "Codex app teacher lesson planning",
+      "searched_at": "2026-10-31T15:19:58.231878+00:00",
+      "method": "yt-dlp ytsearch5 flat-playlist",
+      "returncode": 0,
+      "error": ""
+    },
+    {
+      "query_id": "Q11",
+      "query": "Codex spreadsheet meeting notes automation",
+      "searched_at": "2026-10-31T15:19:58.130325+00:00",
+      "method": "yt-dlp ytsearch5 flat-playlist",
+      "returncode": 0,
+      "error": ""
+    },
+    {
+      "query_id": "Q12",
+      "query": "Codex skill creator tutorial",
+      "searched_at": "2026-10-31T15:19:58.544736+00:00",
+      "method": "yt-dlp ytsearch5 flat-playlist",
+      "returncode": 0,
+      "error": ""
+    }
+  ],
+  "videos": [
+    {
+      "id": "VJMPZwhtu3A",
+      "title": "\"왕초보도 가능합니다\" 코덱스 AI 에이전트로 직원 만드는 법 | 설치부터 자동화까지",
+      "channel": "돈버는하마",
+      "duration": 1083,
+      "view_count": 20477,
+      "url": "https://www.youtube.com/watch?v=VJMPZwhtu3A",
+      "description": "⭐돈버는하마x그로스 강의신청 http://bit.ly/46mtai5\n⭐수강후기 https://bit.ly/3LgdZT6\n⭐PDF 용어집 다운로드 https://www.hamastudy.co.kr/file/?q=YToxOntzOjEyOiJrZXl3b3JkX3R5cGUiO3M6MzoiYWxsIjt9&bmode=view&idx=175271547&t=board\n\n👉🏻돈버는하마 단톡방 https://bit.ly/hamatalk\n\n#부업 #창업 #쿠팡 #로켓그로스 #로켓배송 #쇼핑몰 #스마트스토어",
+      "query_ids": [
+        "Q01"
+      ],
+      "published_date": "2026-10-26",
+      "review_status": "full_transcript_reviewed",
+      "upload_date": "20261026",
+      "chapters": null,
+      "language": "ko",
+      "metadata_status": "youtube_extracted",
+      "metadata_checked_at": "2026-10-31T15:20:16.269350+00:00",
+      "subtitle_languages": [],
+      "auto_caption_languages": [
+        "en-orig",
+        "en",
+        "ko",
+        "ko-orig"
+      ]
+    },
+    {
+      "id": "3lYjaPm5FwA",
+      "title": "왕초보도 따라할 수 있는 AI 에이전트 비서 만들기 | 클로드코드, 코덱스 유저 모두 가능 #codex #claude",
+      "channel": "윤자동",
+      "duration": 4767,
+      "view_count": 15308,
+      "url": "https://www.youtube.com/watch?v=3lYjaPm5FwA",
+      "description": "무료자료 신청하기 링크:\nhttps://yunjadong-live-class.vercel.app/resources/agent-bootstrap\n\n🌐 윤자동 공식 홈페이지\n👉 https://www.yunjadong.com/\nAI 자동화 강의, 프로그램, 컨설팅까지 한 곳에!\n\n💬 오픈채팅방 입장하기\n👉 https://open.kakao.com/o/gl2Cf1yf\n\n📧 비즈니스 문의\n📩 ceo@yunjadong.com\n\n매주 목요일 오후 8시, 유튜브 라이브 강의 진행 중!\n자동화 꿀팁 가득하니 꼭 참석해서 함께 배워가요 😊\n\n더 많은 AI 자동화 꿀팁을 원하신다면\n좋아요 👍 구독 🔔 댓글 💬 부탁드립니다!\n여러분의 피드백이 다음 콘텐츠를 만듭니다:)\n\n00:00 집사봇 시연 미리보기 (물복 vs 딱복 + 노션 자동등록)\n02:37 게스트 미리 소개 — ADHD에서 출발한 인생 자동화\n05:21 노션 대시보드 시연 (문자·메일·통화·카톡 자동수집)\n08:14 자동화 없으면 원래 어떻게? 까먹는 일상의 고충\n12:19 노션다움님 특별출연 — 통화 녹음 → 일정 자동생성\n16:27 입력수집 자동화 구조 (상시 43개 가동)\n17:56 오늘 핵심 — 내 컴퓨터에 사는 비서 만들기\n 20:55 인건비 환산 시연 — 사람이 했다면 얼마?\n24:56 \"반복은 시스템에, 사람은 본질에\"\n27:00 슬랙 양방향 채널 + 후기 선물(연결 키트) 안내\n33:36 핵심 원리 — 판단은 AI, 단순반복은 코드 (토큰 절감)\n37:03 물복 vs 딱복 토론 결과 공개\n44:26 클로드코드 vs 코덱스 — 어떤 걸 쓸까\n47:32 슬랙 봇 셋업 실습 시작\n55:10 권한·토큰·소켓 모드 설정\n59:56 봇 이름 짓고 채널 초대 → 코덱스 연결\n01:09:53 첫 응답 \"안녕\" 성공\n01:12:55 활용 사례 총정리 (노션·캘린더·커뮤니티·핸드폰 개발)\n01:18:19 윤자동 강사 섭외 안내 & 마무리",
+      "query_ids": [
+        "Q01"
+      ],
+      "published_date": "2026-05-29",
+      "review_status": "metadata_candidate_only",
+      "upload_date": "20260529",
+      "chapters": [
+        {
+          "start_time": 0,
+          "title": "집사봇 시연 미리보기 (물복 vs 딱복 + 노션 자동등록)",
+          "end_time": 157
+        },
+        {
+          "start_time": 157,
+          "title": "게스트 미리 소개 — ADHD에서 출발한 인생 자동화",
+          "end_time": 321
+        },
+        {
+          "start_time": 321,
+          "title": "노션 대시보드 시연 (문자·메일·통화·카톡 자동수집)",
+          "end_time": 494
+        },
+        {
+          "start_time": 494,
+          "title": "자동화 없으면 원래 어떻게? 까먹는 일상의 고충",
+          "end_time": 739
+        },
+        {
+          "start_time": 739,
+          "title": "노션다움님 특별출연 — 통화 녹음 → 일정 자동생성",
+          "end_time": 987
+        },
+        {
+          "start_time": 987,
+          "title": "입력수집 자동화 구조 (상시 43개 가동)",
+          "end_time": 1076
+        },
+        {
+          "start_time": 1076,
+          "title": "오늘 핵심 — 내 컴퓨터에 사는 비서 만들기",
+          "end_time": 1255
+        },
+        {
+          "start_time": 1255,
+          "title": "인건비 환산 시연 — 사람이 했다면 얼마?",
+          "end_time": 1496
+        },
+        {
+          "start_time": 1496,
+          "title": "반복은 시스템에, 사람은 본질에",
+          "end_time": 1620
+        },
+        {
+          "start_time": 1620,
+          "title": "슬랙 양방향 채널 + 후기 선물(연결 키트) 안내",
+          "end_time": 2016
+        },
+        {
+          "start_time": 2016,
+          "title": "핵심 원리 — 판단은 AI, 단순반복은 코드 (토큰 절감)",
+          "end_time": 2223
+        },
+        {
+          "start_time": 2223,
+          "title": "물복 vs 딱복 토론 결과 공개",
+          "end_time": 2666
+        },
+        {
+          "start_time": 2666,
+          "title": "클로드코드 vs 코덱스 — 어떤 걸 쓸까",
+          "end_time": 2852
+        },
+        {
+          "start_time": 2852,
+          "title": "슬랙 봇 셋업 실습 시작",
+          "end_time": 3310
+        },
+        {
+          "start_time": 3310,
+          "title": "권한·토큰·소켓 모드 설정",
+          "end_time": 3596
+        },
+        {
+          "start_time": 3596,
+          "title": "봇 이름 짓고 채널 초대 → 코덱스 연결",
+          "end_time": 4193
+        },
+        {
+          "start_time": 4193,
+          "title": "첫 응답 \"안녕\" 성공",
+          "end_time": 4375
+        },
+        {
+          "start_time": 4375,
+          "title": "활용 사례 총정리 (노션·캘린더·커뮤니티·핸드폰 개발)",
+          "end_time": 4699
+        },
+        {
+          "start_time": 4699,
+          "title": "윤자동 강사 섭외 안내 & 마무리",
+          "end_time": 4767
+        }
+      ],
+      "language": "ko",
+      "metadata_status": "youtube_extracted",
+      "metadata_checked_at": "2026-10-31T15:20:16.351880+00:00",
+      "subtitle_languages": [],
+      "auto_caption_languages": [
+        "en",
+        "ko-orig",
+        "ko"
+      ]
+    },
+    {
+      "id": "fW7axMVPnQQ",
+      "title": "AI 에이전트, 어렵게 생각했는데 직접 만들어보니",
+      "channel": "SURVIVAL AI",
+      "duration": 1413,
+      "view_count": 264782,
+      "url": "https://www.youtube.com/watch?v=fW7axMVPnQQ",
+      "description": "AI 에이전트, 어렵게 느껴지셨나요? \n채팅창 비유로 초보자도 쉽게 이해할 수 있도록 설명합니다.\n싱글·멀티 에이전트부터 서브 에이전트와 오케스트레이션까지 정리하고, \nCodex로  ‘출근 준비 AI 비서’를 직접 만들어보는 실습까지\n이 영상 하나로 에이전트를 완벽하게 이해하시기 바랍니다.\n\n📚 『에이전트 워크플로우』 도서 보러 가기\n교보문고: https://vo.la/hlbCUbg\n예스24: https://vo.la/6fFbuR9\n알라딘: https://vo.la/SoRK6Z3\n\n\n00:00 : 인트로 \n13:32 : 에이전트실습 A부터 Z까지 다 보여드립니다.\n\nSNS까지 연동되는 AI 에이전트 10명으로 구성된 작은 회사를 만드는 방법이 궁금하시면?\nhttps://youtu.be/YAdZ-_mDeoo?si=gTQ6ACfjcAVfkOh7\n\n#ai에이전트 #ai자동화 #코덱스 #gpt6astra #클로드코드 #지피티아스트라 #SNS자동화 #쓰레드자동화 #astra #제미나이4 #제미나이아르곤",
+      "query_ids": [
+        "Q01",
+        "Q03"
+      ],
+      "published_date": "2026-10-16",
+      "review_status": "metadata_candidate_only",
+      "upload_date": "20261016",
+      "chapters": [
+        {
+          "start_time": 0,
+          "title": "인트로",
+          "end_time": 812
+        },
+        {
+          "start_time": 812,
+          "title": "에이전트실습 A부터 Z까지 다 보여드립니다.",
+          "end_time": 1413
+        }
+      ],
+      "language": "ko",
+      "metadata_status": "youtube_extracted",
+      "metadata_checked_at": "2026-10-31T15:20:15.906840+00:00",
+      "subtitle_languages": [],
+      "auto_caption_languages": [
+        "en",
+        "ko-orig",
+        "ko"
+      ]
+    },
+    {
+      "id": "CGDibbwGfvk",
+      "title": "AI에게 맡기는 주식 자동매매 - Codex와 NH투자증권 API로 투자 에이전트 만들기",
+      "channel": "조코딩 JoCoding",
+      "duration": 1294,
+      "view_count": 98560,
+      "url": "https://www.youtube.com/watch?v=CGDibbwGfvk",
+      "description": "이번 영상은 NH투자증권 Namuh PLUG API와 Codex를 연결해 모의투자부터 실제 매매까지 전 과정을 구현하는 튜토리얼입니다.\n\n🔗 Namuh PLUG 자세히 보기: https://m.mynamuh.com/customer/event/eventView?mNo=1029&utm_source=youtube&utm_medium=video&utm_campaign=260812_event1&utm_content=jocoding\n🔗 Github 링크: https://github.com/youtube-jocoding/nhplug-auto-trader\n\n🎁 Namuh PLUG 런칭 이벤트\n국내주식 수수료 혜택, ChatGPT Plus 1개월 이용권 등 자세한 대상·기간·신청 방법은 공식 이벤트 페이지에서 확인해 주세요.\nhttps://m.mynamuh.com/customer/event/eventView?mNo=1029&t=1788116768549\n\n목차\n00:00 인트로 - AI 자동매매 결과 미리보기\n00:11 나무플러그 소개\n01:05 API란 무엇인가\n03:43 API 사용 신청 & 키 발급\n05:08 코덱스 설치와 프로젝트 준비\n06:23 자동매매 프롬프트 한 방에 실행\n09:07 AI 투자 상담으로 전략 만들기\n11:08 모의투자 자동매매 결과 확인\n12:25 실전투자 전환 & 텔레그램 승인 매매\n16:45 클라우드로 24시간 자동매매\n19:49 프로모션 이벤트 & 마무리\n\n※ 본 영상은 NH투자증권으로부터 경제적 대가를 받고 제작되었습니다.\n※ 본 영상에 등장하는 종목·주문은 기능 설명을 위한 예시입니다.\n※ 투자 판단 및 책임은 투자자 본인에게 있습니다.\n\nNH투자증권 준법감시인 심사필 2026-1338(2026.08.06~2026.12.31)\n#NH투자증권 #나무플러그 #NamuhPLUG #자동매매",
+      "query_ids": [
+        "Q01"
+      ],
+      "published_date": "2026-09-01",
+      "review_status": "metadata_candidate_only",
+      "upload_date": "20260901",
+      "chapters": [
+        {
+          "start_time": 0,
+          "title": "인트로 - AI 자동매매 결과 미리보기",
+          "end_time": 11
+        },
+        {
+          "start_time": 11,
+          "title": "나무플러그 소개",
+          "end_time": 65
+        },
+        {
+          "start_time": 65,
+          "title": "API란 무엇인가",
+          "end_time": 223
+        },
+        {
+          "start_time": 223,
+          "title": "API 사용 신청 & 키 발급",
+          "end_time": 308
+        },
+        {
+          "start_time": 308,
+          "title": "코덱스 설치와 프로젝트 준비",
+          "end_time": 383
+        },
+        {
+          "start_time": 383,
+          "title": "자동매매 프롬프트 한 방에 실행",
+          "end_time": 547
+        },
+        {
+          "start_time": 547,
+          "title": "AI 투자 상담으로 전략 만들기",
+          "end_time": 668
+        },
+        {
+          "start_time": 668,
+          "title": "모의투자 자동매매 결과 확인",
+          "end_time": 745
+        },
+        {
+          "start_time": 745,
+          "title": "실전투자 전환 & 텔레그램 승인 매매",
+          "end_time": 1005
+        },
+        {
+          "start_time": 1005,
+          "title": "클라우드로 24시간 자동매매",
+          "end_time": 1189
+        },
+        {
+          "start_time": 1189,
+          "title": "프로모션 이벤트 & 마무리",
+          "end_time": 1294
+        }
+      ],
+      "language": "ko",
+      "metadata_status": "youtube_extracted",
+      "metadata_checked_at": "2026-10-31T15:20:16.521453+00:00",
+      "subtitle_languages": [],
+      "auto_caption_languages": [
+        "en",
+        "ko",
+        "ko-orig"
+      ]
+    },
+    {
+      "id": "_qwow5Zy6dQ",
+      "title": "Codex는 코딩 도구가 아닙니다. 직장인을 위한 최고의 자동화 도구입니다.",
+      "channel": "일잘러 장피엠",
+      "duration": 2795,
+      "view_count": 47515,
+      "url": "https://www.youtube.com/watch?v=_qwow5Zy6dQ",
+      "description": "코딩 에이전트는 개발자만의 도구? 아닙니다. 코딩을 위한 AI 에이전트, Codex는 오히려 코딩을 모르는 일반 직장인에게 더 유용한 업무 자동화 도구입니다. 데이터 처리, 문서 생성, 웹 크롤링 등 반복적인 업무를 쉽게 자동화하고 싶다면 이 영상을 꼭 보세요!\n\n📁 실습 자료 다운로드 : https://abit.ly/codex-practice-jangpm\n*실습 자료 공유해드립니다. 실습 자료부터 따라해보면서 연습해보세요. 여러분들 개별 업무에도 적용해보세요! 적용해보시고, 느낀점과 어려운 점을 댓글로 꼭 공유해주세요.\n\n✅ 코드를 몰라도 OK\n✅ 터미널 명령어 없이도 OK\n✅ ChatGPT 유료 구독만 있으면 추가 비용 제로\n비개발자 시선에서 최대한 쉽게, 실무에 바로 적용할 수 있는 Codex 활용법을 단계별로 알려드립니다.\n\n\n00:00 AI 에이전트란 무엇인가?\n00:41 코딩 에이전트는 직장인을 위한 범용 자동화 도구이다. \n02:03 LLM (ChatGPT) vs 코딩 에이전트 (Codex)\n03:16 코딩 에이전트 툴 선택 (Codex를 선택한 이유)\n07:10 Codex 기본 사용 가이드\n10:15 1. 데이터 피봇/필터링 실습\n17:15 2. 데이터 취합 실습\n21:40 3. 문서 생성 자동화\n25:24 4. 웹 크롤링\n36:14 마무리 AI 시대 100x 인재가 되는 법\n37:14 설치 튜토리얼\n\n\n#Codex #AI에이전트 #업무자동화 #비개발자 #ChatGPT #VSCode #직장인AI #데이터자동화 #코딩에이전트 #ClaudeCode",
+      "query_ids": [
+        "Q01"
+      ],
+      "published_date": "2025-11-14",
+      "review_status": "caption_retrieved_only",
+      "upload_date": "20251114",
+      "chapters": [
+        {
+          "start_time": 0,
+          "title": "AI 에이전트란 무엇인가?",
+          "end_time": 41
+        },
+        {
+          "start_time": 41,
+          "title": "코딩 에이전트는 직장인을 위한 범용 자동화 도구이다.",
+          "end_time": 123
+        },
+        {
+          "start_time": 123,
+          "title": "LLM (ChatGPT) vs 코딩 에이전트 (Codex)",
+          "end_time": 196
+        },
+        {
+          "start_time": 196,
+          "title": "코딩 에이전트 툴 선택 (Codex를 선택한 이유)",
+          "end_time": 430
+        },
+        {
+          "start_time": 430,
+          "title": "Codex 기본 사용 가이드",
+          "end_time": 615
+        },
+        {
+          "start_time": 615,
+          "title": "1. 데이터 피봇/필터링 실습",
+          "end_time": 1035
+        },
+        {
+          "start_time": 1035,
+          "title": "2. 데이터 취합 실습",
+          "end_time": 1300
+        },
+        {
+          "start_time": 1300,
+          "title": "3. 문서 생성 자동화",
+          "end_time": 1524
+        },
+        {
+          "start_time": 1524,
+          "title": "4. 웹 크롤링",
+          "end_time": 2174
+        },
+        {
+          "start_time": 2174,
+          "title": "마무리 AI 시대 100x 인재가 되는 법",
+          "end_time": 2234
+        },
+        {
+          "start_time": 2234,
+          "title": "설치 튜토리얼",
+          "end_time": 2795
+        }
+      ],
+      "language": "ko",
+      "metadata_status": "youtube_extracted",
+      "metadata_checked_at": "2026-10-31T15:20:18.065678+00:00",
+      "subtitle_languages": [],
+      "auto_caption_languages": [
+        "en",
+        "ko-orig",
+        "ko"
+      ]
+    },
+    {
+      "id": "iupJvraoVow",
+      "title": "Codex 2026 기초 가이드ㅣ핵심 기능 설명, 실습까지 바로 따라하세요",
+      "channel": "이동훈의 루트AI",
+      "duration": 682,
+      "view_count": 203372,
+      "url": "https://www.youtube.com/watch?v=iupJvraoVow",
+      "description": "#코덱스 #codex #클로드\n이젠 코덱스 쓰셔야 합니다! 기초 가이드 바로 알려드리겠습니다\n\n⏰타임라인\n00:00 인트로\n01:45 Chapter 1설치 및 기능 소개\n03:47 Chapter 2 플러그인\n06:08 Chapter 3 자동화\n08:19 Chapter 4 목표 설정 모드\n09:46 Chapter 5 앱샷 기능\n\n🔥AI시대, 생존 전략/공부방법 함께 나눠요 (오픈채팅방)\nhttps://open.kakao.com/o/gLDZZI5h\n\n👉 기업/기관 AI 교육 문의\nleedh.ai.biz@gmail.com",
+      "query_ids": [
+        "Q02"
+      ],
+      "published_date": "2026-06-05",
+      "review_status": "metadata_candidate_only",
+      "upload_date": "20260605",
+      "chapters": [
+        {
+          "start_time": 0,
+          "title": "인트로",
+          "end_time": 105
+        },
+        {
+          "start_time": 105,
+          "title": "Chapter 1설치 및 기능 소개",
+          "end_time": 227
+        },
+        {
+          "start_time": 227,
+          "title": "Chapter 2 플러그인",
+          "end_time": 368
+        },
+        {
+          "start_time": 368,
+          "title": "Chapter 3 자동화",
+          "end_time": 499
+        },
+        {
+          "start_time": 499,
+          "title": "Chapter 4 목표 설정 모드",
+          "end_time": 586
+        },
+        {
+          "start_time": 586,
+          "title": "Chapter 5 앱샷 기능",
+          "end_time": 682
+        }
+      ],
+      "language": "ko",
+      "metadata_status": "youtube_extracted",
+      "metadata_checked_at": "2026-10-31T15:20:18.522914+00:00",
+      "subtitle_languages": [],
+      "auto_caption_languages": [
+        "en",
+        "ko-orig",
+        "ko"
+      ]
+    },
+    {
+      "id": "Q6S9L8hCWok",
+      "title": "[Full] 비개발자 초보자를 위한 코덱스 사용법 | Codex Tutorial",
+      "channel": "감자나라ai",
+      "duration": 6634,
+      "view_count": 27582,
+      "url": "https://www.youtube.com/watch?v=Q6S9L8hCWok",
+      "description": "📚 1만원 강의자료 구매하기 : https://oc-archive.kr/classes/303762\n✅ 감자친구 월 12,000원으로 강의를 시청하세요! https://www.youtube.com/channel/UCPP1HVcKyFThWlpO-JJdXdg/join\n🎁 유료 강의 모음 https://oc-archive.kr/classes?publicCd=00&category=5640\n🥔 감자나라ai 홈페이지 https://potato-ai.xyz/\n\n📚 감자나라ai 책 3권\n1️⃣ 5분 제미나이 https://www.yes24.com/product/goods/180162710\n2️⃣ 엑셀 대신 챗GPT https://www.yes24.com/Product/Goods/179710994\n3️⃣ AI, 너 내 마케터가 돼라! https://www.yes24.com/product/goods/141129325\n\n구독해 주세요!\nhttps://www.youtube.com/channel/UCPP1HVcKyFThWlpO-JJdXdg\n\n#인공지능 #ai #챗gpt #chatgpt",
+      "query_ids": [
+        "Q02"
+      ],
+      "published_date": "2026-05-24",
+      "review_status": "caption_retrieved_only",
+      "upload_date": "20260524",
+      "chapters": null,
+      "language": "ko",
+      "metadata_status": "youtube_extracted",
+      "metadata_checked_at": "2026-10-31T15:20:18.615474+00:00",
+      "subtitle_languages": [],
+      "auto_caption_languages": [
+        "en",
+        "ko-orig",
+        "ko"
+      ]
+    },
+    {
+      "id": "VImGrQOwOL4",
+      "title": "[H/L] 비개발자를 위한 챗GPT vs 코덱스, Codex 핵심 차이점은?",
+      "channel": "감자나라ai",
+      "duration": 543,
+      "view_count": 5435,
+      "url": "https://www.youtube.com/watch?v=VImGrQOwOL4",
+      "description": "📺 전체 강의시청하기 : https://youtu.be/Q6S9L8hCWok\n📚 1만원 강의자료 구매하기 : https://oc-archive.kr/classes/303762\n✅ 감자친구 월 12,000원으로 강의를 시청하세요! https://www.youtube.com/channel/UCPP1HVcKyFThWlpO-JJdXdg/join\n🎁 유료 강의 모음 https://oc-archive.kr/classes?publicCd=00&category=5640\n🥔 감자나라ai 홈페이지 https://potato-ai.xyz/\n\n📚 감자나라ai 책 3권\n1️⃣ 5분 제미나이 https://www.yes24.com/product/goods/180162710\n2️⃣ 엑셀 대신 챗GPT https://www.yes24.com/Product/Goods/179710994\n3️⃣ AI, 너 내 마케터가 돼라! https://www.yes24.com/product/goods/141129325\n\n구독해 주세요!\nhttps://www.youtube.com/channel/UCPP1HVcKyFThWlpO-JJdXdg\n\n#인공지능 #ai #챗gpt #chatgpt",
+      "query_ids": [
+        "Q02"
+      ],
+      "published_date": "2026-05-26",
+      "review_status": "metadata_candidate_only",
+      "upload_date": "20260526",
+      "chapters": null,
+      "language": "ko",
+      "metadata_status": "youtube_extracted",
+      "metadata_checked_at": "2026-10-31T15:20:18.527920+00:00",
+      "subtitle_languages": [],
+      "auto_caption_languages": [
+        "en",
+        "ko-orig",
+        "ko"
+      ]
+    },
+    {
+      "id": "wG5Uot1cMv0",
+      "title": "고품질 코덱스 초보자 가이드 (2026)",
+      "channel": "Greenkokki AI",
+      "duration": 1309,
+      "view_count": 70304,
+      "url": "https://www.youtube.com/watch?v=wG5Uot1cMv0",
+      "description": "코덱스 바로가기: https://chatgpt.com/ko-KR/codex/\n그린코끼리포럼 바로가기: https://greenkokki.com/forum\n\n00:30 코덱스 데스크톱앱 설치하고 시작하기\n01:05 작업할 폴더 연결하기\n02:25 모델, 속도, 권한 설정하기\n04:15 정리되지 않은 기존 파일들을 폴더에 자동 분류하기\n05:45 플러그인으로 다른 앱 연결해서 활용하기 (자동으로 지메일 분류 및 초안 만들기)\n08:25 워드, 엑셀, PPT 파일 생성하기\n11:10 이미지 생성 x 캔바로 편집하기\n12:30 스킬 만들어서 반복 작업 단축하기\n14:40 자동화로 매일 일하게 만들기\n17:40 컴퓨터 사용으로 웹 조작하기\n19:40 나만의 스타일로 개인 맞춤 설정하기\n\n📌 유튜브 멤버십 가입 시 제공\n- 회원 영상 & 회원 독점 영상\n- 영상 속 데모 리소스 파일 (영상 따라 하며 실습 가능)\n- 영상 속 사용한 프롬프트 템플릿 모음\n👉 https://greenkokki.com/member",
+      "query_ids": [
+        "Q02",
+        "Q04"
+      ],
+      "published_date": "2026-05-12",
+      "review_status": "metadata_candidate_only",
+      "upload_date": "20260512",
+      "chapters": [
+        {
+          "start_time": 0,
+          "end_time": 30,
+          "title": "<Untitled Chapter 1>"
+        },
+        {
+          "start_time": 30,
+          "title": "코덱스 데스크톱앱 설치하고 시작하기",
+          "end_time": 65
+        },
+        {
+          "start_time": 65,
+          "title": "작업할 폴더 연결하기",
+          "end_time": 145
+        },
+        {
+          "start_time": 145,
+          "title": "모델, 속도, 권한 설정하기",
+          "end_time": 255
+        },
+        {
+          "start_time": 255,
+          "title": "정리되지 않은 기존 파일들을 폴더에 자동 분류하기",
+          "end_time": 345
+        },
+        {
+          "start_time": 345,
+          "title": "플러그인으로 다른 앱 연결해서 활용하기 (자동으로 지메일 분류 및 초안 만들기)",
+          "end_time": 505
+        },
+        {
+          "start_time": 505,
+          "title": "워드, 엑셀, PPT 파일 생성하기",
+          "end_time": 670
+        },
+        {
+          "start_time": 670,
+          "title": "이미지 생성 x 캔바로 편집하기",
+          "end_time": 750
+        },
+        {
+          "start_time": 750,
+          "title": "스킬 만들어서 반복 작업 단축하기",
+          "end_time": 880
+        },
+        {
+          "start_time": 880,
+          "title": "자동화로 매일 일하게 만들기",
+          "end_time": 1060
+        },
+        {
+          "start_time": 1060,
+          "title": "컴퓨터 사용으로 웹 조작하기",
+          "end_time": 1180
+        },
+        {
+          "start_time": 1180,
+          "title": "나만의 스타일로 개인 맞춤 설정하기",
+          "end_time": 1309
+        }
+      ],
+      "language": "ko",
+      "metadata_status": "youtube_extracted",
+      "metadata_checked_at": "2026-10-31T15:20:20.088936+00:00",
+      "subtitle_languages": [],
+      "auto_caption_languages": [
+        "en",
+        "ko-orig",
+        "ko"
+      ]
+    },
+    {
+      "id": "ZDfNfEGo7Fc",
+      "title": "Codex가 최고라는 소문 직접 검증합니다, 세팅부터 실전 앱 개발까지 전 과정 공개 (feat. OpenAI)",
+      "channel": "빌더 조쉬 Builder Josh",
+      "duration": 3871,
+      "view_count": 49304,
+      "url": "https://www.youtube.com/watch?v=ZDfNfEGo7Fc",
+      "description": "✨ 궁금하신 분들은 코덱스 직접 써보세요: https://openai.com/ko-KR/codex/\n(26.05.13 라이브 편집본)\n\n🤖 Codex 활용 바이브 코딩 리뷰 — 세팅, 스킬, 자동화, 실전 앱 개발까지\n최근 대세로 떠오른 코딩 도구 Codex를 활용하여 비개발자도 쉽게 따라 할 수 있는 바이브 코딩 가이드를 소개합니다. 터미널 기반의 기초 세팅부터 YOLO 모드 설정, 그리고 이미지 생성 모델을 활용한 디자인 고도화까지 한눈에 확인하실 수 있습니다. 특히 bkit 플러그인을 활용한 사내 휴가 등록 ERP 시스템 구축과 OpenAI API 연동을 통한 실시간 미팅 회의록 전사 앱 제작 과정을 상세히 다룹니다.\n\n⏱️ 타임스탬프 (Timestamps)\n0:00 - 하이라이트 및 라이브 소개\n0:44 - Codex의 대세 기능 및 /goal 기능 소개\n1:44 - 터미널을 통한 Codex CLI 설치 및 초기 세팅 방법\n2:26 - YOLO 모드 및 권한 설정 꿀팁\n3:05 - Codex 앱과 다양한 플러그인 탐색 (피그마, 지메일 등)\n4:13 - bkit 플러그인을 활용한 PDCA 방법론과 문서화의 중요성\n5:24 - 이미지 스킬 및 프레젠테이션 스킬을 활용한 PPT 자동 생성\n6:13 - DESIGN.md를 활용한 피그마 랜딩 페이지 디자인 고도화\n7:03 - 바이브 코딩 파트 1: 회사 휴가 등록 ERP 시스템 구현 및 Vercel 배포\n8:20 - AGENTS.md 시스템 가이드라인 문서 작성법\n8:53 - 바이브 코딩 파트 2: /goal 기능을 활용한 실시간 미팅 기록 앱 제작\n10:03 - 음성 전사 API 연동 테스트 및 최종 URL 배포 확인\n\n🔑 핵심 요점 (Key Points)\n\n1. Codex는 뛰어난 토큰 효율성을 자랑하며 CLI 환경에서 파워풀한 코딩 경험을 제공합니다.\n2. /goal 기능을 활성화하면 AI가 목표 설정부터 검증 및 Vercel 배포까지 스스로 진행합니다.\n3. 바이브 코딩의 핵심은 무작정 코딩을 시작하는 것이 아니라 상위 기획서(Plan), 상세 기획서(Design), 스타일 가이드(DESIGN.md), 시스템 규칙(AGENTS.md)의 4단계 문서를 먼저 탄탄하게 구축하는 것입니다.\n4. bkit 플러그인을 활용해 PDCA 순환 구조를 만들면 에러를 최소화하고 밀도 높은 완성작을 얻을 수 있습니다.\n5. 개발 지식이 부족한 비개발자도 AI 도구와 API 연동을 적절히 조합하면 상상하는 서비스를 직접 배포하고 운영할 수 있는 시대가 되었습니다.\n\n📝 세부 내용 요약 (Section Summaries)\n■ Codex CLI 특징과 초기 세팅 방법\n최근 개발자들 사이에서 큰 인기를 끌고 있는 OpenAI 기반 코딩 도구 Codex의 주요 기능과 강점을 소개합니다. Codex는 토큰 효율 면에서 큰 강점을 가지며 터미널을 통해 간편하게 실행할 수 있습니다. 비개발자에게는 다소 낯설 수 있는 터미널 창을 열고 NPM 명령어를 통해 Codex CLI를 단 한 줄로 설치하는 과정을 보여줍니다. 또한 매번 승인을 요구하는 번거로움을 줄이기 위해 Full Access 권한을 부여하는 일명 YOLO 모드 설정법과 토큰을 더 소모하더라도 작업 속도를 높이는 패스트 모드 설정법을 안내합니다.\n\n■ 플러그인 생태계와 디자인 시스템 문서 활용\nCodex CLI 환경의 한계를 보완해 주는 직관적인 Codex 앱과 플러그인 생태계를 탐색합니다. 노션, 슬랙, 지메일 요약뿐만 아니라 디자이너들이 애용하는 피그마 플러그인을 연동하여 간단한 명령만으로 랜딩 페이지 시안이나 카드 뉴스를 뚝딱 만들어내는 모습을 시연합니다. 특히 전 세계 대기업들의 디자인 자산을 모아둔 getdesign.md나 국내 디자인 시스템을 활용해 DESIGN.md 문서를 생성하고 이를 참조 시켜 무미건조한 레이아웃을 완성도 높은 비주얼로 고도화하는 핵심 디자인 꿀팁을 전수합니다.\n\n■ bkit 기반 사내 휴가 등록 ERP 구축 (바이브 코딩)\n본격적인 바이브 코딩 세션에서는 bkit 플러그인을 도입하여 계획적인 개발 프로세스를 구축합니다. 성공적인 바이브 코딩을 위해서는 단순한 지시보다 사전에 상세한 계획 문서를 작성하는 것이 우월합니다. PDCA 방법론에 따라 상위 기획서인 Plan 문서를 뽑아내고 300줄이 넘는 상세 설계 기획서를 차례로 빌드합니다. 이후 프로젝트의 척추 역할을 하는 AGENTS.md 파일에 한글로 시스템 지침과 맥락을 입력합니다. 기초 하네스 세팅이 완료된 상태에서 Do 명령을 내리자 임직원 잔여 연차 확인 및 신청, 승인 대기 기능이 포함된 ERP 화면이 에러 없이 구현됩니다.\n\n■ /goal 기능을 적용한 실시간 회의록 앱 전사 및 최종 배포\n두 번째 프로덕트로 OpenAI API 키를 env 파일에 연동하여 마이크 음성을 실시간으로 텍스트로 바꿔주는 미팅 회의록 앱을 제작합니다. 이번 단계에서는 특별히 수동 제어 대신 목표만 던지면 끝까지 검증하는 /goal 기능을 활용합니다. 시연 도중 API 호출 주소 문제로 UI가 깨지거나 전사 실패가 뜨는 시연의 저주를 겪기도 하지만 Codex에게 재배포 및 재검증 지시를 내려 스스로 에러를 해결하도록 유도합니다. 결국 482초 만에 완벽한 전사 기능과 깔끔한 일레븐랩스 스타일의 UI를 갖춘 앱을 완성하고 로컬 호스트를 넘어 Vercel 프로덕션 환경에 최종 배포된 URL까지 성공적으로 확보합니다.\n\n----\n\n[조쉬의 뉴스레터 및 소셜 미디어]\n\n🗞️ 조쉬의 뉴스레터 (1만명 이상 구독 중)\n뉴스레터를 구독하고, 가장 빨리 AI 인사이트를 받아보세요! \nhttps://maily.so/josh\n\n🔗 소셜 미디어 (도합 3만 이상)\nThreads: https://www.threads.com/@joshproductletter\nLinkedIn: https://www.linkedin.com/in/uxjosh/\n\n🚀 ASC 모집 (연간 멤버십 프로그램)\n조쉬의 '실행' 중심 연간 멤버십 프로그램 모집 정보를 확인하세요!\nhttps://www.solopreneur.co.kr/",
+      "query_ids": [
+        "Q02",
+        "Q04"
+      ],
+      "published_date": "2026-05-20",
+      "review_status": "metadata_candidate_only",
+      "upload_date": "20260520",
+      "chapters": [
+        {
+          "start_time": 0,
+          "title": "하이라이트 및 라이브 소개",
+          "end_time": 44
+        },
+        {
+          "start_time": 44,
+          "title": "Codex의 대세 기능 및 /goal 기능 소개",
+          "end_time": 104
+        },
+        {
+          "start_time": 104,
+          "title": "터미널을 통한 Codex CLI 설치 및 초기 세팅 방법",
+          "end_time": 146
+        },
+        {
+          "start_time": 146,
+          "title": "YOLO 모드 및 권한 설정 꿀팁",
+          "end_time": 185
+        },
+        {
+          "start_time": 185,
+          "title": "Codex 앱과 다양한 플러그인 탐색 (피그마, 지메일 등)",
+          "end_time": 253
+        },
+        {
+          "start_time": 253,
+          "title": "bkit 플러그인을 활용한 PDCA 방법론과 문서화의 중요성",
+          "end_time": 324
+        },
+        {
+          "start_time": 324,
+          "title": "이미지 스킬 및 프레젠테이션 스킬을 활용한 PPT 자동 생성",
+          "end_time": 373
+        },
+        {
+          "start_time": 373,
+          "title": "DESIGN.md를 활용한 피그마 랜딩 페이지 디자인 고도화",
+          "end_time": 423
+        },
+        {
+          "start_time": 423,
+          "title": "바이브 코딩 파트 1: 회사 휴가 등록 ERP 시스템 구현 및 Vercel 배포",
+          "end_time": 500
+        },
+        {
+          "start_time": 500,
+          "title": "AGENTS.md 시스템 가이드라인 문서 작성법",
+          "end_time": 533
+        },
+        {
+          "start_time": 533,
+          "title": "바이브 코딩 파트 2: /goal 기능을 활용한 실시간 미팅 기록 앱 제작",
+          "end_time": 603
+        },
+        {
+          "start_time": 603,
+          "title": "음성 전사 API 연동 테스트 및 최종 URL 배포 확인",
+          "end_time": 3871
+        }
+      ],
+      "language": "ko",
+      "metadata_status": "youtube_extracted",
+      "metadata_checked_at": "2026-10-31T15:20:20.904120+00:00",
+      "subtitle_languages": [],
+      "auto_caption_languages": [
+        "en",
+        "ko-orig",
+        "ko"
+      ]
+    },
+    {
+      "id": "3Eou-uRhOGY",
+      "title": "ego lite, 이거 하나면 자동화 다 필요 없습니다 | 사용법 총정리 [에고라이트]",
+      "channel": "Aiden의 친절한 AI",
+      "duration": 702,
+      "view_count": 6153,
+      "url": "https://www.youtube.com/watch?v=3Eou-uRhOGY",
+      "description": "요즘 하루 업무의 절반 이상을 브라우저 안에서 보내고 계시진 않나요?\n메일 확인, 자료 검색, 업무 툴 사용까지, 그중에는 매번 똑같이 반복되는 일도 꽤 많은데요.\n이제 이런 브라우저 작업을 Claude Code 같은 AI 에이전트에게 맡길 수 있습니다.\n\n이번 영상에서는 AI 에이전트가 직접 열고, 클릭하고, 입력하면서 브라우저 작업을 대신 처리하는 ‘ego lite’를 소개합니다.\n설치부터 Claude Code 연결까지 함께 진행하고,\n쇼핑몰 세 곳의 가격을 동시에 비교하고, 해커뉴스 인기 글을 번역·요약하는 작업을 직접 맡겨봤습니다.\n\n평소 로그인해 둔 상태를 그대로 이어받는 기능을 활용해\nGmail에서 영수증 메일을 찾아 정리하고 라벨을 다는 작업까지 진행해봅니다.\nAI가 내 계정으로 움직이는 만큼, 안전하게 쓰는 방법도 꼭 확인해보세요.\n\n▶ 이번 영상에서 다루는 핵심 내용\nego lite란? — AI가 들어 있는 브라우저가 아니라, AI가 조작하는 브라우저\n설치와 기본 설정 — 기존 브라우저 데이터 가져와 로그인 상태 이어받기\nClaude Code 연결 — /ego-browser 스킬 확인하기\nSpace — AI만의 작업 공간에서 백그라운드로, 여러 작업을 동시에\n쇼핑몰 가격 비교 — 쿠팡·11번가·G마켓 세 곳을 한 번에\n해커뉴스 정리 — 상위 10개 글 번역하고 한 줄 요약하기\nGmail 영수증 정리 — 로그인된 메일함에서 영수증 찾아 표로 정리하고 라벨 달기\n안전하게 쓰는 방법 — 작업 범위 정하기, 권한 모드 선택, 마지막 버튼은 직접\n\n▶ 타임라인\n[00:00] 인트로\n[00:38] 쇼핑몰 세 곳 가격 동시 비교\n[02:00] ego lite 설치하기\n[02:49] 기존 브라우저 데이터 가져오기 · 기본 설정\n[04:12] Claude Code에서 ego-browser 스킬 확인\n[04:40] 해커뉴스 상위 10개 글 번역·요약\n[05:51] ego lite의 핵심 특징 3가지\n[08:06] 로그인된 Gmail에서 영수증 정리 · 라벨 달기\n[09:30] 안전하게 쓰는 방법\n[10:43] 오늘 내용 정리\n[11:22] 마무리\n\n※ ego lite는 macOS와 Windows(베타)에서 사용할 수 있으며, 브라우저 자체는 무료입니다. Claude Code 등 AI 에이전트 사용 비용은 별도입니다.\n\n💬 아래 웹사이트와 오픈채팅방에서 영상에서 사용한 프롬프트와 전체 과정을 정리한 가이드 문서를 받아보실 수 있습니다.\n🌐 AidenAI 웹사이트: https://aidenai.net\n👉 [Aiden의 친절한 AI] AI 정보 공유방: https://open.kakao.com/o/gcinVrFi\n\n▶ 영상에서 사용한 도구 · 사이트\nego lite: https://lite.ego.app/ko\n해커뉴스: https://news.ycombinator.com\n\n#클로드 #claude  #클로드코드 #claudecode  #ego  #egolite #AI브라우저 #브라우저자동화 #업무자동화 #AI활용 #ai",
+      "query_ids": [
+        "Q03"
+      ],
+      "published_date": "2026-10-31",
+      "review_status": "metadata_candidate_only",
+      "upload_date": "20261031",
+      "chapters": [
+        {
+          "start_time": 0,
+          "title": "인트로",
+          "end_time": 38
+        },
+        {
+          "start_time": 38,
+          "title": "쇼핑몰 세 곳 가격 동시 비교",
+          "end_time": 120
+        },
+        {
+          "start_time": 120,
+          "title": "ego lite 설치하기",
+          "end_time": 169
+        },
+        {
+          "start_time": 169,
+          "title": "기존 브라우저 데이터 가져오기 · 기본 설정",
+          "end_time": 252
+        },
+        {
+          "start_time": 252,
+          "title": "Claude Code에서 ego-browser 스킬 확인",
+          "end_time": 280
+        },
+        {
+          "start_time": 280,
+          "title": "해커뉴스 상위 10개 글 번역·요약",
+          "end_time": 351
+        },
+        {
+          "start_time": 351,
+          "title": "ego lite의 핵심 특징 3가지",
+          "end_time": 486
+        },
+        {
+          "start_time": 486,
+          "title": "로그인된 Gmail에서 영수증 정리 · 라벨 달기",
+          "end_time": 570
+        },
+        {
+          "start_time": 570,
+          "title": "안전하게 쓰는 방법",
+          "end_time": 643
+        },
+        {
+          "start_time": 643,
+          "title": "오늘 내용 정리",
+          "end_time": 682
+        },
+        {
+          "start_time": 682,
+          "title": "마무리",
+          "end_time": 702
+        }
+      ],
+      "language": "ko",
+      "metadata_status": "youtube_extracted",
+      "metadata_checked_at": "2026-10-31T15:20:20.651142+00:00",
+      "subtitle_languages": [],
+      "auto_caption_languages": [
+        "en-orig",
+        "en",
+        "ko",
+        "ko-orig"
+      ]
+    },
+    {
+      "id": "hLNn4mDhR9c",
+      "title": "제발 카피하세요. | 클로드 AI 업무 자동화 3단계",
+      "channel": "Greenkokki AI",
+      "duration": 681,
+      "view_count": 90040,
+      "url": "https://www.youtube.com/watch?v=hLNn4mDhR9c",
+      "description": "AI 좋은 거 이미 다들 알고 있습니다.\n근데 막상 내 일에 어디다 어떻게 써야 할지 딱 막히는 분 많으시죠?\n사실 저도 그랬어요.\n근데 얼마 전에 매주 하던 주간보고를 한번 아주 잘게 쪼개봤거든요.\n그랬더니 무려 39단계가 나오더라구요.\n처음엔 너무 많아서 당황했는데, 하나씩 '이건 누가 할까' 나눠보니까...\n진짜 놀라운 결과가 나왔어요.\n제가 머리 써서 직접 해야 하는 일이 딱 3개밖에 안 남더라구요.\n나머지는 전부 클로드한테 넘길 수 있었어요.\n핵심은 바로 이거라는 걸 깨달았습니다.\n\n이 영상에서 클로드를 통해 자동화하는 전 과정을 처음부터 끝까지 보여드릴게요.\n\n00:25 개념 30초만에 빠르게 이해하기\n00:58 1단계: 쪼개기\n03:35 2단계: 구분하기\n05:15 3단계: 자동화하기\n07:45 실제로 실행하기\n\n📌 유튜브 멤버십 가입시 혜택\n- 매월 새롭게 추가되는 회원 독점 프리미엄 영상\n- 영상 속 데모 리소스 파일 (영상 따라 하며 실습 가능)\n- 영상 속 사용한 프롬프트 템플릿 모음\n👉 https://greenkokki.com/member",
+      "query_ids": [
+        "Q03"
+      ],
+      "published_date": "2026-06-23",
+      "review_status": "metadata_candidate_only",
+      "upload_date": "20260623",
+      "chapters": [
+        {
+          "start_time": 0,
+          "end_time": 25,
+          "title": "<Untitled Chapter 1>"
+        },
+        {
+          "start_time": 25,
+          "title": "개념 30초만에 빠르게 이해하기",
+          "end_time": 58
+        },
+        {
+          "start_time": 58,
+          "title": "1단계: 쪼개기",
+          "end_time": 215
+        },
+        {
+          "start_time": 215,
+          "title": "2단계: 구분하기",
+          "end_time": 315
+        },
+        {
+          "start_time": 315,
+          "title": "3단계: 자동화하기",
+          "end_time": 465
+        },
+        {
+          "start_time": 465,
+          "title": "실제로 실행하기",
+          "end_time": 681
+        }
+      ],
+      "language": "ko",
+      "metadata_status": "youtube_extracted",
+      "metadata_checked_at": "2026-10-31T15:20:20.464795+00:00",
+      "subtitle_languages": [],
+      "auto_caption_languages": [
+        "en",
+        "ko-orig",
+        "ko"
+      ]
+    },
+    {
+      "id": "_qI7NjHwp5Q",
+      "title": "제미나이 스파크(Spark) 사용법 총정리 | 하루 종일 일하는 AI 직원(에이전트) 만들기",
+      "channel": "홍아린 AI",
+      "duration": 695,
+      "view_count": 73388,
+      "url": "https://www.youtube.com/watch?v=_qI7NjHwp5Q",
+      "description": "코드 한 줄도 안 썼습니다. 제가 자는 동안 AI 직원이 고객 리스트를 만들어 둡니다. 제미나이 스파크로 하루 종일 일하는 AI 직원 만드는 법\n\n개발 몰라도 됩니다. 검은 창에 명령어 안 쳐도 됩니다.\n제미나이 채팅창에 글만 쓰면 매주 월요일 아침 7시, 알아서 일하고 결과를 시트에 정리해둬요.\n\n▶ 이 영상에서 배우는 것\n- AI 직원한테 뭘 시켜야 하는지 고르는 기준 (시간 × 돈)\n- 진단 프롬프트로 내 일에 맞는 첫 에이전트 찾는 법\n- 제미나이 스파크 일정 기능으로 24시간 자동 실행 걸어두는 법\n- 클라이언트 리서치 결과를 구글 시트에 자동 정리하는 법\n- \"이거 스킬로 만들어줘\" 한 문장으로 업무 매뉴얼 만드는 법\n- 긴 프롬프트를 슬래시 한 줄로 바꾸는 법\n- 지메일·드라이브·시트 연결하고, 외부 검색 도구(엑사) 붙이는 법\n- 담당자 직책·공식 메일까지 찾아오게 만드는 법\n\n고객 찾기로 보여드렸지만 메일 정리, 자료 조사, 경쟁사 체크도 똑같습니다.\n프롬프트만 바꾸시면 어떤 반복 업무든 맡길 수 있어요.\n\n한 번 만든 스킬은 이름만 부르면 계속 꺼내 쓸 수 있어서 직원을 늘리기도 쉽습니다.\n혼자 일하는 사장님, 프리랜서, 직장인이라면 매주 몇 시간씩 쓰던 노가다를 그대로 넘기실 수 있어요.\n\n오늘 쓴 진단 프롬프트와 에이전트 프롬프트는 전부 정리해서 무료로 올려뒀어요.\n아래 링크에서 바로 받아가세요.\n\n📌 이 영상은 인텔의 지원을 받아 제작되었습니다.\n영상 속 작업 PC: 인텔 코어 Ultra 7 프로세서 270K PLUS[cite: 1]\n- 제품 정보: https://prod.danawa.com/info/?pcode=108424286&keyword=270K&cate=113973[cite: 1]\n- 완본체 PC: https://item.gmarket.co.kr/Item?goodscode=4801475076[cite: 1]\n\n─────────────────────────────\n✅ 홍아린 구독자 전용 무료 자료 받기(한정 기간)\nhttps://bit.ly/4a7iwjW\n\n✅ 강의 문의\nhttps://infinitylab.ai.kr/education\n─────────────────────────────\n\n#제미나이스파크 #AI에이전트 #GeminiSpark #제미나이 #제미나이신기능 #AI직원 #업무자동화 #AI자동화 #구글AI #엑사 #칼퇴 #홍아린 #AI활용법 #1인사업자AI #인텔",
+      "query_ids": [
+        "Q03"
+      ],
+      "published_date": "2026-10-14",
+      "review_status": "metadata_candidate_only",
+      "upload_date": "20261014",
+      "chapters": null,
+      "language": "ko",
+      "metadata_status": "youtube_extracted",
+      "metadata_checked_at": "2026-10-31T15:20:22.049049+00:00",
+      "subtitle_languages": [],
+      "auto_caption_languages": [
+        "en-orig",
+        "en",
+        "ko",
+        "ko-orig"
+      ]
+    },
+    {
+      "id": "-qNPPDEEExQ",
+      "title": "ChatGPT Work 완벽 가이드, 세팅부터 자동화까지 이 영상 하나로 끝납니다",
+      "channel": "Jay Choi | 인디해커 라이프",
+      "duration": 956,
+      "view_count": 145509,
+      "url": "https://www.youtube.com/watch?v=-qNPPDEEExQ",
+      "description": "ChatGPT Work, 아직 채팅처럼 쓰고 계신가요?\n질문하고, 답 받고, 복사해서 붙여 넣고. 그러면 절반도 못 쓰는 겁니다.\n\nChatGPT Work는 답이 아니라 끝난 일을 줍니다.\n내 폴더를 직접 읽고, 엑셀이든 발표 자료든 실제 파일을 만들고, 메일까지 보냅니다.\n이 영상 하나로 세팅부터 프로젝트, agents.md, 플러그인, 스킬, 사이트, 브라우저 자동화까지 전부 다룹니다.\n\n📌 타임라인\n00:00 인트로\n01:06 1. ChatGPT Work?\n02:01 2. 세팅 (로컬 vs 클라우드)\n03:47 3. 프로젝트\n05:41 4. agents.md\n07:36 5. 플러그인\n09:45 6. 스킬\n10:42 7. 블록 + 이미지 + /side + /fork\n12:42 8. 사이트\n13:39 9. 브라우저\n15:08 정말 중요한 이야기\n\n🙋‍♂️ 소개\n인디 개발자로 AI 서비스를 만들고 있습니다.\n바이브코딩으로 나만의 서비스를 만들고, 자유로운 삶을 만들어가는 여정을 공유합니다.\n\n🌲 Jay Choi: https://jaychoi.site/",
+      "query_ids": [
+        "Q03"
+      ],
+      "published_date": "2026-09-22",
+      "review_status": "metadata_candidate_only",
+      "upload_date": "20260922",
+      "chapters": [
+        {
+          "start_time": 0,
+          "title": "인트로",
+          "end_time": 66
+        },
+        {
+          "start_time": 66,
+          "title": "1. ChatGPT Work?",
+          "end_time": 121
+        },
+        {
+          "start_time": 121,
+          "title": "2. 세팅 (로컬 vs 클라우드)",
+          "end_time": 227
+        },
+        {
+          "start_time": 227,
+          "title": "3. 프로젝트",
+          "end_time": 341
+        },
+        {
+          "start_time": 341,
+          "title": "4. agents.md",
+          "end_time": 456
+        },
+        {
+          "start_time": 456,
+          "title": "5. 플러그인",
+          "end_time": 585
+        },
+        {
+          "start_time": 585,
+          "title": "6. 스킬",
+          "end_time": 642
+        },
+        {
+          "start_time": 642,
+          "title": "7. 블록 + 이미지 + /side + /fork",
+          "end_time": 762
+        },
+        {
+          "start_time": 762,
+          "title": "8. 사이트",
+          "end_time": 819
+        },
+        {
+          "start_time": 819,
+          "title": "9. 브라우저",
+          "end_time": 908
+        },
+        {
+          "start_time": 908,
+          "title": "정말 중요한 이야기",
+          "end_time": 956
+        }
+      ],
+      "language": "ko",
+      "metadata_status": "youtube_extracted",
+      "metadata_checked_at": "2026-10-31T15:20:22.858373+00:00",
+      "subtitle_languages": [],
+      "auto_caption_languages": [
+        "en",
+        "ko",
+        "ko-orig"
+      ]
+    },
+    {
+      "id": "zeNQqd5Q5Lo",
+      "title": "클로드 코드, 코덱스 스킬 관리 전략 왕초보 가이드",
+      "channel": "편집자P",
+      "duration": 1700,
+      "view_count": 7027,
+      "url": "https://www.youtube.com/watch?v=zeNQqd5Q5Lo",
+      "description": "스킬을 잘 만들어도 관리 전략이 없으면 결국 복사본만 늘어나고, 에이전트를 바꾸는 순간 동작하지 않게 됩니다. 이 영상은 Claude Code, Codex, Cursor 등 여러 에이전트에서 같은 스킬을 어떻게 한 벌만 유지하면서 모두가 인식하게 만들지를 다룹니다. 핵심은 두 가지 — 전역/지역 구분, 그리고 심볼릭 링크(symlink)로 원본 한 곳만 두기. 실습에서는 Codex에서 4:3 슬라이드 이미지 생성 스킬을 만들고, 이를 Claude Code에서 그대로 끌어다 쓰는 과정까지 보여 드립니다.\n\n[도서 구매][Yes24] : https://www.yes24.com/product/goods/183530330\n[도서 구매][교보] : https://product.kyobobook.co.kr/detail/S000219518985\n오픈카톡방 : https://open.kakao.com/o/ggK7EAJh\n\n타임라인\n0:00 오늘의 주제 — 스킬 관리 전략이 필요한 이유\n1:08 오해 바로잡기: 스킬은 Claude/Claude Code 고유 기능이 아니다\n2:43 스킬 관리 전략 3원칙 요약\n3:24 전역(Global)과 지역(Local) 스킬의 차이\n5:32 전역에 스킬이 많아질 때 생기는 컨텍스트 비용 문제\n6:49 무엇을 전역에, 무엇을 지역(프로젝트 폴더)에 둘 것인가\n8:47 에이전트 고유 폴더(.claude / .codex / .cursor)의 함정\n10:14 같은 폴더라도 다른 에이전트는 스킬을 못 보는 이유\n11:46 해결책: 원본 한 벌 + 심볼릭 링크 전략\n12:38 심링크(symlink)란 무엇인가 — 그림으로 이해하기\n14:13 Cursor를 포함한 모든 에이전트에 동일하게 적용\n15:13 실습 시작 — 테스트 폴더와 두 에이전트 띄우기\n16:25 Codex의 skill-creator로 커스텀 스킬 만들기\n17:31 만들 스킬 정하기 — HTML/CSS 기반 4:3 슬라이드 이미지 생성기\n20:13 디자인 레퍼런스 지정과 슬라이드 구성 정의\n20:50 중요한 디테일 — “전역이 아닌 지역 스킬로 만들어 줘” 지시\n23:22 Claude Code 쪽에서 동일 스킬을 심링크로 연결하기\n25:23 폴더에서 심볼릭 링크 실제 동작 확인\n27:01 연결된 스킬로 Claude Code에서 슬라이드 한 장 생성해 보기\n27:29 마무리 — 에이전트가 바뀌어도 흔들리지 않는 스킬 폴더 구조\n\n#클로드코드 #ClaudeCode #Codex #Cursor #AI에이전트 #스킬관리 #AgentSkills #심볼릭링크 #symlink #바이브코딩 #VibeCoding #AI개발 #LLM #프롬프트엔지니어링 #개발생산성 #Anthropic #OpenAI #에이전트워크플로우 #AI도구 #스킬전략 #지역스킬 #전역스킬 #슬라이드자동화 #개발자도구 #AI워크플로우",
+      "query_ids": [
+        "Q04"
+      ],
+      "published_date": "2026-05-01",
+      "review_status": "caption_retrieved_only",
+      "upload_date": "20260501",
+      "chapters": [
+        {
+          "start_time": 0,
+          "title": "오늘의 주제 — 스킬 관리 전략이 필요한 이유",
+          "end_time": 68
+        },
+        {
+          "start_time": 68,
+          "title": "오해 바로잡기: 스킬은 Claude/Claude Code 고유 기능이 아니다",
+          "end_time": 163
+        },
+        {
+          "start_time": 163,
+          "title": "스킬 관리 전략 3원칙 요약",
+          "end_time": 204
+        },
+        {
+          "start_time": 204,
+          "title": "전역(Global)과 지역(Local) 스킬의 차이",
+          "end_time": 332
+        },
+        {
+          "start_time": 332,
+          "title": "전역에 스킬이 많아질 때 생기는 컨텍스트 비용 문제",
+          "end_time": 409
+        },
+        {
+          "start_time": 409,
+          "title": "무엇을 전역에, 무엇을 지역(프로젝트 폴더)에 둘 것인가",
+          "end_time": 527
+        },
+        {
+          "start_time": 527,
+          "title": "에이전트 고유 폴더(.claude / .codex / .cursor)의 함정",
+          "end_time": 614
+        },
+        {
+          "start_time": 614,
+          "title": "같은 폴더라도 다른 에이전트는 스킬을 못 보는 이유",
+          "end_time": 706
+        },
+        {
+          "start_time": 706,
+          "title": "해결책: 원본 한 벌 + 심볼릭 링크 전략",
+          "end_time": 758
+        },
+        {
+          "start_time": 758,
+          "title": "심링크(symlink)란 무엇인가 — 그림으로 이해하기",
+          "end_time": 853
+        },
+        {
+          "start_time": 853,
+          "title": "Cursor를 포함한 모든 에이전트에 동일하게 적용",
+          "end_time": 913
+        },
+        {
+          "start_time": 913,
+          "title": "실습 시작 — 테스트 폴더와 두 에이전트 띄우기",
+          "end_time": 985
+        },
+        {
+          "start_time": 985,
+          "title": "Codex의 skill-creator로 커스텀 스킬 만들기",
+          "end_time": 1051
+        },
+        {
+          "start_time": 1051,
+          "title": "만들 스킬 정하기 — HTML/CSS 기반 4:3 슬라이드 이미지 생성기",
+          "end_time": 1213
+        },
+        {
+          "start_time": 1213,
+          "title": "디자인 레퍼런스 지정과 슬라이드 구성 정의",
+          "end_time": 1250
+        },
+        {
+          "start_time": 1250,
+          "title": "중요한 디테일 — “전역이 아닌 지역 스킬로 만들어 줘” 지시",
+          "end_time": 1402
+        },
+        {
+          "start_time": 1402,
+          "title": "Claude Code 쪽에서 동일 스킬을 심링크로 연결하기",
+          "end_time": 1523
+        },
+        {
+          "start_time": 1523,
+          "title": "폴더에서 심볼릭 링크 실제 동작 확인",
+          "end_time": 1621
+        },
+        {
+          "start_time": 1621,
+          "title": "연결된 스킬로 Claude Code에서 슬라이드 한 장 생성해 보기",
+          "end_time": 1649
+        },
+        {
+          "start_time": 1649,
+          "title": "마무리 — 에이전트가 바뀌어도 흔들리지 않는 스킬 폴더 구조",
+          "end_time": 1700
+        }
+      ],
+      "language": "ko",
+      "metadata_status": "youtube_extracted",
+      "metadata_checked_at": "2026-10-31T15:20:23.536724+00:00",
+      "subtitle_languages": [],
+      "auto_caption_languages": [
+        "en",
+        "ko-orig",
+        "ko"
+      ]
+    },
+    {
+      "id": "zmpXdQmLeYA",
+      "title": "코덱스 1시간 마스터 | 바이브코딩 완전 초보자용",
+      "channel": "코드깎는노인",
+      "duration": 4129,
+      "view_count": 10181,
+      "url": "https://www.youtube.com/watch?v=zmpXdQmLeYA",
+      "description": "Codex를 설치는 했는데 까만 화면 앞에서 멈춰 있었나요? 매일 쓰면서도 이게 맞는 사용법인지 확신이 없었다면, 이 영상을 처음부터 따라 해 보세요.\nCodex를 처음 쓰는 사람이 꼭 부딪히는 열세 번의 순간과 그때 꺼내 쓸 기능을 하나씩 익힙니다.\n일하는 도중에 끼어들기, 다른 AI의 코드 검토, 먼저 묻는 Plan 모드, 터미널을 닫아도 계속되는 작업, 앱에 쓸 그림까지 그려 주는 imagegen처럼 Codex에서 눈여겨볼 기능도 직접 써 봅니다.\n처음 나오는 말은 하나씩 쉬운 말로 풀어 드립니다.\n영상 속 터미널 화면은 전부 Codex(codex-cli 0.164.0)를 실제로 실행해 가며 기록한 그대로입니다.\n\n▶ 영상에 나온 주소\n· Codex 설치 명령 (GitHub): https://github.com/openai/codex\n· Codex 공식 문서: https://developers.openai.com/codex\n· Codex CLI 시작하기: https://learn.chatgpt.com/docs/codex/cli\n· 로그인 방법 (Device Code 포함): https://learn.chatgpt.com/docs/auth\n· 권한과 샌드박스(울타리): https://learn.chatgpt.com/docs/agent-approvals-security\n· AGENTS.md: https://learn.chatgpt.com/docs/agent-configuration/agents-md\n· 요금과 사용량: https://learn.chatgpt.com/docs/pricing\n· 잘 쓰는 법 (공식 모범 사례): https://learn.chatgpt.com/guides/best-practices\n· 명령·단축키 목록: https://learn.chatgpt.com/docs/developer-commands\n\n▶ 타임스탬프\n0:00 오프닝 · Codex가 뭔지, 바이브코딩, 오늘 만들 앱\n1:56 Codex에서 눈여겨볼 기능 · 그림까지 직접\n2:47 준비물 · ChatGPT 유료 플랜\n3:23 1장 어디서 시작하지? · 터미널 열고 설치하기\n5:12 작업 폴더 만들기 · mkdir, cd\n5:57 처음 켜기 · ChatGPT로 로그인\n7:31 시작 화면 읽기\n8:33 2장 뭐라고 말해야 하지? · 첫 부탁\n9:23 진행 줄 읽기 · Explored, Added, Ran, 스킬\n10:55 보고 읽기 · 확인 못 한 것 챙기기\n11:40 만든 앱 열기 · 내 상황을 알려 주기\n12:59 간단하게 했는데? · [요령] 무엇을 · 어디까지 · 무엇으로 확인\n14:00 3장 왜 묻지도 않고 바꿨을까? · 울타리(샌드박스)\n14:56 울타리 밖으로 나가면 · 권한 창 읽는 법\n16:41 거절하고 다르게 말하기 · [요령] 모르면 설명부터\n17:13 /permissions · 권한 네 가지\n18:43 Read Only · 못 읽는 명령이 나오면\n19:34 Approve for me · 검토하는 AI\n20:57 4장 일하는 중에 말을 걸고 싶다면? · Esc로 멈추기\n21:52 멈춘 부탁도 남는다\n22:25 Enter로 끼어들기\n23:10 Tab으로 예약하기\n24:35 5장 되돌리고 싶다면? · Esc 두 번 되감기\n26:20 되돌리기는 git으로 · 세이브 포인트(커밋)\n28:00 /diff로 바뀐 곳 보기 · 마지막 커밋으로 되돌리기\n29:34 6장 내 코드, 괜찮을까? · /review\n31:02 리뷰 기준 적기 · [P2] 읽기\n33:11 7장 큰 기능은 어떻게 맡길까? · Plan 모드\n34:05 Codex가 먼저 묻는다 · 질문에 답하기\n35:02 계획 읽고 실행하기\n36:56 8장 에러가 났다면? · 에러 문장 붙여 넣기\n38:43 스크린샷 붙여 넣기 · Ctrl+V\n39:26 헤맬 때 · 되돌리고 새로 부탁하기\n40:23 9장 어제 일을 잊었다면? · /rename, /exit\n41:48 다음 날 · 폴더 신뢰 창\n42:45 새 대화는 어제 약속을 모른다 · /resume\n43:53 AGENTS.md · /init 초안 고치기\n46:39 10장 대화가 길어지면? · /status, /compact\n48:22 곁가지 질문은 /side\n49:23 11장 맡겨 두고 싶다면? · /goal\n51:04 화면을 닫아도 일은 계속 · codex agents\n52:19 서브에이전트 · 도우미 Codex\n54:14 12장 내 방식대로 쓰려면? · 모델과 생각 깊이\n55:58 @ 파일 짚기 · ! 셸 명령\n58:07 나만의 스킬 만들기\n59:16 codex exec · 단축키 ?\n1:00:00 13장 그림이 필요하다면? · imagegen\n1:01:40 그림 주문서 읽기 · Generated Image\n1:03:20 말로 고치기 · 커밋 · $imagegen\n1:05:25 연습 과제\n1:06:29 마무리 · 상황별 정리표\n\n#코덱스 #바이브코딩 #AI #인공지능 #코딩",
+      "query_ids": [
+        "Q04"
+      ],
+      "published_date": "2026-10-29",
+      "review_status": "metadata_candidate_only",
+      "upload_date": "20261029",
+      "chapters": [
+        {
+          "start_time": 0,
+          "title": "오프닝 · Codex가 뭔지, 바이브코딩, 오늘 만들 앱",
+          "end_time": 116
+        },
+        {
+          "start_time": 116,
+          "title": "Codex에서 눈여겨볼 기능 · 그림까지 직접",
+          "end_time": 167
+        },
+        {
+          "start_time": 167,
+          "title": "준비물 · ChatGPT 유료 플랜",
+          "end_time": 203
+        },
+        {
+          "start_time": 203,
+          "title": "1장 어디서 시작하지? · 터미널 열고 설치하기",
+          "end_time": 312
+        },
+        {
+          "start_time": 312,
+          "title": "작업 폴더 만들기 · mkdir, cd",
+          "end_time": 357
+        },
+        {
+          "start_time": 357,
+          "title": "처음 켜기 · ChatGPT로 로그인",
+          "end_time": 451
+        },
+        {
+          "start_time": 451,
+          "title": "시작 화면 읽기",
+          "end_time": 513
+        },
+        {
+          "start_time": 513,
+          "title": "2장 뭐라고 말해야 하지? · 첫 부탁",
+          "end_time": 563
+        },
+        {
+          "start_time": 563,
+          "title": "진행 줄 읽기 · Explored, Added, Ran, 스킬",
+          "end_time": 655
+        },
+        {
+          "start_time": 655,
+          "title": "보고 읽기 · 확인 못 한 것 챙기기",
+          "end_time": 700
+        },
+        {
+          "start_time": 700,
+          "title": "만든 앱 열기 · 내 상황을 알려 주기",
+          "end_time": 779
+        },
+        {
+          "start_time": 779,
+          "title": "간단하게 했는데? · [요령] 무엇을 · 어디까지 · 무엇으로 확인",
+          "end_time": 840
+        },
+        {
+          "start_time": 840,
+          "title": "3장 왜 묻지도 않고 바꿨을까? · 울타리(샌드박스)",
+          "end_time": 896
+        },
+        {
+          "start_time": 896,
+          "title": "울타리 밖으로 나가면 · 권한 창 읽는 법",
+          "end_time": 1001
+        },
+        {
+          "start_time": 1001,
+          "title": "거절하고 다르게 말하기 · [요령] 모르면 설명부터",
+          "end_time": 1033
+        },
+        {
+          "start_time": 1033,
+          "title": "permissions · 권한 네 가지",
+          "end_time": 1123
+        },
+        {
+          "start_time": 1123,
+          "title": "Read Only · 못 읽는 명령이 나오면",
+          "end_time": 1174
+        },
+        {
+          "start_time": 1174,
+          "title": "Approve for me · 검토하는 AI",
+          "end_time": 1257
+        },
+        {
+          "start_time": 1257,
+          "title": "4장 일하는 중에 말을 걸고 싶다면? · Esc로 멈추기",
+          "end_time": 1312
+        },
+        {
+          "start_time": 1312,
+          "title": "멈춘 부탁도 남는다",
+          "end_time": 1345
+        },
+        {
+          "start_time": 1345,
+          "title": "Enter로 끼어들기",
+          "end_time": 1390
+        },
+        {
+          "start_time": 1390,
+          "title": "Tab으로 예약하기",
+          "end_time": 1475
+        },
+        {
+          "start_time": 1475,
+          "title": "5장 되돌리고 싶다면? · Esc 두 번 되감기",
+          "end_time": 1580
+        },
+        {
+          "start_time": 1580,
+          "title": "되돌리기는 git으로 · 세이브 포인트(커밋)",
+          "end_time": 1680
+        },
+        {
+          "start_time": 1680,
+          "title": "diff로 바뀐 곳 보기 · 마지막 커밋으로 되돌리기",
+          "end_time": 1774
+        },
+        {
+          "start_time": 1774,
+          "title": "6장 내 코드, 괜찮을까? · /review",
+          "end_time": 1862
+        },
+        {
+          "start_time": 1862,
+          "title": "리뷰 기준 적기 · [P2] 읽기",
+          "end_time": 1991
+        },
+        {
+          "start_time": 1991,
+          "title": "7장 큰 기능은 어떻게 맡길까? · Plan 모드",
+          "end_time": 2045
+        },
+        {
+          "start_time": 2045,
+          "title": "Codex가 먼저 묻는다 · 질문에 답하기",
+          "end_time": 2102
+        },
+        {
+          "start_time": 2102,
+          "title": "계획 읽고 실행하기",
+          "end_time": 2216
+        },
+        {
+          "start_time": 2216,
+          "title": "8장 에러가 났다면? · 에러 문장 붙여 넣기",
+          "end_time": 2323
+        },
+        {
+          "start_time": 2323,
+          "title": "스크린샷 붙여 넣기 · Ctrl+V",
+          "end_time": 2366
+        },
+        {
+          "start_time": 2366,
+          "title": "헤맬 때 · 되돌리고 새로 부탁하기",
+          "end_time": 2423
+        },
+        {
+          "start_time": 2423,
+          "title": "9장 어제 일을 잊었다면? · /rename, /exit",
+          "end_time": 2508
+        },
+        {
+          "start_time": 2508,
+          "title": "다음 날 · 폴더 신뢰 창",
+          "end_time": 2565
+        },
+        {
+          "start_time": 2565,
+          "title": "새 대화는 어제 약속을 모른다 · /resume",
+          "end_time": 2633
+        },
+        {
+          "start_time": 2633,
+          "title": "AGENTS.md · /init 초안 고치기",
+          "end_time": 2799
+        },
+        {
+          "start_time": 2799,
+          "title": "10장 대화가 길어지면? · /status, /compact",
+          "end_time": 2902
+        },
+        {
+          "start_time": 2902,
+          "title": "곁가지 질문은 /side",
+          "end_time": 2963
+        },
+        {
+          "start_time": 2963,
+          "title": "11장 맡겨 두고 싶다면? · /goal",
+          "end_time": 3064
+        },
+        {
+          "start_time": 3064,
+          "title": "화면을 닫아도 일은 계속 · codex agents",
+          "end_time": 3139
+        },
+        {
+          "start_time": 3139,
+          "title": "서브에이전트 · 도우미 Codex",
+          "end_time": 3254
+        },
+        {
+          "start_time": 3254,
+          "title": "12장 내 방식대로 쓰려면? · 모델과 생각 깊이",
+          "end_time": 3358
+        },
+        {
+          "start_time": 3358,
+          "title": "파일 짚기 · ! 셸 명령",
+          "end_time": 3487
+        },
+        {
+          "start_time": 3487,
+          "title": "나만의 스킬 만들기",
+          "end_time": 3556
+        },
+        {
+          "start_time": 3556,
+          "title": "codex exec · 단축키 ?",
+          "end_time": 3600
+        },
+        {
+          "start_time": 3600,
+          "title": "13장 그림이 필요하다면? · imagegen",
+          "end_time": 3700
+        },
+        {
+          "start_time": 3700,
+          "title": "그림 주문서 읽기 · Generated Image",
+          "end_time": 3800
+        },
+        {
+          "start_time": 3800,
+          "title": "말로 고치기 · 커밋 · $imagegen",
+          "end_time": 3925
+        },
+        {
+          "start_time": 3925,
+          "title": "연습 과제",
+          "end_time": 3989
+        },
+        {
+          "start_time": 3989,
+          "title": "마무리 · 상황별 정리표",
+          "end_time": 4129
+        }
+      ],
+      "language": "ko",
+      "metadata_status": "youtube_extracted",
+      "metadata_checked_at": "2026-10-31T15:20:22.917459+00:00",
+      "subtitle_languages": [],
+      "auto_caption_languages": [
+        "en-orig",
+        "en",
+        "ko",
+        "ko-orig"
+      ]
+    },
+    {
+      "id": "wScdyoQjj8E",
+      "title": "Codex 마스터 클래스 1시간 편집본 | 하네스 설계부터 서비스 배포까지",
+      "channel": "개발동생",
+      "duration": 3103,
+      "view_count": 44902,
+      "url": "https://www.youtube.com/watch?v=wScdyoQjj8E",
+      "description": "Codex 마스터 클래스 라이브 1시간 편집본입니다.\n\n라이브 풀영상 다시보기\nhttps://youtube.com/live/F5pr-hfyuEE\n\n라이브에서 공유드린 강의자료와 소스코드 Github Repository입니다 :)\n- https://devbrothers.ai/lectures/codex/harness-engineering/\n- https://github.com/devbrother2024/commit-hero\n\n본 영상은 Codex OpenAI의 지원을 받아 제작되었습니다.\nCodex 바로 사용해보기 : https://openai.com/ko-KR/codex/\n\n[타임라인]\n00:00 오늘 다룰 내용: Codex 하네스와 실전 빌드\n01:00 하네스 엔지니어링이 중요한 이유\n02:00 Codex 하네스 구성요소\n05:00 설정 경로와 AGENTS.md\n08:00 Memory와 Skills\n11:00 MCP, Hooks, Sub-agents\n15:59 Commit Hero 실습 시작\n20:00 러프 프롬프트로 서비스 기획하기\n21:00 Deep Interview로 요구사항 구체화\n26:54 목업 UI 구현 요청\n27:59 In-app browser로 화면 검증\n31:30 GitHub API 연동 방향 잡기\n33:00 계획 문서와 HTML 리뷰\n38:55 GitHub API 결과 확인\n39:40 새 세션과 worktree로 AI 기능 병렬 구현\n41:20 GitHub/Vercel 플러그인으로 배포 흐름 확인\n48:50 AI 기능 배포 확인\n49:50 전체 워크플로우 recap\n\n#광고",
+      "query_ids": [
+        "Q04"
+      ],
+      "published_date": "2026-05-17",
+      "review_status": "metadata_candidate_only",
+      "upload_date": "20260517",
+      "chapters": [
+        {
+          "start_time": 0,
+          "title": "오늘 다룰 내용: Codex 하네스와 실전 빌드",
+          "end_time": 60
+        },
+        {
+          "start_time": 60,
+          "title": "하네스 엔지니어링이 중요한 이유",
+          "end_time": 120
+        },
+        {
+          "start_time": 120,
+          "title": "Codex 하네스 구성요소",
+          "end_time": 300
+        },
+        {
+          "start_time": 300,
+          "title": "설정 경로와 AGENTS.md",
+          "end_time": 480
+        },
+        {
+          "start_time": 480,
+          "title": "Memory와 Skills",
+          "end_time": 660
+        },
+        {
+          "start_time": 660,
+          "title": "MCP, Hooks, Sub-agents",
+          "end_time": 959
+        },
+        {
+          "start_time": 959,
+          "title": "Commit Hero 실습 시작",
+          "end_time": 1200
+        },
+        {
+          "start_time": 1200,
+          "title": "러프 프롬프트로 서비스 기획하기",
+          "end_time": 1260
+        },
+        {
+          "start_time": 1260,
+          "title": "Deep Interview로 요구사항 구체화",
+          "end_time": 1614
+        },
+        {
+          "start_time": 1614,
+          "title": "목업 UI 구현 요청",
+          "end_time": 1679
+        },
+        {
+          "start_time": 1679,
+          "title": "In-app browser로 화면 검증",
+          "end_time": 1890
+        },
+        {
+          "start_time": 1890,
+          "title": "GitHub API 연동 방향 잡기",
+          "end_time": 1980
+        },
+        {
+          "start_time": 1980,
+          "title": "계획 문서와 HTML 리뷰",
+          "end_time": 2335
+        },
+        {
+          "start_time": 2335,
+          "title": "GitHub API 결과 확인",
+          "end_time": 2380
+        },
+        {
+          "start_time": 2380,
+          "title": "새 세션과 worktree로 AI 기능 병렬 구현",
+          "end_time": 2480
+        },
+        {
+          "start_time": 2480,
+          "title": "GitHub/Vercel 플러그인으로 배포 흐름 확인",
+          "end_time": 2930
+        },
+        {
+          "start_time": 2930,
+          "title": "AI 기능 배포 확인",
+          "end_time": 2990
+        },
+        {
+          "start_time": 2990,
+          "title": "전체 워크플로우 recap",
+          "end_time": 3103
+        }
+      ],
+      "language": "ko",
+      "metadata_status": "youtube_extracted",
+      "metadata_checked_at": "2026-10-31T15:20:24.250991+00:00",
+      "subtitle_languages": [],
+      "auto_caption_languages": [
+        "en",
+        "ko-orig",
+        "ko"
+      ]
+    },
+    {
+      "id": "L2V5VbzX-kc",
+      "title": "PPT 만들기 이제 맡기세요 | 교사용 코덱스 활용법",
+      "channel": "주니쌤 TV",
+      "duration": 1111,
+      "view_count": 6419,
+      "url": "https://www.youtube.com/watch?v=L2V5VbzX-kc",
+      "description": "코덱스 설치부터 기본 사용법, 프로젝트 폴더 만들기, 권한 설정, 모델 선택, ImageGen 스킬 활용, 그리고 수업용 PPT 인포그래픽을 자동으로 만드는 과정까지 한 번에 보여드립니다.\n\n교사 업무 자동화가 궁금한 선생님, 수업자료 PPT를 더 빠르게 만들고 싶은 선생님께 추천합니다.\n\n이 영상에서 다루는 내용\n✅ 코덱스가 무엇인지\n✅ 코덱스 설치와 로그인 방법\n✅ 새 프로젝트 폴더를 만들어 작업하는 이유\n✅ 권한 설정과 모델 선택 방법\n✅ 사용량 한도 확인 방법\n✅ ImageGen 스킬로 수업용 손글씨 인포그래픽 만들기\n✅ 생성된 이미지를 PPT로 합치는 방법\n✅ 코덱스를 여러 작업에 동시에 활용하는 방법\n\n타임라인\n00:00 코덱스 강의 로드맵\n00:47 코덱스 설치 방법\n01:44 로그인과 첫 화면\n02:27 새 채팅과 기본 화면 이해\n02:59 프로젝트 폴더를 먼저 만드는 이유\n03:35 권한 설정 방법\n04:56 모델과 추론 강도 선택\n05:50 사용량 한도 확인\n06:55 코덱스로 수업자료 PPT 만들기 예시\n07:39 인포그래픽 프롬프트 작성법\n08:34 ImageGen 스킬이 필요한 이유\n09:50 달러 표시로 ImageGen 스킬 불러오기\n10:24 결과 저장 폴더 지정하기\n10:54 교과서 내용을 목차로 넣는 방법\n11:54 PPT 장수와 가독성 조절\n12:22 작업 시간을 AI에게 맡기는 이유\n13:03 생성된 인포그래픽 결과 확인\n13:32 사진과 지도 오류 검토 방법\n14:24 최종 결과물 확인\n15:04 이미지를 PPT로 합치는 방법\n15:38 코덱스를 여러 작업에 동시에 쓰는 법\n16:19 교사는 결과를 검토하는 역할로 바뀐다\n17:10 프롬프트 공유 안내\n18:02 다음 영상 예고와 댓글 요청\n\n프롬프트는 댓글 또는 커뮤니티 글로 공유하겠습니다.\n궁금한 점이나 더 자세히 다뤘으면 하는 코덱스 기능이 있다면 댓글로 남겨주세요.\n\n#코덱스 #AI수업자료 #PPT자동화",
+      "query_ids": [
+        "Q05"
+      ],
+      "published_date": "2026-05-10",
+      "review_status": "full_transcript_reviewed",
+      "upload_date": "20260510",
+      "chapters": [
+        {
+          "start_time": 0,
+          "title": "코덱스 강의 로드맵",
+          "end_time": 47
+        },
+        {
+          "start_time": 47,
+          "title": "코덱스 설치 방법",
+          "end_time": 104
+        },
+        {
+          "start_time": 104,
+          "title": "로그인과 첫 화면",
+          "end_time": 147
+        },
+        {
+          "start_time": 147,
+          "title": "새 채팅과 기본 화면 이해",
+          "end_time": 179
+        },
+        {
+          "start_time": 179,
+          "title": "프로젝트 폴더를 먼저 만드는 이유",
+          "end_time": 215
+        },
+        {
+          "start_time": 215,
+          "title": "권한 설정 방법",
+          "end_time": 296
+        },
+        {
+          "start_time": 296,
+          "title": "모델과 추론 강도 선택",
+          "end_time": 350
+        },
+        {
+          "start_time": 350,
+          "title": "사용량 한도 확인",
+          "end_time": 415
+        },
+        {
+          "start_time": 415,
+          "title": "코덱스로 수업자료 PPT 만들기 예시",
+          "end_time": 459
+        },
+        {
+          "start_time": 459,
+          "title": "인포그래픽 프롬프트 작성법",
+          "end_time": 514
+        },
+        {
+          "start_time": 514,
+          "title": "ImageGen 스킬이 필요한 이유",
+          "end_time": 590
+        },
+        {
+          "start_time": 590,
+          "title": "달러 표시로 ImageGen 스킬 불러오기",
+          "end_time": 624
+        },
+        {
+          "start_time": 624,
+          "title": "결과 저장 폴더 지정하기",
+          "end_time": 654
+        },
+        {
+          "start_time": 654,
+          "title": "교과서 내용을 목차로 넣는 방법",
+          "end_time": 714
+        },
+        {
+          "start_time": 714,
+          "title": "PPT 장수와 가독성 조절",
+          "end_time": 742
+        },
+        {
+          "start_time": 742,
+          "title": "작업 시간을 AI에게 맡기는 이유",
+          "end_time": 783
+        },
+        {
+          "start_time": 783,
+          "title": "생성된 인포그래픽 결과 확인",
+          "end_time": 812
+        },
+        {
+          "start_time": 812,
+          "title": "사진과 지도 오류 검토 방법",
+          "end_time": 864
+        },
+        {
+          "start_time": 864,
+          "title": "최종 결과물 확인",
+          "end_time": 904
+        },
+        {
+          "start_time": 904,
+          "title": "이미지를 PPT로 합치는 방법",
+          "end_time": 938
+        },
+        {
+          "start_time": 938,
+          "title": "코덱스를 여러 작업에 동시에 쓰는 법",
+          "end_time": 979
+        },
+        {
+          "start_time": 979,
+          "title": "교사는 결과를 검토하는 역할로 바뀐다",
+          "end_time": 1030
+        },
+        {
+          "start_time": 1030,
+          "title": "프롬프트 공유 안내",
+          "end_time": 1082
+        },
+        {
+          "start_time": 1082,
+          "title": "다음 영상 예고와 댓글 요청",
+          "end_time": 1111
+        }
+      ],
+      "language": "ko",
+      "metadata_status": "youtube_extracted",
+      "metadata_checked_at": "2026-10-31T15:20:25.010952+00:00",
+      "subtitle_languages": [],
+      "auto_caption_languages": [
+        "en",
+        "ko-orig",
+        "ko"
+      ]
+    },
+    {
+      "id": "ZLj3RWheCdI",
+      "title": "선생님을 위한 코덱스 입문: 프로젝트부터 스킬과 자동화까지 [기본편]",
+      "channel": "주니쌤 TV",
+      "duration": 996,
+      "view_count": 2461,
+      "url": "https://www.youtube.com/watch?v=ZLj3RWheCdI",
+      "description": "코딩 도구처럼 보여서 어렵게 느껴지는 코덱스를 교사가 수업 준비와 학교 업무에 어떻게 활용하면 좋은지 한 번에 잡아주는 영상입니다.\n\n영상에서 다루는 핵심 내용\n✅ 코덱스 새 채팅 화면의 기본 버튼과 사용 흐름\n✅ 플랜 모드로 먼저 계획을 세우고 작업을 안전하게 시작하는 법\n⭐️ 목표 추진 기능을 사용할 때 좋은 상황과 주의할 점\n⭐️ 권한 설정, 추론 단계, 모델, 속도 설정을 고르는 기준\n⭐️ 프로젝트 폴더를 만들어 결과물을 잃어버리지 않게 관리하는 법\n✅ 플러그인과 스킬의 차이, 교사에게 유용한 연결 도구\n⭐️ 자동화로 아침 진도 브리핑, 메모 보고, 오후 진도 확인을 만드는 예시\n\n대상\n✅ 코덱스를 처음 켜 본 선생님\n✅ 인공지능(AI)으로 수업 준비와 행정 업무를 줄이고 싶은 교사\n✅ 플러그인과 스킬이 헷갈리는 초보 사용자에게 추천합니다.\n\n결과물\n영상을 따라가다 보면 코덱스 첫 화면에서 무엇을 눌러야 하는지, 어떤 설정으로 시작하면 좋은지, 프로젝트와 플러그인과 스킬과 자동화를 어떻게 구분하면 되는지 이해할 수 있습니다.\n\n도움이 되셨다면 구독과 댓글로 다음에 보고 싶은 코덱스 활용 주제를 알려 주세요. 다음 영상에서는 교사가 코덱스를 쓰기 전에 설정 화면에서 무엇을 잡아야 하는지 이어서 다룹니다.\n\n⏱️ 타임라인\n00:00 교사를 위한 코덱스 사용법 소개\n00:52 새 채팅 화면과 기본 버튼 살펴보기\n01:21 플랜 모드로 계획을 먼저 세우는 방법\n02:17 목표 추진 기능의 활용 상황과 주의점\n03:14 권한, 추론 단계, 모델, 속도 설정 기준\n05:00 마이크 입력으로 말하듯 요청하는 방법\n05:31 프로젝트 폴더를 꼭 만들어야 하는 이유\n06:27 검색 기능과 플러그인의 개념\n08:24 교사에게 유용한 플러그인 추천\n09:31 스킬의 의미와 반복 업무 절차화\n11:51 자동화로 아침 진도 브리핑과 메모 보고 만들기\n13:51 오후 진도 확인, 시험 범위 계산, 수업 진도 관리\n15:22 자동화 운영 조건과 다음 강의 예고",
+      "query_ids": [
+        "Q05"
+      ],
+      "published_date": "2026-05-31",
+      "review_status": "full_transcript_reviewed",
+      "upload_date": "20260531",
+      "chapters": [
+        {
+          "start_time": 0,
+          "title": "교사를 위한 코덱스 사용법 소개",
+          "end_time": 52
+        },
+        {
+          "start_time": 52,
+          "title": "새 채팅 화면과 기본 버튼 살펴보기",
+          "end_time": 81
+        },
+        {
+          "start_time": 81,
+          "title": "플랜 모드로 계획을 먼저 세우는 방법",
+          "end_time": 137
+        },
+        {
+          "start_time": 137,
+          "title": "목표 추진 기능의 활용 상황과 주의점",
+          "end_time": 194
+        },
+        {
+          "start_time": 194,
+          "title": "권한, 추론 단계, 모델, 속도 설정 기준",
+          "end_time": 300
+        },
+        {
+          "start_time": 300,
+          "title": "마이크 입력으로 말하듯 요청하는 방법",
+          "end_time": 331
+        },
+        {
+          "start_time": 331,
+          "title": "프로젝트 폴더를 꼭 만들어야 하는 이유",
+          "end_time": 387
+        },
+        {
+          "start_time": 387,
+          "title": "검색 기능과 플러그인의 개념",
+          "end_time": 504
+        },
+        {
+          "start_time": 504,
+          "title": "교사에게 유용한 플러그인 추천",
+          "end_time": 571
+        },
+        {
+          "start_time": 571,
+          "title": "스킬의 의미와 반복 업무 절차화",
+          "end_time": 711
+        },
+        {
+          "start_time": 711,
+          "title": "자동화로 아침 진도 브리핑과 메모 보고 만들기",
+          "end_time": 831
+        },
+        {
+          "start_time": 831,
+          "title": "오후 진도 확인, 시험 범위 계산, 수업 진도 관리",
+          "end_time": 922
+        },
+        {
+          "start_time": 922,
+          "title": "자동화 운영 조건과 다음 강의 예고",
+          "end_time": 996
+        }
+      ],
+      "language": "ko",
+      "metadata_status": "youtube_extracted",
+      "metadata_checked_at": "2026-10-31T15:20:24.732014+00:00",
+      "subtitle_languages": [],
+      "auto_caption_languages": [
+        "en",
+        "ko-orig",
+        "ko"
+      ]
+    },
+    {
+      "id": "8_5k1_8q3H4",
+      "title": "[5분요약본] 코덱스로 평생 공짜 영어 과외 선생님 만들기",
+      "channel": "프롬프트 시네마",
+      "duration": 343,
+      "view_count": 268,
+      "url": "https://www.youtube.com/watch?v=8_5k1_8q3H4",
+      "description": "40분 걸린 과정을 5분으로 줄인 요약본입니다. 기획을 어떻게 말로 시켰는지, 프롬프트를 어떻게 넣었는지, 그리고 실제 테스트만 담았어요.\n▶ 풀버전(35분, 처음부터 끝까지): https://youtu.be/AUu2117Udzo\n\n코덱스(ChatGPT 앱)로 바이브 코딩, 영어 회화 앱을 40분 만에 만들었습니다. 타이핑도 안 했어요.\n엄마가 두세 살 아이 말을 고쳐 주듯이, 서툰 영어를 상냥하게 고쳐 주는 앱입니다.\n한국어로 「놀이터에서 놀았어, 내 딸하고」라고 해도 → We walked and played at the playground with my daughter\n\n▼ 영상에서 코덱스에게 말로 시킨 기획 프롬프트 — 복사해서 코덱스에 붙여넣어 보세요\n(한 번에 다 보내지 말고 1단계부터 대화하며 진행하세요)\n\n【1단계 — 기획 (먼저 이것만 보내고 코덱스 생각을 들어 보세요)】\n나는 영어 공부하는 프로그램을 하나 만들고 싶어.\n스마트폰(아이폰)으로 쓸 거고, 앱으로 하든 웹으로 하든 뭐가 좋은지는 잘 모르겠어.\n팔 게 아니라 나 혼자(그리고 가족이) 쓰려는 거야. 주로 회화 위주로 하고 싶어.\n나는 영어를 진짜 못해. 단어도 잘 모르고.\n\n첫 번째 개념은 이거야.\n엄마가 두 살, 세 살 아이가 말을 할 때 말을 고쳐 주는 것처럼,\n자꾸 대화를 시키고, 내가 잘못 말하면 상냥하게 고쳐 주고, \"이렇게 말해 보면 어때?\" 하고 알려 줘.\n\n- 선생님이 먼저 물어봐. \"오늘 무슨 일이 있었니?\"\n- 내가 짧은 문장으로 말하면, 조금씩 긴 문장으로 말할 수 있게 고쳐 줘.\n- 내가 머뭇거리거나 가만히 있으면 \"괜찮아, 천천히 해\" 하고 다독여 줘.\n- 한국어로 말해도 그 뜻을 영어 문장으로 알려 주고, 따라 말하게 해 줘.\n- 지금 내 영어가 몇 살 수준인지(한 살, 두 살, 세 살…) 체크해서 보여 줘.\n  문장이 길어질수록 레벨이 올라가게.\n\n이런 영어 프로그램을 만들고 싶은데, 네 생각은 어때?\n\n【2단계 — 방향 정하기】\n내 스마트폰은 아이폰이야. 앱 만들기가 어려우면 웹에서 쓸 수 있는 웹 앱으로 만들어도 좋아.\n홈 화면에 아이콘을 놓고 앱처럼 열 수 있으면 그걸로 충분해.\n대신 영어 발음, 뉘앙스, 억양, 악센트는 실제 미국 사람처럼 자연스러웠으면 좋겠어.\n목소리뿐 아니라 문장의 강세, 억양, 단어를 이어 말하는 느낌까지 중요하게 다뤄 줘.\n\n【3단계 — 만들기】\n좋아, 이 방향으로 첫 버전을 만들어 줘.\n화면은 「오늘의 대화 · 표현 노트 · 나의 성장 · 설정」으로 구성해 줘.\n- 오늘의 대화: 마이크로 말하면 미국 영어 음성으로 대답하고, 내 문장을 자연스럽게 고쳐서 \"이렇게 말해 볼까요?\" → 따라 말하기\n- 표현 노트: 대화에서 배운 표현을 저장\n- 나의 성장: 대화가 쌓이면 내 영어 나이(성장 단계)를 보여 줘\nAPI 키가 필요하면 내 컴퓨터의 .env 를 먼저 찾아보고, 없으면 새로 만드는 절차를 안내해 줘.\n키는 채팅에 붙여 넣지 않을게.\n다 되면 아이폰에서 열어 볼 수 있게 알려 줘.\n\n※ 구독료는 0원이지만, 미국 영어 음성은 OpenAI API를 쓰기 때문에 대화한 만큼 사용료가 조금씩 나갑니다.\n※ 개인 메일·카카오톡 화면은 편집으로 가리거나 뺐습니다.\n\n0:00 실제 테스트 — 한국어로 말해도 영어로 고쳐 준다\n0:46 오늘 만든 것\n1:06 ChatGPT 앱에서 코덱스로\n1:30 말로 기획하기 — 엄마가 아이 말 고쳐 주듯이\n2:44 코덱스의 답\n3:03 아이폰용 웹 앱, 미국 발음으로\n3:41 첫 화면이 나왔다\n4:17 아이폰으로 대화해 보기\n5:28 마무리\n\n#앱개발자동화 #바이브코딩 #코덱스 #영어회화 #자동화",
+      "query_ids": [
+        "Q05"
+      ],
+      "published_date": "2026-10-10",
+      "review_status": "metadata_candidate_only",
+      "upload_date": "20261010",
+      "chapters": [
+        {
+          "start_time": 0,
+          "title": "실제 테스트 — 한국어로 말해도 영어로 고쳐 준다",
+          "end_time": 46
+        },
+        {
+          "start_time": 46,
+          "title": "오늘 만든 것",
+          "end_time": 66
+        },
+        {
+          "start_time": 66,
+          "title": "ChatGPT 앱에서 코덱스로",
+          "end_time": 90
+        },
+        {
+          "start_time": 90,
+          "title": "말로 기획하기 — 엄마가 아이 말 고쳐 주듯이",
+          "end_time": 164
+        },
+        {
+          "start_time": 164,
+          "title": "코덱스의 답",
+          "end_time": 183
+        },
+        {
+          "start_time": 183,
+          "title": "아이폰용 웹 앱, 미국 발음으로",
+          "end_time": 221
+        },
+        {
+          "start_time": 221,
+          "title": "첫 화면이 나왔다",
+          "end_time": 257
+        },
+        {
+          "start_time": 257,
+          "title": "아이폰으로 대화해 보기",
+          "end_time": 328
+        },
+        {
+          "start_time": 328,
+          "title": "마무리",
+          "end_time": 343
+        }
+      ],
+      "language": "ko",
+      "metadata_status": "youtube_extracted",
+      "metadata_checked_at": "2026-10-31T15:20:25.489754+00:00",
+      "subtitle_languages": [
+        "ko-1tAUxhK-Qig"
+      ],
+      "auto_caption_languages": [
+        "ko",
+        "en",
+        "ko-orig"
+      ]
+    },
+    {
+      "id": "p4QV5ebJDlA",
+      "title": "AI 좀 쓰는 사람이 코덱스 알려드림 | Codex 왕초보 가이드 2026",
+      "channel": "윤자동",
+      "duration": 2238,
+      "view_count": 32709,
+      "url": "https://www.youtube.com/watch?v=p4QV5ebJDlA",
+      "description": "1강 활용사례 모음집(무료) + 2강 실습자료(무료) 받는 방법:\n실습 자료 및 활용사례 모음집 받는 방법:\n\n: https://www.yunjadong.com/product/21 \n에서 0원 무료로 결제한 뒤 자료실에서 확인 가능\n\n\n다음 편(3강) 보러가기(준비중)\n: https://www.yunjadong.com/product/21\n(여기에 올라갈 예정입니다)\n\n\n🌐 윤자동 공식 홈페이지\n👉 https://www.yunjadong.com/\nAI 자동화 강의, 프로그램, 컨설팅까지 한 곳에!\n\n💬 오픈채팅방 입장하기\n👉 https://open.kakao.com/o/gl2Cf1yf\n\n📧 비즈니스 문의\n📩 ceo@yunjadong.com\n\n매주 목요일 오후 8시, 유튜브 라이브 강의 진행 중!\n자동화 꿀팁 가득하니 꼭 참석해서 함께 배워가요 😊\n\n더 많은 AI 자동화 꿀팁을 원하신다면\n좋아요 👍 구독 🔔 댓글 💬 부탁드립니다!\n여러분의 피드백이 다음 콘텐츠를 만듭니다:)\n\n\n----Time line----\n00:00 이번 강의에서 다루는 내용\n01:43 프락쌤 소개\n02:34 챗GPT와 코덱스는 뭐가 다를까\n03:48 바탕화면 파일 정리 시연\n05:20 사례 1. 회사 홈페이지·커뮤니티 제작\n07:48 사례 2. 프랜차이즈 점주 CS 자동응대 챗봇\n10:45 사례 3. 인스타 렌즈 클릭률 추적으로 협찬 성사\n12:04 사례 4. 교육 후기 모으는 사이트\n13:36 사례 5. 사내 업무 시스템 윤비서\n15:53 사례 6. 계약서·문서 자동 작성과 발송\n16:57 사례 7. 네이버 블로그 자동 작성\n18:24 사례 8. 휴대폰으로 일 시키는 AI 비서\n19:26 보너스. 직접 고칠 수 있는 HTML 발표자료\n23:38 2편 시작, 챗GPT 요금제 안내\n24:58 코덱스 앱 다운로드와 설치\n26:20 모델·추론 강도 설정 주의점\n27:51 실습 폴더 만들고 프로젝트 연결\n29:42 실습 1. 메모장 만들기·수정·삭제\n31:30 실습 2. 압축 파일 풀기와 경로 복사 꿀팁\n33:30 실습 3. 흩어진 파일 월별 정리\n35:43 정리와 3편 전문가용 세팅 예고",
+      "query_ids": [
+        "Q05"
+      ],
+      "published_date": "2026-09-14",
+      "review_status": "metadata_candidate_only",
+      "upload_date": "20260914",
+      "chapters": [
+        {
+          "start_time": 0,
+          "title": "이번 강의에서 다루는 내용",
+          "end_time": 103
+        },
+        {
+          "start_time": 103,
+          "title": "프락쌤 소개",
+          "end_time": 154
+        },
+        {
+          "start_time": 154,
+          "title": "챗GPT와 코덱스는 뭐가 다를까",
+          "end_time": 228
+        },
+        {
+          "start_time": 228,
+          "title": "바탕화면 파일 정리 시연",
+          "end_time": 320
+        },
+        {
+          "start_time": 320,
+          "title": "사례 1. 회사 홈페이지·커뮤니티 제작",
+          "end_time": 468
+        },
+        {
+          "start_time": 468,
+          "title": "사례 2. 프랜차이즈 점주 CS 자동응대 챗봇",
+          "end_time": 645
+        },
+        {
+          "start_time": 645,
+          "title": "사례 3. 인스타 렌즈 클릭률 추적으로 협찬 성사",
+          "end_time": 724
+        },
+        {
+          "start_time": 724,
+          "title": "사례 4. 교육 후기 모으는 사이트",
+          "end_time": 816
+        },
+        {
+          "start_time": 816,
+          "title": "사례 5. 사내 업무 시스템 윤비서",
+          "end_time": 953
+        },
+        {
+          "start_time": 953,
+          "title": "사례 6. 계약서·문서 자동 작성과 발송",
+          "end_time": 1017
+        },
+        {
+          "start_time": 1017,
+          "title": "사례 7. 네이버 블로그 자동 작성",
+          "end_time": 1104
+        },
+        {
+          "start_time": 1104,
+          "title": "사례 8. 휴대폰으로 일 시키는 AI 비서",
+          "end_time": 1166
+        },
+        {
+          "start_time": 1166,
+          "title": "보너스. 직접 고칠 수 있는 HTML 발표자료",
+          "end_time": 1418
+        },
+        {
+          "start_time": 1418,
+          "title": "2편 시작, 챗GPT 요금제 안내",
+          "end_time": 1498
+        },
+        {
+          "start_time": 1498,
+          "title": "코덱스 앱 다운로드와 설치",
+          "end_time": 1580
+        },
+        {
+          "start_time": 1580,
+          "title": "모델·추론 강도 설정 주의점",
+          "end_time": 1671
+        },
+        {
+          "start_time": 1671,
+          "title": "실습 폴더 만들고 프로젝트 연결",
+          "end_time": 1782
+        },
+        {
+          "start_time": 1782,
+          "title": "실습 1. 메모장 만들기·수정·삭제",
+          "end_time": 1890
+        },
+        {
+          "start_time": 1890,
+          "title": "실습 2. 압축 파일 풀기와 경로 복사 꿀팁",
+          "end_time": 2010
+        },
+        {
+          "start_time": 2010,
+          "title": "실습 3. 흩어진 파일 월별 정리",
+          "end_time": 2143
+        },
+        {
+          "start_time": 2143,
+          "title": "정리와 3편 전문가용 세팅 예고",
+          "end_time": 2238
+        }
+      ],
+      "language": "ko",
+      "metadata_status": "youtube_extracted",
+      "metadata_checked_at": "2026-10-31T15:20:26.574895+00:00",
+      "subtitle_languages": [],
+      "auto_caption_languages": [
+        "en",
+        "ko",
+        "ko-orig"
+      ]
+    },
+    {
+      "id": "hxOgDgcDXAc",
+      "title": "강사님들을 위한 chatGPT 노하우 공유하기 (work 사용법 포함) -강릉 codex 연구회-",
+      "channel": "여기클릭",
+      "duration": 1946,
+      "view_count": 294,
+      "url": "https://www.youtube.com/watch?v=hxOgDgcDXAc",
+      "description": "#chatgpt #sw미래채움\n\nhttps://yoon2566.notion.site/chatGPT-3b4e8db53f9b8071849ae7a7f42bddb9",
+      "query_ids": [
+        "Q05"
+      ],
+      "published_date": "2026-08-10",
+      "review_status": "metadata_candidate_only",
+      "upload_date": "20260810",
+      "chapters": null,
+      "language": "ko",
+      "metadata_status": "youtube_extracted",
+      "metadata_checked_at": "2026-10-31T15:20:26.734950+00:00",
+      "subtitle_languages": [],
+      "auto_caption_languages": [
+        "en",
+        "ko-orig",
+        "ko"
+      ]
+    },
+    {
+      "id": "2OnmwXm6N4U",
+      "title": "OpenAI Codex in 7 Minutes",
+      "channel": "Developers Digest",
+      "duration": 412,
+      "view_count": 104236,
+      "url": "https://www.youtube.com/watch?v=2OnmwXm6N4U",
+      "description": "OpenAI Codex Desktop App: Plan/Goal Modes, Plugins, Multi-Agent Workflows & UI Annotation Demo\n\nThe video showcases OpenAI’s Codex desktop app, which the creator calls OpenAI’s best product and a premier desktop experience for building with AI. It highlights core features like Plan Mode for interviewing and planning, Goal Mode for long-running open-ended tasks, and a plugin system (including built-in browser and Chrome plugins) that supports both development and office work. The app integrates project selection with local or cloud execution, work trees for parallel repo work, usage visibility, and developer settings like choosing a file editor. The creator demonstrates multi-agent workflows by having Codex spawn a chief of staff and three developers to build a Next.js neo-brutalist SaaS landing page, plus automations that run on schedules. They also emphasize fast browser interactions with CDP support, app-shot context capture, and an annotation feature that sends screenshots, DOM elements, and feedback to agents for real-time UI fixes.\n\n00:00 Why Codex Desktop\n00:21 Core Modes Overview\n00:46 Plugins and Projects\n01:31 Settings and Computer Use\n02:08 Browser and App Shots\n02:45 Building a Next.js Demo\n03:15 Managing Agent Fleets\n04:04 Automations and Mentions\n04:48 Browser Annotations Workflow\n06:14 Multi Threaded Control Center\n06:42 Wrap Up and Next Steps",
+      "query_ids": [
+        "Q06"
+      ],
+      "published_date": "2026-06-14",
+      "review_status": "metadata_candidate_only",
+      "upload_date": "20260614",
+      "chapters": [
+        {
+          "start_time": 0,
+          "title": "Why Codex Desktop",
+          "end_time": 21
+        },
+        {
+          "start_time": 21,
+          "title": "Core Modes Overview",
+          "end_time": 46
+        },
+        {
+          "start_time": 46,
+          "title": "Plugins and Projects",
+          "end_time": 91
+        },
+        {
+          "start_time": 91,
+          "title": "Settings and Computer Use",
+          "end_time": 128
+        },
+        {
+          "start_time": 128,
+          "title": "Browser and App Shots",
+          "end_time": 165
+        },
+        {
+          "start_time": 165,
+          "title": "Building a Next.js Demo",
+          "end_time": 195
+        },
+        {
+          "start_time": 195,
+          "title": "Managing Agent Fleets",
+          "end_time": 244
+        },
+        {
+          "start_time": 244,
+          "title": "Automations and Mentions",
+          "end_time": 288
+        },
+        {
+          "start_time": 288,
+          "title": "Browser Annotations Workflow",
+          "end_time": 374
+        },
+        {
+          "start_time": 374,
+          "title": "Multi Threaded Control Center",
+          "end_time": 402
+        },
+        {
+          "start_time": 402,
+          "title": "Wrap Up and Next Steps",
+          "end_time": 412
+        }
+      ],
+      "language": "en-US",
+      "metadata_status": "youtube_extracted",
+      "metadata_checked_at": "2026-10-31T15:20:27.214161+00:00",
+      "subtitle_languages": [],
+      "auto_caption_languages": [
+        "en-orig",
+        "en",
+        "ko"
+      ]
+    },
+    {
+      "id": "xHnlzAPD9QI",
+      "title": "Automate tasks with the Codex app",
+      "channel": "OpenAI",
+      "duration": 275,
+      "view_count": 133754,
+      "url": "https://www.youtube.com/watch?v=xHnlzAPD9QI",
+      "description": "Andrew from the Codex engineering team shows how he uses automations in the Codex app to take care of the least fun parts of his job.\n\nIn this walkthrough, you'll see automations that:\n- Summarize yesterday's commits into a morning pulse\n- Upskill Codex overnight by fixing skills and scripts\n- Update personalization and AGENTS.md to reduce misunderstandings\n- Triage top Sentry issues with memory across runs\n- Keep PRs green by fixing CI failures and resolving merge conflicts\n\nThese automations run on a schedule, carry context forward, and help engineers stay focused on the work that needs their attention the most.\n\nChapters:\n00:00 Automating the \"unfun\" work\n00:18 Morning commit pulse\n00:47 Upskill: improve skills overnight\n01:20 AGENTS.md updates\n01:48 Sentry triage automation\n02:55 Merge conflicts and CI pain\n03:22 Keeping PRs green\n04:05 Auto-fixing CI and conflicts",
+      "query_ids": [
+        "Q06",
+        "Q08",
+        "Q10",
+        "Q11"
+      ],
+      "published_date": "2026-02-03",
+      "review_status": "full_transcript_reviewed",
+      "upload_date": "20260203",
+      "chapters": [
+        {
+          "start_time": 0,
+          "title": "Automating the \"unfun\" work",
+          "end_time": 18
+        },
+        {
+          "start_time": 18,
+          "title": "Morning commit pulse",
+          "end_time": 47
+        },
+        {
+          "start_time": 47,
+          "title": "Upskill: improve skills overnight",
+          "end_time": 80
+        },
+        {
+          "start_time": 80,
+          "title": "AGENTS.md updates",
+          "end_time": 108
+        },
+        {
+          "start_time": 108,
+          "title": "Sentry triage automation",
+          "end_time": 175
+        },
+        {
+          "start_time": 175,
+          "title": "Merge conflicts and CI pain",
+          "end_time": 202
+        },
+        {
+          "start_time": 202,
+          "title": "Keeping PRs green",
+          "end_time": 245
+        },
+        {
+          "start_time": 245,
+          "title": "Auto-fixing CI and conflicts",
+          "end_time": 275
+        }
+      ],
+      "language": "en",
+      "metadata_status": "youtube_extracted",
+      "metadata_checked_at": "2026-10-31T15:20:28.076231+00:00",
+      "subtitle_languages": [
+        "en"
+      ],
+      "auto_caption_languages": [
+        "en",
+        "en-orig",
+        "ko"
+      ]
+    },
+    {
+      "id": "7XzjQa8z0uc",
+      "title": "How to Use OpenAI Codex (Step-by-Step Tutorial)",
+      "channel": "Kevin Stratvert",
+      "duration": 1031,
+      "view_count": 169685,
+      "url": "https://www.youtube.com/watch?v=7XzjQa8z0uc",
+      "description": "Learn how to use OpenAI Codex step by step. In this beginner-friendly tutorial, I’ll show you how to use Codex to turn an idea into a working project, even if you don’t know how to code.\n\nWe’ll build a complete Cookie Shop Tycoon game from scratch using the Codex desktop experience. You’ll learn how to create projects, make changes with natural language, preview and test your work, use Git to track changes, run multiple AI agents in parallel, create reusable Skills, connect GitHub, and hand off tasks to Codex Cloud.\n\nBy the end, you’ll understand the complete Codex workflow and how you can use it to build apps, automate tasks, work on websites, and bring your own software ideas to life with AI.\n\nHost: Kevin Stratvert\n\n📚 RESOURCES\n- Download ChatGPT Desktop App: https://www.chatgpt.com/download\n- Git and GitHub Tutorial for Beginners: https://youtu.be/tRZGeaHPoaw\n\n⌚ TIMESTAMPS\n00:00 - Learn OpenAI Codex\n00:47 - Get started with Codex\n01:26 - Create your first project\n02:22 - Build a project with AI\n04:01 - Preview and test your project\n05:10 - Make changes with prompts\n07:11 - Track changes with Git\n09:02 - Run multiple agents in parallel\n11:37 - Create reusable Skills\n13:15 - Hand off work to Codex Cloud\n15:56 - Explore other ways to use Codex\n16:40 - Build anything with Codex\n\n🗨️ PROMPT\nBuild a browser-based game called Kevin's Cookie Shop Tycoon. The player starts with $100 and runs a cookie shop for 30 days. Each day, let the player decide how many cookies to bake, set the price per cookie, and choose how much to spend on advertising. At the end of each day, show cookies sold, revenue, expenses, profit, and remaining cash. Keep the design simple and polished. Make it easy to run locally in a web browser.\n \n📺 RELATED VIDEOS\n- Playlist with all my videos on Codex: https://www.youtube.com/playlist?list=PLVL3QbV3WgGo\n\n📩 NEWSLETTER\n- Get the latest high-quality tutorial and tips and tricks videos emailed to your inbox each week: https://newsletter.kevinstratvert.com\n\n🔽 CONNECT WITH ME\n- Official website: http://www.kevinstratvert.com\n- LinkedIn: https://www.linkedin.com/in/kevinstratvert/\n- Discord: https://bit.ly/KevinStratvertDiscord\n- Twitter: https://twitter.com/kevstrat\n- Facebook: https://www.facebook.com/Kevin-Stratvert-101912218227818\n- TikTok: https://www.tiktok.com/@kevinstratvert\n- Instagram: https://www.instagram.com/kevinstratvert/\n\n🎁 PARTNERS & DISCOUNTED OFFERS\n💻 Hostinger | https://hostinger.kevinstratvert.com\n📋 Notion | https://notion.kevinstratvert.com\n💵 Quickbooks Online | https://qbo.kevinstratvert.com\n🎙️ Voicemod AI Voice Changer | https://voicemod.kevinstratvert.com\n🕵️ VidIQ | http://vidiq.kevinstratvert.com \n\n🎒 MY COURSES\n- Go from Excel novice to data analysis ninja in just 2 hours: https://kevinstratvert.thinkific.com/\n\n🎓 TRAINING - Take your skills, or your team’s, to the next level by partnering with us for expert training: https://kevinstratvert.com/training\n\n🙏 REQUEST VIDEOS\nhttps://forms.gle/BDrTNUoxheEoMLGt5\n\n🔔 SUBSCRIBE ON YOUTUBE\nhttps://www.youtube.com/user/kevlers?sub_confirmation=1\n\n🙌 SUPPORT THE CHANNEL\n- Hit the THANKS button in any video!\n- Amazon affiliate link: https://amzn.to/3kCP2yz\n\n⚖ DISCLOSURE\nSome links are affiliate links. Purchasing through these links gives me a small commission to support videos on this channel. The price to you is the same.\n\n#stratvert #codex",
+      "query_ids": [
+        "Q06",
+        "Q09",
+        "Q12"
+      ],
+      "published_date": "2026-10-08",
+      "review_status": "metadata_candidate_only",
+      "upload_date": "20261008",
+      "chapters": [
+        {
+          "start_time": 0,
+          "title": "Learn OpenAI Codex",
+          "end_time": 47
+        },
+        {
+          "start_time": 47,
+          "title": "Get started with Codex",
+          "end_time": 86
+        },
+        {
+          "start_time": 86,
+          "title": "Create your first project",
+          "end_time": 142
+        },
+        {
+          "start_time": 142,
+          "title": "Build a project with AI",
+          "end_time": 241
+        },
+        {
+          "start_time": 241,
+          "title": "Preview and test your project",
+          "end_time": 310
+        },
+        {
+          "start_time": 310,
+          "title": "Make changes with prompts",
+          "end_time": 431
+        },
+        {
+          "start_time": 431,
+          "title": "Track changes with Git",
+          "end_time": 542
+        },
+        {
+          "start_time": 542,
+          "title": "Run multiple agents in parallel",
+          "end_time": 697
+        },
+        {
+          "start_time": 697,
+          "title": "Create reusable Skills",
+          "end_time": 795
+        },
+        {
+          "start_time": 795,
+          "title": "Hand off work to Codex Cloud",
+          "end_time": 956
+        },
+        {
+          "start_time": 956,
+          "title": "Explore other ways to use Codex",
+          "end_time": 1000
+        },
+        {
+          "start_time": 1000,
+          "title": "Build anything with Codex",
+          "end_time": 1031
+        }
+      ],
+      "language": "en-US",
+      "metadata_status": "youtube_extracted",
+      "metadata_checked_at": "2026-10-31T15:20:29.827224+00:00",
+      "subtitle_languages": [
+        "en"
+      ],
+      "auto_caption_languages": [
+        "en",
+        "ko",
+        "en-orig",
+        "ko-orig"
+      ]
+    },
+    {
+      "id": "HFM3se4lNiw",
+      "title": "Introducing the Codex app",
+      "channel": "OpenAI",
+      "duration": 261,
+      "view_count": 524549,
+      "url": "https://www.youtube.com/watch?v=HFM3se4lNiw",
+      "description": "The Codex app is a powerful command center for building with agents.\n\n• Multitask effortlessly: Work with multiple agents in parallel and keep agent changes isolated with worktrees\n• Create & use skills: package your tools + conventions into reusable capabilities\n• Set up automations: delegate repetitive work to Codex with  scheduled workflows in the background\n\nDownload for macOS here - https://openai.com/codex\n\nWindows support coming soon.",
+      "query_ids": [
+        "Q06",
+        "Q10"
+      ],
+      "published_date": "2026-02-02",
+      "review_status": "metadata_candidate_only",
+      "upload_date": "20260202",
+      "chapters": [
+        {
+          "start_time": 0,
+          "title": "Introduction to Codex",
+          "end_time": 14
+        },
+        {
+          "start_time": 14,
+          "title": "Building a new app feature",
+          "end_time": 50
+        },
+        {
+          "start_time": 50,
+          "title": "Dependency management",
+          "end_time": 80
+        },
+        {
+          "start_time": 80,
+          "title": "Reviewing and merging code",
+          "end_time": 109
+        },
+        {
+          "start_time": 109,
+          "title": "Running the app",
+          "end_time": 131
+        },
+        {
+          "start_time": 131,
+          "title": "Live UI editing",
+          "end_time": 158
+        },
+        {
+          "start_time": 158,
+          "title": "Using skills and Figma",
+          "end_time": 204
+        },
+        {
+          "start_time": 204,
+          "title": "Task automation",
+          "end_time": 224
+        },
+        {
+          "start_time": 224,
+          "title": "Advanced features and closing",
+          "end_time": 261
+        }
+      ],
+      "language": null,
+      "metadata_status": "youtube_extracted",
+      "metadata_checked_at": "2026-10-31T15:20:29.001927+00:00",
+      "subtitle_languages": [
+        "en"
+      ],
+      "auto_caption_languages": [
+        "en"
+      ]
+    },
+    {
+      "id": "hnRBaHMK_fM",
+      "title": "The OpenAI Codex Workflow That Actually Works",
+      "channel": "Jean Lee",
+      "duration": 528,
+      "view_count": 13480,
+      "url": "https://www.youtube.com/watch?v=hnRBaHMK_fM",
+      "description": "Sponsored by Zapier! Zapier MCP levels you up as a Software Engineer, connecting Codex or AI coding tools directly to apps to automate your AI workflow. Start coding with Zapier MCP today: https://bit.ly/4gLKCoo\n\nMost tutorials on ai for coding just show you features that will be obsolete in six months. This video is different. If you want to get real value from programming with ai, you need to stop thinking like a user and start thinking like a manager. I'll show you how to manage AI agents to build entire projects, from idea to deployment. This guide is perfect for those ready to learn ai coding and is designed to be accessible for ai for beginners, transforming how you approach software development.\n\nWe'll go from beginner to expert in under 20 minutes, covering the essential setup, plugins, and commands you actually need for effective coding with ai. This isn't just theory; we'll build a practical email summarizer, dive into AI-assisted code reviews, and provide a prompt engineering tutorial on creating your own reusable 'skills'. By the end, you'll have a new framework for programming with ai, enabling you to automate complex workflows and elevate your development process.\n\n⏱️Timestamp: \n==============\n00:00 AI Coding Tools\n00:38 What is Codex and Why use it?\n01:25 Getting Set Up\n02:18 Finding Your Way Around\n03:30 The Plugins You Actually Need\n05:02 Our First Project: Email Summary\n06:18 Give Codex Access to Your Tools\n06:43 Using Special Commands\n07:21 Code Review\n07:45 Skills\n\n\n🎙️More on YouTube related to this episode:\n========================\nForward Deployed Engineer is The Hottest AI Job\nhttps://www.youtube.com/watch?v=m6PWOEN5jx4\nThe Best Careers In The Age Of AI\nhttps://www.youtube.com/watch?v=2WyyIvFhi7U\nThe Biggest Mistake Developers Are Making With AI (Ft. GitHub Executives)\nhttps://www.youtube.com/watch?v=0dNbLnJB43Q\nShould You Become an AI Engineer?\nhttps://www.youtube.com/watch?v=gNUBSb6jzVQ\nShould You Still Become a Software Engineer in 2026? GitHub VP\nhttps://www.youtube.com/watch?v=W6aOdLlEz1w\n\n\n⭐️About me \n========================\nI’m Jean Lee. I was the 19th engineer at WhatsApp and an engineering manager at Meta with 20+ years in tech.\nToday, I help professionals understand how AI is changing careers, industries, and the future of work.\n\n\n📣✨Connect with me \n========================\n💻 LinkedIn: https://www.linkedin.com/in/jeanklee/\n✉️ Newsletter: https://exaltitude.substack.com/\n🌸 Instagram: https://www.instagram.com/jeanexplains/\nI give advice for navigating your engineering career journey successfully. \n\n\n📎 Resources:\n==============\n✅ FREE AI Engineer Roadmap\nhttps://exaltitude.substack.com/p/the-ai-engineer-roadmap-2026\n✅ The Ultimate Resume Handbook \nhttps://www.exaltitude.io/resume-handbook?utm_source=youtube\n✅ FREE ATS-Friendly Resume Template \nhttps://exaltitude.substack.com/p/jeans-ultimate-ats-friendly-resume\n✅ All my resources\nhttps://www.exaltitude.io/job-seekers?utm_source=youtube\n\n\n🖥️ My SETUP \n========================\nSony Alpha 6700: https://amzn.to/4iccaSj\n18-50mm F2.8 DC DN Sony Lense: https://amzn.to/3XwDti1\nAMBITFUL 19.6\"/50cm Mini SE Softbox https://amzn.to/3FXVSOw\nGodox SL60IIBi SL60II-Bi LED Video Lights https://amzn.to/4hQzljY\nZoom F3 2-input Field Recorder https://amzn.to/43XSz3V\n\nThe full list: https://www.amazon.com/shop/exaltitude/list/3NBYWPBJ39LA7?ref_=cm_sw_r_cp_ud_aipsflist_aipsfexaltitude_9BS9RJSNJNBXTT94GBYW_f\n\n\nCredits\n========================\n🖼️ All images, graphics, and b-roll videos used in this video were sourced from Canva.\n\nI may earn a small commission for purchases made through affiliate links on this website. This commission comes at no additional cost to you. Your support helps me continue creating content for you.",
+      "query_ids": [
+        "Q06"
+      ],
+      "published_date": "2026-08-26",
+      "review_status": "metadata_candidate_only",
+      "upload_date": "20260826",
+      "chapters": [
+        {
+          "start_time": 0,
+          "title": "AI Coding Tools",
+          "end_time": 38
+        },
+        {
+          "start_time": 38,
+          "title": "What is Codex and Why use it?",
+          "end_time": 85
+        },
+        {
+          "start_time": 85,
+          "title": "Getting Set Up",
+          "end_time": 138
+        },
+        {
+          "start_time": 138,
+          "title": "Finding Your Way Around",
+          "end_time": 210
+        },
+        {
+          "start_time": 210,
+          "title": "The Plugins You Actually Need",
+          "end_time": 302
+        },
+        {
+          "start_time": 302,
+          "title": "Our First Project: Email Summary",
+          "end_time": 378
+        },
+        {
+          "start_time": 378,
+          "title": "Give Codex Access to Your Tools",
+          "end_time": 403
+        },
+        {
+          "start_time": 403,
+          "title": "Using Special Commands",
+          "end_time": 441
+        },
+        {
+          "start_time": 441,
+          "title": "Code Review",
+          "end_time": 465
+        },
+        {
+          "start_time": 465,
+          "title": "Skills",
+          "end_time": 528
+        }
+      ],
+      "language": "en-US",
+      "metadata_status": "youtube_extracted",
+      "metadata_checked_at": "2026-10-31T15:20:29.827122+00:00",
+      "subtitle_languages": [],
+      "auto_caption_languages": [
+        "en",
+        "ko",
+        "en-orig",
+        "ko-orig"
+      ]
+    },
+    {
+      "id": "xqGCbEDbny8",
+      "title": "Codex Tutorial: Build Your First AI Agent Delegation Loop",
+      "channel": "AI News & Strategy Daily | Nate B Jones",
+      "duration": 1176,
+      "view_count": 83076,
+      "url": "https://www.youtube.com/watch?v=xqGCbEDbny8",
+      "description": "A Codex tutorial for building your first personal AI agent delegation loop. How to set it up, what to hand it, and how to keep work moving without babysitting every step.\n\nMy Ultimate Codex Guide: https://natesnewsletter.substack.com/p/codex-guide-no-code?r=1z4sm5&utm_campaign=post&utm_medium=web&showWelcomeOnShare=true\n\n✅ Catch up on a year of AI in one Codex weekend. You're not behind on facts. You're behind on setup. That's a much better problem.\n✅  Run Codex with almost no code. Every step is a copy-paste prompt.\n✅ Codex does the work, not one more chat tab. Hand it a real job in your real files and get it back finished, with receipts.\n✅ Stop chasing every model release. Let Codex upgrade you for free. New model drops, it falls straight into your setup. You read zero changelogs.\n\nMy Links 🔗\n👉🏻 Newsletter: https://natesnewsletter.substack.com/\n👉🏻 X: https://x.com/natebjones\n👉🏻 TikTok: https://www.tiktok.com/@nate.b.jones\n👉🏻 Instagram: https://www.instagram.com/nate.b.jones\n\nWhat's really happening inside Codex and the move to AI agents?\nThe common story is that Codex is just a coding tool, but the reality is that it changes how anyone does knowledge work on the computer they already own.\n\nIn this video, I share the inside scoop on why I now hand real computer jobs to an agent instead of using AI like a chat box:\n • Why the unit of work is changing with AI agents\n • How chief-of-staff threads turn chat into delegated automation\n • What goals, subagents, and skills add beyond prompt engineering\n • Where to set boundaries and receipts before you scale\n\nFor operators and builders, this is a glimpse of the future of work. It's powerful, but only safe if you keep checking what the agent hands back.\n\nChapters:\n00:00 Codex makes the computer feel different\n03:07 The token dashboard as a work receipt\n04:45 The unit of work gets bigger\n06:37 A new computing paradigm\n08:12 Chief of staff threads\n09:44 Threads, goals, and subagents\n10:53 Computer use, plugins, and skills\n12:04 A heads-up dashboard for work\n16:08 The first useful Codex loop\n17:09 Boundaries, receipts, and responsible delegation\n18:34 The new computer literacy\n\nListen to this video as a podcast.\n- Spotify: https://open.spotify.com/show/0gkFdjd1wptEKJKLu9LbZ4\n- Apple Podcasts: https://podcasts.apple.com/us/podcast/ai-news-strategy-daily-with-nate-b-jones/id1877109372",
+      "query_ids": [
+        "Q07"
+      ],
+      "published_date": "2026-06-12",
+      "review_status": "metadata_candidate_only",
+      "upload_date": "20260612",
+      "chapters": [
+        {
+          "start_time": 0,
+          "title": "Codex makes the computer feel different",
+          "end_time": 187
+        },
+        {
+          "start_time": 187,
+          "title": "The token dashboard as a work receipt",
+          "end_time": 285
+        },
+        {
+          "start_time": 285,
+          "title": "The unit of work gets bigger",
+          "end_time": 397
+        },
+        {
+          "start_time": 397,
+          "title": "A new computing paradigm",
+          "end_time": 492
+        },
+        {
+          "start_time": 492,
+          "title": "Chief of staff threads",
+          "end_time": 584
+        },
+        {
+          "start_time": 584,
+          "title": "Threads, goals, and subagents",
+          "end_time": 653
+        },
+        {
+          "start_time": 653,
+          "title": "Computer use, plugins, and skills",
+          "end_time": 724
+        },
+        {
+          "start_time": 724,
+          "title": "A heads-up dashboard for work",
+          "end_time": 968
+        },
+        {
+          "start_time": 968,
+          "title": "The first useful Codex loop",
+          "end_time": 1029
+        },
+        {
+          "start_time": 1029,
+          "title": "Boundaries, receipts, and responsible delegation",
+          "end_time": 1114
+        },
+        {
+          "start_time": 1114,
+          "title": "The new computer literacy",
+          "end_time": 1176
+        }
+      ],
+      "language": "en-US",
+      "metadata_status": "youtube_extracted",
+      "metadata_checked_at": "2026-10-31T15:20:30.246225+00:00",
+      "subtitle_languages": [],
+      "auto_caption_languages": [
+        "en-orig",
+        "en",
+        "ko"
+      ]
+    },
+    {
+      "id": "5jD-0r59W8o",
+      "title": "How I Built a Personal Assistant Using ChatGPT-6 Astra (AI Agents)",
+      "channel": "Zinho Automates",
+      "duration": 810,
+      "view_count": 56890,
+      "url": "https://www.youtube.com/watch?v=5jD-0r59W8o",
+      "description": "How I Built a Personal Assistant Using ChatGPT-6 Astra (AI Agents). Sign in with your existing ChatGPT plan, or choose a paid Hyperagent plan and get $100 in bonus credits: https://www.hyperagent.com/zinho100\n\nWhat if GPT-6 Astra worked for you around the clock, even while you sleep? In this video I build Mini Zinho, my personal assistant agent running on Astra in Hyperagent. It checks my calendar, researches everyone I'm meeting, drafts my email replies, and flags anything urgent. Then I promote it to manager and give it its own team of AI agents.\n\n🎁 Get every prompt, skill template, rubric and the exact Mini Zinho delegation setup for free in our Skool community: https://www.skool.com/ai-launchpad/about\n\nTimestamps\n00:00 - Intro\n01:15 - Setup\n02:13 - Interface\n03:19 - Building Mini Zinho\n04:48 - Organizing Emails\n05:29 - Training Our Agent\n05:52 - Adding Rules to Agents\n06:23 - Morning Brief (Skills + Rubrics)\n06:51 - Scheduling Tasks (Autopilot)\n08:16 - Making an Agent Team\n11:12 - Moving Agents to 1 Workspace\n\nFor business inquiries including sponsorships and collaborations, please email:\nbusiness@zinhomedia.com\n\n#AIAgents #GPT6 #Hyperagent #AIAssistant",
+      "query_ids": [
+        "Q07"
+      ],
+      "published_date": "2026-10-05",
+      "review_status": "metadata_candidate_only",
+      "upload_date": "20261005",
+      "chapters": [
+        {
+          "start_time": 0,
+          "title": "Intro",
+          "end_time": 75
+        },
+        {
+          "start_time": 75,
+          "title": "Setup",
+          "end_time": 133
+        },
+        {
+          "start_time": 133,
+          "title": "Interface",
+          "end_time": 199
+        },
+        {
+          "start_time": 199,
+          "title": "Building Mini Zinho",
+          "end_time": 288
+        },
+        {
+          "start_time": 288,
+          "title": "Organizing Emails",
+          "end_time": 329
+        },
+        {
+          "start_time": 329,
+          "title": "Training Our Agent",
+          "end_time": 352
+        },
+        {
+          "start_time": 352,
+          "title": "Adding Rules to Agents",
+          "end_time": 383
+        },
+        {
+          "start_time": 383,
+          "title": "Morning Brief (Skills + Rubrics)",
+          "end_time": 411
+        },
+        {
+          "start_time": 411,
+          "title": "Scheduling Tasks (Autopilot)",
+          "end_time": 496
+        },
+        {
+          "start_time": 496,
+          "title": "Making an Agent Team",
+          "end_time": 672
+        },
+        {
+          "start_time": 672,
+          "title": "Moving Agents to 1 Workspace",
+          "end_time": 810
+        }
+      ],
+      "language": "en-US",
+      "metadata_status": "youtube_extracted",
+      "metadata_checked_at": "2026-10-31T15:20:31.939504+00:00",
+      "subtitle_languages": [],
+      "auto_caption_languages": [
+        "en",
+        "ko",
+        "en-orig",
+        "ko-orig"
+      ]
+    },
+    {
+      "id": "HdI_aYzgJIg",
+      "title": "Personal Agents, Clearly Explained",
+      "channel": "Jeff Su",
+      "duration": 920,
+      "view_count": 294931,
+      "url": "https://www.youtube.com/watch?v=HdI_aYzgJIg",
+      "description": "📧 Join my free AI Essentials newsletter - https://www.jeffsu.org/newsletter/?utm_source=youtube&utm_medium=video&utm_campaign=v212\n\nAlready using #ChatGPT, Claude, or Gemini and wondering whether personal AI agents are worth your time? A chatbot can summarize one health report, a do-it-yourself agent can compare it with your history, and personal agents like #Muse, Dots, and Grok Bot can offer help before you ask.\n\nThe difference is how much your AI remembers and how much work you need to do. Personal Agents are easier to start using, while your own #AI Workspace gives you more control and memory files you can move between tools. Your choice also depends on privacy and ecosystem lock-in.\n\n*TIMESTAMPS*\n00:00 Personal AI Agents, Clearly Explained\n00:29 Chatbots, DIY Agents, Personal AI Agents\n04:00 What are DIY Agents?\n08:01 What are Personal AI Agents?\n12:31 The Privacy Question\n13:44 Recap: Choosing Your Setup\n\n*RESOURCES MENTIONED*\nThe Cowork Academy - https://coworkacademy.ai/?utm_source=youtube&utm_medium=video&utm_campaign=v212\n\n*BUILD A POWERFUL WORKFLOW*\n✅ The Cowork Academy - https://coworkacademy.ai/?utm_source=youtube&utm_medium=video&utm_campaign=v212\nAI Memory guide - https://www.jeffsu.org/ai-memory-explained/?\n📈 The Workspace Academy - https://academy.jeffsu.org/workspace-academy?utm_source=youtube&utm_medium=video&utm_campaign=v212\n✍️ My Notion Command Center - https://www.pressplay.cc/link/s/DE1C4C50\n\n*BE MY FRIEND:*\n📧 Subscribe to my newsletter - https://www.jeffsu.org/newsletter/?utm_source=youtube&utm_medium=video&utm_campaign=description\n📸 Instagram - https://instagram.com/j.sushie\n🤝 LinkedIn - https://www.linkedin.com/in/jsu05/\n\n*MY FAVORITE GEAR*\n🎬 My YouTube Gear - https://www.jeffsu.org/yt-gear/\n🎒 Everyday Carry - https://www.jeffsu.org/my-edc/",
+      "query_ids": [
+        "Q07"
+      ],
+      "published_date": "2026-10-13",
+      "review_status": "metadata_candidate_only",
+      "upload_date": "20261013",
+      "chapters": [
+        {
+          "start_time": 0,
+          "title": "Personal AI Agents, Clearly Explained",
+          "end_time": 29
+        },
+        {
+          "start_time": 29,
+          "title": "Chatbots, DIY Agents, Personal AI Agents",
+          "end_time": 240
+        },
+        {
+          "start_time": 240,
+          "title": "What are DIY Agents?",
+          "end_time": 481
+        },
+        {
+          "start_time": 481,
+          "title": "What are Personal AI Agents?",
+          "end_time": 751
+        },
+        {
+          "start_time": 751,
+          "title": "The Privacy Question",
+          "end_time": 824
+        },
+        {
+          "start_time": 824,
+          "title": "Recap: Choosing Your Setup",
+          "end_time": 920
+        }
+      ],
+      "language": "en",
+      "metadata_status": "youtube_extracted",
+      "metadata_checked_at": "2026-10-31T15:20:31.936781+00:00",
+      "subtitle_languages": [],
+      "auto_caption_languages": [
+        "en-orig",
+        "en",
+        "ko"
+      ]
+    },
+    {
+      "id": "V_1Vn2WfpEY",
+      "title": "I Tested OpenAI's New Personal Assistant Agent: DOTS",
+      "channel": "Futurepedia",
+      "duration": 663,
+      "view_count": 229415,
+      "url": "https://www.youtube.com/watch?v=V_1Vn2WfpEY",
+      "description": "*Free dots guide:* https://clickhubspot.com/efbx\n\nMore from Futurepedia:\n👉 Join the Skill Leap AI education platform! Try it free and explore 20+ top-rated courses in AI: https://bit.ly/futurepediaSL\n\nSummary:\nOpen AI launched a new always on, proactive, personal assistant AI agent called Dots. I had early access and have been testing it for a few days so I cover what it is, how it works, and what all it's capable of.",
+      "query_ids": [
+        "Q07"
+      ],
+      "published_date": "2026-09-29",
+      "review_status": "metadata_candidate_only",
+      "upload_date": "20260929",
+      "chapters": [
+        {
+          "start_time": 0,
+          "title": "Introduction to Dots",
+          "end_time": 78
+        },
+        {
+          "start_time": 78,
+          "title": "Setup and configuration",
+          "end_time": 166
+        },
+        {
+          "start_time": 166,
+          "title": "Understanding core capabilities",
+          "end_time": 240
+        },
+        {
+          "start_time": 240,
+          "title": "Working with pages",
+          "end_time": 307
+        },
+        {
+          "start_time": 307,
+          "title": "Orchestrating complex tasks",
+          "end_time": 366
+        },
+        {
+          "start_time": 366,
+          "title": "Voice mode and cloud issues",
+          "end_time": 464
+        },
+        {
+          "start_time": 464,
+          "title": "Reviewing automated outputs",
+          "end_time": 568
+        },
+        {
+          "start_time": 568,
+          "title": "Automation and scheduling",
+          "end_time": 611
+        },
+        {
+          "start_time": 611,
+          "title": "Final impressions and outlook",
+          "end_time": 663
+        }
+      ],
+      "language": "en-US",
+      "metadata_status": "youtube_extracted",
+      "metadata_checked_at": "2026-10-31T15:20:32.847332+00:00",
+      "subtitle_languages": [],
+      "auto_caption_languages": [
+        "en",
+        "ko",
+        "en-orig",
+        "ko-orig"
+      ]
+    },
+    {
+      "id": "Y6T4oA89KxQ",
+      "title": "AI Assistant in Codex - Building a Personal AI Command Center with Codex",
+      "channel": "Artin Ion",
+      "duration": 503,
+      "view_count": 798,
+      "url": "https://www.youtube.com/watch?v=Y6T4oA89KxQ",
+      "description": "AI Assistant in Codex – Building a Personal AI Command Center with Codex\n\nDiscover how to build your own personal AI command center using Codex and modern AI workflows.\n\nIn this tutorial, we explore how AI assistants can transform the way you work by automating tasks, organizing information, generating solutions, and creating a smarter digital workspace.\n\nYou will learn:\n\n✅ How AI assistants work inside Codex\n✅ How to design a personal AI command center\n✅ Creating intelligent workflows and automation\n✅ Using AI for productivity, coding, research, and business tasks\n✅ Building a scalable AI-powered system for everyday work\n\nWhether you are a beginner exploring AI or a developer building advanced workflows, this guide will help you understand how to turn AI into a practical productivity engine.\n\n⚡ The future of work is not just using AI — it’s building systems that think and execute with you.\n\n#AI #Codex #AI Assistant #ArtificialIntelligence #Automation #FutureOfWork #AITools #Productivity #NoCode #TechInnovation",
+      "query_ids": [
+        "Q07"
+      ],
+      "published_date": "2026-06-22",
+      "review_status": "metadata_candidate_only",
+      "upload_date": "20260622",
+      "chapters": null,
+      "language": "en",
+      "metadata_status": "youtube_extracted",
+      "metadata_checked_at": "2026-10-31T15:20:32.141572+00:00",
+      "subtitle_languages": [],
+      "auto_caption_languages": [
+        "en-orig",
+        "en",
+        "ko"
+      ]
+    },
+    {
+      "id": "Q3L-5KXX2SE",
+      "title": "Building a Codex Skill for Box: Adding Context, Guardrails, and Workflows",
+      "channel": "Box",
+      "duration": 350,
+      "view_count": 38686,
+      "url": "https://www.youtube.com/watch?v=Q3L-5KXX2SE",
+      "description": "• OpenAI Codex can generate code, but without the right context it often guesses—especially when working with real APIs and production workflows.\n\nThis video walks through how to build a custom Codex skill for Box that gives agents the context, guardrails, and workflow patterns they need to operate reliably. Instead of relying on prompts alone, the skill defines how the agent should approach tasks like content operations, classification, and bulk file organization.\n\nYou’ll see how the skill is structured, including:\n\n• A SKILL.md entry point that routes requests to the right workflows\n• Reference docs that keep the agent focused and context-aware\n• Guardrails that enforce best practices (auth, API usage, Box AI)\n• A bulk operations workflow for organizing large sets of files safely and deterministically\n\nThe demo shows Codex using the skill to analyze and organize a Box folder of mixed documents—planning first, classifying content, and executing changes step-by-step with verification.\nThis approach helps turn Codex from a general-purpose coding assistant into a more reliable, system-aware agent that can follow real-world development patterns.\n\nGet started:\n• Box developer account: http://account.box.com/signup/developer\n• Codex Box skill (open source): https://github.com/box-community/codex-box-skill",
+      "query_ids": [
+        "Q08"
+      ],
+      "published_date": "2026-03-20",
+      "review_status": "full_transcript_reviewed",
+      "upload_date": "20260320",
+      "chapters": [
+        {
+          "start_time": 0,
+          "title": "Context for coding agents",
+          "end_time": 35
+        },
+        {
+          "start_time": 35,
+          "title": "Structure of a Codex skill",
+          "end_time": 75
+        },
+        {
+          "start_time": 75,
+          "title": "Skill configuration and rules",
+          "end_time": 155
+        },
+        {
+          "start_time": 155,
+          "title": "Bulk operations workflow",
+          "end_time": 195
+        },
+        {
+          "start_time": 195,
+          "title": "Demonstrating file sorting",
+          "end_time": 313
+        },
+        {
+          "start_time": 313,
+          "title": "Getting started with Codex",
+          "end_time": 350
+        }
+      ],
+      "language": "en-US",
+      "metadata_status": "youtube_extracted",
+      "metadata_checked_at": "2026-10-31T15:20:34.175473+00:00",
+      "subtitle_languages": [],
+      "auto_caption_languages": [
+        "en-orig",
+        "en",
+        "ko"
+      ]
+    },
+    {
+      "id": "d3Ydt6LyGeY",
+      "title": "Codex Skills Tutorial: Stop Repeating Prompts use BEST SKILLS.md",
+      "channel": "proflead",
+      "duration": 484,
+      "view_count": 29213,
+      "url": "https://www.youtube.com/watch?v=d3Ydt6LyGeY",
+      "description": "Codex Skills are one of the most powerful and underrated features in OpenAI Codex.\n\nInstead of repeating prompts, skills let you package workflows into reusable, discoverable instructions that Codex loads only when needed.\n\nIn this video, you’ll learn:\n- What Codex skills are\n- How progressive disclosure works\n- Real-world skill use cases\n- How to create your first SKILL.md\n- Best practices and more\n\nThis is a practical guide for developers who want Codex to behave like a trained teammate, not just a chatbot.\n\nCodex Skills Library:\nhttps://github.com/proflead/codex-skills-library\n\nThe full tutorial:\nhttps://proflead.dev/posts/codex-skills-explained-101/\n\nTimestamps:\n[00:00] - Introduction: What are Codex Skills?\n[00:46] - How Skills Work (Progressive Disclosure)\n[01:20] - How to Install Skills (Skill Installer)\n[02:40] - Demo: Using the \"Create Plan\" Skill\n[03:16] - Method 1: Creating Custom Skills via CLI\n[03:39] - Installing Your Custom Skill\n[04:06] - Testing the Prompt Optimizer Skill\n[04:28] - Method 2: Creating Custom Skills Manually\n[04:57] - Skill Structure & skill.md File\n[05:40] - Testing the Manual Skill (Writing Assistant)\n[06:30] - Best Practices for Creating Skills\n\n#codex #codexcli #openai",
+      "query_ids": [
+        "Q08",
+        "Q12"
+      ],
+      "published_date": "2026-01-12",
+      "review_status": "metadata_candidate_only",
+      "upload_date": "20260112",
+      "chapters": [
+        {
+          "start_time": 0,
+          "title": "Introduction: What are Codex Skills?",
+          "end_time": 46
+        },
+        {
+          "start_time": 46,
+          "title": "How Skills Work (Progressive Disclosure)",
+          "end_time": 80
+        },
+        {
+          "start_time": 80,
+          "title": "How to Install Skills (Skill Installer)",
+          "end_time": 160
+        },
+        {
+          "start_time": 160,
+          "title": "Demo: Using the \"Create Plan\" Skill",
+          "end_time": 196
+        },
+        {
+          "start_time": 196,
+          "title": "Method 1: Creating Custom Skills via CLI",
+          "end_time": 219
+        },
+        {
+          "start_time": 219,
+          "title": "Installing Your Custom Skill",
+          "end_time": 246
+        },
+        {
+          "start_time": 246,
+          "title": "Testing the Prompt Optimizer Skill",
+          "end_time": 268
+        },
+        {
+          "start_time": 268,
+          "title": "Method 2: Creating Custom Skills Manually",
+          "end_time": 297
+        },
+        {
+          "start_time": 297,
+          "title": "Skill Structure & skill.md File",
+          "end_time": 340
+        },
+        {
+          "start_time": 340,
+          "title": "Testing the Manual Skill (Writing Assistant)",
+          "end_time": 390
+        },
+        {
+          "start_time": 390,
+          "title": "Best Practices for Creating Skills",
+          "end_time": 484
+        }
+      ],
+      "language": "en-US",
+      "metadata_status": "youtube_extracted",
+      "metadata_checked_at": "2026-10-31T15:20:34.185082+00:00",
+      "subtitle_languages": [],
+      "auto_caption_languages": [
+        "en-orig",
+        "en",
+        "ko"
+      ]
+    },
+    {
+      "id": "7f4n6h1gzdA",
+      "title": "Codex: Record & Replay in 9 Minutes",
+      "channel": "Developers Digest",
+      "duration": 549,
+      "view_count": 17231,
+      "url": "https://www.youtube.com/watch?v=7f4n6h1gzdA",
+      "description": "OpenAI Codex ‘Record & Replay’: Turn Screen Recordings Into Reusable Automation Skills\n\nThe script explains a new OpenAI Codex feature, Record and Replay, which lets you record a recurring computer or browser task (like uploading a YouTube video) and automatically converts the recorded clicks, typing, and window content into a natural-language skill file (skill.md) that Codex can reuse for automated workflows. It shows how to enable Computer Use, Google Chrome, and the Record and Replay plugin, which sets up an MCP server and can record up to 30 minutes, with guidance to avoid sensitive information. A demo records creating a Google Sheet and collecting top stories from Hacker News and trending GitHub repos, then stopping the recording to synthesize the workflow into a skill that can be invoked automatically or via @ mentions. The script highlights that Codex may prefer connectors and deterministic scripts over UI clicking, sometimes augmenting the task to produce richer results than the original demo.\n\n00:00 Codex Record and Replay\n00:31 Why It Matters\n01:19 Enable the Plugin\n02:31 How Skills Are Invoked\n03:12 Recording a Demo Workflow\n04:10 Skill File Generated\n05:23 Reusing the Skill\n06:00 Scripts and Connectors\n07:44 Results and Takeaways\n09:00 Wrap Up and Subscribe",
+      "query_ids": [
+        "Q08"
+      ],
+      "published_date": "2026-06-19",
+      "review_status": "metadata_candidate_only",
+      "upload_date": "20260619",
+      "chapters": [
+        {
+          "start_time": 0,
+          "title": "Codex Record and Replay",
+          "end_time": 31
+        },
+        {
+          "start_time": 31,
+          "title": "Why It Matters",
+          "end_time": 79
+        },
+        {
+          "start_time": 79,
+          "title": "Enable the Plugin",
+          "end_time": 151
+        },
+        {
+          "start_time": 151,
+          "title": "How Skills Are Invoked",
+          "end_time": 192
+        },
+        {
+          "start_time": 192,
+          "title": "Recording a Demo Workflow",
+          "end_time": 250
+        },
+        {
+          "start_time": 250,
+          "title": "Skill File Generated",
+          "end_time": 323
+        },
+        {
+          "start_time": 323,
+          "title": "Reusing the Skill",
+          "end_time": 360
+        },
+        {
+          "start_time": 360,
+          "title": "Scripts and Connectors",
+          "end_time": 464
+        },
+        {
+          "start_time": 464,
+          "title": "Results and Takeaways",
+          "end_time": 540
+        },
+        {
+          "start_time": 540,
+          "title": "Wrap Up and Subscribe",
+          "end_time": 549
+        }
+      ],
+      "language": "en-US",
+      "metadata_status": "youtube_extracted",
+      "metadata_checked_at": "2026-10-31T15:20:34.679542+00:00",
+      "subtitle_languages": [],
+      "auto_caption_languages": [
+        "en-orig",
+        "en",
+        "ko"
+      ]
+    },
+    {
+      "id": "bWTcFpdsRMA",
+      "title": "Automate Finance Ops with Codex 5.3 - Skills and Automation Deep Dive",
+      "channel": "AIAgent Art",
+      "duration": 480,
+      "view_count": 355,
+      "url": "https://www.youtube.com/watch?v=bWTcFpdsRMA",
+      "description": "In this video, we break down the skills and automation templates available in the Codex 5.3 beta app and how they can transform financial operations, analytics workflows, and fintech development.\n\nUsing deep research synthesized with ChatGPT 5.2 and Google NotebookLM, we map real Codex skills — including deployment tools, CI automation, security reviews, documentation generation, testing workflows, and knowledge automation — to practical finance use cases.\n\nYou’ll learn how Codex automation can support:\n\n✅ Financial reporting automation\n✅ Quant & model governance workflows\n✅ CI/CD and risk control for finance systems\n✅ Compliance and audit documentation\n✅ Fintech product deployment\n✅ Research → code → report pipelines\n✅ AI agent–driven finance operations\n\nWe also cover Codex automation templates such as commit scanning, CI failure triage, regression detection, dependency drift checks, changelog generation, and weekly engineering summaries — and explain how these translate into real financial automation advantages.\n\nThis is a practical guide for:\n\nFinancial analysts\n\nQuant researchers\n\nFintech builders\n\nAutomation engineers\n\nAI workflow designers\n\n🔎 Research Stack Used\n\nResearch and synthesis powered by:\n\nChatGPT 5.2\nhttps://chatgpt.com/s/t_698dcab837648191b02e3a94d7163835\n\nGoogle NotebookLM\nhttps://notebooklm.google.com/notebook/c444d5fe-8a10-48ba-a2c5-9e90ad8e7e14\n\nCodex skills & automation template analysis\n\n📌 Subscribe for More\n\nIf you’re interested in AI agents, finance automation, and next-gen productivity tools — subscribe for more deep dives.",
+      "query_ids": [
+        "Q08"
+      ],
+      "published_date": "2026-02-12",
+      "review_status": "metadata_candidate_only",
+      "upload_date": "20260212",
+      "chapters": null,
+      "language": "en",
+      "metadata_status": "youtube_extracted",
+      "metadata_checked_at": "2026-10-31T15:20:34.633890+00:00",
+      "subtitle_languages": [],
+      "auto_caption_languages": [
+        "en-orig",
+        "en",
+        "ko"
+      ]
+    },
+    {
+      "id": "NlNuoH5PPl4",
+      "title": "OpenAI Codex Tutorial #6 - Using the AGENTS.md file",
+      "channel": "Net Ninja",
+      "duration": 284,
+      "view_count": 67944,
+      "url": "https://www.youtube.com/watch?v=NlNuoH5PPl4",
+      "description": "In this Codex tutorial series, you'll learn how to use the Codex Cloud platform to spin up remote tasks, the Codex CLI to work locally on projects, and the Codex IDE Extension to use Codex directly within VS Code.\n\n🍿🥷🏼 Get early access to this entire course:\nhttps://netninja.dev/p/openai-codex-tutorial\n\n🔥🥷🏼 Get instant access to ALL premium courses on NetNinja.dev:\nhttps://netninja.dev/\n\nCourse Links:\n\n🔗👇 Codex docs:\nhttps://developers.openai.com/codex\n\n🔗👇 Codex Cloud:\nhttp://chat.openai.com/codex\n\n🔗👇 AGENTS.md:\nhttps://agents.md/\n\n🔗👇 Context7:\nhttps://context7.com/\n\n🔗👇 PulseMCP:\nhttps://www.pulsemcp.com/servers",
+      "query_ids": [
+        "Q09"
+      ],
+      "published_date": "2025-10-04",
+      "review_status": "full_transcript_reviewed",
+      "upload_date": "20251004",
+      "chapters": [
+        {
+          "start_time": 0,
+          "title": "Understanding agents files",
+          "end_time": 116
+        },
+        {
+          "start_time": 116,
+          "title": "Generating the agents file",
+          "end_time": 228
+        },
+        {
+          "start_time": 228,
+          "title": "Maintaining the guidelines",
+          "end_time": 284
+        }
+      ],
+      "language": "en-US",
+      "metadata_status": "youtube_extracted",
+      "metadata_checked_at": "2026-10-31T15:20:36.030528+00:00",
+      "subtitle_languages": [],
+      "auto_caption_languages": [
+        "en-orig",
+        "en",
+        "ko"
+      ]
+    },
+    {
+      "id": "hCL0sWxWJKw",
+      "title": "CLAUDE.md, AGENTS.md and SKILL.md Explained for Beginners",
+      "channel": "AI School 101",
+      "duration": 246,
+      "view_count": 6478,
+      "url": "https://www.youtube.com/watch?v=hCL0sWxWJKw",
+      "description": "Prompt AI 4x faster with Lipo. Learn more here: https://uselipo.com\n\nLipo is a voice typing/dictation app that supports speech translation, so you speak in your language, and Lipo writes clean text in any language you want. \nLipo also offers many more productivity features to save time and speed up your work. \n\n\nIf you use AI tools at work, you've probably seen files like README.md, CLAUDE.md, AGENTS.md and SKILL.md, and a folder called .skills. Are they all different kinds of files? In this video we explain it simply, for beginners: they're all Markdown. The name decides who reads the file, and what it's for.\n\nChapters\n0:00 Strange file names: README, CLAUDE, AGENTS, SKILL\n0:18 Are they different kinds of files?\n0:28 What does .md mean? (Markdown)\n0:48 What is README.md?\n0:57 Why AI needs its own notes\n1:09 What is CLAUDE.md?\n1:33 What is AGENTS.md?\n2:05 What is SKILL.md?\n2:34 Why not put everything in AGENTS.md?\n3:06 What is the .skills folder?\n3:29 A real project, all together\n3:44 One rule to remember\n\nQuick answers\nQ: What does .md mean?\nA: .md means Markdown: plain text with a few simple symbols, like # for a heading and - for a list. Easy for people and AI to read.\n\nQ: What is README.md?\nA: A Markdown file written for people. It says what a project is and how to use it.\n\nQ: What is CLAUDE.md?\nA: A Markdown file with the rules for your project. Claude Code reads it automatically at the start of every session.\n\nQ: What is AGENTS.md?\nA: The same idea as CLAUDE.md, but for any AI agent (Codex, Copilot, Cursor and more). Claude reads it too when there's no CLAUDE.md.\n\nQ: What is SKILL.md?\nA: The steps for doing one specific job. The AI reads only each skill's name and short description first, and opens the full steps only when that job comes up.\n\nQ: What is the .skills folder?\nA: Not a new file type, just a folder where skills are kept.\n\nQ: Which file should I use?\nA: A rule for the whole project goes in CLAUDE.md or AGENTS.md. The steps for one job go in a SKILL.md.\n\nThis channel makes AI simple, for beginners. Subscribe for the next one.",
+      "query_ids": [
+        "Q09"
+      ],
+      "published_date": "2026-09-27",
+      "review_status": "metadata_candidate_only",
+      "upload_date": "20260927",
+      "chapters": [
+        {
+          "start_time": 0,
+          "title": "Strange file names: README, CLAUDE, AGENTS, SKILL",
+          "end_time": 18
+        },
+        {
+          "start_time": 18,
+          "title": "Are they different kinds of files?",
+          "end_time": 28
+        },
+        {
+          "start_time": 28,
+          "title": "What does .md mean? (Markdown)",
+          "end_time": 48
+        },
+        {
+          "start_time": 48,
+          "title": "What is README.md?",
+          "end_time": 57
+        },
+        {
+          "start_time": 57,
+          "title": "Why AI needs its own notes",
+          "end_time": 69
+        },
+        {
+          "start_time": 69,
+          "title": "What is CLAUDE.md?",
+          "end_time": 93
+        },
+        {
+          "start_time": 93,
+          "title": "What is AGENTS.md?",
+          "end_time": 125
+        },
+        {
+          "start_time": 125,
+          "title": "What is SKILL.md?",
+          "end_time": 154
+        },
+        {
+          "start_time": 154,
+          "title": "Why not put everything in AGENTS.md?",
+          "end_time": 186
+        },
+        {
+          "start_time": 186,
+          "title": "What is the .skills folder?",
+          "end_time": 209
+        },
+        {
+          "start_time": 209,
+          "title": "A real project, all together",
+          "end_time": 224
+        },
+        {
+          "start_time": 224,
+          "title": "One rule to remember",
+          "end_time": 246
+        }
+      ],
+      "language": "en",
+      "metadata_status": "youtube_extracted",
+      "metadata_checked_at": "2026-10-31T15:20:36.002278+00:00",
+      "subtitle_languages": [],
+      "auto_caption_languages": [
+        "en-orig",
+        "en",
+        "ko"
+      ]
+    },
+    {
+      "id": "TC7dK0gwgg0",
+      "title": "AGENTS.md Explained: One File to Rule All Agents",
+      "channel": "proflead",
+      "duration": 189,
+      "view_count": 33899,
+      "url": "https://www.youtube.com/watch?v=TC7dK0gwgg0",
+      "description": "Learn how to replace multiple agent rules files with one simple AGENTS.md. In this video, you'll see:\n\nAre you tired of managing multiple, confusing instruction files for different AI coding agents? In this video, we dive into AGENTS.md, the simple and powerful open format that's unifying how developers guide AI assistants.\n\nThink of it as a README for machines. AGENTS.md provides a single, predictable place to give your AI coding agents the context they need to work on your project effectively. Learn how this new standard, already used in over 20,000 open-source projects and backed by major companies like OpenAI and Google, is ending the chaos of competing formats.\n\nI'll show you how to centralize your setup commands, code style rules, testing instructions, and more into one clean file. This keeps your main README.md focused on human contributors while giving AI tools the precise guidance they need.\n\nTimestamps:\n00:00 - 00:38: Introduction to AGENTS.md and the problem it solves.\n00:38 - 01:08: What AGENTS.md is and how it works like a README for machines.\n01:08 - 01:27: The timeline of its creation and examples of compatible tools.\n01:27 - 02:27: How to migrate to and use an AGENTS.md file.\n02:27 - 02:43: A practical example of migrating files in the terminal.\n02:43 - 03:09: Best practices for using AGENTS.md.\n\nRead more about agents.md: https://agents.md/\n\nDon’t forget to like, comment, and subscribe for more dev content!",
+      "query_ids": [
+        "Q09"
+      ],
+      "published_date": "2025-08-20",
+      "review_status": "metadata_candidate_only",
+      "upload_date": "20250820",
+      "chapters": [
+        {
+          "start_time": 0,
+          "title": "Introduction to AGENTS.md and the problem it solves.",
+          "end_time": 38
+        },
+        {
+          "start_time": 38,
+          "title": "What AGENTS.md is and how it works like a README for machines.",
+          "end_time": 68
+        },
+        {
+          "start_time": 68,
+          "title": "The timeline of its creation and examples of compatible tools.",
+          "end_time": 87
+        },
+        {
+          "start_time": 87,
+          "title": "How to migrate to and use an AGENTS.md file.",
+          "end_time": 147
+        },
+        {
+          "start_time": 147,
+          "title": "A practical example of migrating files in the terminal.",
+          "end_time": 163
+        },
+        {
+          "start_time": 163,
+          "title": "03:09: Best practices for using AGENTS.md.",
+          "end_time": 189
+        }
+      ],
+      "language": "en-US",
+      "metadata_status": "youtube_extracted",
+      "metadata_checked_at": "2026-10-31T15:20:36.676504+00:00",
+      "subtitle_languages": [],
+      "auto_caption_languages": [
+        "en-orig",
+        "en",
+        "ko"
+      ]
+    },
+    {
+      "id": "6w88NVf2_lY",
+      "title": "How I Write My AGENTS.md Files  - Best Practices",
+      "channel": "NeuralNine",
+      "duration": 886,
+      "view_count": 58843,
+      "url": "https://www.youtube.com/watch?v=6w88NVf2_lY",
+      "description": "Today we take a look at AGENTS.md files. These are vendor-agnostic context files for various coding agents and tools like Cursor, Claude Code etc. I also share my best practices.\n\nCode: https://github.com/NeuralNine/youtube-tutorials/tree/main/AgentsMD\n\n◾◾◾◾◾◾◾◾◾◾◾◾◾◾◾◾◾\n📚 Programming Books & Merch 📚\n🐍 The Python Bible Book: https://www.neuralnine.com/books/\n💻 The Algorithm Bible Book: https://www.neuralnine.com/books/\n👕 Programming Merch: https://www.neuralnine.com/shop\n\n💼 Services 💼\n💻 Freelancing & Tutoring: https://www.neuralnine.com/services\n\n🖥️ Setup & Gear 🖥️: https://neuralnine.com/extras/\n\n🌐 Social Media & Contact 🌐 \n📱 Website: https://www.neuralnine.com/\n📷 Instagram: https://www.instagram.com/neuralnine\n🐦 Twitter: https://twitter.com/neuralnine\n🤵 LinkedIn: https://www.linkedin.com/company/neuralnine/\n📁 GitHub: https://github.com/NeuralNine \n🎙 Discord: https://discord.gg/JU4xr8U3dm",
+      "query_ids": [
+        "Q09"
+      ],
+      "published_date": "2026-01-19",
+      "review_status": "metadata_candidate_only",
+      "upload_date": "20260119",
+      "chapters": [
+        {
+          "start_time": 0,
+          "title": "Introduction to Agents MD",
+          "end_time": 35
+        },
+        {
+          "start_time": 35,
+          "title": "Understanding AI agents",
+          "end_time": 84
+        },
+        {
+          "start_time": 84,
+          "title": "Sample project setup",
+          "end_time": 218
+        },
+        {
+          "start_time": 218,
+          "title": "Implementing AGENTS.md",
+          "end_time": 327
+        },
+        {
+          "start_time": 327,
+          "title": "Granular rule control",
+          "end_time": 476
+        },
+        {
+          "start_time": 476,
+          "title": "AGENTS.md best practices",
+          "end_time": 694
+        },
+        {
+          "start_time": 694,
+          "title": "Boundaries and use cases",
+          "end_time": 838
+        },
+        {
+          "start_time": 838,
+          "title": "Conclusion",
+          "end_time": 886
+        }
+      ],
+      "language": "en",
+      "metadata_status": "youtube_extracted",
+      "metadata_checked_at": "2026-10-31T15:20:36.565413+00:00",
+      "subtitle_languages": [],
+      "auto_caption_languages": [
+        "en-orig",
+        "en",
+        "ko"
+      ]
+    },
+    {
+      "id": "6OiE0jIY93c",
+      "title": "How PMs use the Codex app",
+      "channel": "OpenAI",
+      "duration": 140,
+      "view_count": 31648,
+      "url": "https://www.youtube.com/watch?v=6OiE0jIY93c",
+      "description": "Alexander Embiricos (a Product Manager on the Codex team) shows how he uses Codex skills to make a small product change, diagnose a Buildkite failure, and improve the skills so the next PR goes faster.\n\nTakeaways:\n- Skills are a shortcut for repeated workflows like Buildkite logs.\n- When a skill fails, fix the root cause and update the skill.\n- The real win is compounding: the codebase gets easier over time.\n\nThis is the loop: ship the fix, then teach the workflow.\n\nChapters:\n00:00 PM context: careful before tagging engineers\n00:16 A confusing button and a quick team check\n00:32 Delete the button, then hit a PR failure\n00:46 Use the Buildkite skill instead of digging through logs\n01:09 Install the Buildkite token\n01:20 Update the skill so it works next time\n01:53 Inductive loop: feedback - fix - improve the skill\n02:06 Compounding payoff: Codex gets better over time",
+      "query_ids": [
+        "Q10"
+      ],
+      "published_date": "2026-02-09",
+      "review_status": "full_transcript_reviewed",
+      "upload_date": "20260209",
+      "chapters": [
+        {
+          "start_time": 0,
+          "end_time": 16,
+          "title": "<Untitled Chapter 1>"
+        },
+        {
+          "start_time": 16,
+          "title": "A confusing button and a quick team check",
+          "end_time": 32
+        },
+        {
+          "start_time": 32,
+          "title": "Delete the button, then hit a PR failure",
+          "end_time": 46
+        },
+        {
+          "start_time": 46,
+          "title": "Use the Buildkite skill instead of digging through logs",
+          "end_time": 69
+        },
+        {
+          "start_time": 69,
+          "title": "Install the Buildkite token",
+          "end_time": 80
+        },
+        {
+          "start_time": 80,
+          "title": "Update the skill so it works next time",
+          "end_time": 113
+        },
+        {
+          "start_time": 113,
+          "title": "Inductive loop: feedback - fix - improve the skill",
+          "end_time": 126
+        },
+        {
+          "start_time": 126,
+          "title": "Compounding payoff: Codex gets better over time",
+          "end_time": 140
+        }
+      ],
+      "language": "en",
+      "metadata_status": "youtube_extracted",
+      "metadata_checked_at": "2026-10-31T15:20:38.075622+00:00",
+      "subtitle_languages": [
+        "en"
+      ],
+      "auto_caption_languages": [
+        "en",
+        "en-orig",
+        "ko"
+      ]
+    },
+    {
+      "id": "0TitiOk7hbI",
+      "title": "The Ultimate Codex Tutorial: How To Use Codex For Beginners 2026",
+      "channel": "Charlie Chang",
+      "duration": 830,
+      "view_count": 245305,
+      "url": "https://www.youtube.com/watch?v=0TitiOk7hbI",
+      "description": "➡️ Join our free AI Community (templates, workflows, AI news, making money with AI, etc): https://www.skool.com/ai-os/\n\n➡️ Get access to ChatGPT Plus, Claude Pro, Gemini, and Grok (paid versions) all in one plan for just $20/month with Bluehost All Access:\nhttps://charliechang.com/bluehostallaccess\n\n^you'll save a bunch of money if you want to use the latest AI models like GPT 5.5 and Opus 4.7.\n\n💰 Have a business with over 20 employees? Sell your company data with Micro1 (priority application): https://bit.ly/micro1-priority\n\n➡️ Run your own OpenClaw AI agent 24/7 in the cloud with Bluehost VPS ($2/month VPS plan on the 2 year plan is the most affordable option we've found):\nhttps://bit.ly/bluehost-openclaw \n\nCodex is the most powerful AI tool I've ever used. It's like having a super capable technical teammate who can understand your ideas, build them out, and even use your whole computer to get stuff done.\n\nIn this step-by-step guide, I'll show you exactly how to start using OpenAI's new Codex 5.5 like a pro. I'll show you how to download the app, how to use the chat interface, how to build out a full landing page, optimize the design, connect it to outside docs, generate a complete marketing plan, and then to top it off, we use this wild new tool called HyperFrames to generate a promo video.\n \nCreate AI videos with HyperFrames:\nhttps://www.heygen.com/hyperframes\n \nMy favorite finance + business products:\n💳 My favorite credit cards: https://yourbestcreditcards.com/card-finder/?ccid=2004\n🏦 Favorite online savings accounts: https://bit.ly/top-hysa-2026\n📈 Get up to 12 Free Stocks on WeBull: https://bit.ly/webull12stocks\n🖥️ Best AI website builder (Less than $3/month using code CHARLIECHANG): https://hostinger.com/charliechang\n🥇 Hire the top 1% of overseas talent: https://paired.so/charlie\n \n► Join my FREE newsletter:\nhttps://buildabetterbusiness.co/subscribe\n \nI've been neck deep in the AI space for a couple years now building tools like Hookd, and after using  Codex, I can confidently say this is a major level up. It outperforms Claude and Anthropic on the raw technical benchmarks, but more than that, it's really easy to use.\n\nIf you're a solopreneur trying to build out a business idea, a creator looking to ship projects faster, or just someone curious how AI can 10x your workflow, this is the ultimate guide on making Codex your new secret weapon.\n \nIf you want to see more videos like this, check out our other videos:\n \nAccio Work Tutorial: How To Build Super Agents with AI:\nhttps://youtu.be/FaondxF4djo\n\nThe ONLY OpenClaw Tutorial You Need 2026 - How To Use Open Claw For Beginners:\nhttps://youtu.be/dPoIuIvOPo8\n\nI hope you guys found this video helpful, and if you did, please SHARE it with a friend or family member who you think could benefit and also LIKE and subscribe for more videos like this in the future!\n \nThank you for watching, and I hope you have a wonderful rest of your day!\n \n– Omri\n \n#OpenAI #Codex #Tutorial\n \nTimeline:\n0:00 - Intro\n0:53 - How to Download & Install Codex \n1:43 - Codex Overview \n4:00 - Setting Up Connectors in Codex \n4:35 - Creating a Landing Page in Codex\n6:14 - Creating an Automation in Codex\n7:25 - Using Codex to Improve A Landing Page \n8:43 - Creating a Marketing Plan in Codex \n10:24 - Creating a Marketing Video with Codex Hyperframes \n12:37 - Outro \n \nDisclaimer: Some of the links above may be affiliate links, which means that if you click on them, I may receive a small commission. The retailers and financial services companies pay the commission at no cost to you, and this helps to support our channel and keep our videos free. Thank you!   \n \nIn addition, I am not a financial advisor. Charlie Chang does not provide tax, legal or accounting advice. The ideas presented in this video are for entertainment purposes only. Please do your own due diligence before making any financial decisions.\n \n► My Instagram: https://www.instagram.com/charlie__chang/",
+      "query_ids": [
+        "Q10"
+      ],
+      "published_date": "2026-05-24",
+      "review_status": "metadata_candidate_only",
+      "upload_date": "20260524",
+      "chapters": [
+        {
+          "start_time": 0,
+          "title": "Intro",
+          "end_time": 53
+        },
+        {
+          "start_time": 53,
+          "title": "How to Download & Install Codex",
+          "end_time": 103
+        },
+        {
+          "start_time": 103,
+          "title": "Codex Overview",
+          "end_time": 240
+        },
+        {
+          "start_time": 240,
+          "title": "Setting Up Connectors in Codex",
+          "end_time": 275
+        },
+        {
+          "start_time": 275,
+          "title": "Creating a Landing Page in Codex",
+          "end_time": 374
+        },
+        {
+          "start_time": 374,
+          "title": "Creating an Automation in Codex",
+          "end_time": 445
+        },
+        {
+          "start_time": 445,
+          "title": "Using Codex to Improve A Landing Page",
+          "end_time": 523
+        },
+        {
+          "start_time": 523,
+          "title": "Creating a Marketing Plan in Codex",
+          "end_time": 624
+        },
+        {
+          "start_time": 624,
+          "title": "Creating a Marketing Video with Codex Hyperframes",
+          "end_time": 757
+        },
+        {
+          "start_time": 757,
+          "title": "Outro",
+          "end_time": 830
+        }
+      ],
+      "language": "en-US",
+      "metadata_status": "youtube_extracted",
+      "metadata_checked_at": "2026-10-31T15:20:38.123750+00:00",
+      "subtitle_languages": [],
+      "auto_caption_languages": [
+        "en-orig",
+        "en",
+        "ko"
+      ]
+    },
+    {
+      "id": "BU3llOqYy8k",
+      "title": "Ultimate Guide To ChatGPT Codex for Everyday People",
+      "channel": "Skill Leap AI",
+      "duration": 1463,
+      "view_count": 125529,
+      "url": "https://www.youtube.com/watch?v=BU3llOqYy8k",
+      "description": "*Free Codex Prompt Pack:* https://clickhubspot.com/7gyw\n\nI walk through how I use ChatGPT Codex to get real work done on my computer.\nDownload ChatGPT Codex for Mac or PC here: https://chatgpt.com/codex/\n\nI show how Codex works, how to set it up, and how to use it even if you do not know how to code. Codex can help with files, folders, spreadsheets, PDFs, receipts, images, websites, Gmail, Google Drive, Chrome, Canva, and more.\n\nI use Codex to turn receipt images into an Excel dashboard. I also show how it can read PDF invoices and make a clean spreadsheet. Then I use Codex to clean up a messy folder, rename files, and sort them into the right places.\n\nI also walk through Codex plugins, skills, memory, automations, computer use, and website building. I show where Codex is useful, where it still feels slow, and how I think about giving it access to files and apps.\n\nThis is a simple beginner guide to ChatGPT Codex. I made it to help you see what Codex can do beyond coding, and how you can use it for everyday work.",
+      "query_ids": [
+        "Q10",
+        "Q11"
+      ],
+      "published_date": "2026-06-22",
+      "review_status": "metadata_candidate_only",
+      "upload_date": "20260622",
+      "chapters": [
+        {
+          "start_time": 0,
+          "title": "Introduction to Codex",
+          "end_time": 61
+        },
+        {
+          "start_time": 61,
+          "title": "Getting started with setup",
+          "end_time": 152
+        },
+        {
+          "start_time": 152,
+          "title": "Configuration and permissions",
+          "end_time": 308
+        },
+        {
+          "start_time": 308,
+          "title": "Data processing demo",
+          "end_time": 466
+        },
+        {
+          "start_time": 466,
+          "title": "Memory and agent context",
+          "end_time": 630
+        },
+        {
+          "start_time": 630,
+          "title": "File and folder management",
+          "end_time": 746
+        },
+        {
+          "start_time": 746,
+          "title": "Plugins and email automation",
+          "end_time": 895
+        },
+        {
+          "start_time": 895,
+          "title": "Leveraging skills for tasks",
+          "end_time": 1031
+        },
+        {
+          "start_time": 1031,
+          "title": "Generating visual content",
+          "end_time": 1093
+        },
+        {
+          "start_time": 1093,
+          "title": "Computer use and automation",
+          "end_time": 1218
+        },
+        {
+          "start_time": 1218,
+          "title": "Automations and scheduling",
+          "end_time": 1278
+        },
+        {
+          "start_time": 1278,
+          "title": "Coding and website building",
+          "end_time": 1463
+        }
+      ],
+      "language": "en-US",
+      "metadata_status": "youtube_extracted",
+      "metadata_checked_at": "2026-10-31T15:20:38.855093+00:00",
+      "subtitle_languages": [],
+      "auto_caption_languages": [
+        "en-orig",
+        "en",
+        "ko"
+      ]
+    },
+    {
+      "id": "Cuw0pBjZUOM",
+      "title": "Full Codex Tutorial: Beginner to Advanced",
+      "channel": "Futurepedia",
+      "duration": 1326,
+      "view_count": 91507,
+      "url": "https://www.youtube.com/watch?v=Cuw0pBjZUOM",
+      "description": "*Free Codex Prompt Pack:* https://clickhubspot.com/h6bt\n\nMore from Futurepedia:\n👉 Join the Skill Leap AI education platform! Try it free and explore 20+ top-rated courses in AI: https://bit.ly/futurepediaSL\n\nSummary:\nThe ultimate guide to Codex from OpenAI. If you use ChatGPT, you should be using Codex. This video covers everything: how to get started, how to organize files, build advanced projects, set up automations, use and create skills, Codex browser use and computer use, and more. All explained simply with no code.\n\nChapters\n0:00 Intro\n0:37 Getting Started\n1:42 Projects\n2:18 Organize Your Files\n3:45 Build a Dashboard\n9:31 Memory\n10:26 Skills\n13:29 Automations\n16:11 Plugins\n17:15 Computer Use\n19:45 Codex Mobile\n20:40 Deploy",
+      "query_ids": [
+        "Q11"
+      ],
+      "published_date": "2026-06-30",
+      "review_status": "metadata_candidate_only",
+      "upload_date": "20260630",
+      "chapters": [
+        {
+          "start_time": 0,
+          "title": "Intro",
+          "end_time": 37
+        },
+        {
+          "start_time": 37,
+          "title": "Getting Started",
+          "end_time": 102
+        },
+        {
+          "start_time": 102,
+          "title": "Projects",
+          "end_time": 138
+        },
+        {
+          "start_time": 138,
+          "title": "Organize Your Files",
+          "end_time": 225
+        },
+        {
+          "start_time": 225,
+          "title": "Build a Dashboard",
+          "end_time": 571
+        },
+        {
+          "start_time": 571,
+          "title": "Memory",
+          "end_time": 626
+        },
+        {
+          "start_time": 626,
+          "title": "Skills",
+          "end_time": 809
+        },
+        {
+          "start_time": 809,
+          "title": "Automations",
+          "end_time": 971
+        },
+        {
+          "start_time": 971,
+          "title": "Plugins",
+          "end_time": 1035
+        },
+        {
+          "start_time": 1035,
+          "title": "Computer Use",
+          "end_time": 1185
+        },
+        {
+          "start_time": 1185,
+          "title": "Codex Mobile",
+          "end_time": 1240
+        },
+        {
+          "start_time": 1240,
+          "title": "Deploy",
+          "end_time": 1326
+        }
+      ],
+      "language": "en-US",
+      "metadata_status": "youtube_extracted",
+      "metadata_checked_at": "2026-10-31T15:20:39.968894+00:00",
+      "subtitle_languages": [],
+      "auto_caption_languages": [
+        "en",
+        "ko",
+        "en-orig",
+        "ko-orig"
+      ]
+    },
+    {
+      "id": "rqte_LEu2Y8",
+      "title": "Claude Cowork Can NOW Automate Your Excel! (Full Walkthrough)",
+      "channel": "Ryan & Matt Data Science",
+      "duration": 1868,
+      "view_count": 23272,
+      "url": "https://www.youtube.com/watch?v=rqte_LEu2Y8",
+      "description": "💼 Business owner or operator with a team? We build AI automation systems that cut costs and scale ops — done for you: https://ryanandmattdatascience.com/ai-consultant/\n\n🚀 Want to make money with AI skills? Join our free community — real projects, real client strategies, and the exact stack we use: https://www.skool.com/data-and-ai\n\nThe way most people use Excel is about to look very outdated. In this video, I'll show you 10 different ways to use Claude Cowork to automate your spreadsheets — no syntax, no Stack Overflow, no 45-minute tutorials.\n\nWe'll cover:\n✅ Converting messy CSVs, text files & PDFs into clean Excel sheets\n✅ Understanding inherited spreadsheets you've never seen before\n✅ Automatically finding and fixing data errors\n✅ Cleaning messy data (names, emails, phone numbers, dates)\n✅ Writing complex formulas in plain English\n✅ Summarizing data across multiple sheets\n✅ Analyzing trends and generating executive summaries\n✅ Creating bar charts, line charts & dashboards\n✅ Formatting spreadsheets to look professional\n✅ Exporting Excel files to PDF reports\n\nThe people who figure this out early are going to have a serious edge in the workforce. Let's jump into it.\n\nTIMESTAMPS\n00:00 Intro – Why Excel is About to Look Outdated\n00:30 Convert Files to Excel (CSV, Text, PDFs & More)\n04:30 Understand Inherited Spreadsheets in Plain English\n08:10 Find & Fix Errors Automatically\n12:42 Clean Messy Data (Names, Emails, Phones, Dates)\n15:32 Write Excel Formulas with Plain English\n19:41 Summarize Data Across Multiple Sheets\n21:02 Analyze Data & Generate Business Insights\n24:01 Create Charts & Dashboards\n26:51 Format Spreadsheets Professionally\n28:31 Export Excel to PDF & Other Formats\n30:41 Outro\n\n\nOTHER SOCIALS:\n🌐 Website & Blog: https://ryanandmattdatascience.com/\nRyan’s LinkedIn: https://www.linkedin.com/in/ryan-p-nolan/\nMatt’s LinkedIn: https://www.linkedin.com/in/matt-payne-ceo/\nTwitter/X: https://x.com/RyanMattDS\n\n\n*This is an affiliate program. We receive a small portion of the final sale at no extra cost to you.",
+      "query_ids": [
+        "Q11"
+      ],
+      "published_date": "2026-03-19",
+      "review_status": "metadata_candidate_only",
+      "upload_date": "20260319",
+      "chapters": [
+        {
+          "start_time": 0,
+          "title": "Intro – Why Excel is About to Look Outdated",
+          "end_time": 30
+        },
+        {
+          "start_time": 30,
+          "title": "Convert Files to Excel (CSV, Text, PDFs & More)",
+          "end_time": 270
+        },
+        {
+          "start_time": 270,
+          "title": "Understand Inherited Spreadsheets in Plain English",
+          "end_time": 490
+        },
+        {
+          "start_time": 490,
+          "title": "Find & Fix Errors Automatically",
+          "end_time": 762
+        },
+        {
+          "start_time": 762,
+          "title": "Clean Messy Data (Names, Emails, Phones, Dates)",
+          "end_time": 932
+        },
+        {
+          "start_time": 932,
+          "title": "Write Excel Formulas with Plain English",
+          "end_time": 1181
+        },
+        {
+          "start_time": 1181,
+          "title": "Summarize Data Across Multiple Sheets",
+          "end_time": 1262
+        },
+        {
+          "start_time": 1262,
+          "title": "Analyze Data & Generate Business Insights",
+          "end_time": 1441
+        },
+        {
+          "start_time": 1441,
+          "title": "Create Charts & Dashboards",
+          "end_time": 1611
+        },
+        {
+          "start_time": 1611,
+          "title": "Format Spreadsheets Professionally",
+          "end_time": 1711
+        },
+        {
+          "start_time": 1711,
+          "title": "Export Excel to PDF & Other Formats",
+          "end_time": 1841
+        },
+        {
+          "start_time": 1841,
+          "title": "Outro",
+          "end_time": 1868
+        }
+      ],
+      "language": "en-US",
+      "metadata_status": "youtube_extracted",
+      "metadata_checked_at": "2026-10-31T15:20:40.644191+00:00",
+      "subtitle_languages": [],
+      "auto_caption_languages": [
+        "en-orig",
+        "en",
+        "ko"
+      ]
+    },
+    {
+      "id": "WqVrzzVSIcA",
+      "title": "Excel’s New AI Agent Does Your Job For You",
+      "channel": "Excel Campus - Jon",
+      "duration": 635,
+      "view_count": 138855,
+      "url": "https://www.youtube.com/watch?v=WqVrzzVSIcA",
+      "description": "Excel’s new AI Agent Mode performs complex multi-step task in Excel workbooks. It’s a mind-blowing feature that you have to see.\nDownload the Excel files & chats: https://www.excelcampus.com/agent-mode/\nMicrosoft’s Announcement: https://techcommunity.microsoft.com/blog/excelblog/building-agent-mode-in-excel/4457320\nTutorial on How to Compare Multiple Lists with a Pivot Table: https://www.youtube.com/watch?v=Qx5ZyYP9BQY\n\n0:00 Intro\n0:33 Build a dashboard\n1:29 Agent's response\n2:42 Pivot tables\n3:33 How it works\n4:07 Reasoning & Activity\n5:07 Modernize formulas\n5:25 Show Changes\n6:07 Holiday planner\n7:11 Cashflow statement\n7:56 Limitations & Accuracy\n9:02 Availability & Installation\n9:36 My thoughts on Agent mode",
+      "query_ids": [
+        "Q11"
+      ],
+      "published_date": "2025-09-29",
+      "review_status": "metadata_candidate_only",
+      "upload_date": "20250929",
+      "chapters": [
+        {
+          "start_time": 0,
+          "title": "Intro",
+          "end_time": 33
+        },
+        {
+          "start_time": 33,
+          "title": "Build a dashboard",
+          "end_time": 89
+        },
+        {
+          "start_time": 89,
+          "title": "Agent's response",
+          "end_time": 162
+        },
+        {
+          "start_time": 162,
+          "title": "Pivot tables",
+          "end_time": 213
+        },
+        {
+          "start_time": 213,
+          "title": "How it works",
+          "end_time": 247
+        },
+        {
+          "start_time": 247,
+          "title": "Reasoning & Activity",
+          "end_time": 307
+        },
+        {
+          "start_time": 307,
+          "title": "Modernize formulas",
+          "end_time": 325
+        },
+        {
+          "start_time": 325,
+          "title": "Show Changes",
+          "end_time": 367
+        },
+        {
+          "start_time": 367,
+          "title": "Holiday planner",
+          "end_time": 431
+        },
+        {
+          "start_time": 431,
+          "title": "Cashflow statement",
+          "end_time": 476
+        },
+        {
+          "start_time": 476,
+          "title": "Limitations & Accuracy",
+          "end_time": 542
+        },
+        {
+          "start_time": 542,
+          "title": "Availability & Installation",
+          "end_time": 576
+        },
+        {
+          "start_time": 576,
+          "title": "My thoughts on Agent mode",
+          "end_time": 635
+        }
+      ],
+      "language": "en-US",
+      "metadata_status": "youtube_extracted",
+      "metadata_checked_at": "2026-10-31T15:20:40.355337+00:00",
+      "subtitle_languages": [],
+      "auto_caption_languages": [
+        "en-orig",
+        "en",
+        "ko"
+      ]
+    },
+    {
+      "id": "utODI3bPWw4",
+      "title": "Codex skills: the 5-minute beginner guide",
+      "channel": "No Code MBA",
+      "duration": 307,
+      "view_count": 13675,
+      "url": "https://www.youtube.com/watch?v=utODI3bPWw4",
+      "description": "Stay up to date with all things AI with our daily newsletter → https://nocode.mba/newsletter?refer=youtube-video/utODI3bPWw4\n\nIf you've pasted the same instructions into Claude or ChatGPT five times this week, you need skills. By the end of this video you'll have your first Codex skill up and running — no prior experience needed — and everything here applies to Claude too. Skills make your AI agent remember a workflow forever, load it only when relevant, and even self-improve when you give feedback.\n\nThink of a skill as an onboarding guide for a new hire: you don't re-explain your process every day — you hand them a document once and expect them to follow it. That's all a skill is: a markdown file of instructions the agent pulls up whenever the task calls for it.\n\n━━━━━━━━━━━━━━━━━━━━━━\nWHAT YOU'LL LEARN:\n━━━━━━━━━━━━━━━━━━━━━━\n\n1️⃣ HOW SKILLS ACTUALLY WORK Codex keeps every skill's title and description in context, but only loads the full document when it decides a skill is relevant — so you can have dozens of skills without slowing your agent down. And they're composable: the same skill works in Codex, Claude Code, or any agentic tool.\n\n2️⃣ WHERE SKILLS LIVE Plugins → Skills in Codex. I show an installed design-taste skill (just a big markdown file), and you can tell Codex to find and install skills from GitHub on its own.\n\n3️⃣ CREATE YOUR FIRST SKILL BY ASKING One prompt — \"I never want em dashes in my writing, make a skill for that\" — and Codex uses the skill creator to write and save it to your Personal Skills folder.\n\n4️⃣ TEST THAT IT TRIGGERS In a fresh chat, Codex pulls the skill in automatically for a marketing email (\"I'll use your no em dashes preference — this is user-facing copy\"). You can also invoke any skill manually with a slash command.\n\n5️⃣ BONUS: RECORD AND REPLAY Another way to create skills — /record-and-replay records your screen while you do a repeatable task, and Codex writes the skill from the recording. Full walkthrough in the linked video.\n\n━━━━━━━━━━━━━━━━━━━━━━ \nKEY TAKEAWAYS:\n━━━━━━━━━━━━━━━━━━━━━━\n\n💡 A skill is an onboarding doc for your AI — write the process once, never re-explain it 💡 Titles + descriptions stay in context; full skills load on demand — dozens of skills cost you nothing\n💡 Tiny preference skills work, but group small rules into bigger skills (one writing skill, not ten)\n💡 Skills are portable across Codex, Claude Code, and other agentic tools\n💡 If you give feedback, skills self-improve over time\n\n⏰ TIMESTAMPS:\n\n0:00 Stop pasting the same instructions into AI\nWhat a skill is + how loading works\n01:41 Where skills live in Codex (+ GitHub installs) \n02:23 Creating your first skill (no em dashes)\n03:12 Testing it in a fresh chat\n04:11 Record and replay — skills from a screen recording\n\n💬 COMMENT BELOW: What's the first skill you'd create — a writing rule, a workflow, or something else?\n\n#codex #openai #aiskills #aiagent #claudecode #aitools #productivity #nocode",
+      "query_ids": [
+        "Q12"
+      ],
+      "published_date": "2026-07-31",
+      "review_status": "full_transcript_reviewed",
+      "upload_date": "20260731",
+      "chapters": [
+        {
+          "start_time": 0,
+          "title": "Stop pasting the same instructions into AI",
+          "end_time": 101
+        },
+        {
+          "start_time": 101,
+          "title": "Where skills live in Codex (+ GitHub installs)",
+          "end_time": 143
+        },
+        {
+          "start_time": 143,
+          "title": "Creating your first skill (no em dashes)",
+          "end_time": 192
+        },
+        {
+          "start_time": 192,
+          "title": "Testing it in a fresh chat",
+          "end_time": 251
+        },
+        {
+          "start_time": 251,
+          "title": "Record and replay — skills from a screen recording",
+          "end_time": 307
+        }
+      ],
+      "language": "en",
+      "metadata_status": "youtube_extracted",
+      "metadata_checked_at": "2026-10-31T15:20:40.644115+00:00",
+      "subtitle_languages": [
+        "en"
+      ],
+      "auto_caption_languages": [
+        "en",
+        "en-orig",
+        "ko"
+      ]
+    },
+    {
+      "id": "8-ACHnMIA90",
+      "title": "Codex Skills Explained: Install Curated Skills and Build Custom Skills !",
+      "channel": "TechyTacos",
+      "duration": 720,
+      "view_count": 5568,
+      "url": "https://www.youtube.com/watch?v=8-ACHnMIA90",
+      "description": "Learn how Codex Agent Skills work and how you can use them to extend Codex for your own workflows. In this video, we go through the complete Agent Skills workflow in Codex. We start by looking at the Skills section inside Codex, including system skills, personal skills, and recommended skills. Then we install a recommended skill, refresh Codex, and see how installed skills can be enabled, disabled, uninstalled, or used directly in chat.\n\nAfter that, we look at how Codex skills are organized in the OpenAI skills repository, how to install curated skills using Skill Installer, and how to install custom skills from an external GitHub repository.\n\nFinally, we create our own custom Codex skill using Skill Creator. As an example, we build a transcript-to-social-post skill that can generate LinkedIn and X posts from a transcript file.\n\nChapters:\n*****************************************************************\n[00:00:00] Introduction to Codex Agent Skills\n[00:00:24] Exploring Skills Inside Codex\n[00:01:03] System Skills, Personal Skills, and Recommended Skills\n[00:01:42] Installing a Recommended Skill\n[00:02:29] Managing Skills: Enable, Disable, Try, and Uninstall\n[00:03:20] Understanding OpenAI System and Curated Skills\n[00:04:19] Installing Curated Skills with Skill Installer\n[00:05:39] Using Installed Skills with Slash Commands\n[00:06:20] Installing Skills from an External GitHub Repository\n[00:07:30] Using a Custom Skill in Codex\n[00:08:18] Creating Your Own Skill with Skill Creator\n[00:09:34] Building a Transcript-to-Social-Post Skill\n[00:10:45] Reviewing the Generated Skill File\n\nLet's connect on the X : https://x.com/PraveenKS30\n\nInterested in learning more about Codex ?\n******************************************************************\nhttps://studio.youtube.com/playlist/PLO66QfE8gWT1xpXxMT2_FnH3MHhzY6idM/videos\n\nInterested to learn more about Agent SKILLS ?\n*******************************************************************\nhttps://studio.youtube.com/playlist/PLXMXurj8PMno/videos",
+      "query_ids": [
+        "Q12"
+      ],
+      "published_date": "2026-06-14",
+      "review_status": "metadata_candidate_only",
+      "upload_date": "20260614",
+      "chapters": [
+        {
+          "start_time": 0,
+          "title": "Introduction to Codex Agent Skills",
+          "end_time": 24
+        },
+        {
+          "start_time": 24,
+          "title": "Exploring Skills Inside Codex",
+          "end_time": 63
+        },
+        {
+          "start_time": 63,
+          "title": "System Skills, Personal Skills, and Recommended Skills",
+          "end_time": 102
+        },
+        {
+          "start_time": 102,
+          "title": "Installing a Recommended Skill",
+          "end_time": 149
+        },
+        {
+          "start_time": 149,
+          "title": "Managing Skills: Enable, Disable, Try, and Uninstall",
+          "end_time": 200
+        },
+        {
+          "start_time": 200,
+          "title": "Understanding OpenAI System and Curated Skills",
+          "end_time": 259
+        },
+        {
+          "start_time": 259,
+          "title": "Installing Curated Skills with Skill Installer",
+          "end_time": 339
+        },
+        {
+          "start_time": 339,
+          "title": "Using Installed Skills with Slash Commands",
+          "end_time": 380
+        },
+        {
+          "start_time": 380,
+          "title": "Installing Skills from an External GitHub Repository",
+          "end_time": 450
+        },
+        {
+          "start_time": 450,
+          "title": "Using a Custom Skill in Codex",
+          "end_time": 498
+        },
+        {
+          "start_time": 498,
+          "title": "Creating Your Own Skill with Skill Creator",
+          "end_time": 574
+        },
+        {
+          "start_time": 574,
+          "title": "Building a Transcript-to-Social-Post Skill",
+          "end_time": 645
+        },
+        {
+          "start_time": 645,
+          "title": "Reviewing the Generated Skill File",
+          "end_time": 720
+        }
+      ],
+      "language": "en-US",
+      "metadata_status": "youtube_extracted",
+      "metadata_checked_at": "2026-10-31T15:20:42.430753+00:00",
+      "subtitle_languages": [],
+      "auto_caption_languages": [
+        "en-orig",
+        "en",
+        "ko"
+      ]
+    },
+    {
+      "id": "cTiP900ghk0",
+      "title": "Master These 7 Codex Skills to Build Your First App in Minutes",
+      "channel": "Mikey No Code",
+      "duration": 1867,
+      "view_count": 28850,
+      "url": "https://www.youtube.com/watch?v=cTiP900ghk0",
+      "description": "✅ Claim your FREE $499 Masterclass: Build & Sell Apps, AI Agents & Websites with AI https://mikeyno-code.com/Skool-base44\n\n🔵 Get the FREE App Store Submission Checklist (step by step): https://mikeyappchecklist.netlify.app/\n\nIn this video, I break down the 7 Codex skills you need to build your first app in minutes, even if you're just getting started. You'll learn the most valuable Codex workflows for planning, coding, debugging, and shipping real applications faster with AI. This hands-on Codex tutorial includes practical examples, beginner-friendly tips, and an OpenAI Codex tutorial that shows you how to use Codex effectively to turn ideas into working apps. Whether you're a complete beginner or looking to improve your AI development workflow, this guide will help you master Codex and build real projects with confidence in 2026.\n\n00:00 - Intro: Stop Writing One-Prompt AI Apps That Drift\n00:40 - 7 Essential Codex Skills for Building Apps Without Code\n01:14 - Free AI Masterclass: Build Profitable SaaS Apps with AI\n01:52 - Skill 1: Writing a High-Impact Opening Prompt\n02:30 - Comparing Vague vs. Detailed Prompts for HTML Standalone Apps\n04:58 - Skill 2: Forcing Codex to Plan & Request Approval First\n06:32 - Reviewing & Approving Codex Feature Plans Before Coding\n07:55 - Skill 3: Targeted Prompts to Update Code Without Breaking Features\n10:30 - Skill 4: Scope Control to Prevent Unwanted Feature Creep\n11:57 - Example: Adding Single Alphabetical Sort Controls A to Z\n13:55 - Skill 5: Generating Hero Graphics & Placeholders Inside Codex\n15:47 - Creating Default Card Placeholder Images Automatically\n17:37 - Skill 6: Locking Design Rules & Technical Limits with agents.md\n18:30 - Creating Your /init agents.md File for Permanent Project Context\n19:48 - Testing Automatic Rules Application on New Elements\n21:16 - Skill 7: Using Visual Reference Screenshots to Guide UI Layouts\n22:31 - Redesigning UI Components from Attached Design Screenshots\n24:35 - Full App Walkthrough: Testing the Completed Recipe Tracker\n28:11 - Workflow Recaps: Why Prompt Guidance Beats Hand Coding\n29:50 - The Essential Beginner Setup: Strong Prompts + agents.md\n30:20 - Scaling the Workflow to Trackers, Planners & Business Portals\n31:04 - Outro: Start Building Custom Apps in ChatGPT Coeex Today\n\nFor inquiries: Mikey (at) ytmedia.group",
+      "query_ids": [
+        "Q12"
+      ],
+      "published_date": "2026-09-11",
+      "review_status": "metadata_candidate_only",
+      "upload_date": "20260911",
+      "chapters": [
+        {
+          "start_time": 0,
+          "title": "Intro: Stop Writing One-Prompt AI Apps That Drift",
+          "end_time": 40
+        },
+        {
+          "start_time": 40,
+          "title": "7 Essential Codex Skills for Building Apps Without Code",
+          "end_time": 74
+        },
+        {
+          "start_time": 74,
+          "title": "Free AI Masterclass: Build Profitable SaaS Apps with AI",
+          "end_time": 112
+        },
+        {
+          "start_time": 112,
+          "title": "Skill 1: Writing a High-Impact Opening Prompt",
+          "end_time": 150
+        },
+        {
+          "start_time": 150,
+          "title": "Comparing Vague vs. Detailed Prompts for HTML Standalone Apps",
+          "end_time": 298
+        },
+        {
+          "start_time": 298,
+          "title": "Skill 2: Forcing Codex to Plan & Request Approval First",
+          "end_time": 392
+        },
+        {
+          "start_time": 392,
+          "title": "Reviewing & Approving Codex Feature Plans Before Coding",
+          "end_time": 475
+        },
+        {
+          "start_time": 475,
+          "title": "Skill 3: Targeted Prompts to Update Code Without Breaking Features",
+          "end_time": 630
+        },
+        {
+          "start_time": 630,
+          "title": "Skill 4: Scope Control to Prevent Unwanted Feature Creep",
+          "end_time": 717
+        },
+        {
+          "start_time": 717,
+          "title": "Example: Adding Single Alphabetical Sort Controls A to Z",
+          "end_time": 835
+        },
+        {
+          "start_time": 835,
+          "title": "Skill 5: Generating Hero Graphics & Placeholders Inside Codex",
+          "end_time": 947
+        },
+        {
+          "start_time": 947,
+          "title": "Creating Default Card Placeholder Images Automatically",
+          "end_time": 1057
+        },
+        {
+          "start_time": 1057,
+          "title": "Skill 6: Locking Design Rules & Technical Limits with agents.md",
+          "end_time": 1110
+        },
+        {
+          "start_time": 1110,
+          "title": "Creating Your /init agents.md File for Permanent Project Context",
+          "end_time": 1188
+        },
+        {
+          "start_time": 1188,
+          "title": "Testing Automatic Rules Application on New Elements",
+          "end_time": 1276
+        },
+        {
+          "start_time": 1276,
+          "title": "Skill 7: Using Visual Reference Screenshots to Guide UI Layouts",
+          "end_time": 1351
+        },
+        {
+          "start_time": 1351,
+          "title": "Redesigning UI Components from Attached Design Screenshots",
+          "end_time": 1475
+        },
+        {
+          "start_time": 1475,
+          "title": "Full App Walkthrough: Testing the Completed Recipe Tracker",
+          "end_time": 1691
+        },
+        {
+          "start_time": 1691,
+          "title": "Workflow Recaps: Why Prompt Guidance Beats Hand Coding",
+          "end_time": 1790
+        },
+        {
+          "start_time": 1790,
+          "title": "The Essential Beginner Setup: Strong Prompts + agents.md",
+          "end_time": 1820
+        },
+        {
+          "start_time": 1820,
+          "title": "Scaling the Workflow to Trackers, Planners & Business Portals",
+          "end_time": 1864
+        },
+        {
+          "start_time": 1864,
+          "title": "Outro: Start Building Custom Apps in ChatGPT Coeex Today",
+          "end_time": 1867
+        }
+      ],
+      "language": "en-US",
+      "metadata_status": "youtube_extracted",
+      "metadata_checked_at": "2026-10-31T15:20:43.089189+00:00",
+      "subtitle_languages": [],
+      "auto_caption_languages": [
+        "en",
+        "ko",
+        "en-orig",
+        "ko-orig"
+      ]
+    }
+  ]
+}

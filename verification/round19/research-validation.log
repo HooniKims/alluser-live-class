@@ -1,0 +1,24 @@
+{
+  "queries": 12,
+  "candidates": 49,
+  "reviewed": 8,
+  "codex_frames": 88,
+  "video_C_frames": 16,
+  "local_markdown_links": 69,
+  "fixture_cases": 7,
+  "survey": {
+    "rows": 13,
+    "unique": 12,
+    "valid": 11,
+    "sum": 43,
+    "mean": 3.909090909090909
+  },
+  "next_survey_mean": 4,
+  "water_totals": [
+    44,
+    35
+  ],
+  "slides": 37,
+  "minutes": 124,
+  "status": "passed"
+}

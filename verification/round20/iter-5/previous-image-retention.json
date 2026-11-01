@@ -1,0 +1,99 @@
+{
+  "removedAt": "2026-10-31T22:03:47.720227+00:00",
+  "previousFormalCommit": "215706c707ac41a2555977e36ac78cd758443b15",
+  "reason": "Keep only current iteration contact sheets, wow frames and actual problem photos. Previous23 images are preserved in their formal4commit; allJSON/logsremain.",
+  "removed": [
+    {
+      "file": "verification/round20/iter-4/contact-participant-1366x768.jpg",
+      "sha256": "1e5c6aaa6fe56e99d154f822a9fdd4bfea2e5929d5967c37c2fef8bf2a98777d"
+    },
+    {
+      "file": "verification/round20/iter-4/contact-presentation-1920x1080.jpg",
+      "sha256": "926b8f44ea068e19b5d695ac418d7ffc9478b69324f98c49f62eb8c98cd24d9e"
+    },
+    {
+      "file": "verification/round20/iter-4/wow-01-hero-end.jpg",
+      "sha256": "438560c85c68b779de62108bf9095c1b9005848134040a5390e083ce18d678b9"
+    },
+    {
+      "file": "verification/round20/iter-4/wow-01-hero-mid.jpg",
+      "sha256": "a9ce6cd4278b1ea59f534048a58cc4a7991b73d9316ebf10cdf4adf6ff01f755"
+    },
+    {
+      "file": "verification/round20/iter-4/wow-01-hero-start.jpg",
+      "sha256": "4ff3e3f1ad89b7f89159c30dcdaa43f2144e2eee905f3b3818bc635215d75a69"
+    },
+    {
+      "file": "verification/round20/iter-4/wow-05-secretary-end.jpg",
+      "sha256": "07939384357ba1ac7bd64b1ab86c880cc9921721567b091fa5f08969cf9afbf3"
+    },
+    {
+      "file": "verification/round20/iter-4/wow-05-secretary-mid.jpg",
+      "sha256": "f2d48841e8efa65cabcff67af2f79686173a9ecccd1465fd5007a1a61122012f"
+    },
+    {
+      "file": "verification/round20/iter-4/wow-05-secretary-start.jpg",
+      "sha256": "f4b3d4750ce217218342443e2a201f628001ab2da0f14efc62106105962478b0"
+    },
+    {
+      "file": "verification/round20/iter-4/wow-09-anatomy-end.jpg",
+      "sha256": "7edc41e846993a353477f6312a4fba46b4aba40a4e5f61a30c680e53153c91f1"
+    },
+    {
+      "file": "verification/round20/iter-4/wow-09-anatomy-mid.jpg",
+      "sha256": "af6752718a5a257af6a1a7d3980a92a2ab4ef47d0e505232e706fc7935e912a7"
+    },
+    {
+      "file": "verification/round20/iter-4/wow-09-anatomy-start.jpg",
+      "sha256": "816aad48f41998aad86bea4941e020b489848348e16aa4c3bcf6a52ff4f33c3c"
+    },
+    {
+      "file": "verification/round20/iter-4/wow-24-assembly-end.jpg",
+      "sha256": "ce446ed17c8604481e7936f9836eefa5bb51ed4a32eef8dcd4c42acfdf7eecd9"
+    },
+    {
+      "file": "verification/round20/iter-4/wow-24-assembly-mid.jpg",
+      "sha256": "e6a81919b787955931c095e58978a2b1a7b19ef376abbc9086f01b84bde3829e"
+    },
+    {
+      "file": "verification/round20/iter-4/wow-24-assembly-start.jpg",
+      "sha256": "34d50e02324bd94bbd6772bbf48786db61b5cc241f08d70c552452e17a93ab70"
+    },
+    {
+      "file": "verification/round20/iter-4/wow-32-reuse-end.jpg",
+      "sha256": "8d44118d1cd501f1c159dbb20d6a5caa0f3407cf8247ff8dc668cb83950cd5b2"
+    },
+    {
+      "file": "verification/round20/iter-4/wow-32-reuse-mid.jpg",
+      "sha256": "d6bd41d8a63598a6ec2d8bb7246724b2274821ba1115e0b55ea23df107609a17"
+    },
+    {
+      "file": "verification/round20/iter-4/wow-32-reuse-start.jpg",
+      "sha256": "5cb3fdf13e9f66ae7fd79b11004403628231a06469a7ca3e56d5c463c7fc2156"
+    },
+    {
+      "file": "verification/round20/iter-4/wow-36-journey-end.jpg",
+      "sha256": "2f70a1280876e73bb91ca9e96b37a76086977141b76ac7fddcc6feecf30fce5c"
+    },
+    {
+      "file": "verification/round20/iter-4/wow-36-journey-mid.jpg",
+      "sha256": "13c30271ef6eb62c7c2a66cb7aafe7f7db27b637f5b9cf16562b57a3023f465d"
+    },
+    {
+      "file": "verification/round20/iter-4/wow-36-journey-start.jpg",
+      "sha256": "4a370d8fdd23579b87c782a882591617231db8f825a701c5269379ad922bc600"
+    },
+    {
+      "file": "verification/round20/iter-4/wow-37-finale-end.jpg",
+      "sha256": "bc579eaba5ebfc766e2c34e229ae8237792258d79af068ff65d56ed3bb8e947c"
+    },
+    {
+      "file": "verification/round20/iter-4/wow-37-finale-mid.jpg",
+      "sha256": "5198f4269722c7bb589db113038b89a77fae81f318b7c7cbee9a35e37ad03c62"
+    },
+    {
+      "file": "verification/round20/iter-4/wow-37-finale-start.jpg",
+      "sha256": "9ab2f32170dab9e4d52afd58f5cb0e92dee4c393c0a11273347e6f2c5203125f"
+    }
+  ]
+}

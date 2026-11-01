@@ -1,0 +1,50 @@
+{
+  "query_id": "Q16",
+  "query": "챗GPT 설문 엑셀 분석 교사",
+  "searched_at": "2026-10-28T14:42:53.913425+00:00",
+  "method": "yt-dlp ytsearch5 flat-playlist",
+  "returncode": 0,
+  "error": "",
+  "results": [
+    {
+      "id": "Zp5rdsvN2vI",
+      "title": "Master Data Analysis with ChatGPT (How to Become a Data Analysis Expert Without Knowing a Single ...",
+      "channel": "퇴사한아빠",
+      "duration": 1220,
+      "view_count": 20563,
+      "url": "https://www.youtube.com/watch?v=Zp5rdsvN2vI"
+    },
+    {
+      "id": "Ou9X4yu0KG8",
+      "title": "Master ChatGPT Data Analysis With This One Video! (Comprehensive Analysis Examples and Tips)",
+      "channel": "일잘러 장피엠",
+      "duration": 3901,
+      "view_count": 187496,
+      "url": "https://www.youtube.com/watch?v=Ou9X4yu0KG8"
+    },
+    {
+      "id": "0YiNzpFRqNQ",
+      "title": "The Ultimate ChatGPT Data Analysis Guide for Absolute Beginners | Analyze & Visualize Public Data...",
+      "channel": "김용성 교수의 AI 클래스",
+      "duration": 382,
+      "view_count": 1112,
+      "url": "https://www.youtube.com/watch?v=0YiNzpFRqNQ"
+    },
+    {
+      "id": "IHjFd6LMnjE",
+      "title": "일잘러를 위한 챗GPT, 엑셀 활용법, 파워쿼리로 데이터 구조 언피벗",
+      "channel": "일잘러를 위한 챗GPT 강사 강성희",
+      "duration": 1320,
+      "view_count": 80,
+      "url": "https://www.youtube.com/watch?v=IHjFd6LMnjE"
+    },
+    {
+      "id": "lBIswEby4kI",
+      "title": "챗GPT+구글 설문지= 형성평가 제작 10초컷!",
+      "channel": "AI와 수업하기",
+      "duration": 525,
+      "view_count": 699,
+      "url": "https://www.youtube.com/watch?v=lBIswEby4kI"
+    }
+  ]
+}

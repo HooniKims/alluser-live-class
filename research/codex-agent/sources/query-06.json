@@ -1,0 +1,55 @@
+{
+  "query_id": "Q06",
+  "query": "Codex desktop non developer workflow",
+  "searched_at": "2026-10-31T15:19:55.664128+00:00",
+  "method": "yt-dlp ytsearch5 flat-playlist",
+  "returncode": 0,
+  "error": "",
+  "results": [
+    {
+      "id": "2OnmwXm6N4U",
+      "title": "OpenAI Codex in 7 Minutes",
+      "channel": "Developers Digest",
+      "duration": 412,
+      "view_count": 104196,
+      "url": "https://www.youtube.com/watch?v=2OnmwXm6N4U",
+      "description": "OpenAI Codex Desktop App: Plan/Goal Modes, Plugins, Multi-Agent Workflows & UI Annotation Demo The video showcases ..."
+    },
+    {
+      "id": "xHnlzAPD9QI",
+      "title": "Automate tasks with the Codex app",
+      "channel": "OpenAI",
+      "duration": 276,
+      "view_count": 133754,
+      "url": "https://www.youtube.com/watch?v=xHnlzAPD9QI",
+      "description": "Andrew from the Codex engineering team shows how he uses automations in the Codex app to take care of the least fun parts of ..."
+    },
+    {
+      "id": "7XzjQa8z0uc",
+      "title": "How to Use OpenAI Codex (Step-by-Step Tutorial)",
+      "channel": "Kevin Stratvert",
+      "duration": 1031,
+      "view_count": 169685,
+      "url": "https://www.youtube.com/watch?v=7XzjQa8z0uc",
+      "description": "Learn how to use OpenAI Codex step by step. In this beginner-friendly tutorial, I'll show you how to use Codex to turn an idea into ..."
+    },
+    {
+      "id": "HFM3se4lNiw",
+      "title": "Introducing the Codex app",
+      "channel": "OpenAI",
+      "duration": 262,
+      "view_count": 524549,
+      "url": "https://www.youtube.com/watch?v=HFM3se4lNiw",
+      "description": "The Codex app is a powerful command center for building with agents. • Multitask effortlessly: Work with multiple agents in parallel ..."
+    },
+    {
+      "id": "hnRBaHMK_fM",
+      "title": "The OpenAI Codex Workflow That Actually Works",
+      "channel": "Jean Lee",
+      "duration": 529,
+      "view_count": 13478,
+      "url": "https://www.youtube.com/watch?v=hnRBaHMK_fM",
+      "description": "Sponsored by Zapier! Zapier MCP levels you up as a Software Engineer, connecting Codex or AI coding tools directly to apps to ..."
+    }
+  ]
+}

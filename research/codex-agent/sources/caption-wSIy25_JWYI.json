@@ -1,0 +1,13 @@
+{
+  "video_id": "wSIy25_JWYI",
+  "checked_at": "2026-10-31T15:20:52.820266+00:00",
+  "status": "full_transcript_reviewed_separate_task_C",
+  "language": "ko-orig",
+  "kind": "auto",
+  "sha256": "31121bcf698f5243e6755cc587fd3624007f78e2e184f120d6948b4b67a507fa",
+  "event_count": 1234,
+  "last_caption_seconds": 2683.36,
+  "review_document": "../../videos/VIDEO-C.md",
+  "reviewed_start_seconds": 0,
+  "reviewed_end_seconds": 2686
+}

@@ -1,0 +1,10 @@
+import {writeFile} from 'node:fs/promises';
+import {settlePage} from '../../../tests/ego/settle.mjs';
+const t=await taskSpace(4),p=t.page('p1'),root='/Volumes/exDisk/AI-Work/261024_에이전트강의/live-class';
+await p.cdp('Emulation.setDeviceMetricsOverride',{width:1920,height:1080,deviceScaleFactor:1,mobile:false});
+await p.cdp('Emulation.setEmulatedMedia',{features:[{name:'prefers-color-scheme',value:'light'},{name:'prefers-reduced-motion',value:'reduce'}]});
+await settlePage(p);
+const result=await p.evaluate(()=>{const b=document.querySelector('.scene-hero .replay-scene'),r=b.getBoundingClientRect(),hit=document.elementFromPoint(r.left+r.width/2,r.top+r.height/2);return {width:innerWidth,height:innerHeight,presenting:document.body.classList.contains('presenting'),button:{left:r.left,top:r.top,right:r.right,bottom:r.bottom},hit:hit?.outerHTML,clickable:hit===b||b.contains(hit)};});
+const shot=await p.cdp('Page.captureScreenshot',{format:'jpeg',quality:80,fromSurface:true});
+await writeFile(root+'/verification/round20/iter-1/problem-cover-replay-1920.jpg',Buffer.from(shot.data,'base64'));
+await writeFile(root+'/verification/round20/iter-1/cover-problem.json',JSON.stringify(result,null,2));console.log(result);

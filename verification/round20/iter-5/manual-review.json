@@ -1,0 +1,14 @@
+{
+  "version": 1,
+  "round": 20,
+  "iteration": 5,
+  "reviewedBy": "Codex",
+  "reviewedAt": "2026-10-31T22:03:42.164562+00:00",
+  "decision": "pass",
+  "probeManifest": {
+    "file": "result-visual/result-card-manifest.json",
+    "sha256": "6524298b38fd58f450ee9915d6a57157b14976b1c103ae5039cdb7eb51f1fd2c"
+  },
+  "retainedProblems": [],
+  "failures": []
+}

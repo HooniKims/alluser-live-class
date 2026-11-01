@@ -1,0 +1,1185 @@
+{
+  "audit": "round20-final",
+  "checks": [
+    {
+      "name": "latest_runner_status_exists",
+      "ok": true
+    },
+    {
+      "name": "latest_runner_identifies_selected_reports",
+      "ok": true
+    },
+    {
+      "name": "latest_runner_completed_both_stages_successfully",
+      "ok": true
+    },
+    {
+      "name": "latest_runner_timestamps_enclose_current_full_and_supplement",
+      "ok": true
+    },
+    {
+      "name": "latest_runner_reports_match_selected_evidence",
+      "ok": true
+    },
+    {
+      "name": "correct_round_and_iteration",
+      "ok": true
+    },
+    {
+      "name": "manifest_completed",
+      "ok": true
+    },
+    {
+      "name": "all_assertions_are_true",
+      "ok": true,
+      "assertions": 4330,
+      "false_or_missing": 0
+    },
+    {
+      "name": "zero_reported_failures",
+      "ok": true,
+      "failures": 0
+    },
+    {
+      "name": "summary_matches_assertion_and_failure_counts",
+      "ok": true
+    },
+    {
+      "name": "required_assertion_count:viewport matches required matrix",
+      "ok": true,
+      "expected": 20,
+      "actual": 20
+    },
+    {
+      "name": "required_assertion_count:cursor tip and click ripple",
+      "ok": true,
+      "expected": 640,
+      "actual": 640
+    },
+    {
+      "name": "required_assertion_count:scroll coverage for configuration",
+      "ok": true,
+      "expected": 20,
+      "actual": 20
+    },
+    {
+      "name": "required_assertion_count:brief copy sends the complete matching original prompt",
+      "ok": true,
+      "expected": 7,
+      "actual": 7
+    },
+    {
+      "name": "required_assertion_count:required contact sheet covers all 37 slides",
+      "ok": true,
+      "expected": 2,
+      "actual": 2
+    },
+    {
+      "name": "required_assertion_count:wow screenshot lies in its real animation phase",
+      "ok": true,
+      "expected": 21,
+      "actual": 21
+    },
+    {
+      "name": "required_assertion_count:wow screenshot text stays inside its frame before and after capture",
+      "ok": true,
+      "expected": 21,
+      "actual": 21
+    },
+    {
+      "name": "required_assertion_count:seven wow scenes retain three phase JPEGs each",
+      "ok": true,
+      "expected": 1,
+      "actual": 1
+    },
+    {
+      "name": "required_assertion_count:wow geometry detects faded text outside a scrollable viewport",
+      "ok": true,
+      "expected": 1,
+      "actual": 1
+    },
+    {
+      "name": "required_assertion_count:primary participant meme paints forty percent of the whole viewport",
+      "ok": true,
+      "expected": 32,
+      "actual": 32
+    },
+    {
+      "name": "required_assertion_count:cover generated image paints at least half the usable slide viewport",
+      "ok": true,
+      "expected": 16,
+      "actual": 16
+    },
+    {
+      "name": "required_assertion_count:cover generated image paints at least half the whole required viewport",
+      "ok": true,
+      "expected": 16,
+      "actual": 16
+    },
+    {
+      "name": "required_assertion_count:participant UI sends no shared demoView commands",
+      "ok": true,
+      "expected": 1,
+      "actual": 1
+    },
+    {
+      "name": "required_assertion_count:shared view respects each page motion policy",
+      "ok": true,
+      "expected": 14,
+      "actual": 14
+    },
+    {
+      "name": "required_assertion_count:class end reaches participant",
+      "ok": true,
+      "expected": 1,
+      "actual": 1
+    },
+    {
+      "name": "required_assertion_count:no browser runtime errors",
+      "ok": true,
+      "expected": 2,
+      "actual": 2
+    },
+    {
+      "name": "required_assertion_count:native visibility closed details body is not painted",
+      "ok": true,
+      "expected": 1,
+      "actual": 1
+    },
+    {
+      "name": "required_assertion_count:native visibility closed summary remains measured and broken token fails",
+      "ok": true,
+      "expected": 1,
+      "actual": 1
+    },
+    {
+      "name": "required_assertion_count:native visibility hidden details content is absent from Range coverage",
+      "ok": true,
+      "expected": 1,
+      "actual": 1
+    },
+    {
+      "name": "required_assertion_count:native visibility restored descendant remains measured",
+      "ok": true,
+      "expected": 1,
+      "actual": 1
+    },
+    {
+      "name": "required_assertion_count:native visibility display contents text remains measured",
+      "ok": true,
+      "expected": 1,
+      "actual": 1
+    },
+    {
+      "name": "required_assertion_count:native visibility offscreen scroll text remains measured",
+      "ok": true,
+      "expected": 1,
+      "actual": 1
+    },
+    {
+      "name": "required_assertion_count:native visibility real summary click exposes the same broken filename",
+      "ok": true,
+      "expected": 1,
+      "actual": 1
+    },
+    {
+      "name": "required_assertion_count:native visibility offscreen control remains reachable by real scroll",
+      "ok": true,
+      "expected": 1,
+      "actual": 1
+    },
+    {
+      "name": "case_count:layouts",
+      "ok": true,
+      "expected": 740,
+      "actual": 740
+    },
+    {
+      "name": "summary_count:layouts",
+      "ok": true
+    },
+    {
+      "name": "case_count:practiceLayouts",
+      "ok": true,
+      "expected": 1300,
+      "actual": 1300
+    },
+    {
+      "name": "summary_count:practiceLayouts",
+      "ok": true
+    },
+    {
+      "name": "case_count:cursors",
+      "ok": true,
+      "expected": 640,
+      "actual": 640
+    },
+    {
+      "name": "summary_count:cursors",
+      "ok": true
+    },
+    {
+      "name": "case_count:midpoints",
+      "ok": true,
+      "expected": 60,
+      "actual": 60
+    },
+    {
+      "name": "summary_count:midpoints",
+      "ok": true
+    },
+    {
+      "name": "case_count:interactions",
+      "ok": true,
+      "expected": 63,
+      "actual": 63
+    },
+    {
+      "name": "summary_count:interactions",
+      "ok": true
+    },
+    {
+      "name": "case_count:modalLayouts",
+      "ok": true,
+      "expected": 4,
+      "actual": 4
+    },
+    {
+      "name": "summary_count:modalLayouts",
+      "ok": true
+    },
+    {
+      "name": "case_count:shellLayouts",
+      "ok": true,
+      "expected": 4,
+      "actual": 4
+    },
+    {
+      "name": "summary_count:shellLayouts",
+      "ok": true
+    },
+    {
+      "name": "case_count:activeLayouts",
+      "ok": true,
+      "expected": 16,
+      "actual": 16
+    },
+    {
+      "name": "summary_count:activeLayouts",
+      "ok": true
+    },
+    {
+      "name": "case_count:scrolls",
+      "ok": true,
+      "expected": 160,
+      "actual": 160
+    },
+    {
+      "name": "summary_count:scrolls",
+      "ok": true
+    },
+    {
+      "name": "case_count:firstScreens",
+      "ok": true,
+      "expected": 90,
+      "actual": 90
+    },
+    {
+      "name": "summary_count:firstScreens",
+      "ok": true
+    },
+    {
+      "name": "case_count:practiceCopies",
+      "ok": true,
+      "expected": 7,
+      "actual": 7
+    },
+    {
+      "name": "summary_count:practiceCopies",
+      "ok": true
+    },
+    {
+      "name": "case_count:memeLayouts",
+      "ok": true,
+      "expected": 480,
+      "actual": 480
+    },
+    {
+      "name": "summary_count:memeLayouts",
+      "ok": true
+    },
+    {
+      "name": "case_count:wowCaptures",
+      "ok": true,
+      "expected": 21,
+      "actual": 21
+    },
+    {
+      "name": "summary_count:wowCaptures",
+      "ok": true
+    },
+    {
+      "name": "case_count:wowLayouts",
+      "ok": true,
+      "expected": 7,
+      "actual": 7
+    },
+    {
+      "name": "summary_count:wowLayouts",
+      "ok": true
+    },
+    {
+      "name": "case_count:coverAreas",
+      "ok": true,
+      "expected": 16,
+      "actual": 16
+    },
+    {
+      "name": "summary_count:coverAreas",
+      "ok": true
+    },
+    {
+      "name": "case_count:coverLayouts",
+      "ok": true,
+      "expected": 36,
+      "actual": 36
+    },
+    {
+      "name": "summary_count:coverLayouts",
+      "ok": true
+    },
+    {
+      "name": "case_count:coverReducedReplay",
+      "ok": true,
+      "expected": 16,
+      "actual": 16
+    },
+    {
+      "name": "summary_count:coverReducedReplay",
+      "ok": true
+    },
+    {
+      "name": "case_count:coverNormalReplay",
+      "ok": true,
+      "expected": 4,
+      "actual": 4
+    },
+    {
+      "name": "summary_count:coverNormalReplay",
+      "ok": true
+    },
+    {
+      "name": "case_count:sharedDemoViews",
+      "ok": true,
+      "expected": 70,
+      "actual": 70
+    },
+    {
+      "name": "summary_count:sharedDemoViews",
+      "ok": true
+    },
+    {
+      "name": "case_count:sharedDemoMotion",
+      "ok": true,
+      "expected": 14,
+      "actual": 14
+    },
+    {
+      "name": "summary_count:sharedDemoMotion",
+      "ok": true
+    },
+    {
+      "name": "case_count:sharedDemoMessages",
+      "ok": true,
+      "expected": 3,
+      "actual": 3
+    },
+    {
+      "name": "summary_count:sharedDemoMessages",
+      "ok": true
+    },
+    {
+      "name": "native_visibility_controls_complete",
+      "ok": true
+    },
+    {
+      "name": "color_controls_complete",
+      "ok": true
+    },
+    {
+      "name": "all_twenty_configs_have_exactly_37_slides",
+      "ok": true,
+      "configurations": 20
+    },
+    {
+      "name": "all_practice_states_in_all_twenty_configs",
+      "ok": true,
+      "states_per_config": 65
+    },
+    {
+      "name": "cursor_case_identities_complete",
+      "ok": true
+    },
+    {
+      "name": "all_cursors_visible_aligned_and_pulsing",
+      "ok": true
+    },
+    {
+      "name": "matrix_coverage:midpoints",
+      "ok": true
+    },
+    {
+      "name": "matrix_coverage:scrolls",
+      "ok": true
+    },
+    {
+      "name": "matrix_coverage:memeLayouts",
+      "ok": true
+    },
+    {
+      "name": "all_concept_interactions_in_twenty_configs",
+      "ok": true
+    },
+    {
+      "name": "first_screen_coverage",
+      "ok": true
+    },
+    {
+      "name": "practice_copy_payloads_exact",
+      "ok": true
+    },
+    {
+      "name": "no_defects_in_measured_product_states",
+      "ok": true,
+      "defects": 0,
+      "gradient_cases_left_for_visual_review": 0
+    },
+    {
+      "name": "intentional_scrolls_are_reachable",
+      "ok": true
+    },
+    {
+      "name": "cover_coverage:coverAreas",
+      "ok": true
+    },
+    {
+      "name": "cover_coverage:coverReducedReplay",
+      "ok": true
+    },
+    {
+      "name": "whole_viewport_cover_area",
+      "ok": true
+    },
+    {
+      "name": "whole_viewport_primary_meme_area",
+      "ok": true
+    },
+    {
+      "name": "cover_module_checks_complete",
+      "ok": true
+    },
+    {
+      "name": "shared_module_checks_complete",
+      "ok": true
+    },
+    {
+      "name": "shared_scenario_identities:sharedDemoViews",
+      "ok": true
+    },
+    {
+      "name": "shared_scenario_identities:sharedDemoMotion",
+      "ok": true
+    },
+    {
+      "name": "shared_student_sends_no_demoView",
+      "ok": true
+    },
+    {
+      "name": "supplement_identifies_selected_completed_full_run",
+      "ok": true
+    },
+    {
+      "name": "supplement_completed_after_full_run",
+      "ok": true
+    },
+    {
+      "name": "all_supplement_assertions_true",
+      "ok": true,
+      "assertions": 1281,
+      "false_or_missing": 0
+    },
+    {
+      "name": "zero_supplement_failures",
+      "ok": true,
+      "failures": 0
+    },
+    {
+      "name": "supplement_case_count:normalLayouts",
+      "ok": true,
+      "expected": 74,
+      "actual": 74
+    },
+    {
+      "name": "supplement_case_count:normalPracticeLayouts",
+      "ok": true,
+      "expected": 16,
+      "actual": 16
+    },
+    {
+      "name": "supplement_case_count:keyboardMemes",
+      "ok": true,
+      "expected": 32,
+      "actual": 32
+    },
+    {
+      "name": "supplement_case_count:transcripts",
+      "ok": true,
+      "expected": 40,
+      "actual": 40
+    },
+    {
+      "name": "supplement_case_count:downloads",
+      "ok": true,
+      "expected": 7,
+      "actual": 7
+    },
+    {
+      "name": "supplement_case_count:mobileCaptionDiagnostics",
+      "ok": true,
+      "expected": 4,
+      "actual": 4
+    },
+    {
+      "name": "supplement_normal_final_covers_all_slides_in_both_themes",
+      "ok": true
+    },
+    {
+      "name": "supplement_normal_practice_covers_all_eight_cards_in_both_themes",
+      "ok": true
+    },
+    {
+      "name": "supplement_normal_final_uses_actual_motion_viewport_and_finished_frames",
+      "ok": true
+    },
+    {
+      "name": "supplement_all_normal_layout_typography_and_first_screen_audits_pass",
+      "ok": true
+    },
+    {
+      "name": "supplement_keyboard_covers_eight_memes_both_themes_and_motion_policies",
+      "ok": true
+    },
+    {
+      "name": "supplement_keyboard_uses_exactly_64_trusted_keys_and_clicks_with_focus",
+      "ok": true,
+      "observed_trusted_keyboard_clicks": 64
+    },
+    {
+      "name": "supplement_keyboard_all_96_rendered_states_pass",
+      "ok": true
+    },
+    {
+      "name": "supplement_transcripts_cover_both_demos_in_all_twenty_configs",
+      "ok": true
+    },
+    {
+      "name": "supplement_300_transcript_blocks_are_actually_expanded_measured_and_reachable",
+      "ok": true,
+      "content_blocks": 300
+    },
+    {
+      "name": "supplement_mobile_initial_captions_all_four_scenes",
+      "ok": true
+    },
+    {
+      "name": "supplement_all_seven_HTTP_ZIPs_match_actual_bytes_and_CRC",
+      "ok": true
+    },
+    {
+      "name": "supplement_removes_its_temporary_instrumentation",
+      "ok": true
+    },
+    {
+      "name": "two_complete_contact_sheets",
+      "ok": true
+    },
+    {
+      "name": "all_twenty_one_wow_phases",
+      "ok": true
+    },
+    {
+      "name": "wow_progress_and_both_geometry_observations_pass",
+      "ok": true
+    },
+    {
+      "name": "wow_file_name_matches_phase",
+      "ok": true
+    },
+    {
+      "name": "wow_file_name_matches_phase",
+      "ok": true
+    },
+    {
+      "name": "wow_file_name_matches_phase",
+      "ok": true
+    },
+    {
+      "name": "wow_file_name_matches_phase",
+      "ok": true
+    },
+    {
+      "name": "wow_file_name_matches_phase",
+      "ok": true
+    },
+    {
+      "name": "wow_file_name_matches_phase",
+      "ok": true
+    },
+    {
+      "name": "wow_file_name_matches_phase",
+      "ok": true
+    },
+    {
+      "name": "wow_file_name_matches_phase",
+      "ok": true
+    },
+    {
+      "name": "wow_file_name_matches_phase",
+      "ok": true
+    },
+    {
+      "name": "wow_file_name_matches_phase",
+      "ok": true
+    },
+    {
+      "name": "wow_file_name_matches_phase",
+      "ok": true
+    },
+    {
+      "name": "wow_file_name_matches_phase",
+      "ok": true
+    },
+    {
+      "name": "wow_file_name_matches_phase",
+      "ok": true
+    },
+    {
+      "name": "wow_file_name_matches_phase",
+      "ok": true
+    },
+    {
+      "name": "wow_file_name_matches_phase",
+      "ok": true
+    },
+    {
+      "name": "wow_file_name_matches_phase",
+      "ok": true
+    },
+    {
+      "name": "wow_file_name_matches_phase",
+      "ok": true
+    },
+    {
+      "name": "wow_file_name_matches_phase",
+      "ok": true
+    },
+    {
+      "name": "wow_file_name_matches_phase",
+      "ok": true
+    },
+    {
+      "name": "wow_file_name_matches_phase",
+      "ok": true
+    },
+    {
+      "name": "wow_file_name_matches_phase",
+      "ok": true
+    },
+    {
+      "name": "problem_images_have_manifest_provenance",
+      "ok": true
+    },
+    {
+      "name": "problem_image_budget",
+      "ok": true,
+      "problem_images": 0
+    },
+    {
+      "name": "supplement_problem_images_have_report_provenance",
+      "ok": true
+    },
+    {
+      "name": "supplement_problem_image_budget",
+      "ok": true,
+      "problem_images": 0
+    },
+    {
+      "name": "manual_review_is_an_owned_regular_artifact",
+      "ok": true
+    },
+    {
+      "name": "manual_review_has_explicit_reviewer_and_iteration",
+      "ok": true
+    },
+    {
+      "name": "manual_source_probe_manifest_matches_declared_SHA",
+      "ok": true
+    },
+    {
+      "name": "manual_review_follows_the_completed_supplement_and_probe",
+      "ok": true
+    },
+    {
+      "name": "manual_source_probe_automated_failures_are_not_hidden",
+      "ok": true
+    },
+    {
+      "name": "manual_problem_paths_and_review_time_SHA_match",
+      "ok": true,
+      "images": 4
+    },
+    {
+      "name": "every_retained_manual_problem_has_an_explicit_failure",
+      "ok": true,
+      "findings": 2
+    },
+    {
+      "name": "manual_evidence_stays_within_existing_problem_image_budget",
+      "ok": true,
+      "automated": 0,
+      "manual": 4
+    },
+    {
+      "name": "zero_manual_review_failures",
+      "ok": false,
+      "failures": 2
+    },
+    {
+      "name": "current_image_files_exactly_match_retention_contract",
+      "ok": true,
+      "images": 27,
+      "unexpected": 0,
+      "missing": 0
+    },
+    {
+      "name": "no_contact_source_images_remain",
+      "ok": true
+    },
+    {
+      "name": "retained_images_decode_at_required_dimensions_and_jpeg_quality80",
+      "ok": true,
+      "verified_images": 27
+    },
+    {
+      "name": "wow_start_middle_end_are_distinct_real_images",
+      "ok": true
+    },
+    {
+      "name": "all_required_static_checks_true",
+      "ok": true
+    },
+    {
+      "name": "static_snapshot_identifies_this_iteration",
+      "ok": true
+    },
+    {
+      "name": "static_hash_capture_precedes_full_run",
+      "ok": true
+    },
+    {
+      "name": "static_product_hash_inventory_complete",
+      "ok": true,
+      "files": 159,
+      "expected_files": 159
+    },
+    {
+      "name": "static_validation_hash_inventory_complete",
+      "ok": true,
+      "files": 34,
+      "expected_files": 34
+    },
+    {
+      "name": "recorded_product_hashes_match_current_files",
+      "ok": true,
+      "files": 159,
+      "mismatches": []
+    },
+    {
+      "name": "recorded_validation_hashes_match_current_files",
+      "ok": true,
+      "files": 34,
+      "mismatches": []
+    },
+    {
+      "name": "all_generated_files_including_images_are_in_iteration_snapshot",
+      "ok": true,
+      "files": 16
+    },
+    {
+      "name": "supplement_product_snapshots_match_iteration_static_hashes",
+      "ok": true
+    },
+    {
+      "name": "current_generated_images_match_static_metadata",
+      "ok": true,
+      "images": 15
+    },
+    {
+      "name": "eight_generated_meme_images_present",
+      "ok": true
+    },
+    {
+      "name": "fourteen_prompt_payloads_preserved_exactly",
+      "ok": true,
+      "prompts": 14,
+      "sha256": "3b38e8d45cd4c5645b6ea849c44e954cdee956a792b9962aa4e5a56541594c2c"
+    },
+    {
+      "name": "still_on_backup_branch",
+      "ok": true
+    },
+    {
+      "name": "cached_main_ref_matches_static_remote_record",
+      "ok": true,
+      "source": "refs/remotes/origin/main; no network fetch performed"
+    },
+    {
+      "name": "unit_log_has_complete_sixteen_test_success",
+      "ok": true,
+      "totals": {
+        "tests": 16,
+        "pass": 16,
+        "fail": 0,
+        "cancelled": 0,
+        "skipped": 0,
+        "todo": 0
+      }
+    },
+    {
+      "name": "typecheck_log_invokes_tsc_without_diagnostics",
+      "ok": true
+    },
+    {
+      "name": "typecheck_success_exit_code_attested",
+      "ok": true,
+      "exit_code": 0
+    }
+  ],
+  "counts": {
+    "layouts": 740,
+    "practiceLayouts": 1300,
+    "cursors": 640,
+    "midpoints": 60,
+    "interactions": 63,
+    "modalLayouts": 4,
+    "shellLayouts": 4,
+    "activeLayouts": 16,
+    "scrolls": 160,
+    "firstScreens": 90,
+    "practiceCopies": 7,
+    "memeLayouts": 480,
+    "wowCaptures": 21,
+    "wowLayouts": 7,
+    "coverAreas": 16,
+    "coverLayouts": 36,
+    "coverReducedReplay": 16,
+    "coverNormalReplay": 4,
+    "sharedDemoViews": 70,
+    "sharedDemoMotion": 14,
+    "sharedDemoMessages": 3
+  },
+  "limitations": [
+    "JPEG quantization verifies quality 80 encoding, not aesthetic quality.",
+    "Only declared UI states and sampled animation frames are covered.",
+    "Typecheck completion is an explicit exit-code attestation because the log lacks an exit marker."
+  ],
+  "generated_sha256": {
+    "public/assets/gen/PROMPTS.md": "1b567cc38fa621d1557e87a7875637898b147e909d41127edc361251be141522",
+    "public/assets/gen/agent-studio.webp": "50c28a0123284f2f403f37ecd22b276b262bf080fdb4ba8864b80e494d45e4c4",
+    "public/assets/gen/approval-tray.webp": "cdb27bfe246a676d3212512009fc7668ce02e7a4b30f1b4f5e2bcf8bc5453f0f",
+    "public/assets/gen/changed-calendar.webp": "9bd89d3697cde9a53dda981f490030f73a5c998139b75d38e7f6fd315c3d6491",
+    "public/assets/gen/meme-approval.webp": "2bd947fe4959cc166a821474ea51405940158d9b0befa8beb09fd2b32028ccb3",
+    "public/assets/gen/meme-coffee.webp": "8246d6fbeb98c6fbf900cec6a753b3a433ea56a2d62529b0762cd69677598054",
+    "public/assets/gen/meme-confident-error.webp": "6cd950164561d98f2d5872efc4e4fc9e9354c2f0a9d777fc6e427d52f7e4d65e",
+    "public/assets/gen/meme-date-conflict.webp": "d98adf7e2c5a71f0129890dcc66c375ecfeeaac3ef96bfe05a61d70e17ea965a",
+    "public/assets/gen/meme-keys.webp": "8eb5e335a7d676ea3939c6b22cf4d1f3e378bca10d1a86f142f6d53b1acf966f",
+    "public/assets/gen/meme-no-instructions.webp": "64d3e67dfc912a043d2efe91ad716bede49ea647ae4d46b2105d4bff180bca2a",
+    "public/assets/gen/meme-overdelivery.webp": "bc48b35ce04546c4e92c84e10c19b2dc64a7681d08e7e19ee6a84ad47013e129",
+    "public/assets/gen/meme-stop-send.webp": "4f3c6094b88bd9acf7dc6f0c1089f428d727a3e425f633d3f7c32f26a40678a2",
+    "public/assets/gen/new-colleague.webp": "6e50b6d1e92b255ac8b21138966fb91f4999418bf5b9f9ebf3ec8ea3a7e786fd",
+    "public/assets/gen/reuse-kit.webp": "2dd0d3c5ad0a8ff295ccb614dab5b7547f1bbf6cf8324c72ddea18c47a4e5f7a",
+    "public/assets/gen/unchecked-notice.webp": "7759b5eddbd1f7a259eaad6bc18d7f016fc6aab319322207da0304c80104d82e",
+    "public/assets/gen/worn-manual.webp": "63e84bc579bd09d6f832d0c5330a32b76813fe72ad08aef80176f5f452925124"
+  },
+  "evidence_sha256": {
+    "contact-participant-1366x768.jpg": "2186005326318679949e1686fa0800fc90110a54523ba3585d083f689d0cbb55",
+    "contact-presentation-1920x1080.jpg": "4d703da315b156404928d2b4a598570183ed978377826afd7fd400b2bf755059",
+    "result-visual/result-760x860-student-light-24-frame.jpg": "b90f3982135d54aa6fddfb98477ebd56c5e5a9febe4d50d623f4d2db4b1d4a9b",
+    "result-visual/result-760x860-student-light-24-workspace.jpg": "c8a12cce93743f8f2e4cb64ea7ee7b634dd4cd114f03a16aa2e6a2f62f7d1b70",
+    "result-visual/result-760x860-student-light-32-frame.jpg": "599f8f15e05461898eb9310edc882c30c0ab15758c2a36763a7e65defcb94324",
+    "result-visual/result-760x860-student-light-32-workspace.jpg": "4f1e3fb3ae09f84826645776689b20f74282b62ee384efcaf34768581ed44e90",
+    "wow-01-hero-end.jpg": "238eb9f7695ac0e465d8b5ff34bcb17ff86c6df1db7dc33ed3e1da26957c7473",
+    "wow-01-hero-mid.jpg": "b731c7fb08ddf6a762fa9c75188741764e6df637f6921c5041c4c6195ecc0cf9",
+    "wow-01-hero-start.jpg": "df2bc048a0026699a3868e929dee9352aa84edf444b6b0dfa6466560659347fc",
+    "wow-05-secretary-end.jpg": "2e1a2571e295b354607ab9433af8a6bd8e6e0ee5a527aa6a3785186e5482e288",
+    "wow-05-secretary-mid.jpg": "29415d7e547847ae001af8edd4b373d3339ed090d2c4ec26a2cda1e9fa9d7b4d",
+    "wow-05-secretary-start.jpg": "2437894b0d58d7266d53f137d38e1434b45bc1476f175bdf2ca8ed720dbf8f27",
+    "wow-09-anatomy-end.jpg": "6bb6ac5dafb98dad455668ef7a80efb053d1274b384962e17ac8a577328c7792",
+    "wow-09-anatomy-mid.jpg": "682ac8002a846ae4b60c876e4f938525e6729730b8eae720419c66ef389ff65f",
+    "wow-09-anatomy-start.jpg": "944ba68b7fd31839b3bcd45555ba8db09eda7bad8c67383670909ba639ad9d11",
+    "wow-24-assembly-end.jpg": "29382f4ece829b22cafd5f7f962250d50e4f06713fce9b496f4d6ed13a9d233e",
+    "wow-24-assembly-mid.jpg": "43ad641e3edf307c6e3f9370dfc2d71b43a77384d975b01a548d34bb1fc89b30",
+    "wow-24-assembly-start.jpg": "34f1f018ec18327fd41872980b275a8b946f0cf7ed22a040666cc1fec317d37a",
+    "wow-32-reuse-end.jpg": "42d5ca8919a80226660c39c10acd5a62dcf81cf7b0dcc9740056fb5b317390ca",
+    "wow-32-reuse-mid.jpg": "8089a9c235785c39ba59b5770274f810e2905698661f066004e1a1b58c2b5f91",
+    "wow-32-reuse-start.jpg": "25ad4fb7b340bd0ce3847bb0a797e42e0c8bbd580bba87bab74ac75a1f5065b9",
+    "wow-36-journey-end.jpg": "351983055db9c25d6e8feff4b3e19629e7f10098a7ad7d6fa738e0f3e3846443",
+    "wow-36-journey-mid.jpg": "71f18c00422891b2f4a04c88723d8afdc798843cc60835c2fa59f38305283d16",
+    "wow-36-journey-start.jpg": "f622b01e63507cacfdfd92323ff3a1f3192aad143acb452530207029f8a5ac26",
+    "wow-37-finale-end.jpg": "945146560727c0dc3321b7de7cadfa7ee03b78340f8146b3b1e2195c073faaea",
+    "wow-37-finale-mid.jpg": "4cddc7bc0ca7c00c3198b54494c7255df434ca7e37d24579080a4e80803e4b33",
+    "wow-37-finale-start.jpg": "47871d68da2ecbd5ec7176e74b1badfd31457cf09d39721369054e2fa4e0b5ae"
+  },
+  "asset_hash_provenance": "Generated asset hashes are compared only with this iteration static-audit.json. Missing pre-full image hashes fail evidence coverage; live hashes are still reported without inventing a historical baseline.",
+  "supplement_counts": {
+    "normalLayouts": 74,
+    "normalPracticeLayouts": 16,
+    "keyboardMemes": 32,
+    "transcripts": 40,
+    "downloads": 7,
+    "mobileCaptionDiagnostics": 4
+  },
+  "manual_review": {
+    "file": "manual-review.json",
+    "sha256": "9f0728d816c99842607c0018639c0832cf31096d8d44478a9a0cc90705aec815",
+    "reviewedBy": "Codex",
+    "probe_manifest_sha256": "47b363679996bc159631fed0afe23f98ecfd3ceb737b866e8c3d173e4b40b868",
+    "image_hash_provenance": "Source probe lists capture paths; image SHA values attest to review-time files, not an independent capture-time baseline.",
+    "retained_problem_images": 4,
+    "failures": 2
+  },
+  "images": [
+    {
+      "file": "contact-participant-1366x768.jpg",
+      "format": "JPEG",
+      "width": 1920,
+      "height": 1952,
+      "quality80": true,
+      "bytes": 554113
+    },
+    {
+      "file": "contact-presentation-1920x1080.jpg",
+      "format": "JPEG",
+      "width": 1920,
+      "height": 1952,
+      "quality80": true,
+      "bytes": 489703
+    },
+    {
+      "file": "result-visual/result-760x860-student-light-24-frame.jpg",
+      "format": "JPEG",
+      "width": 760,
+      "height": 860,
+      "quality80": true,
+      "bytes": 70281
+    },
+    {
+      "file": "result-visual/result-760x860-student-light-24-workspace.jpg",
+      "format": "JPEG",
+      "width": 649,
+      "height": 269,
+      "quality80": true,
+      "bytes": 20385
+    },
+    {
+      "file": "result-visual/result-760x860-student-light-32-frame.jpg",
+      "format": "JPEG",
+      "width": 760,
+      "height": 860,
+      "quality80": true,
+      "bytes": 80159
+    },
+    {
+      "file": "result-visual/result-760x860-student-light-32-workspace.jpg",
+      "format": "JPEG",
+      "width": 638,
+      "height": 269,
+      "quality80": true,
+      "bytes": 27046
+    },
+    {
+      "file": "wow-01-hero-end.jpg",
+      "format": "JPEG",
+      "width": 1366,
+      "height": 768,
+      "quality80": true,
+      "bytes": 122704
+    },
+    {
+      "file": "wow-01-hero-mid.jpg",
+      "format": "JPEG",
+      "width": 1366,
+      "height": 768,
+      "quality80": true,
+      "bytes": 114755
+    },
+    {
+      "file": "wow-01-hero-start.jpg",
+      "format": "JPEG",
+      "width": 1366,
+      "height": 768,
+      "quality80": true,
+      "bytes": 77066
+    },
+    {
+      "file": "wow-05-secretary-end.jpg",
+      "format": "JPEG",
+      "width": 1366,
+      "height": 768,
+      "quality80": true,
+      "bytes": 78736
+    },
+    {
+      "file": "wow-05-secretary-mid.jpg",
+      "format": "JPEG",
+      "width": 1366,
+      "height": 768,
+      "quality80": true,
+      "bytes": 64496
+    },
+    {
+      "file": "wow-05-secretary-start.jpg",
+      "format": "JPEG",
+      "width": 1366,
+      "height": 768,
+      "quality80": true,
+      "bytes": 45217
+    },
+    {
+      "file": "wow-09-anatomy-end.jpg",
+      "format": "JPEG",
+      "width": 1366,
+      "height": 768,
+      "quality80": true,
+      "bytes": 82052
+    },
+    {
+      "file": "wow-09-anatomy-mid.jpg",
+      "format": "JPEG",
+      "width": 1366,
+      "height": 768,
+      "quality80": true,
+      "bytes": 57552
+    },
+    {
+      "file": "wow-09-anatomy-start.jpg",
+      "format": "JPEG",
+      "width": 1366,
+      "height": 768,
+      "quality80": true,
+      "bytes": 77177
+    },
+    {
+      "file": "wow-24-assembly-end.jpg",
+      "format": "JPEG",
+      "width": 1366,
+      "height": 768,
+      "quality80": true,
+      "bytes": 68122
+    },
+    {
+      "file": "wow-24-assembly-mid.jpg",
+      "format": "JPEG",
+      "width": 1366,
+      "height": 768,
+      "quality80": true,
+      "bytes": 52727
+    },
+    {
+      "file": "wow-24-assembly-start.jpg",
+      "format": "JPEG",
+      "width": 1366,
+      "height": 768,
+      "quality80": true,
+      "bytes": 39292
+    },
+    {
+      "file": "wow-32-reuse-end.jpg",
+      "format": "JPEG",
+      "width": 1366,
+      "height": 768,
+      "quality80": true,
+      "bytes": 68728
+    },
+    {
+      "file": "wow-32-reuse-mid.jpg",
+      "format": "JPEG",
+      "width": 1366,
+      "height": 768,
+      "quality80": true,
+      "bytes": 58614
+    },
+    {
+      "file": "wow-32-reuse-start.jpg",
+      "format": "JPEG",
+      "width": 1366,
+      "height": 768,
+      "quality80": true,
+      "bytes": 48718
+    },
+    {
+      "file": "wow-36-journey-end.jpg",
+      "format": "JPEG",
+      "width": 1366,
+      "height": 768,
+      "quality80": true,
+      "bytes": 77064
+    },
+    {
+      "file": "wow-36-journey-mid.jpg",
+      "format": "JPEG",
+      "width": 1366,
+      "height": 768,
+      "quality80": true,
+      "bytes": 51459
+    },
+    {
+      "file": "wow-36-journey-start.jpg",
+      "format": "JPEG",
+      "width": 1366,
+      "height": 768,
+      "quality80": true,
+      "bytes": 42706
+    },
+    {
+      "file": "wow-37-finale-end.jpg",
+      "format": "JPEG",
+      "width": 1366,
+      "height": 768,
+      "quality80": true,
+      "bytes": 86255
+    },
+    {
+      "file": "wow-37-finale-mid.jpg",
+      "format": "JPEG",
+      "width": 1366,
+      "height": 768,
+      "quality80": true,
+      "bytes": 76076
+    },
+    {
+      "file": "wow-37-finale-start.jpg",
+      "format": "JPEG",
+      "width": 1366,
+      "height": 768,
+      "quality80": true,
+      "bytes": 72519
+    }
+  ],
+  "ok": false,
+  "audit_summary": {
+    "checks": 179,
+    "passed": 178,
+    "failed": 1
+  }
+}

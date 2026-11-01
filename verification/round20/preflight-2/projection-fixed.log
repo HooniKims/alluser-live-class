@@ -1,0 +1,3 @@
+[ego-browser:notice] Ego Lite update is available (current 0.6.1.13). Finish the current browser task, then ask the user before running `ego-browser upgrade`; re-read the ego-browser Skill afterward.
+FAIL projection fills and fits {"width":1600,"height":900,"theme":"light","slide":9,"state":"final","failures":[{"kind":"slide-horizontal-overflow","width":1810,"viewport":1542}],"scroll":{"scrollHeight":651,"clientHeight":651}}
+{ checks: 8, failures: 1 }

@@ -1,0 +1,8 @@
+{
+  "checks": [],
+  "failures": [],
+  "midpoints": [],
+  "scrolls": [],
+  "interactions": [],
+  "fatal": "page.waitForFunction timed out after 12000ms on page p1; last URL was \"http://127.0.0.1:8787/host/9ELZWD\"; last title was \"올유저 라이브 클래스\"."
+}

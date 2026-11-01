@@ -1,0 +1,50 @@
+{
+  "query_id": "Q08",
+  "query": "AI 에이전트 행정 업무 자동화 교사",
+  "searched_at": "2026-10-28T14:42:49.702172+00:00",
+  "method": "yt-dlp ytsearch5 flat-playlist",
+  "returncode": 0,
+  "error": "",
+  "results": [
+    {
+      "id": "wP48xJLWuB0",
+      "title": "If you're using AI diligently and seeing no change, you don't understand these three steps (2026 ...",
+      "channel": "일잘러 장피엠",
+      "duration": 906,
+      "view_count": 125080,
+      "url": "https://www.youtube.com/watch?v=wP48xJLWuB0"
+    },
+    {
+      "id": "hLNn4mDhR9c",
+      "title": "제발 카피하세요. | 클로드 AI 업무 자동화 3단계",
+      "channel": "그린코끼리 AI",
+      "duration": 681,
+      "view_count": 88445,
+      "url": "https://www.youtube.com/watch?v=hLNn4mDhR9c"
+    },
+    {
+      "id": "zoBq-W46Fz8",
+      "title": "(Sept. '26 Update) ChatGPT Work: Open a New World in 12 Minutes | Automate Your Meeting Minutes, ...",
+      "channel": "이동훈의 루트AI",
+      "duration": 735,
+      "view_count": 107858,
+      "url": "https://www.youtube.com/watch?v=zoBq-W46Fz8"
+    },
+    {
+      "id": "HmBVZ_679Ko",
+      "title": "The Ultimate Guide to Claude for Teachers: Master School Administration and Lesson Planning (feat...",
+      "channel": "교육티타임",
+      "duration": 4953,
+      "view_count": 28266,
+      "url": "https://www.youtube.com/watch?v=HmBVZ_679Ko"
+    },
+    {
+      "id": "anm63X28lGU",
+      "title": "(Free) How to Use Gemini 'Gems' Features! How to Create Your Own Work Automation Assistant!",
+      "channel": "온선 [온라인 선생님] ",
+      "duration": 681,
+      "view_count": 27711,
+      "url": "https://www.youtube.com/watch?v=anm63X28lGU"
+    }
+  ]
+}

@@ -1,0 +1,13 @@
+{
+  "at": "2026-10-31T20:30:30.790710+00:00",
+  "reviewer": "Codex",
+  "formalScore": false,
+  "decision": "accept for broader preflight",
+  "observations": [
+    "Actual 760px result images24 and32 show all three whole filenames within their cards.",
+    "Both760 result workspaces have zero horizontal and vertical overflow.",
+    "All12 measured filenames across760 and1366 stay inside their cards.",
+    "1366 reference font remains26px; narrow view uses22px.",
+    "Broader boundary/modal/projection tests and the full formal iteration are still pending."
+  ]
+}

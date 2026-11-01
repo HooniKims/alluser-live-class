@@ -1,0 +1,344 @@
+{
+  "checks": [
+    {
+      "name": "negative control detects pseudo text behind outer viewport",
+      "ok": true,
+      "normalPseudo": 1,
+      "clipped": [
+        {
+          "text": "압축을 푼 업무 폴더를 열어요",
+          "element": "demo-typed::before",
+          "clip": "demo-app",
+          "textRect": {
+            "left": 106.56625366210938,
+            "right": 466.063232421875,
+            "top": 23.142547607421875,
+            "bottom": 59.40007019042969
+          },
+          "bounds": {
+            "left": -104.93589782714844,
+            "top": 175.42410278320312,
+            "right": 987.7747955322266,
+            "bottom": 175.42410278320312,
+            "width": 1092.710693359375,
+            "height": 0
+          }
+        },
+        {
+          "text": "압축을 푼 업무 폴더를 열어요",
+          "element": "demo-typed::before",
+          "clip": "demo-viewport",
+          "textRect": {
+            "left": 106.56625366210938,
+            "right": 466.063232421875,
+            "top": 23.142547607421875,
+            "bottom": 59.40007019042969
+          },
+          "bounds": {
+            "left": 75.4375,
+            "top": 285.390625,
+            "right": 981.5625,
+            "bottom": 287.390625,
+            "width": 906.125,
+            "height": 2
+          }
+        }
+      ]
+    },
+    {
+      "name": "negative control detects continuous opacity contrast",
+      "ok": true,
+      "matches": [
+        {
+          "text": "다음",
+          "ratio": 1.21,
+          "opacity": 0.1,
+          "disabled": false,
+          "color": "rgb(38, 39, 36)",
+          "background": [
+            247.8,
+            247.8,
+            246,
+            1
+          ],
+          "gradient": false
+        },
+        {
+          "text": "→",
+          "ratio": 1.21,
+          "opacity": 0.1,
+          "disabled": false,
+          "color": "rgb(38, 39, 36)",
+          "background": [
+            247.8,
+            247.8,
+            246,
+            1
+          ],
+          "gradient": false
+        }
+      ]
+    },
+    {
+      "name": "negative control detects shell control occlusion",
+      "ok": true,
+      "occluded": [
+        {
+          "control": "next",
+          "blockedBy": "ego-occlusion-control"
+        }
+      ]
+    },
+    {
+      "name": "negative control detects stale demo camera dimensions",
+      "ok": true,
+      "detail": "JavaScript evaluation failed at line 0, column 0: Error: UI settling deadline: {\"stage\":\"layout-stability\",\"elapsed\":8003.700000017881,\"visibility\":\"visible\",\"fonts\":\"loaded\",\"geometry\":{\"samples\":234,\"matches\":0,\"dockReady\":true,\"demoReady\":false,\"demos\":[{\"stage\":\"folder\",\"sizeReady\":false,\"camera\":[1,532],\"viewport\":[904,532],\"cursorOutside\":0,\"pulseOffset\":0,\"ready\":false}],\"dockHeight\":0,\"cssDock\":null,\"elapsed\":8003.5}}\n    at failure (<anonymous>:6:23)\n    at settleLayout (<anonymous>:44:40)\n    at async __egoPageEvaluate (<anonymous>:2:16); expression: async function settleLayout({entry=false}={}){\\n const started=performance.now(),deadline=started+8000;\\n const state=window.__auditStep?.state||null;window...."
+    }
+  ],
+  "failures": [],
+  "midpoints": [],
+  "scrolls": [],
+  "measurementControls": [
+    {
+      "kind": "pseudo outer viewport clipping",
+      "normal": {
+        "failures": [],
+        "clipped": [],
+        "contrast": [],
+        "imageErrors": [],
+        "occluded": [],
+        "pseudoTextNodes": 1,
+        "textNodes": 65,
+        "title": "실습 1 미리 보기",
+        "scrollable": false,
+        "practiceCards": 0
+      },
+      "pseudo": {
+        "failures": [],
+        "clipped": [
+          {
+            "text": "● ● ●",
+            "element": "neutral-dots",
+            "clip": "demo-app",
+            "textRect": {
+              "left": 92.4375,
+              "top": 294.6875,
+              "right": 160.60939025878906,
+              "bottom": 311.6875,
+              "width": 68.17189025878906,
+              "height": 17
+            },
+            "bounds": {
+              "left": -104.93589782714844,
+              "top": 175.42410278320312,
+              "right": 987.7747955322266,
+              "bottom": 175.42410278320312,
+              "width": 1092.710693359375,
+              "height": 0
+            }
+          },
+          {
+            "text": "● ● ●",
+            "element": "neutral-dots",
+            "clip": "demo-viewport",
+            "textRect": {
+              "left": 92.4375,
+              "top": 294.6875,
+              "right": 160.60939025878906,
+              "bottom": 311.6875,
+              "width": 68.17189025878906,
+              "height": 17
+            },
+            "bounds": {
+              "left": 75.4375,
+              "top": 285.390625,
+              "right": 981.5625,
+              "bottom": 287.390625,
+              "width": 906.125,
+              "height": 2
+            }
+          },
+          {
+            "text": "◎ Codex · 작업 순서",
+            "element": "demo-app-icon",
+            "clip": "demo-app",
+            "textRect": {
+              "left": 185.60939025878906,
+              "top": 291.890625,
+              "right": 363.078125,
+              "bottom": 315.890625,
+              "width": 177.46873474121094,
+              "height": 24
+            },
+            "bounds": {
+              "left": -104.93589782714844,
+              "top": 175.42410278320312,
+              "right": 987.7747955322266,
+              "bottom": 175.42410278320312,
+              "width": 1092.710693359375,
+              "height": 0
+            }
+          },
+          {
+            "text": "◎ Codex · 작업 순서",
+            "element": "demo-app-icon",
+            "clip": "demo-viewport",
+            "textRect": {
+              "left": 185.60939025878906,
+              "top": 291.890625,
+              "right": 363.078125,
+              "bottom": 315.890625,
+              "width": 177.46873474121094,
+              "height": 24
+            },
+            "bounds": {
+              "left": 75.4375,
+              "top": 285.390625,
+              "right": 981.5625,
+              "bottom": 287.390625,
+              "width": 906.125,
+              "height": 2
+            }
+          },
+          {
+            "text": "압축을 푼 업무 폴더를 열어요",
+            "element": "demo-typed::before",
+            "clip": "demo-app",
+            "textRect": {
+              "left": 106.56625366210938,
+              "right": 466.063232421875,
+              "top": 23.142547607421875,
+              "bottom": 59.40007019042969
+            },
+            "bounds": {
+              "left": -104.93589782714844,
+              "top": 175.42410278320312,
+              "right": 987.7747955322266,
+              "bottom": 175.42410278320312,
+              "width": 1092.710693359375,
+              "height": 0
+            }
+          },
+          {
+            "text": "압축을 푼 업무 폴더를 열어요",
+            "element": "demo-typed::before",
+            "clip": "demo-viewport",
+            "textRect": {
+              "left": 106.56625366210938,
+              "right": 466.063232421875,
+              "top": 23.142547607421875,
+              "bottom": 59.40007019042969
+            },
+            "bounds": {
+              "left": 75.4375,
+              "top": 285.390625,
+              "right": 981.5625,
+              "bottom": 287.390625,
+              "width": 906.125,
+              "height": 2
+            }
+          },
+          {
+            "text": "폴더",
+            "element": "demo-attach",
+            "clip": "demo-app",
+            "textRect": {
+              "left": 122.0323486328125,
+              "top": 116.80780029296875,
+              "right": 153.94651794433594,
+              "bottom": 138.5623016357422,
+              "width": 31.914169311523438,
+              "height": 21.754501342773438
+            },
+            "bounds": {
+              "left": -104.93589782714844,
+              "top": 175.42410278320312,
+              "right": 987.7747955322266,
+              "bottom": 175.42410278320312,
+              "width": 1092.710693359375,
+              "height": 0
+            }
+          },
+          {
+            "text": "폴더",
+            "element": "demo-attach",
+            "clip": "demo-viewport",
+            "textRect": {
+              "left": 122.0323486328125,
+              "top": 116.80780029296875,
+              "right": 153.94651794433594,
+              "bottom": 138.5623016357422,
+              "width": 31.914169311523438,
+              "height": 21.754501342773438
+            },
+            "bounds": {
+              "left": 75.4375,
+              "top": 285.390625,
+              "right": 981.5625,
+              "bottom": 287.390625,
+              "width": 906.125,
+              "height": 2
+            }
+          }
+        ],
+        "contrast": [],
+        "imageErrors": [],
+        "occluded": [],
+        "pseudoTextNodes": 1,
+        "textNodes": 65,
+        "title": "실습 1 미리 보기",
+        "scrollable": false,
+        "practiceCards": 0
+      }
+    },
+    {
+      "kind": "continuous opacity",
+      "matches": [
+        {
+          "text": "다음",
+          "ratio": 1.21,
+          "opacity": 0.1,
+          "disabled": false,
+          "color": "rgb(38, 39, 36)",
+          "background": [
+            247.8,
+            247.8,
+            246,
+            1
+          ],
+          "gradient": false
+        },
+        {
+          "text": "→",
+          "ratio": 1.21,
+          "opacity": 0.1,
+          "disabled": false,
+          "color": "rgb(38, 39, 36)",
+          "background": [
+            247.8,
+            247.8,
+            246,
+            1
+          ],
+          "gradient": false
+        }
+      ]
+    },
+    {
+      "kind": "shell occlusion",
+      "occluded": [
+        {
+          "control": "next",
+          "blockedBy": "ego-occlusion-control"
+        }
+      ]
+    },
+    {
+      "kind": "camera size mismatch",
+      "rejected": true,
+      "detail": "JavaScript evaluation failed at line 0, column 0: Error: UI settling deadline: {\"stage\":\"layout-stability\",\"elapsed\":8003.700000017881,\"visibility\":\"visible\",\"fonts\":\"loaded\",\"geometry\":{\"samples\":234,\"matches\":0,\"dockReady\":true,\"demoReady\":false,\"demos\":[{\"stage\":\"folder\",\"sizeReady\":false,\"camera\":[1,532],\"viewport\":[904,532],\"cursorOutside\":0,\"pulseOffset\":0,\"ready\":false}],\"dockHeight\":0,\"cssDock\":null,\"elapsed\":8003.5}}\n    at failure (<anonymous>:6:23)\n    at settleLayout (<anonymous>:44:40)\n    at async __egoPageEvaluate (<anonymous>:2:16); expression: async function settleLayout({entry=false}={}){\\n const started=performance.now(),deadline=started+8000;\\n const state=window.__auditStep?.state||null;window...."
+    }
+  ],
+  "interactions": [],
+  "fatal": "page.waitForFunction timed out after 12000ms on page p1; last URL was \"http://127.0.0.1:8787/host/9ELZWD\"; last title was \"올유저 라이브 클래스\"."
+}

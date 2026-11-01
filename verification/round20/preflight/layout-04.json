@@ -1,0 +1,107 @@
+[
+  {
+    "slide": 27,
+    "available": [
+      1326,
+      598
+    ],
+    "slideHeight": 596,
+    "scroll": 0,
+    "kind": "practice",
+    "failures": [],
+    "clipped": [],
+    "contrast": [],
+    "imageErrors": [],
+    "occluded": []
+  },
+  {
+    "slide": 28,
+    "available": [
+      1326,
+      598
+    ],
+    "slideHeight": 596,
+    "scroll": 0,
+    "kind": "concept",
+    "failures": [],
+    "clipped": [],
+    "contrast": [],
+    "imageErrors": [],
+    "occluded": []
+  },
+  {
+    "slide": 29,
+    "available": [
+      1326,
+      598
+    ],
+    "slideHeight": 596,
+    "scroll": 0,
+    "kind": "meme",
+    "failures": [],
+    "clipped": [],
+    "contrast": [],
+    "imageErrors": [],
+    "occluded": []
+  },
+  {
+    "slide": 30,
+    "available": [
+      1326,
+      594.4375
+    ],
+    "slideHeight": 826,
+    "scroll": 234,
+    "kind": "practice",
+    "failures": [],
+    "clipped": [],
+    "contrast": [],
+    "imageErrors": [],
+    "occluded": []
+  },
+  {
+    "slide": 31,
+    "available": [
+      1326,
+      598
+    ],
+    "slideHeight": 596,
+    "scroll": 0,
+    "kind": "meme",
+    "failures": [],
+    "clipped": [],
+    "contrast": [],
+    "imageErrors": [],
+    "occluded": []
+  },
+  {
+    "slide": 32,
+    "available": [
+      1326,
+      598
+    ],
+    "slideHeight": 596,
+    "scroll": 0,
+    "kind": "wow",
+    "failures": [],
+    "clipped": [],
+    "contrast": [],
+    "imageErrors": [],
+    "occluded": []
+  },
+  {
+    "slide": 33,
+    "available": [
+      1326,
+      594.4375
+    ],
+    "slideHeight": 592,
+    "scroll": 0,
+    "kind": "practice",
+    "failures": [],
+    "clipped": [],
+    "contrast": [],
+    "imageErrors": [],
+    "occluded": []
+  }
+]

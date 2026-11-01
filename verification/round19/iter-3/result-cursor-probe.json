@@ -1,0 +1,443 @@
+{
+  "records": [
+    {
+      "motion": "reduce",
+      "slide": 24,
+      "role": "host",
+      "width": 1366,
+      "ok": true,
+      "stability": {
+        "fonts": "loaded",
+        "pendingImages": [],
+        "geometry": {
+          "samples": 3,
+          "matches": 2,
+          "dockReady": true,
+          "demoReady": true,
+          "demos": [
+            {
+              "stage": "result",
+              "reduced": true,
+              "cursorVisible": false,
+              "pulseOpacity": 0,
+              "cursorPolicyReady": true,
+              "cursorAligned": true,
+              "sizeReady": true,
+              "camera": [
+                904,
+                532
+              ],
+              "viewport": [
+                904,
+                532
+              ],
+              "cursorOutside": null,
+              "pulseOffset": null,
+              "ready": true
+            }
+          ],
+          "dockHeight": 0,
+          "cssDock": null,
+          "elapsed": 69.30000001192093
+        }
+      },
+      "audit": {
+        "failures": [],
+        "clipped": [],
+        "contrast": [],
+        "imageErrors": [],
+        "occluded": [],
+        "pseudoTextNodes": 0,
+        "textNodes": 71,
+        "title": "실습 1 미리 보기",
+        "scrollable": false,
+        "practiceCards": 0
+      }
+    },
+    {
+      "motion": "reduce",
+      "slide": 24,
+      "role": "student",
+      "width": 390,
+      "ok": true,
+      "stability": {
+        "fonts": "loaded",
+        "pendingImages": [],
+        "geometry": {
+          "samples": 3,
+          "matches": 2,
+          "dockReady": true,
+          "demoReady": true,
+          "demos": [
+            {
+              "stage": "result",
+              "reduced": true,
+              "cursorVisible": false,
+              "pulseOpacity": 0,
+              "cursorPolicyReady": true,
+              "cursorAligned": true,
+              "sizeReady": true,
+              "camera": [
+                319,
+                458
+              ],
+              "viewport": [
+                319,
+                458
+              ],
+              "cursorOutside": null,
+              "pulseOffset": null,
+              "ready": true
+            }
+          ],
+          "dockHeight": 127.6875,
+          "cssDock": 127.6875,
+          "elapsed": 68.80000001192093
+        }
+      },
+      "audit": {
+        "failures": [],
+        "clipped": [],
+        "contrast": [],
+        "imageErrors": [],
+        "occluded": [],
+        "pseudoTextNodes": 0,
+        "textNodes": 39,
+        "title": "실습 1 미리 보기",
+        "scrollable": true,
+        "practiceCards": 0
+      }
+    },
+    {
+      "motion": "reduce",
+      "slide": 32,
+      "role": "host",
+      "width": 1366,
+      "ok": true,
+      "stability": {
+        "fonts": "loaded",
+        "pendingImages": [],
+        "geometry": {
+          "samples": 3,
+          "matches": 2,
+          "dockReady": true,
+          "demoReady": true,
+          "demos": [
+            {
+              "stage": "result",
+              "reduced": true,
+              "cursorVisible": false,
+              "pulseOpacity": 0,
+              "cursorPolicyReady": true,
+              "cursorAligned": true,
+              "sizeReady": true,
+              "camera": [
+                904,
+                532
+              ],
+              "viewport": [
+                904,
+                532
+              ],
+              "cursorOutside": null,
+              "pulseOffset": null,
+              "ready": true
+            }
+          ],
+          "dockHeight": 0,
+          "cssDock": null,
+          "elapsed": 68.7000000178814
+        }
+      },
+      "audit": {
+        "failures": [],
+        "clipped": [],
+        "contrast": [],
+        "imageErrors": [],
+        "occluded": [],
+        "pseudoTextNodes": 0,
+        "textNodes": 72,
+        "title": "같은 스킬, 새 자료로 다시",
+        "scrollable": false,
+        "practiceCards": 0
+      }
+    },
+    {
+      "motion": "reduce",
+      "slide": 32,
+      "role": "student",
+      "width": 390,
+      "ok": true,
+      "stability": {
+        "fonts": "loaded",
+        "pendingImages": [],
+        "geometry": {
+          "samples": 3,
+          "matches": 2,
+          "dockReady": true,
+          "demoReady": true,
+          "demos": [
+            {
+              "stage": "result",
+              "reduced": true,
+              "cursorVisible": false,
+              "pulseOpacity": 0,
+              "cursorPolicyReady": true,
+              "cursorAligned": true,
+              "sizeReady": true,
+              "camera": [
+                319,
+                458
+              ],
+              "viewport": [
+                319,
+                458
+              ],
+              "cursorOutside": null,
+              "pulseOffset": null,
+              "ready": true
+            }
+          ],
+          "dockHeight": 127.6875,
+          "cssDock": 127.6875,
+          "elapsed": 67.80000001192093
+        }
+      },
+      "audit": {
+        "failures": [],
+        "clipped": [],
+        "contrast": [],
+        "imageErrors": [],
+        "occluded": [],
+        "pseudoTextNodes": 0,
+        "textNodes": 40,
+        "title": "같은 스킬, 새 자료로 다시",
+        "scrollable": true,
+        "practiceCards": 0
+      }
+    },
+    {
+      "motion": "no-preference",
+      "slide": 24,
+      "role": "host",
+      "width": 1366,
+      "ok": true,
+      "stability": {
+        "fonts": "loaded",
+        "pendingImages": [],
+        "geometry": {
+          "samples": 7,
+          "matches": 2,
+          "dockReady": true,
+          "demoReady": true,
+          "demos": [
+            {
+              "stage": "result",
+              "reduced": false,
+              "cursorVisible": true,
+              "pulseOpacity": 0,
+              "cursorPolicyReady": true,
+              "cursorAligned": true,
+              "sizeReady": true,
+              "camera": [
+                904,
+                532
+              ],
+              "viewport": [
+                904,
+                532
+              ],
+              "cursorOutside": 0,
+              "pulseOffset": 0,
+              "ready": true
+            }
+          ],
+          "dockHeight": 0,
+          "cssDock": null,
+          "elapsed": 209.2999999821186
+        }
+      },
+      "audit": {
+        "failures": [],
+        "clipped": [],
+        "contrast": [],
+        "imageErrors": [],
+        "occluded": [],
+        "pseudoTextNodes": 0,
+        "textNodes": 71,
+        "title": "실습 1 미리 보기",
+        "scrollable": false,
+        "practiceCards": 0
+      }
+    },
+    {
+      "motion": "no-preference",
+      "slide": 24,
+      "role": "student",
+      "width": 390,
+      "ok": true,
+      "stability": {
+        "fonts": "loaded",
+        "pendingImages": [],
+        "geometry": {
+          "samples": 3,
+          "matches": 2,
+          "dockReady": true,
+          "demoReady": true,
+          "demos": [
+            {
+              "stage": "result",
+              "reduced": false,
+              "cursorVisible": true,
+              "pulseOpacity": 0,
+              "cursorPolicyReady": true,
+              "cursorAligned": true,
+              "sizeReady": true,
+              "camera": [
+                319,
+                458
+              ],
+              "viewport": [
+                319,
+                458
+              ],
+              "cursorOutside": 0,
+              "pulseOffset": 0,
+              "ready": true
+            }
+          ],
+          "dockHeight": 127.6875,
+          "cssDock": 127.6875,
+          "elapsed": 67.5
+        }
+      },
+      "audit": {
+        "failures": [],
+        "clipped": [],
+        "contrast": [],
+        "imageErrors": [],
+        "occluded": [],
+        "pseudoTextNodes": 0,
+        "textNodes": 39,
+        "title": "실습 1 미리 보기",
+        "scrollable": true,
+        "practiceCards": 0
+      }
+    },
+    {
+      "motion": "no-preference",
+      "slide": 32,
+      "role": "host",
+      "width": 1366,
+      "ok": true,
+      "stability": {
+        "fonts": "loaded",
+        "pendingImages": [],
+        "geometry": {
+          "samples": 6,
+          "matches": 2,
+          "dockReady": true,
+          "demoReady": true,
+          "demos": [
+            {
+              "stage": "result",
+              "reduced": false,
+              "cursorVisible": true,
+              "pulseOpacity": 0,
+              "cursorPolicyReady": true,
+              "cursorAligned": true,
+              "sizeReady": true,
+              "camera": [
+                904,
+                532
+              ],
+              "viewport": [
+                904,
+                532
+              ],
+              "cursorOutside": 0,
+              "pulseOffset": 0,
+              "ready": true
+            }
+          ],
+          "dockHeight": 0,
+          "cssDock": null,
+          "elapsed": 170.09999999403954
+        }
+      },
+      "audit": {
+        "failures": [],
+        "clipped": [],
+        "contrast": [],
+        "imageErrors": [],
+        "occluded": [],
+        "pseudoTextNodes": 0,
+        "textNodes": 72,
+        "title": "같은 스킬, 새 자료로 다시",
+        "scrollable": false,
+        "practiceCards": 0
+      }
+    },
+    {
+      "motion": "no-preference",
+      "slide": 32,
+      "role": "student",
+      "width": 390,
+      "ok": true,
+      "stability": {
+        "fonts": "loaded",
+        "pendingImages": [],
+        "geometry": {
+          "samples": 3,
+          "matches": 2,
+          "dockReady": true,
+          "demoReady": true,
+          "demos": [
+            {
+              "stage": "result",
+              "reduced": false,
+              "cursorVisible": true,
+              "pulseOpacity": 0,
+              "cursorPolicyReady": true,
+              "cursorAligned": true,
+              "sizeReady": true,
+              "camera": [
+                319,
+                458
+              ],
+              "viewport": [
+                319,
+                458
+              ],
+              "cursorOutside": 0,
+              "pulseOffset": 0,
+              "ready": true
+            }
+          ],
+          "dockHeight": 127.6875,
+          "cssDock": 127.6875,
+          "elapsed": 69.90000000596046
+        }
+      },
+      "audit": {
+        "failures": [],
+        "clipped": [],
+        "contrast": [],
+        "imageErrors": [],
+        "occluded": [],
+        "pseudoTextNodes": 0,
+        "textNodes": 40,
+        "title": "같은 스킬, 새 자료로 다시",
+        "scrollable": true,
+        "practiceCards": 0
+      }
+    },
+    {
+      "kind": "negative reduced cursor visibility",
+      "ok": true,
+      "detail": "JavaScript evaluation failed at line 0, column 0: Error: UI settling deadline: {\"stage\":\"layout-sampling\",\"elapsed\":8002.100000023842,\"visibility\":\"visible\",\"fonts\":\"loaded\",\"geometry\":{\"samples\":232,\"matches\":0,\"dockReady\":true,\"demoReady\":false,\"demos\":[{\"stage\":\"result\",\"reduced\":true,\"cursorVisible\":true,\"pulseOpacity\":0,\"cursorPolicyReady\":false,\"cursorAligned\":true,\"sizeReady\":true,\"camera\":[904,532],\"viewport\":[904,532],\"cursorOutside\":0,\"pulseOffset\":0,\"ready\":false}],\"dockHeight\":0,\"cssDock\":null,\"elapsed\":7977.700000017881}}\n    at failure (<anonymous>:6:23)\n    at <anonymous>:9:95; expression: async function settleLayout({entry=false}={}){\\n const started=performance.now(),deadline=started+8000;\\n const state=window.__auditStep?.state||null;window...."
+    }
+  ],
+  "passed": 9,
+  "failures": 0
+}

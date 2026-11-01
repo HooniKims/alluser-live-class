@@ -1,0 +1,48 @@
+{
+  "version": 1,
+  "round": 20,
+  "iteration": 3,
+  "reviewedBy": "Codex",
+  "reviewedAt": "2026-10-31T20:25:10.628595+00:00",
+  "decision": "fail",
+  "probeManifest": {
+    "file": "result-visual/result-card-manifest.json",
+    "sha256": "47b363679996bc159631fed0afe23f98ecfd3ceb737b866e8c3d173e4b40b868"
+  },
+  "retainedProblems": [
+    {
+      "file": "result-visual/result-760x860-student-light-24-workspace.jpg",
+      "sha256": "c8a12cce93743f8f2e4cb64ea7ee7b634dd4cd114f03a16aa2e6a2f62f7d1b70"
+    },
+    {
+      "file": "result-visual/result-760x860-student-light-24-frame.jpg",
+      "sha256": "b90f3982135d54aa6fddfb98477ebd56c5e5a9febe4d50d623f4d2db4b1d4a9b"
+    },
+    {
+      "file": "result-visual/result-760x860-student-light-32-workspace.jpg",
+      "sha256": "4f1e3fb3ae09f84826645776689b20f74282b62ee384efcaf34768581ed44e90"
+    },
+    {
+      "file": "result-visual/result-760x860-student-light-32-frame.jpg",
+      "sha256": "599f8f15e05461898eb9310edc882c30c0ab15758c2a36763a7e65defcb94324"
+    }
+  ],
+  "failures": [
+    {
+      "id": "result-card-filename-24",
+      "summary": "760px student light reduced result: change-log.md extends 17.328125px beyond its own card; its final letters are cut at the initial workspace viewport. Reachable horizontal scrolling does not satisfy an intact filename inside its card. The whole-frame shot was intentionally scrolled to the result workspace; the offscreen title is not claimed as a separate first-screen defect.",
+      "evidence": [
+        "result-visual/result-760x860-student-light-24-workspace.jpg",
+        "result-visual/result-760x860-student-light-24-frame.jpg"
+      ]
+    },
+    {
+      "id": "result-card-filename-32",
+      "summary": "760px student light reduced result: change-log.md extends 21px beyond its own card; its final letters are cut at the initial workspace viewport. Reachable horizontal scrolling does not satisfy an intact filename inside its card. The whole-frame shot was intentionally scrolled to the result workspace; the offscreen title is not claimed as a separate first-screen defect.",
+      "evidence": [
+        "result-visual/result-760x860-student-light-32-workspace.jpg",
+        "result-visual/result-760x860-student-light-32-frame.jpg"
+      ]
+    }
+  ]
+}

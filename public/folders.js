@@ -17,5 +17,96 @@ export const folders = {
       "02_학부모회신_현황.csv",
       "03_안내문_작성기준.txt"
     ]
+  },
+  "A": {
+    "name": "연수_회의록_에이전트",
+    "files": [
+      "START-HERE.md",
+      "inputs/meeting.txt",
+      "inputs/notice-update.txt",
+      "next-meeting.txt",
+      "outputs/README.txt",
+      "reference/AGENTS-example.txt",
+      "reference/SKILL-example.txt",
+      "timing.csv"
+    ]
+  },
+  "B": {
+    "name": "연수_설문_에이전트",
+    "files": [
+      "START-HERE.md",
+      "inputs/survey.csv",
+      "next-survey.csv",
+      "outputs/README.txt",
+      "reference/AGENTS-example.txt",
+      "reference/SKILL-example.txt",
+      "timing.csv"
+    ]
+  },
+  "C": {
+    "name": "연수_학부모안내_에이전트",
+    "files": [
+      "START-HERE.md",
+      "inputs/plan.txt",
+      "inputs/update.txt",
+      "next-update.txt",
+      "outputs/README.txt",
+      "reference/AGENTS-example.txt",
+      "reference/SKILL-example.txt",
+      "timing.csv"
+    ]
+  },
+  "E1": {
+    "name": "연수_초등_단원준비",
+    "files": [
+      "START-HERE.md",
+      "inputs/teacher-brief.md",
+      "inputs/water.csv",
+      "next-brief.txt",
+      "outputs/README.txt",
+      "reference/AGENTS-example.txt",
+      "reference/SKILL-example.txt",
+      "timing.csv"
+    ]
+  },
+  "E2": {
+    "name": "연수_초등_주간안내",
+    "files": [
+      "START-HERE.md",
+      "inputs/brief.md",
+      "inputs/week.csv",
+      "next-week.txt",
+      "outputs/README.txt",
+      "reference/AGENTS-example.txt",
+      "reference/SKILL-example.txt",
+      "timing.csv"
+    ]
+  },
+  "M1": {
+    "name": "연수_중등_수업평가",
+    "files": [
+      "START-HERE.md",
+      "inputs/brief.md",
+      "inputs/reading.txt",
+      "next-brief.txt",
+      "outputs/README.txt",
+      "reference/AGENTS-example.txt",
+      "reference/SKILL-example.txt",
+      "timing.csv"
+    ]
+  },
+  "M2": {
+    "name": "연수_중등_여러반수업",
+    "files": [
+      "START-HERE.md",
+      "inputs/brief.md",
+      "inputs/classes.csv",
+      "inputs/reading.txt",
+      "next-classes.csv",
+      "outputs/README.txt",
+      "reference/AGENTS-example.txt",
+      "reference/SKILL-example.txt",
+      "timing.csv"
+    ]
   }
 };

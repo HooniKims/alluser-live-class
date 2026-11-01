@@ -1,0 +1,87 @@
+/* Window contents determine their height; captions always have their own row. */
+.scene-windows .window-layout{align-items:stretch;gap:12px;margin:6px 0 12px}
+.scene-windows .mini-window{display:flex;flex-direction:column;min-height:0}
+.scene-windows .window-bar{padding:8px 10px;line-height:1.4}
+.scene-windows .window-bar:before{display:inline;margin-right:10px}
+.slide .scene-windows :is(.meeting-person,.mini-prompt,.mini-result){height:auto;min-height:132px;margin:8px;padding:10px;gap:6px;flex:1;line-height:1.35}
+.scene-windows .mini-prompt>span{font-size:16px}
+.scene-windows .mini-prompt b{margin-top:auto;line-height:1.2}
+.scene-windows .mini-result{justify-content:center}
+.scene-windows .mini-result>span{flex-shrink:0}
+.scene-windows .window-foot{display:block;padding:0 10px 10px;line-height:1.4}
+.slide:has(.scene-download) .scene-download{padding-top:26px;padding-bottom:0}
+.slide:has(.scene-download)>.slide-block{margin:8px 0}
+@media(max-width:600px){
+ .scene-windows .window-layout{grid-template-columns:1fr}
+ .slide .scene-windows :is(.meeting-person,.mini-prompt,.mini-result){min-height:120px}
+}
+/* The camera canvas matches its frame; zoom is bounded using measured context. */
+.demo-viewport{background:var(--surface)}
+.demo-camera .demo-app{border:0;border-radius:0;box-shadow:none;background:var(--surface)}
+.demo-camera .demo-window-bar{display:flex;height:36px;font-size:20px}
+.demo-app-icon{white-space:nowrap;line-height:1.5}
+.demo-camera .demo-sidebar{width:150px;font-size:18px}
+.demo-camera .demo-mode{display:flex;left:calc(50% - 80px);top:44px}
+.demo-camera .demo-mode>span{font-size:24px;width:80px}
+.demo-camera .demo-workspace{left:160px;right:16px;top:102px;padding:0 8px}
+.demo-camera .demo-welcome{font-size:28px;line-height:1.4;margin:12px 0}
+.demo-camera .demo-composer{display:block;left:160px;right:16px;bottom:14px;min-height:132px;height:auto;max-height:60%;padding:10px 14px 44px}
+.demo-camera .demo-attached{font-size:20px;line-height:1.4;min-height:0;overflow-wrap:anywhere}
+.demo-camera .demo-typed{font-size:22px;line-height:1.4;min-height:32px;max-height:130px;overflow:auto;padding-right:0;margin-top:6px}
+.demo-camera .demo-attach{width:32px;height:32px;display:grid;place-items:center;bottom:8px}
+.demo-camera .demo-folder-dialog,.demo-camera .demo-skill-popup{left:18%;top:100px;width:70%;padding:16px;gap:14px;max-height:calc(100% - 112px);overflow:auto}
+.demo-camera .demo-folder-dialog strong,.demo-camera .demo-skill-popup strong{font-size:23px;line-height:1.4;overflow-wrap:anywhere}
+.demo-camera .demo-results{grid-template-columns:repeat(3,minmax(0,1fr));gap:8px}
+.demo-camera .demo-results article{min-height:0;padding:10px}
+.demo-camera .demo-results strong{font-size:22px;line-height:1.4;overflow-wrap:anywhere}
+.demo-camera .demo-results small{font-size:18px!important}
+.demo-cursor{width:28px;height:33.6px;overflow:visible;z-index:5}
+.demo-cursor circle{transform-origin:0 0;fill:none;stroke:var(--success);stroke-width:2}
+.demo-player[data-compact=true] .demo-sidebar{display:none}
+.demo-player[data-compact=true] .demo-window-bar{padding-inline:12px}
+.demo-player[data-compact=true] .demo-window-bar .neutral-dots{display:none}
+.demo-player[data-compact=true] .demo-workspace{left:8px;right:8px;top:100px}
+.demo-player[data-compact=true] .demo-composer{left:12px;right:12px;bottom:12px;min-height:120px}
+.demo-player[data-compact=true] .demo-mode{left:auto;right:12px;top:40px}
+.demo-player[data-compact=true] .demo-folder-dialog,.demo-player[data-compact=true] .demo-skill-popup{left:12px;width:calc(100% - 24px);top:100px}
+.demo-player[data-compact=true] .demo-results{grid-template-columns:1fr}
+.demo-player:is([data-stage=log],[data-stage=result]) .demo-composer{min-height:48px;height:48px;padding:4px 12px}
+.demo-player:is([data-stage=folder],[data-stage=skill],[data-stage=type],[data-stage=send]) .demo-workspace{display:none}
+.demo-player[data-stage=send][data-plan=true] .demo-workspace{display:block}
+.demo-player:is([data-stage=open],[data-stage=mode],[data-stage=log],[data-stage=result]) .demo-workspace{display:block}
+.demo-player .demo-mode{display:flex}
+
+.slide:has(.scene-download) .window-layout{margin-bottom:8px}
+.demo-camera .demo-window-bar{transform-origin:0 0;z-index:4}
+.demo-player[data-compact] .demo-mode{display:flex}
+.demo-player:not([data-stage=open]):not([data-stage=mode]) .demo-mode{visibility:hidden}
+.demo-player:not([data-stage=open]):not([data-stage=log]):not([data-stage=result]) .demo-sidebar{visibility:hidden}
+.demo-typed:empty:before{content:attr(data-placeholder);color:var(--muted)}
+.demo-camera .demo-sidebar{font-size:20px}
+.demo-camera .demo-mode>span{font-size:26px}
+.demo-camera .demo-typed{font-size:26px}
+.demo-camera .demo-results strong{font-size:26px}
+.demo-camera .demo-results small{font-size:24px!important}
+.demo-player[data-compact=true] .demo-mode>span{font-size:23px}
+.demo-player[data-compact=true] .demo-typed{font-size:22px}
+.demo-player[data-compact=true] .demo-results strong{font-size:24px}
+.demo-player[data-compact=true] .demo-results small{font-size:20px!important}
+.demo-player[data-compact=true] .demo-results article{padding:6px 10px}
+.demo-player[data-compact=true]:is([data-stage=log],[data-stage=result]) .demo-workspace{top:42px}
+/* Results use the full content width; no navigation remains beside the files. */
+.demo-player[data-stage=result] .demo-sidebar{visibility:hidden}
+.demo-player[data-stage=result] .demo-workspace{left:12px;right:12px;top:42px}
+@media(max-width:600px){.scene-demo .demo-viewport,.demo-modal .demo-viewport{min-height:460px}}
+
+/* Round 18: one origin for the SVG tip and click wave. */
+.scene-cursor{width:28px;height:33.6px;overflow:visible;transform:none;z-index:5}
+.scene-cursor circle{transform-origin:0 0;transform-box:view-box}
+.secretary-layout{display:grid;grid-template-columns:minmax(160px,.65fr) minmax(0,1.35fr);gap:32px;align-items:center}
+.secretary-poster{margin:0;text-align:center}
+.secretary-poster img{display:block;width:auto;max-width:100%;height:340px;object-fit:contain;margin:auto}
+.secretary-poster figcaption{font-size:12px;line-height:1.5;color:var(--muted);margin-top:10px}
+.secretary-context{font-size:15px!important;color:var(--muted)}
+.secretary-cards article{display:flex;justify-content:space-between;gap:12px;padding:12px 0;border-bottom:1px solid var(--line);font-size:20px}
+.secretary-cards article b{color:var(--success);white-space:nowrap}
+.secretary-cards .scene-caption{font-size:18px;margin-top:20px}
+@media(max-width:600px){.secretary-layout{grid-template-columns:1fr;gap:18px}.secretary-poster img{height:250px}.secretary-cards article{font-size:17px;flex-wrap:wrap}}

@@ -1,0 +1,121 @@
+[
+  {
+    "requested": 0,
+    "file": "0000.png",
+    "observed": "0:00 / 44:46",
+    "method": "cua native Chrome",
+    "sha256": "82fc8e622265a49abe445bdffe4a9c4decf88ed2883fa2873ac5031f0ad4d0ed"
+  },
+  {
+    "requested": 90,
+    "file": "0090.png",
+    "observed": "\t\t\t\t\t\t\t\t\t\t\t\t45 슬라이더 탐색 슬라이더, Value: 90, Details: 블랙박스 에이전트에 LLMOps가 필요한 이유 1 분 30 초/44 분 46 초, Secondary Actions: Increment, Decrement",
+    "method": "cua native Chrome keyboard seek",
+    "sha256": "6388f168e0cc2dd5fb6e3c178cabc3ee5346307126292e74988fd0124d95e620"
+  },
+  {
+    "requested": 160,
+    "file": "0160.png",
+    "observed": "\t\t\t\t\t\t\t\t\t\t\t\t46 슬라이더 탐색 슬라이더, Value: 158, Details: LangGraph와 LangSmith 실제로 이해하기 2 분 38 초/44 분 46 초, Secondary Actions: Increment, Decrement",
+    "method": "cua native Chrome keyboard seek",
+    "sha256": "41b2d66675b81547ef2033856cbb7d073fbacc123387641e6859882829c0f705"
+  },
+  {
+    "requested": 340,
+    "file": "0340.png",
+    "observed": "\t\t\t\t\t\t\t\t\t\t\t\t46 슬라이더 탐색 슬라이더, Value: 338, Details: 설계→PRD→승인→목업→구축 전체 프로세스 5 분 38 초/44 분 46 초, Secondary Actions: Increment, Decrement",
+    "method": "cua native Chrome keyboard seek",
+    "sha256": "a49d021066378ba73c95a01bb6624ef91c9e4506f2f404be3cae0511cf93cafd"
+  },
+  {
+    "requested": 450,
+    "file": "0450.png",
+    "observed": "\t\t\t\t\t\t\t\t\t\t\t\t46 슬라이더 탐색 슬라이더, Value: 452, Details: Find Skills로 필요한 능력을 추가하는 방법 7 분 32 초/44 분 46 초, Secondary Actions: Increment, Decrement",
+    "method": "cua native Chrome keyboard seek",
+    "sha256": "6490f02b9d80e4319e1692637d8d8969e5722970a23a7f42254f727f647ae175"
+  },
+  {
+    "requested": 510,
+    "file": "0510.png",
+    "observed": "\t\t\t\t\t\t\t\t\t\t\t\t46 슬라이더 탐색 슬라이더, Value: 512, Details: 설계와 PRD를 먼저 승인받아야 하는 이유 8 분 32 초/44 분 46 초, Secondary Actions: Increment, Decrement",
+    "method": "cua native Chrome keyboard seek",
+    "sha256": "29d09ec404bc46b32ff9f15992cdfa4a978ccf1ba77cae17fe571d3811317aba"
+  },
+  {
+    "requested": 730,
+    "file": "0730.png",
+    "observed": "12:10 / 44:46",
+    "observedSeconds": 730,
+    "method": "cua native Chrome; observed player time recorded during capture; manifest consolidated",
+    "sha256": "ec27989684af79b4eef75bd701a7f03d5050b75fd0eee98dcf9178fd9a428619"
+  },
+  {
+    "requested": 1020,
+    "file": "1020.png",
+    "observed": "16:59 / 44:46",
+    "observedSeconds": 1019,
+    "method": "cua native Chrome; observed player time recorded during capture; manifest consolidated",
+    "sha256": "1d65a15e2f382c384db3d693cea7af7959c6807552fbd83695850ffbeada185f"
+  },
+  {
+    "requested": 1420,
+    "file": "1420.png",
+    "observed": "23:38 / 44:46",
+    "observedSeconds": 1418,
+    "method": "cua native Chrome; observed player time recorded during capture; manifest consolidated",
+    "sha256": "691574e493428ce09ad650758efb4535fea4a1c6b23710ea2e60a380dfb6217d"
+  },
+  {
+    "requested": 1570,
+    "file": "1570.png",
+    "observed": "26:11 / 44:46",
+    "observedSeconds": 1571,
+    "method": "cua native Chrome; observed player time recorded during capture; manifest consolidated",
+    "sha256": "a6abbc0cc8256127058be4ad7b8f343a57313f7f3828f687d6bc785b75c90f3e"
+  },
+  {
+    "requested": 1830,
+    "file": "1830.png",
+    "observed": "\t\t\t\t\t\t\t\t\t\t\t\t43 슬라이더 탐색 슬라이더, Value: 1830, Details: Google OAuth와 Gmail 인증 연결하기 30 분 30 초/44 분 46 초, Secondary Actions: Increment, Decrement",
+    "method": "cua verified",
+    "sha256": "f5d54d9fb8362b89bdbe5877cdf41c108fc306bac839de4952d5d30f8e332ce6"
+  },
+  {
+    "requested": 1890,
+    "file": "1890.png",
+    "observed": "\t\t\t\t\t\t\t\t\t\t\t\t43 슬라이더 탐색 슬라이더, Value: 1890, Details: Hermes와 에이전트 게이트웨이 연결 31 분 30 초/44 분 46 초, Secondary Actions: Increment, Decrement",
+    "method": "cua native verified seek",
+    "sha256": "252cbde7a699990760d0631de5673ef61a444fda57945fb8c5591080dacbf97f"
+  },
+  {
+    "requested": 2010,
+    "file": "2010.png",
+    "observed": "33:30 / 44:46",
+    "observedSeconds": 2010,
+    "method": "cua native Chrome; observed player time recorded during capture; manifest consolidated",
+    "sha256": "eb8af29b321754f072f8706afd1c2aa063df624b9fcf95bb696494cbd322838b"
+  },
+  {
+    "requested": 2160,
+    "file": "2160.png",
+    "observed": "35:58 / 44:46",
+    "observedSeconds": 2158,
+    "method": "cua native Chrome; observed player time recorded during capture; manifest consolidated",
+    "sha256": "50e752914cae5c51c0bf26fc94b793c65846d14f9c1c994bae620ae31d9b5fa0"
+  },
+  {
+    "requested": 2530,
+    "file": "2530.png",
+    "observed": "42:12 / 44:46",
+    "observedSeconds": 2532,
+    "method": "cua native Chrome; observed player time recorded during capture; manifest consolidated",
+    "sha256": "bd2cb28d3f35a0189d4241aa083d22518c478e64fb09400df19748e45fee5a91"
+  },
+  {
+    "requested": 2680,
+    "file": "2680.png",
+    "observed": "44:42 / 44:46",
+    "method": "cua verified ending",
+    "sha256": "377e1f527125dc02213d993d070c26c17daf7bffbebf1e9e0d119fc5c1618851"
+  }
+]

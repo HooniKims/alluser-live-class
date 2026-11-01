@@ -1,0 +1,12 @@
+import {readFile,writeFile} from 'node:fs/promises';
+import {fileURLToPath} from 'node:url';
+import {settlePage} from '../../../tests/ego/settle.mjs';
+import {layoutAudit} from '../../../tests/ego/audit.mjs';
+const root=fileURLToPath(new URL('../../../',import.meta.url)),task=await taskSpace(2),host=task.page('p1'),student=task.page('p3');
+await host.cdp('Page.bringToFront');await host.cdp('Emulation.setDeviceMetricsOverride',{width:1366,height:900,deviceScaleFactor:1,mobile:false});await host.cdp('Emulation.setEmulatedMedia',{features:[{name:'prefers-color-scheme',value:'light'},{name:'prefers-reduced-motion',value:'reduce'}]});
+await host.fill('#timer-minutes','1');await host.click('#timer-form button');await host.waitForFunction(()=>document.querySelector('#timer-display').classList.contains('urgent'));
+await host.evaluate(()=>document.querySelector('#timer-display').scrollIntoView({block:'center'}));await settlePage(host);
+const audit=await host.evaluate(layoutAudit),measurement=await host.evaluate(()=>{const timer=document.querySelector('#timer-display'),small=timer.querySelector('small'),s=getComputedStyle(small);return {timer:timer.textContent,background:getComputedStyle(timer).backgroundColor,color:s.color,fontSize:s.fontSize,rect:small.getBoundingClientRect().toJSON()};});
+const capture=await host.cdp('Page.captureScreenshot',{format:'jpeg',quality:80,fromSurface:true});await writeFile(root+'verification/round19/iter-3/problem-urgent-light.jpg',Buffer.from(capture.data,'base64'));
+await host.click('#timer-stop');await Promise.all([host.waitForFunction(()=>document.querySelector('#timer-text').textContent==='대기'),student.waitForFunction(()=>document.querySelector('#timer-display').hidden)]);
+const path=root+'verification/round19/iter-3/active-state-probe.json',report=JSON.parse(await readFile(path,'utf8'));report.problemCapture={file:'problem-urgent-light.jpg',width:1366,height:900,theme:'light',role:'host',measurement,contrast:audit.contrast.filter(x=>x.text==='실습 타이머'),timerStopped:true};await writeFile(path,JSON.stringify(report,null,2));console.log(report.problemCapture);

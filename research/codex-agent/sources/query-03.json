@@ -1,0 +1,55 @@
+{
+  "query_id": "Q03",
+  "query": "AGENTS.md 업무 자동화",
+  "searched_at": "2026-10-31T15:19:54.185823+00:00",
+  "method": "yt-dlp ytsearch5 flat-playlist",
+  "returncode": 0,
+  "error": "",
+  "results": [
+    {
+      "id": "3Eou-uRhOGY",
+      "title": "ego lite, You Won't Need Any Other Automation | Complete User Guide [ego lite]",
+      "channel": "Aiden의 친절한 AI",
+      "duration": 702,
+      "view_count": 6153,
+      "url": "https://www.youtube.com/watch?v=3Eou-uRhOGY",
+      "description": "Are you spending more than half of your workday inside your browser these days?\n\nFrom checking emails and searching for ..."
+    },
+    {
+      "id": "hLNn4mDhR9c",
+      "title": "제발 카피하세요. | 클로드 AI 업무 자동화 3단계",
+      "channel": "그린코끼리 AI",
+      "duration": 681,
+      "view_count": 90040,
+      "url": "https://www.youtube.com/watch?v=hLNn4mDhR9c",
+      "description": "AI 좋은 거 이미 다들 알고 있습니다. 근데 막상 내 일에 어디다 어떻게 써야 할지 딱 막히는 분 많으시죠? 사실 저도 그랬어요."
+    },
+    {
+      "id": "fW7axMVPnQQ",
+      "title": "AI 에이전트, 어렵게 생각했는데 직접 만들어보니",
+      "channel": "생존AI",
+      "duration": 1413,
+      "view_count": 264782,
+      "url": "https://www.youtube.com/watch?v=fW7axMVPnQQ",
+      "description": "AI 에이전트, 어렵게 느껴지셨나요? 채팅창 비유로 초보자도 쉽게 이해할 수 있도록 설명합니다. 싱글·멀티 에이전트부터 서브 ..."
+    },
+    {
+      "id": "_qI7NjHwp5Q",
+      "title": "Gemini Spark Guide: Everything You Need to Know | How to Build an AI Employee That Works Around t...",
+      "channel": "홍아린 AI",
+      "duration": 695,
+      "view_count": 73380,
+      "url": "https://www.youtube.com/watch?v=_qI7NjHwp5Q",
+      "description": "I didn't write a single line of code. An AI employee creates a list of clients while I sleep. How to create an AI employee ..."
+    },
+    {
+      "id": "-qNPPDEEExQ",
+      "title": "The Ultimate Guide to ChatGPT Work: From Setup to Automation in One Video",
+      "channel": "Jay Choi | 인디해커 라이프",
+      "duration": 956,
+      "view_count": 145509,
+      "url": "https://www.youtube.com/watch?v=-qNPPDEEExQ",
+      "description": "Are you still using ChatGPT Work like a chat?\n\nAsking questions, getting answers, and copying and pasting. If you do that, you ..."
+    }
+  ]
+}

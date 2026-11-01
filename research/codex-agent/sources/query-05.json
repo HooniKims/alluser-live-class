@@ -1,0 +1,55 @@
+{
+  "query_id": "Q05",
+  "query": "Codex 교사",
+  "searched_at": "2026-10-31T15:19:55.539088+00:00",
+  "method": "yt-dlp ytsearch5 flat-playlist",
+  "returncode": 0,
+  "error": "",
+  "results": [
+    {
+      "id": "L2V5VbzX-kc",
+      "title": "PPT 만들기 이제 맡기세요 | 교사용 코덱스 활용법",
+      "channel": "주니쌤 TV",
+      "duration": 1111,
+      "view_count": 6418,
+      "url": "https://www.youtube.com/watch?v=L2V5VbzX-kc",
+      "description": "코덱스 설치부터 기본 사용법, 프로젝트 폴더 만들기, 권한 설정, 모델 선택, ImageGen 스킬 활용, 그리고 수업용 PPT 인포그래픽을 ..."
+    },
+    {
+      "id": "ZLj3RWheCdI",
+      "title": "선생님을 위한 코덱스 입문: 프로젝트부터 스킬과 자동화까지 [기본편]",
+      "channel": "주니쌤 TV",
+      "duration": 996,
+      "view_count": 2461,
+      "url": "https://www.youtube.com/watch?v=ZLj3RWheCdI",
+      "description": "코딩 도구처럼 보여서 어렵게 느껴지는 코덱스를 교사가 수업 준비와 학교 업무에 어떻게 활용하면 좋은지 한 번에 잡아주는 영상 ..."
+    },
+    {
+      "id": "8_5k1_8q3H4",
+      "title": "[5분요약본] 코덱스로 평생 공짜 영어 과외 선생님 만들기",
+      "channel": "프롬프트 시네마",
+      "duration": 344,
+      "view_count": 268,
+      "url": "https://www.youtube.com/watch?v=8_5k1_8q3H4",
+      "description": "40분 걸린 과정을 5분으로 줄인 요약본입니다. 기획을 어떻게 말로 시켰는지, 프롬프트를 어떻게 넣었는지, 그리고 실제 테스트만 담았 ..."
+    },
+    {
+      "id": "p4QV5ebJDlA",
+      "title": "AI 좀 쓰는 사람이 코덱스 알려드림 | Codex 왕초보 가이드 2026",
+      "channel": "윤자동",
+      "duration": 2238,
+      "view_count": 32701,
+      "url": "https://www.youtube.com/watch?v=p4QV5ebJDlA",
+      "description": "1강 활용사례 모음집(무료) + 2강 실습자료(무료) 받는 방법: 실습 자료 및 활용사례 모음집 받는 방법: ..."
+    },
+    {
+      "id": "hxOgDgcDXAc",
+      "title": "강사님들을 위한 chatGPT 노하우 공유하기 (work 사용법 포함) -강릉 codex 연구회-",
+      "channel": "여기클릭",
+      "duration": 1947,
+      "view_count": 294,
+      "url": "https://www.youtube.com/watch?v=hxOgDgcDXAc",
+      "description": "chatgpt #sw미래채움 https://yoon2566.notion.site/chatGPT-3b4e8db53f9b8071849ae7a7f42bddb9."
+    }
+  ]
+}

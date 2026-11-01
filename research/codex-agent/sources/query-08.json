@@ -1,0 +1,55 @@
+{
+  "query_id": "Q08",
+  "query": "Codex skills document automation",
+  "searched_at": "2026-10-31T15:19:56.867751+00:00",
+  "method": "yt-dlp ytsearch5 flat-playlist",
+  "returncode": 0,
+  "error": "",
+  "results": [
+    {
+      "id": "Q3L-5KXX2SE",
+      "title": "Building a Codex Skill for Box: Adding Context, Guardrails, and Workflows",
+      "channel": "Box",
+      "duration": 351,
+      "view_count": 38686,
+      "url": "https://www.youtube.com/watch?v=Q3L-5KXX2SE",
+      "description": "OpenAI Codex can generate code, but without the right context it often guesses—especially when working with real APIs and ..."
+    },
+    {
+      "id": "d3Ydt6LyGeY",
+      "title": "Codex Skills Tutorial: Stop Repeating Prompts use BEST SKILLS.md",
+      "channel": "proflead",
+      "duration": 484,
+      "view_count": 29210,
+      "url": "https://www.youtube.com/watch?v=d3Ydt6LyGeY",
+      "description": "Codex Skills are one of the most powerful and underrated features in OpenAI Codex. Instead of repeating prompts, skills let you ..."
+    },
+    {
+      "id": "xHnlzAPD9QI",
+      "title": "Automate tasks with the Codex app",
+      "channel": "OpenAI",
+      "duration": 276,
+      "view_count": 133754,
+      "url": "https://www.youtube.com/watch?v=xHnlzAPD9QI",
+      "description": "Andrew from the Codex engineering team shows how he uses automations in the Codex app to take care of the least fun parts of ..."
+    },
+    {
+      "id": "7f4n6h1gzdA",
+      "title": "Codex: Record & Replay in 9 Minutes",
+      "channel": "Developers Digest",
+      "duration": 550,
+      "view_count": 17231,
+      "url": "https://www.youtube.com/watch?v=7f4n6h1gzdA",
+      "description": "OpenAI Codex 'Record & Replay': Turn Screen Recordings Into Reusable Automation Skills The script explains a new OpenAI ..."
+    },
+    {
+      "id": "bWTcFpdsRMA",
+      "title": "Automate Finance Ops with Codex 5.3 - Skills and Automation Deep Dive",
+      "channel": "AIAgent Art",
+      "duration": 480,
+      "view_count": 355,
+      "url": "https://www.youtube.com/watch?v=bWTcFpdsRMA",
+      "description": "In this video, we break down the skills and automation templates available in the Codex 5.3 beta app and how they can transform ..."
+    }
+  ]
+}

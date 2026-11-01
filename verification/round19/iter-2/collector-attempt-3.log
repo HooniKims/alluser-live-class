@@ -1,0 +1,115 @@
+npm warn Unknown env config "store-dir". This will stop working in the next major version of npm. See `npm help npmrc` for supported config options.
+npm warn Unknown user config "store-dir". This will stop working in the next major version of npm. See `npm help npmrc` for supported config options.
+
+> alluser-live-class@1.0.0 test:ui
+> node tests/ego/run.mjs --space 2 --iter 2
+
+Error: 1 UI checks failed; inspect /Volumes/exDisk/AI-Work/261024_에이전트강의/live-class/verification/round19/iter-2/manifest.json
+    at run (file:///Volumes/exDisk/AI-Work/261024_%E1%84%8B%E1%85%A6%E1%84%8B%E1%85%B5%E1%84%8C%E1%85%A5%E1%86%AB%E1%84%90%E1%85%B3%E1%84%80%E1%85%A1%E1%86%BC%E1%84%8B%E1%85%B4/live-class/tests/ego/suite.mjs:198:34)
+    at async file:///Volumes/exDisk/AI-Work/261024_%E1%84%8B%E1%85%A6%E1%84%8B%E1%85%B5%E1%84%8C%E1%85%A5%E1%86%AB%E1%84%90%E1%85%B3%E1%84%80%E1%85%A1%E1%86%BC%E1%84%8B%E1%85%B4/live-class/verification/round19/iter-2/run-2026-10-31T16-21-17.373Z.mjs:2:1
+[ego-browser:notice] Ego Lite update is available (current 0.6.1.13). Finish the current browser task, then ask the user before running `ego-browser upgrade`; re-read the ego-browser Skill afterward.
+{ space: 2, host: 'p1', student: 'p3', iteration: 2 }
+[p1 "올유저 라이브 클래스" | space "NEXT-TASK-19"(2): 3 managed, 0 untracked — p1* "올유저 라이브 클래스", p2 "올유저 라이브 클래스", p3 "올유저 라이브 클래스"]
+root
+  container
+    container
+      anchor [ref=33, url=http://127.0.0.1:8787/]
+        text "올유저"
+        text "라이브 클래스"
+      anchor [ref=34, url=http://127.0.0.1:8787/]
+        text "참가자로 입장 ↗"
+    container
+      paragraph
+        text "강사 화면"
+      heading
+        text "함께할 수업을"
+        text "열어 볼까요."
+      paragraph
+        text "수업을 만들고 코드를 나눠 주세요."
+      container
+        text "강사 로그인됨"
+        heading
+          text "오늘의 수업"
+        button [ref=35]
+          text "새 수업 만들기"
+          text "＋"
+        text "또는 이어서 진행"
+        form
+          text "기존 수업 코드"
+          container
+            textbox [ref=36, loc=css:input[placeholder="ABC234"]]
+              text "ABC234"
+            button [ref=37]
+              text "이어 하기"
+        button [ref=38]
+          text "로그아웃"
+        alert
+      paragraph
+        text "수업은 생성 후 최대 24시간 동안 이어갈 수 있어요."
+  anchor [ref=39]
+    image
+
+[p3 "올유저 라이브 클래스" | space "NEXT-TASK-19"(2): 3 managed, 0 untracked — p1 "올유저 라이브 클래스", p2 "올유저 라이브 클래스", p3* "올유저 라이브 클래스"]
+root
+  container
+    container
+      anchor [ref=38, loc=href:/, url=http://127.0.0.1:8787/]
+        text "올유저"
+        text "라이브 클래스"
+      text "수업 화면을 함께 봐요"
+    container
+      container
+        paragraph
+          text "올유저 라이브 클래스"
+        heading
+          text "같이 보고"
+          text "내 속도로"
+          text "배워요."
+        paragraph
+          text "강사와 같은 슬라이드를 봐요."
+          text "필요하면 이전 장을 다시 볼 수 있어요."
+        container
+          container
+            text "01"
+            text "코드 입력"
+          container
+            text "02"
+            text "이름 적기"
+          container
+            text "03"
+            text "함께 시작"
+      container
+        container
+          text "수업 참여"
+          text "준비되셨나요?"
+        heading
+          text "반가워요."
+        paragraph
+          text "강사에게 받은 수업 코드로 들어오세요."
+        form
+          text "수업 코드"
+          textbox [ref=39, loc=css:input[name="code"]]
+            text "ABC234"
+          paragraph
+            text "영문과 숫자 6자리 · 0, O, 1, I 제외"
+          text "이름 또는 별명"
+          textbox [ref=40, loc=css:input[name="name"]]
+            text "예: 김선생"
+          paragraph
+            text "강사가 알아볼 수 있는 이름으로 적어 주세요."
+          alert
+          button [ref=41]
+            text "수업 들어가기"
+            text "↗"
+        container
+          text "ⓘ"
+          paragraph
+            text "이름 외의 개인정보는 입력하지 않아요."
+            text "수업 기록은 종료 후 또는 24시간 뒤 정리돼요."
+  anchor [ref=42]
+    image
+
+[error] UI verification interrupted: page.evaluate timed out after 15000ms while waiting for page JavaScript. The Page is responsive, but the evaluation is still pending and may produce late side effects. Reload or close the Page when that would be unsafe.
+{ layoutCases: 33, practicePanelCases: 48, cursorCases: 0, checks: 6, failures: 1 }
+
+ego's nodejs process exited with code 1.

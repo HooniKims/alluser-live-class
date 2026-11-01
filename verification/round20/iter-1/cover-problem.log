@@ -1,0 +1,2 @@
+[ego-browser:notice] Ego Lite update is available (current 0.6.1.13). Finish the current browser task, then ask the user before running `ego-browser upgrade`; re-read the ego-browser Skill afterward.
+{ width: 1920, height: 1080, presenting: true, button: { left: 1803.6875, top: 99.390625, right: 1879, bottom: 129.390625 }, hit: '<span id="slide-counter" class="slide-counter">01 / 37</span>', clickable: false }

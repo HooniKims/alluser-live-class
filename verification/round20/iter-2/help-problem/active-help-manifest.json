@@ -1,0 +1,1562 @@
+{
+  "started": "2026-10-31T19:25:04.943Z",
+  "space": 4,
+  "checks": [
+    {
+      "name": "fresh synthetic class has one participant",
+      "ok": true,
+      "code": "RSJHRZ"
+    },
+    {
+      "name": "real help submission reaches host and participant",
+      "ok": true
+    },
+    {
+      "name": "requested mobile help state is painted",
+      "ok": true,
+      "theme": "light",
+      "active": true
+    },
+    {
+      "name": "mobile active-help layout and typography",
+      "ok": false,
+      "theme": "light",
+      "defects": 5
+    },
+    {
+      "name": "mobile active-help scroll content remains reachable",
+      "ok": true,
+      "theme": "light"
+    },
+    {
+      "name": "requested mobile help state is painted",
+      "ok": true,
+      "theme": "dark",
+      "active": true
+    },
+    {
+      "name": "mobile active-help layout and typography",
+      "ok": false,
+      "theme": "dark",
+      "defects": 5
+    },
+    {
+      "name": "mobile active-help scroll content remains reachable",
+      "ok": true,
+      "theme": "dark"
+    },
+    {
+      "name": "only probe-created class was closed",
+      "ok": true,
+      "code": "RSJHRZ"
+    }
+  ],
+  "failures": [
+    {
+      "name": "mobile active-help layout and typography",
+      "theme": "light",
+      "defects": 5
+    },
+    {
+      "name": "mobile active-help layout and typography",
+      "theme": "dark",
+      "defects": 5
+    }
+  ],
+  "states": [
+    {
+      "kind": "help",
+      "role": "student",
+      "width": 390,
+      "height": 844,
+      "theme": "light",
+      "slide": 1,
+      "stability": {
+        "fonts": "loaded",
+        "pendingImages": [],
+        "geometry": {
+          "samples": 3,
+          "matches": 2,
+          "dockReady": true,
+          "demoReady": true,
+          "animationsReady": true,
+          "activeFiniteAnimations": [],
+          "demos": [],
+          "dockHeight": 287.75,
+          "cssDock": 287.75,
+          "elapsed": 66.69999998807907
+        },
+        "renderedDemoFrame": false,
+        "renderedFrames": 1
+      },
+      "geometry": {
+        "viewport": {
+          "width": 390,
+          "height": 844
+        },
+        "theme": "light",
+        "explicitTheme": null,
+        "motion": "reduce",
+        "slide": "01 / 37",
+        "helpPressed": "true",
+        "elements": [
+          {
+            "selector": ".participant-dock",
+            "text": "← 이전다음 →● 따라가는 중이 장을 다 봤으면 완료를 눌러 주세요.✅ 완료🙋 도움 필요강사에게 도움 요청을 보냈어요요청 취소실습 타이머대기어디에서 막혔나요?자료실행파일스킬×",
+            "hidden": false,
+            "visible": true,
+            "bounds": {
+              "left": 0,
+              "top": 556.25,
+              "right": 390,
+              "bottom": 844,
+              "width": 390,
+              "height": 287.75
+            },
+            "clientWidth": 390,
+            "scrollWidth": 390,
+            "nativeAncestors": [],
+            "style": {
+              "display": "flex",
+              "visibility": "visible",
+              "opacity": "1",
+              "flex": "0 1 auto",
+              "flexWrap": "wrap",
+              "gap": "7px",
+              "minWidth": "0px",
+              "fontSize": "16px",
+              "lineHeight": "25.6px",
+              "wordBreak": "keep-all",
+              "overflowWrap": "anywhere"
+            }
+          },
+          {
+            "selector": ".checkin-group",
+            "text": "이 장을 다 봤으면 완료를 눌러 주세요.✅ 완료🙋 도움 필요강사에게 도움 요청을 보냈어요요청 취소",
+            "hidden": false,
+            "visible": true,
+            "bounds": {
+              "left": 8,
+              "top": 608.25,
+              "right": 382,
+              "bottom": 837,
+              "width": 374,
+              "height": 228.75
+            },
+            "clientWidth": 374,
+            "scrollWidth": 374,
+            "nativeAncestors": [],
+            "style": {
+              "display": "flex",
+              "visibility": "visible",
+              "opacity": "1",
+              "flex": "1 1 100%",
+              "flexWrap": "nowrap",
+              "gap": "7px",
+              "minWidth": "0px",
+              "fontSize": "16px",
+              "lineHeight": "25.6px",
+              "wordBreak": "keep-all",
+              "overflowWrap": "anywhere"
+            }
+          },
+          {
+            "selector": "#completion-hint",
+            "text": "이 장을 다 봤으면 완료를 눌러 주세요.",
+            "hidden": false,
+            "visible": true,
+            "bounds": {
+              "left": 8,
+              "top": 608.25,
+              "right": 17.6875,
+              "bottom": 837,
+              "width": 9.6875,
+              "height": 228.75
+            },
+            "clientWidth": 10,
+            "scrollWidth": 10,
+            "nativeAncestors": [],
+            "style": {
+              "display": "block",
+              "visibility": "visible",
+              "opacity": "1",
+              "flex": "1 1 0%",
+              "flexWrap": "nowrap",
+              "gap": "normal",
+              "minWidth": "auto",
+              "fontSize": "11px",
+              "lineHeight": "14.3px",
+              "wordBreak": "keep-all",
+              "overflowWrap": "anywhere"
+            },
+            "textRects": [
+              {
+                "left": 8,
+                "top": 608.25,
+                "right": 17.6875,
+                "bottom": 621.25,
+                "width": 9.6875,
+                "height": 13
+              },
+              {
+                "left": 8,
+                "top": 622.546875,
+                "right": 17.6875,
+                "bottom": 635.546875,
+                "width": 9.6875,
+                "height": 13
+              },
+              {
+                "left": 8,
+                "top": 636.84375,
+                "right": 17.6875,
+                "bottom": 649.84375,
+                "width": 9.6875,
+                "height": 13
+              },
+              {
+                "left": 8,
+                "top": 651.140625,
+                "right": 17.6875,
+                "bottom": 664.140625,
+                "width": 9.6875,
+                "height": 13
+              },
+              {
+                "left": 8,
+                "top": 665.4375,
+                "right": 17.6875,
+                "bottom": 678.4375,
+                "width": 9.6875,
+                "height": 13
+              },
+              {
+                "left": 8,
+                "top": 679.734375,
+                "right": 17.6875,
+                "bottom": 692.734375,
+                "width": 9.6875,
+                "height": 13
+              },
+              {
+                "left": 8,
+                "top": 694.03125,
+                "right": 17.6875,
+                "bottom": 707.03125,
+                "width": 9.6875,
+                "height": 13
+              },
+              {
+                "left": 8,
+                "top": 708.328125,
+                "right": 17.6875,
+                "bottom": 721.328125,
+                "width": 9.6875,
+                "height": 13
+              },
+              {
+                "left": 8,
+                "top": 722.625,
+                "right": 17.6875,
+                "bottom": 735.625,
+                "width": 9.6875,
+                "height": 13
+              },
+              {
+                "left": 8,
+                "top": 736.921875,
+                "right": 17.6875,
+                "bottom": 749.921875,
+                "width": 9.6875,
+                "height": 13
+              },
+              {
+                "left": 8,
+                "top": 751.21875,
+                "right": 17.6875,
+                "bottom": 764.21875,
+                "width": 9.6875,
+                "height": 13
+              },
+              {
+                "left": 8,
+                "top": 765.515625,
+                "right": 17.6875,
+                "bottom": 778.515625,
+                "width": 9.6875,
+                "height": 13
+              },
+              {
+                "left": 8,
+                "top": 779.8125,
+                "right": 17.6875,
+                "bottom": 792.8125,
+                "width": 9.6875,
+                "height": 13
+              },
+              {
+                "left": 8,
+                "top": 794.109375,
+                "right": 17.6875,
+                "bottom": 807.109375,
+                "width": 9.6875,
+                "height": 13
+              },
+              {
+                "left": 8,
+                "top": 808.40625,
+                "right": 17.6875,
+                "bottom": 821.40625,
+                "width": 9.6875,
+                "height": 13
+              },
+              {
+                "left": 8,
+                "top": 822.703125,
+                "right": 10.625,
+                "bottom": 835.703125,
+                "width": 2.625,
+                "height": 13
+              }
+            ]
+          },
+          {
+            "selector": ".checkin-actions",
+            "text": "✅ 완료🙋 도움 필요",
+            "hidden": false,
+            "visible": true,
+            "bounds": {
+              "left": 24.6875,
+              "top": 702.625,
+              "right": 193.875,
+              "bottom": 742.625,
+              "width": 169.1875,
+              "height": 40
+            },
+            "clientWidth": 169,
+            "scrollWidth": 169,
+            "nativeAncestors": [],
+            "style": {
+              "display": "flex",
+              "visibility": "visible",
+              "opacity": "1",
+              "flex": "0 0 auto",
+              "flexWrap": "nowrap",
+              "gap": "6px",
+              "minWidth": "auto",
+              "fontSize": "16px",
+              "lineHeight": "25.6px",
+              "wordBreak": "keep-all",
+              "overflowWrap": "anywhere"
+            }
+          },
+          {
+            "selector": "#check-done",
+            "text": "✅ 완료",
+            "hidden": false,
+            "visible": true,
+            "bounds": {
+              "left": 24.6875,
+              "top": 702.625,
+              "right": 92.421875,
+              "bottom": 742.625,
+              "width": 67.734375,
+              "height": 40
+            },
+            "clientWidth": 66,
+            "scrollWidth": 66,
+            "nativeAncestors": [],
+            "style": {
+              "display": "flex",
+              "visibility": "visible",
+              "opacity": "1",
+              "flex": "1 1 0%",
+              "flexWrap": "nowrap",
+              "gap": "10px",
+              "minWidth": "auto",
+              "fontSize": "14px",
+              "lineHeight": "22.4px",
+              "wordBreak": "keep-all",
+              "overflowWrap": "anywhere"
+            }
+          },
+          {
+            "selector": "#check-help",
+            "text": "🙋 도움 필요",
+            "hidden": false,
+            "visible": true,
+            "bounds": {
+              "left": 98.421875,
+              "top": 702.625,
+              "right": 193.875,
+              "bottom": 742.625,
+              "width": 95.453125,
+              "height": 40
+            },
+            "clientWidth": 93,
+            "scrollWidth": 93,
+            "nativeAncestors": [],
+            "style": {
+              "display": "flex",
+              "visibility": "visible",
+              "opacity": "1",
+              "flex": "1 1 0%",
+              "flexWrap": "nowrap",
+              "gap": "10px",
+              "minWidth": "auto",
+              "fontSize": "14px",
+              "lineHeight": "22.4px",
+              "wordBreak": "keep-all",
+              "overflowWrap": "anywhere"
+            }
+          },
+          {
+            "selector": "#help-sent",
+            "text": "강사에게 도움 요청을 보냈어요요청 취소",
+            "hidden": false,
+            "visible": true,
+            "bounds": {
+              "left": 200.875,
+              "top": 703.234375,
+              "right": 382,
+              "bottom": 748.015625,
+              "width": 181.125,
+              "height": 44.78125
+            },
+            "clientWidth": 181,
+            "scrollWidth": 181,
+            "nativeAncestors": [],
+            "style": {
+              "display": "flex",
+              "visibility": "visible",
+              "opacity": "1",
+              "flex": "0 1 auto",
+              "flexWrap": "nowrap",
+              "gap": "8px",
+              "minWidth": "auto",
+              "fontSize": "14px",
+              "lineHeight": "22.4px",
+              "wordBreak": "keep-all",
+              "overflowWrap": "anywhere"
+            }
+          },
+          {
+            "selector": "#help-sent > span",
+            "text": "강사에게 도움 요청을 보냈어요",
+            "hidden": false,
+            "visible": true,
+            "bounds": {
+              "left": 200.875,
+              "top": 703.234375,
+              "right": 303.625,
+              "bottom": 748.015625,
+              "width": 102.75,
+              "height": 44.78125
+            },
+            "clientWidth": 103,
+            "scrollWidth": 103,
+            "nativeAncestors": [],
+            "style": {
+              "display": "block",
+              "visibility": "visible",
+              "opacity": "1",
+              "flex": "0 1 auto",
+              "flexWrap": "nowrap",
+              "gap": "normal",
+              "minWidth": "auto",
+              "fontSize": "14px",
+              "lineHeight": "22.4px",
+              "wordBreak": "keep-all",
+              "overflowWrap": "anywhere"
+            }
+          },
+          {
+            "selector": "#withdraw-help",
+            "text": "요청 취소",
+            "hidden": false,
+            "visible": true,
+            "bounds": {
+              "left": 311.625,
+              "top": 710.421875,
+              "right": 382,
+              "bottom": 740.8125,
+              "width": 70.375,
+              "height": 30.390625
+            },
+            "clientWidth": 68,
+            "scrollWidth": 68,
+            "nativeAncestors": [],
+            "style": {
+              "display": "flex",
+              "visibility": "visible",
+              "opacity": "1",
+              "flex": "0 1 auto",
+              "flexWrap": "nowrap",
+              "gap": "10px",
+              "minWidth": "auto",
+              "fontSize": "14px",
+              "lineHeight": "22.4px",
+              "wordBreak": "keep-all",
+              "overflowWrap": "anywhere"
+            }
+          },
+          {
+            "selector": "#help-reasons",
+            "text": "어디에서 막혔나요?자료실행파일스킬×",
+            "hidden": true,
+            "visible": false,
+            "bounds": {
+              "left": 0,
+              "top": 0,
+              "right": 0,
+              "bottom": 0,
+              "width": 0,
+              "height": 0
+            },
+            "clientWidth": 0,
+            "scrollWidth": 0,
+            "nativeAncestors": [
+              {
+                "element": "div#help-reasons.help-reasons",
+                "hidden": true,
+                "open": null,
+                "popover": null
+              }
+            ],
+            "style": {
+              "display": "none",
+              "visibility": "visible",
+              "opacity": "1",
+              "flex": "0 1 auto",
+              "flexWrap": "wrap",
+              "gap": "6px",
+              "minWidth": "0px",
+              "fontSize": "16px",
+              "lineHeight": "25.6px",
+              "wordBreak": "keep-all",
+              "overflowWrap": "anywhere"
+            }
+          },
+          {
+            "selector": "#end-dialog",
+            "text": "수업을 마칠까요?수업을 마치고 기록을 정리해요.계속 진행수업 종료하기",
+            "hidden": false,
+            "visible": false,
+            "bounds": {
+              "left": 0,
+              "top": 0,
+              "right": 0,
+              "bottom": 0,
+              "width": 0,
+              "height": 0
+            },
+            "clientWidth": 0,
+            "scrollWidth": 0,
+            "nativeAncestors": [
+              {
+                "element": "dialog#end-dialog",
+                "hidden": false,
+                "open": false,
+                "popover": null
+              }
+            ],
+            "style": {
+              "display": "none",
+              "visibility": "visible",
+              "opacity": "1",
+              "flex": "0 1 auto",
+              "flexWrap": "nowrap",
+              "gap": "normal",
+              "minWidth": "0px",
+              "fontSize": "16px",
+              "lineHeight": "25.6px",
+              "wordBreak": "keep-all",
+              "overflowWrap": "anywhere"
+            }
+          }
+        ]
+      },
+      "layout": {
+        "failures": [],
+        "clipped": [],
+        "contrast": [],
+        "imageErrors": [],
+        "occluded": [],
+        "pseudoTextNodes": 0,
+        "textNodes": 29,
+        "title": "ChatGPT 앱의 Codex로 내 업무 에이전트 만들기",
+        "scrollable": true,
+        "practiceCards": 0
+      },
+      "typography": {
+        "failures": [
+          {
+            "kind": "token-split-across-lines",
+            "token": "장을",
+            "element": "p#completion-hint",
+            "pseudo": false,
+            "lineCount": 2,
+            "textNodeParts": 1,
+            "writingMode": "horizontal-tb",
+            "inlineDirection": "ltr",
+            "lines": [
+              {
+                "bounds": {
+                  "left": 8,
+                  "top": 622.55,
+                  "right": 17.69,
+                  "bottom": 635.55,
+                  "width": 9.69,
+                  "height": 13
+                }
+              },
+              {
+                "bounds": {
+                  "left": 8,
+                  "top": 636.84,
+                  "right": 17.69,
+                  "bottom": 649.84,
+                  "width": 9.69,
+                  "height": 13
+                }
+              }
+            ]
+          },
+          {
+            "kind": "token-split-across-lines",
+            "token": "봤으면",
+            "element": "p#completion-hint",
+            "pseudo": false,
+            "lineCount": 3,
+            "textNodeParts": 1,
+            "writingMode": "horizontal-tb",
+            "inlineDirection": "ltr",
+            "lines": [
+              {
+                "bounds": {
+                  "left": 8,
+                  "top": 665.44,
+                  "right": 17.69,
+                  "bottom": 678.44,
+                  "width": 9.69,
+                  "height": 13
+                }
+              },
+              {
+                "bounds": {
+                  "left": 8,
+                  "top": 679.73,
+                  "right": 17.69,
+                  "bottom": 692.73,
+                  "width": 9.69,
+                  "height": 13
+                }
+              },
+              {
+                "bounds": {
+                  "left": 8,
+                  "top": 694.03,
+                  "right": 17.69,
+                  "bottom": 707.03,
+                  "width": 9.69,
+                  "height": 13
+                }
+              }
+            ]
+          },
+          {
+            "kind": "token-split-across-lines",
+            "token": "완료를",
+            "element": "p#completion-hint",
+            "pseudo": false,
+            "lineCount": 3,
+            "textNodeParts": 1,
+            "writingMode": "horizontal-tb",
+            "inlineDirection": "ltr",
+            "lines": [
+              {
+                "bounds": {
+                  "left": 8,
+                  "top": 708.33,
+                  "right": 17.69,
+                  "bottom": 721.33,
+                  "width": 9.69,
+                  "height": 13
+                }
+              },
+              {
+                "bounds": {
+                  "left": 8,
+                  "top": 722.63,
+                  "right": 17.69,
+                  "bottom": 735.63,
+                  "width": 9.69,
+                  "height": 13
+                }
+              },
+              {
+                "bounds": {
+                  "left": 8,
+                  "top": 736.92,
+                  "right": 17.69,
+                  "bottom": 749.92,
+                  "width": 9.69,
+                  "height": 13
+                }
+              }
+            ]
+          },
+          {
+            "kind": "token-split-across-lines",
+            "token": "눌러",
+            "element": "p#completion-hint",
+            "pseudo": false,
+            "lineCount": 2,
+            "textNodeParts": 1,
+            "writingMode": "horizontal-tb",
+            "inlineDirection": "ltr",
+            "lines": [
+              {
+                "bounds": {
+                  "left": 8,
+                  "top": 751.22,
+                  "right": 17.69,
+                  "bottom": 764.22,
+                  "width": 9.69,
+                  "height": 13
+                }
+              },
+              {
+                "bounds": {
+                  "left": 8,
+                  "top": 765.52,
+                  "right": 17.69,
+                  "bottom": 778.52,
+                  "width": 9.69,
+                  "height": 13
+                }
+              }
+            ]
+          },
+          {
+            "kind": "token-split-across-lines",
+            "token": "주세요",
+            "element": "p#completion-hint",
+            "pseudo": false,
+            "lineCount": 3,
+            "textNodeParts": 1,
+            "writingMode": "horizontal-tb",
+            "inlineDirection": "ltr",
+            "lines": [
+              {
+                "bounds": {
+                  "left": 8,
+                  "top": 779.81,
+                  "right": 17.69,
+                  "bottom": 792.81,
+                  "width": 9.69,
+                  "height": 13
+                }
+              },
+              {
+                "bounds": {
+                  "left": 8,
+                  "top": 794.11,
+                  "right": 17.69,
+                  "bottom": 807.11,
+                  "width": 9.69,
+                  "height": 13
+                }
+              },
+              {
+                "bounds": {
+                  "left": 8,
+                  "top": 808.41,
+                  "right": 17.69,
+                  "bottom": 821.41,
+                  "width": 9.69,
+                  "height": 13
+                }
+              }
+            ]
+          }
+        ],
+        "tokensMeasured": 56,
+        "pseudoTokens": 0,
+        "flowRuns": 28,
+        "textNodes": 37,
+        "candidateTokens": 5
+      },
+      "scrolls": [
+        {
+          "element": "slide-scroll",
+          "axis": "y",
+          "overflow": "auto",
+          "max": 288,
+          "end": 288,
+          "start": 0,
+          "reachable": true
+        }
+      ]
+    },
+    {
+      "kind": "help",
+      "role": "student",
+      "width": 390,
+      "height": 844,
+      "theme": "dark",
+      "slide": 1,
+      "stability": {
+        "fonts": "loaded",
+        "pendingImages": [],
+        "geometry": {
+          "samples": 3,
+          "matches": 2,
+          "dockReady": true,
+          "demoReady": true,
+          "animationsReady": true,
+          "activeFiniteAnimations": [],
+          "demos": [],
+          "dockHeight": 287.75,
+          "cssDock": 287.75,
+          "elapsed": 70.09999999403954
+        },
+        "renderedDemoFrame": false,
+        "renderedFrames": 1
+      },
+      "geometry": {
+        "viewport": {
+          "width": 390,
+          "height": 844
+        },
+        "theme": "dark",
+        "explicitTheme": null,
+        "motion": "reduce",
+        "slide": "01 / 37",
+        "helpPressed": "true",
+        "elements": [
+          {
+            "selector": ".participant-dock",
+            "text": "← 이전다음 →● 따라가는 중이 장을 다 봤으면 완료를 눌러 주세요.✅ 완료🙋 도움 필요강사에게 도움 요청을 보냈어요요청 취소실습 타이머대기어디에서 막혔나요?자료실행파일스킬×",
+            "hidden": false,
+            "visible": true,
+            "bounds": {
+              "left": 0,
+              "top": 556.25,
+              "right": 390,
+              "bottom": 844,
+              "width": 390,
+              "height": 287.75
+            },
+            "clientWidth": 390,
+            "scrollWidth": 390,
+            "nativeAncestors": [],
+            "style": {
+              "display": "flex",
+              "visibility": "visible",
+              "opacity": "1",
+              "flex": "0 1 auto",
+              "flexWrap": "wrap",
+              "gap": "7px",
+              "minWidth": "0px",
+              "fontSize": "16px",
+              "lineHeight": "25.6px",
+              "wordBreak": "keep-all",
+              "overflowWrap": "anywhere"
+            }
+          },
+          {
+            "selector": ".checkin-group",
+            "text": "이 장을 다 봤으면 완료를 눌러 주세요.✅ 완료🙋 도움 필요강사에게 도움 요청을 보냈어요요청 취소",
+            "hidden": false,
+            "visible": true,
+            "bounds": {
+              "left": 8,
+              "top": 608.25,
+              "right": 382,
+              "bottom": 837,
+              "width": 374,
+              "height": 228.75
+            },
+            "clientWidth": 374,
+            "scrollWidth": 374,
+            "nativeAncestors": [],
+            "style": {
+              "display": "flex",
+              "visibility": "visible",
+              "opacity": "1",
+              "flex": "1 1 100%",
+              "flexWrap": "nowrap",
+              "gap": "7px",
+              "minWidth": "0px",
+              "fontSize": "16px",
+              "lineHeight": "25.6px",
+              "wordBreak": "keep-all",
+              "overflowWrap": "anywhere"
+            }
+          },
+          {
+            "selector": "#completion-hint",
+            "text": "이 장을 다 봤으면 완료를 눌러 주세요.",
+            "hidden": false,
+            "visible": true,
+            "bounds": {
+              "left": 8,
+              "top": 608.25,
+              "right": 17.6875,
+              "bottom": 837,
+              "width": 9.6875,
+              "height": 228.75
+            },
+            "clientWidth": 10,
+            "scrollWidth": 10,
+            "nativeAncestors": [],
+            "style": {
+              "display": "block",
+              "visibility": "visible",
+              "opacity": "1",
+              "flex": "1 1 0%",
+              "flexWrap": "nowrap",
+              "gap": "normal",
+              "minWidth": "auto",
+              "fontSize": "11px",
+              "lineHeight": "14.3px",
+              "wordBreak": "keep-all",
+              "overflowWrap": "anywhere"
+            },
+            "textRects": [
+              {
+                "left": 8,
+                "top": 608.25,
+                "right": 17.6875,
+                "bottom": 621.25,
+                "width": 9.6875,
+                "height": 13
+              },
+              {
+                "left": 8,
+                "top": 622.546875,
+                "right": 17.6875,
+                "bottom": 635.546875,
+                "width": 9.6875,
+                "height": 13
+              },
+              {
+                "left": 8,
+                "top": 636.84375,
+                "right": 17.6875,
+                "bottom": 649.84375,
+                "width": 9.6875,
+                "height": 13
+              },
+              {
+                "left": 8,
+                "top": 651.140625,
+                "right": 17.6875,
+                "bottom": 664.140625,
+                "width": 9.6875,
+                "height": 13
+              },
+              {
+                "left": 8,
+                "top": 665.4375,
+                "right": 17.6875,
+                "bottom": 678.4375,
+                "width": 9.6875,
+                "height": 13
+              },
+              {
+                "left": 8,
+                "top": 679.734375,
+                "right": 17.6875,
+                "bottom": 692.734375,
+                "width": 9.6875,
+                "height": 13
+              },
+              {
+                "left": 8,
+                "top": 694.03125,
+                "right": 17.6875,
+                "bottom": 707.03125,
+                "width": 9.6875,
+                "height": 13
+              },
+              {
+                "left": 8,
+                "top": 708.328125,
+                "right": 17.6875,
+                "bottom": 721.328125,
+                "width": 9.6875,
+                "height": 13
+              },
+              {
+                "left": 8,
+                "top": 722.625,
+                "right": 17.6875,
+                "bottom": 735.625,
+                "width": 9.6875,
+                "height": 13
+              },
+              {
+                "left": 8,
+                "top": 736.921875,
+                "right": 17.6875,
+                "bottom": 749.921875,
+                "width": 9.6875,
+                "height": 13
+              },
+              {
+                "left": 8,
+                "top": 751.21875,
+                "right": 17.6875,
+                "bottom": 764.21875,
+                "width": 9.6875,
+                "height": 13
+              },
+              {
+                "left": 8,
+                "top": 765.515625,
+                "right": 17.6875,
+                "bottom": 778.515625,
+                "width": 9.6875,
+                "height": 13
+              },
+              {
+                "left": 8,
+                "top": 779.8125,
+                "right": 17.6875,
+                "bottom": 792.8125,
+                "width": 9.6875,
+                "height": 13
+              },
+              {
+                "left": 8,
+                "top": 794.109375,
+                "right": 17.6875,
+                "bottom": 807.109375,
+                "width": 9.6875,
+                "height": 13
+              },
+              {
+                "left": 8,
+                "top": 808.40625,
+                "right": 17.6875,
+                "bottom": 821.40625,
+                "width": 9.6875,
+                "height": 13
+              },
+              {
+                "left": 8,
+                "top": 822.703125,
+                "right": 10.625,
+                "bottom": 835.703125,
+                "width": 2.625,
+                "height": 13
+              }
+            ]
+          },
+          {
+            "selector": ".checkin-actions",
+            "text": "✅ 완료🙋 도움 필요",
+            "hidden": false,
+            "visible": true,
+            "bounds": {
+              "left": 24.6875,
+              "top": 702.625,
+              "right": 193.875,
+              "bottom": 742.625,
+              "width": 169.1875,
+              "height": 40
+            },
+            "clientWidth": 169,
+            "scrollWidth": 169,
+            "nativeAncestors": [],
+            "style": {
+              "display": "flex",
+              "visibility": "visible",
+              "opacity": "1",
+              "flex": "0 0 auto",
+              "flexWrap": "nowrap",
+              "gap": "6px",
+              "minWidth": "auto",
+              "fontSize": "16px",
+              "lineHeight": "25.6px",
+              "wordBreak": "keep-all",
+              "overflowWrap": "anywhere"
+            }
+          },
+          {
+            "selector": "#check-done",
+            "text": "✅ 완료",
+            "hidden": false,
+            "visible": true,
+            "bounds": {
+              "left": 24.6875,
+              "top": 702.625,
+              "right": 92.421875,
+              "bottom": 742.625,
+              "width": 67.734375,
+              "height": 40
+            },
+            "clientWidth": 66,
+            "scrollWidth": 66,
+            "nativeAncestors": [],
+            "style": {
+              "display": "flex",
+              "visibility": "visible",
+              "opacity": "1",
+              "flex": "1 1 0%",
+              "flexWrap": "nowrap",
+              "gap": "10px",
+              "minWidth": "auto",
+              "fontSize": "14px",
+              "lineHeight": "22.4px",
+              "wordBreak": "keep-all",
+              "overflowWrap": "anywhere"
+            }
+          },
+          {
+            "selector": "#check-help",
+            "text": "🙋 도움 필요",
+            "hidden": false,
+            "visible": true,
+            "bounds": {
+              "left": 98.421875,
+              "top": 702.625,
+              "right": 193.875,
+              "bottom": 742.625,
+              "width": 95.453125,
+              "height": 40
+            },
+            "clientWidth": 93,
+            "scrollWidth": 93,
+            "nativeAncestors": [],
+            "style": {
+              "display": "flex",
+              "visibility": "visible",
+              "opacity": "1",
+              "flex": "1 1 0%",
+              "flexWrap": "nowrap",
+              "gap": "10px",
+              "minWidth": "auto",
+              "fontSize": "14px",
+              "lineHeight": "22.4px",
+              "wordBreak": "keep-all",
+              "overflowWrap": "anywhere"
+            }
+          },
+          {
+            "selector": "#help-sent",
+            "text": "강사에게 도움 요청을 보냈어요요청 취소",
+            "hidden": false,
+            "visible": true,
+            "bounds": {
+              "left": 200.875,
+              "top": 703.234375,
+              "right": 382,
+              "bottom": 748.015625,
+              "width": 181.125,
+              "height": 44.78125
+            },
+            "clientWidth": 181,
+            "scrollWidth": 181,
+            "nativeAncestors": [],
+            "style": {
+              "display": "flex",
+              "visibility": "visible",
+              "opacity": "1",
+              "flex": "0 1 auto",
+              "flexWrap": "nowrap",
+              "gap": "8px",
+              "minWidth": "auto",
+              "fontSize": "14px",
+              "lineHeight": "22.4px",
+              "wordBreak": "keep-all",
+              "overflowWrap": "anywhere"
+            }
+          },
+          {
+            "selector": "#help-sent > span",
+            "text": "강사에게 도움 요청을 보냈어요",
+            "hidden": false,
+            "visible": true,
+            "bounds": {
+              "left": 200.875,
+              "top": 703.234375,
+              "right": 303.625,
+              "bottom": 748.015625,
+              "width": 102.75,
+              "height": 44.78125
+            },
+            "clientWidth": 103,
+            "scrollWidth": 103,
+            "nativeAncestors": [],
+            "style": {
+              "display": "block",
+              "visibility": "visible",
+              "opacity": "1",
+              "flex": "0 1 auto",
+              "flexWrap": "nowrap",
+              "gap": "normal",
+              "minWidth": "auto",
+              "fontSize": "14px",
+              "lineHeight": "22.4px",
+              "wordBreak": "keep-all",
+              "overflowWrap": "anywhere"
+            }
+          },
+          {
+            "selector": "#withdraw-help",
+            "text": "요청 취소",
+            "hidden": false,
+            "visible": true,
+            "bounds": {
+              "left": 311.625,
+              "top": 710.421875,
+              "right": 382,
+              "bottom": 740.8125,
+              "width": 70.375,
+              "height": 30.390625
+            },
+            "clientWidth": 68,
+            "scrollWidth": 68,
+            "nativeAncestors": [],
+            "style": {
+              "display": "flex",
+              "visibility": "visible",
+              "opacity": "1",
+              "flex": "0 1 auto",
+              "flexWrap": "nowrap",
+              "gap": "10px",
+              "minWidth": "auto",
+              "fontSize": "14px",
+              "lineHeight": "22.4px",
+              "wordBreak": "keep-all",
+              "overflowWrap": "anywhere"
+            }
+          },
+          {
+            "selector": "#help-reasons",
+            "text": "어디에서 막혔나요?자료실행파일스킬×",
+            "hidden": true,
+            "visible": false,
+            "bounds": {
+              "left": 0,
+              "top": 0,
+              "right": 0,
+              "bottom": 0,
+              "width": 0,
+              "height": 0
+            },
+            "clientWidth": 0,
+            "scrollWidth": 0,
+            "nativeAncestors": [
+              {
+                "element": "div#help-reasons.help-reasons",
+                "hidden": true,
+                "open": null,
+                "popover": null
+              }
+            ],
+            "style": {
+              "display": "none",
+              "visibility": "visible",
+              "opacity": "1",
+              "flex": "0 1 auto",
+              "flexWrap": "wrap",
+              "gap": "6px",
+              "minWidth": "0px",
+              "fontSize": "16px",
+              "lineHeight": "25.6px",
+              "wordBreak": "keep-all",
+              "overflowWrap": "anywhere"
+            }
+          },
+          {
+            "selector": "#end-dialog",
+            "text": "수업을 마칠까요?수업을 마치고 기록을 정리해요.계속 진행수업 종료하기",
+            "hidden": false,
+            "visible": false,
+            "bounds": {
+              "left": 0,
+              "top": 0,
+              "right": 0,
+              "bottom": 0,
+              "width": 0,
+              "height": 0
+            },
+            "clientWidth": 0,
+            "scrollWidth": 0,
+            "nativeAncestors": [
+              {
+                "element": "dialog#end-dialog",
+                "hidden": false,
+                "open": false,
+                "popover": null
+              }
+            ],
+            "style": {
+              "display": "none",
+              "visibility": "visible",
+              "opacity": "1",
+              "flex": "0 1 auto",
+              "flexWrap": "nowrap",
+              "gap": "normal",
+              "minWidth": "0px",
+              "fontSize": "16px",
+              "lineHeight": "25.6px",
+              "wordBreak": "keep-all",
+              "overflowWrap": "anywhere"
+            }
+          }
+        ]
+      },
+      "layout": {
+        "failures": [],
+        "clipped": [],
+        "contrast": [],
+        "imageErrors": [],
+        "occluded": [],
+        "pseudoTextNodes": 0,
+        "textNodes": 29,
+        "title": "ChatGPT 앱의 Codex로 내 업무 에이전트 만들기",
+        "scrollable": true,
+        "practiceCards": 0
+      },
+      "typography": {
+        "failures": [
+          {
+            "kind": "token-split-across-lines",
+            "token": "장을",
+            "element": "p#completion-hint",
+            "pseudo": false,
+            "lineCount": 2,
+            "textNodeParts": 1,
+            "writingMode": "horizontal-tb",
+            "inlineDirection": "ltr",
+            "lines": [
+              {
+                "bounds": {
+                  "left": 8,
+                  "top": 622.55,
+                  "right": 17.69,
+                  "bottom": 635.55,
+                  "width": 9.69,
+                  "height": 13
+                }
+              },
+              {
+                "bounds": {
+                  "left": 8,
+                  "top": 636.84,
+                  "right": 17.69,
+                  "bottom": 649.84,
+                  "width": 9.69,
+                  "height": 13
+                }
+              }
+            ]
+          },
+          {
+            "kind": "token-split-across-lines",
+            "token": "봤으면",
+            "element": "p#completion-hint",
+            "pseudo": false,
+            "lineCount": 3,
+            "textNodeParts": 1,
+            "writingMode": "horizontal-tb",
+            "inlineDirection": "ltr",
+            "lines": [
+              {
+                "bounds": {
+                  "left": 8,
+                  "top": 665.44,
+                  "right": 17.69,
+                  "bottom": 678.44,
+                  "width": 9.69,
+                  "height": 13
+                }
+              },
+              {
+                "bounds": {
+                  "left": 8,
+                  "top": 679.73,
+                  "right": 17.69,
+                  "bottom": 692.73,
+                  "width": 9.69,
+                  "height": 13
+                }
+              },
+              {
+                "bounds": {
+                  "left": 8,
+                  "top": 694.03,
+                  "right": 17.69,
+                  "bottom": 707.03,
+                  "width": 9.69,
+                  "height": 13
+                }
+              }
+            ]
+          },
+          {
+            "kind": "token-split-across-lines",
+            "token": "완료를",
+            "element": "p#completion-hint",
+            "pseudo": false,
+            "lineCount": 3,
+            "textNodeParts": 1,
+            "writingMode": "horizontal-tb",
+            "inlineDirection": "ltr",
+            "lines": [
+              {
+                "bounds": {
+                  "left": 8,
+                  "top": 708.33,
+                  "right": 17.69,
+                  "bottom": 721.33,
+                  "width": 9.69,
+                  "height": 13
+                }
+              },
+              {
+                "bounds": {
+                  "left": 8,
+                  "top": 722.63,
+                  "right": 17.69,
+                  "bottom": 735.63,
+                  "width": 9.69,
+                  "height": 13
+                }
+              },
+              {
+                "bounds": {
+                  "left": 8,
+                  "top": 736.92,
+                  "right": 17.69,
+                  "bottom": 749.92,
+                  "width": 9.69,
+                  "height": 13
+                }
+              }
+            ]
+          },
+          {
+            "kind": "token-split-across-lines",
+            "token": "눌러",
+            "element": "p#completion-hint",
+            "pseudo": false,
+            "lineCount": 2,
+            "textNodeParts": 1,
+            "writingMode": "horizontal-tb",
+            "inlineDirection": "ltr",
+            "lines": [
+              {
+                "bounds": {
+                  "left": 8,
+                  "top": 751.22,
+                  "right": 17.69,
+                  "bottom": 764.22,
+                  "width": 9.69,
+                  "height": 13
+                }
+              },
+              {
+                "bounds": {
+                  "left": 8,
+                  "top": 765.52,
+                  "right": 17.69,
+                  "bottom": 778.52,
+                  "width": 9.69,
+                  "height": 13
+                }
+              }
+            ]
+          },
+          {
+            "kind": "token-split-across-lines",
+            "token": "주세요",
+            "element": "p#completion-hint",
+            "pseudo": false,
+            "lineCount": 3,
+            "textNodeParts": 1,
+            "writingMode": "horizontal-tb",
+            "inlineDirection": "ltr",
+            "lines": [
+              {
+                "bounds": {
+                  "left": 8,
+                  "top": 779.81,
+                  "right": 17.69,
+                  "bottom": 792.81,
+                  "width": 9.69,
+                  "height": 13
+                }
+              },
+              {
+                "bounds": {
+                  "left": 8,
+                  "top": 794.11,
+                  "right": 17.69,
+                  "bottom": 807.11,
+                  "width": 9.69,
+                  "height": 13
+                }
+              },
+              {
+                "bounds": {
+                  "left": 8,
+                  "top": 808.41,
+                  "right": 17.69,
+                  "bottom": 821.41,
+                  "width": 9.69,
+                  "height": 13
+                }
+              }
+            ]
+          }
+        ],
+        "tokensMeasured": 56,
+        "pseudoTokens": 0,
+        "flowRuns": 28,
+        "textNodes": 37,
+        "candidateTokens": 5
+      },
+      "scrolls": [
+        {
+          "element": "slide-scroll",
+          "axis": "y",
+          "overflow": "auto",
+          "max": 288,
+          "end": 288,
+          "start": 0,
+          "reachable": true
+        }
+      ]
+    }
+  ],
+  "screens": [
+    {
+      "file": "active-help-problem-390x844-light.jpg",
+      "theme": "light",
+      "kind": "problem",
+      "width": 390,
+      "height": 844
+    },
+    {
+      "file": "active-help-problem-390x844-dark.jpg",
+      "theme": "dark",
+      "kind": "problem",
+      "width": 390,
+      "height": 844
+    }
+  ],
+  "classCode": "RSJHRZ",
+  "completed": "2026-10-31T19:25:13.831Z",
+  "summary": {
+    "states": 2,
+    "checks": 9,
+    "failures": 2,
+    "problemScreens": 2
+  }
+}

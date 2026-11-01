@@ -1,0 +1,2 @@
+const {run}=await import("file:///Volumes/exDisk/AI-Work/261024_%E1%84%8B%E1%85%A6%E1%84%8B%E1%85%B5%E1%84%8C%E1%85%A5%E1%86%AB%E1%84%90%E1%85%B3%E1%84%80%E1%85%A1%E1%86%BC%E1%84%8B%E1%85%B4/live-class/verification/round20/covers-runner.mjs");
+await run({"root": "/Volumes/exDisk/AI-Work/261024_\u110b\u1166\u110b\u1175\u110c\u1165\u11ab\u1110\u1173\u1100\u1161\u11bc\u110b\u1174/live-class", "dir": "/Volumes/exDisk/AI-Work/261024_\u110b\u1166\u110b\u1175\u110c\u1165\u11ab\u1110\u1173\u1100\u1161\u11bc\u110b\u1174/live-class/verification/round20/iter-1", "space": 4});

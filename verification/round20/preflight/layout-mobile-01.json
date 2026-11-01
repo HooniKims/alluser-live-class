@@ -1,0 +1,1371 @@
+[
+  {
+    "slide": 1,
+    "available": [
+      374,
+      643
+    ],
+    "slideHeight": 732,
+    "scroll": 91,
+    "kind": "wow",
+    "failures": [],
+    "clipped": [
+      {
+        "text": "01 / 37",
+        "element": "slide-counter",
+        "clip": "stage-meta",
+        "textRect": {
+          "left": 306.40625,
+          "top": 61.90625,
+          "right": 378,
+          "bottom": 87.90625,
+          "width": 71.59375,
+          "height": 26
+        },
+        "bounds": {
+          "left": 8,
+          "top": 64,
+          "right": 382,
+          "bottom": 86,
+          "width": 374,
+          "height": 22
+        }
+      }
+    ],
+    "contrast": [],
+    "imageErrors": [],
+    "occluded": []
+  },
+  {
+    "slide": 2,
+    "available": [
+      374,
+      643
+    ],
+    "slideHeight": 641,
+    "scroll": 0,
+    "kind": "wow",
+    "failures": [],
+    "clipped": [
+      {
+        "text": "02 / 37",
+        "element": "slide-counter",
+        "clip": "stage-meta",
+        "textRect": {
+          "left": 306.40625,
+          "top": 61.90625,
+          "right": 378,
+          "bottom": 87.90625,
+          "width": 71.59375,
+          "height": 26
+        },
+        "bounds": {
+          "left": 8,
+          "top": 64,
+          "right": 382,
+          "bottom": 86,
+          "width": 374,
+          "height": 22
+        }
+      }
+    ],
+    "contrast": [],
+    "imageErrors": [],
+    "occluded": []
+  },
+  {
+    "slide": 3,
+    "available": [
+      374,
+      643
+    ],
+    "slideHeight": 1062,
+    "scroll": 421,
+    "kind": "concept",
+    "failures": [],
+    "clipped": [
+      {
+        "text": "03 / 37",
+        "element": "slide-counter",
+        "clip": "stage-meta",
+        "textRect": {
+          "left": 306.40625,
+          "top": 61.90625,
+          "right": 378,
+          "bottom": 87.90625,
+          "width": 71.59375,
+          "height": 26
+        },
+        "bounds": {
+          "left": 8,
+          "top": 64,
+          "right": 382,
+          "bottom": 86,
+          "width": 374,
+          "height": 22
+        }
+      }
+    ],
+    "contrast": [],
+    "imageErrors": [],
+    "occluded": []
+  },
+  {
+    "slide": 4,
+    "available": [
+      374,
+      643
+    ],
+    "slideHeight": 895,
+    "scroll": 254,
+    "kind": "concept",
+    "failures": [],
+    "clipped": [
+      {
+        "text": "04 / 37",
+        "element": "slide-counter",
+        "clip": "stage-meta",
+        "textRect": {
+          "left": 306.40625,
+          "top": 61.90625,
+          "right": 378,
+          "bottom": 87.90625,
+          "width": 71.59375,
+          "height": 26
+        },
+        "bounds": {
+          "left": 8,
+          "top": 64,
+          "right": 382,
+          "bottom": 86,
+          "width": 374,
+          "height": 22
+        }
+      }
+    ],
+    "contrast": [],
+    "imageErrors": [],
+    "occluded": []
+  },
+  {
+    "slide": 5,
+    "available": [
+      374,
+      643
+    ],
+    "slideHeight": 799,
+    "scroll": 158,
+    "kind": "wow",
+    "failures": [],
+    "clipped": [
+      {
+        "text": "05 / 37",
+        "element": "slide-counter",
+        "clip": "stage-meta",
+        "textRect": {
+          "left": 306.40625,
+          "top": 61.90625,
+          "right": 378,
+          "bottom": 87.90625,
+          "width": 71.59375,
+          "height": 26
+        },
+        "bounds": {
+          "left": 8,
+          "top": 64,
+          "right": 382,
+          "bottom": 86,
+          "width": 374,
+          "height": 22
+        }
+      }
+    ],
+    "contrast": [],
+    "imageErrors": [],
+    "occluded": []
+  },
+  {
+    "slide": 6,
+    "available": [
+      374,
+      643
+    ],
+    "slideHeight": 722,
+    "scroll": 81,
+    "kind": "meme",
+    "failures": [],
+    "clipped": [
+      {
+        "text": "06 / 37",
+        "element": "slide-counter",
+        "clip": "stage-meta",
+        "textRect": {
+          "left": 306.40625,
+          "top": 61.90625,
+          "right": 378,
+          "bottom": 87.90625,
+          "width": 71.59375,
+          "height": 26
+        },
+        "bounds": {
+          "left": 8,
+          "top": 64,
+          "right": 382,
+          "bottom": 86,
+          "width": 374,
+          "height": 22
+        }
+      }
+    ],
+    "contrast": [],
+    "imageErrors": [],
+    "occluded": []
+  },
+  {
+    "slide": 7,
+    "available": [
+      374,
+      643
+    ],
+    "slideHeight": 641,
+    "scroll": 0,
+    "kind": "concept",
+    "failures": [],
+    "clipped": [
+      {
+        "text": "07 / 37",
+        "element": "slide-counter",
+        "clip": "stage-meta",
+        "textRect": {
+          "left": 306.40625,
+          "top": 61.90625,
+          "right": 378,
+          "bottom": 87.90625,
+          "width": 71.59375,
+          "height": 26
+        },
+        "bounds": {
+          "left": 8,
+          "top": 64,
+          "right": 382,
+          "bottom": 86,
+          "width": 374,
+          "height": 22
+        }
+      }
+    ],
+    "contrast": [],
+    "imageErrors": [],
+    "occluded": []
+  },
+  {
+    "slide": 8,
+    "available": [
+      374,
+      643
+    ],
+    "slideHeight": 701,
+    "scroll": 60,
+    "kind": "concept",
+    "failures": [],
+    "clipped": [
+      {
+        "text": "08 / 37",
+        "element": "slide-counter",
+        "clip": "stage-meta",
+        "textRect": {
+          "left": 306.40625,
+          "top": 61.90625,
+          "right": 378,
+          "bottom": 87.90625,
+          "width": 71.59375,
+          "height": 26
+        },
+        "bounds": {
+          "left": 8,
+          "top": 64,
+          "right": 382,
+          "bottom": 86,
+          "width": 374,
+          "height": 22
+        }
+      }
+    ],
+    "contrast": [],
+    "imageErrors": [],
+    "occluded": []
+  },
+  {
+    "slide": 9,
+    "available": [
+      374,
+      643
+    ],
+    "slideHeight": 641,
+    "scroll": 0,
+    "kind": "wow",
+    "failures": [],
+    "clipped": [
+      {
+        "text": "09 / 37",
+        "element": "slide-counter",
+        "clip": "stage-meta",
+        "textRect": {
+          "left": 306.40625,
+          "top": 61.90625,
+          "right": 378,
+          "bottom": 87.90625,
+          "width": 71.59375,
+          "height": 26
+        },
+        "bounds": {
+          "left": 8,
+          "top": 64,
+          "right": 382,
+          "bottom": 86,
+          "width": 374,
+          "height": 22
+        }
+      }
+    ],
+    "contrast": [],
+    "imageErrors": [],
+    "occluded": []
+  },
+  {
+    "slide": 10,
+    "available": [
+      374,
+      643
+    ],
+    "slideHeight": 935,
+    "scroll": 294,
+    "kind": "concept",
+    "failures": [],
+    "clipped": [
+      {
+        "text": "10 / 37",
+        "element": "slide-counter",
+        "clip": "stage-meta",
+        "textRect": {
+          "left": 306.40625,
+          "top": 61.90625,
+          "right": 378,
+          "bottom": 87.90625,
+          "width": 71.59375,
+          "height": 26
+        },
+        "bounds": {
+          "left": 8,
+          "top": 64,
+          "right": 382,
+          "bottom": 86,
+          "width": 374,
+          "height": 22
+        }
+      }
+    ],
+    "contrast": [],
+    "imageErrors": [],
+    "occluded": []
+  },
+  {
+    "slide": 11,
+    "available": [
+      374,
+      643
+    ],
+    "slideHeight": 988,
+    "scroll": 347,
+    "kind": "concept",
+    "failures": [],
+    "clipped": [
+      {
+        "text": "11 / 37",
+        "element": "slide-counter",
+        "clip": "stage-meta",
+        "textRect": {
+          "left": 306.40625,
+          "top": 61.90625,
+          "right": 378,
+          "bottom": 87.90625,
+          "width": 71.59375,
+          "height": 26
+        },
+        "bounds": {
+          "left": 8,
+          "top": 64,
+          "right": 382,
+          "bottom": 86,
+          "width": 374,
+          "height": 22
+        }
+      }
+    ],
+    "contrast": [],
+    "imageErrors": [],
+    "occluded": []
+  },
+  {
+    "slide": 12,
+    "available": [
+      374,
+      643
+    ],
+    "slideHeight": 722,
+    "scroll": 81,
+    "kind": "meme",
+    "failures": [],
+    "clipped": [
+      {
+        "text": "12 / 37",
+        "element": "slide-counter",
+        "clip": "stage-meta",
+        "textRect": {
+          "left": 306.40625,
+          "top": 61.90625,
+          "right": 378,
+          "bottom": 87.90625,
+          "width": 71.59375,
+          "height": 26
+        },
+        "bounds": {
+          "left": 8,
+          "top": 64,
+          "right": 382,
+          "bottom": 86,
+          "width": 374,
+          "height": 22
+        }
+      }
+    ],
+    "contrast": [],
+    "imageErrors": [],
+    "occluded": []
+  },
+  {
+    "slide": 13,
+    "available": [
+      374,
+      643
+    ],
+    "slideHeight": 641,
+    "scroll": 0,
+    "kind": "concept",
+    "failures": [],
+    "clipped": [
+      {
+        "text": "13 / 37",
+        "element": "slide-counter",
+        "clip": "stage-meta",
+        "textRect": {
+          "left": 306.40625,
+          "top": 61.90625,
+          "right": 378,
+          "bottom": 87.90625,
+          "width": 71.59375,
+          "height": 26
+        },
+        "bounds": {
+          "left": 8,
+          "top": 64,
+          "right": 382,
+          "bottom": 86,
+          "width": 374,
+          "height": 22
+        }
+      }
+    ],
+    "contrast": [],
+    "imageErrors": [],
+    "occluded": []
+  },
+  {
+    "slide": 14,
+    "available": [
+      374,
+      643
+    ],
+    "slideHeight": 765,
+    "scroll": 124,
+    "kind": "meme",
+    "failures": [],
+    "clipped": [
+      {
+        "text": "14 / 37",
+        "element": "slide-counter",
+        "clip": "stage-meta",
+        "textRect": {
+          "left": 306.40625,
+          "top": 61.90625,
+          "right": 378,
+          "bottom": 87.90625,
+          "width": 71.59375,
+          "height": 26
+        },
+        "bounds": {
+          "left": 8,
+          "top": 64,
+          "right": 382,
+          "bottom": 86,
+          "width": 374,
+          "height": 22
+        }
+      }
+    ],
+    "contrast": [],
+    "imageErrors": [],
+    "occluded": []
+  },
+  {
+    "slide": 15,
+    "available": [
+      374,
+      643
+    ],
+    "slideHeight": 641,
+    "scroll": 0,
+    "kind": "concept",
+    "failures": [],
+    "clipped": [
+      {
+        "text": "15 / 37",
+        "element": "slide-counter",
+        "clip": "stage-meta",
+        "textRect": {
+          "left": 306.40625,
+          "top": 61.90625,
+          "right": 378,
+          "bottom": 87.90625,
+          "width": 71.59375,
+          "height": 26
+        },
+        "bounds": {
+          "left": 8,
+          "top": 64,
+          "right": 382,
+          "bottom": 86,
+          "width": 374,
+          "height": 22
+        }
+      }
+    ],
+    "contrast": [],
+    "imageErrors": [],
+    "occluded": []
+  },
+  {
+    "slide": 16,
+    "available": [
+      374,
+      643
+    ],
+    "slideHeight": 641,
+    "scroll": 0,
+    "kind": "wow",
+    "failures": [],
+    "clipped": [
+      {
+        "text": "16 / 37",
+        "element": "slide-counter",
+        "clip": "stage-meta",
+        "textRect": {
+          "left": 306.40625,
+          "top": 61.90625,
+          "right": 378,
+          "bottom": 87.90625,
+          "width": 71.59375,
+          "height": 26
+        },
+        "bounds": {
+          "left": 8,
+          "top": 64,
+          "right": 382,
+          "bottom": 86,
+          "width": 374,
+          "height": 22
+        }
+      }
+    ],
+    "contrast": [],
+    "imageErrors": [],
+    "occluded": []
+  },
+  {
+    "slide": 17,
+    "available": [
+      374,
+      643
+    ],
+    "slideHeight": 861,
+    "scroll": 220,
+    "kind": "concept",
+    "failures": [],
+    "clipped": [
+      {
+        "text": "17 / 37",
+        "element": "slide-counter",
+        "clip": "stage-meta",
+        "textRect": {
+          "left": 306.40625,
+          "top": 61.90625,
+          "right": 378,
+          "bottom": 87.90625,
+          "width": 71.59375,
+          "height": 26
+        },
+        "bounds": {
+          "left": 8,
+          "top": 64,
+          "right": 382,
+          "bottom": 86,
+          "width": 374,
+          "height": 22
+        }
+      }
+    ],
+    "contrast": [],
+    "imageErrors": [],
+    "occluded": []
+  },
+  {
+    "slide": 18,
+    "available": [
+      374,
+      643
+    ],
+    "slideHeight": 812,
+    "scroll": 171,
+    "kind": "concept",
+    "failures": [],
+    "clipped": [
+      {
+        "text": "18 / 37",
+        "element": "slide-counter",
+        "clip": "stage-meta",
+        "textRect": {
+          "left": 306.40625,
+          "top": 61.90625,
+          "right": 378,
+          "bottom": 87.90625,
+          "width": 71.59375,
+          "height": 26
+        },
+        "bounds": {
+          "left": 8,
+          "top": 64,
+          "right": 382,
+          "bottom": 86,
+          "width": 374,
+          "height": 22
+        }
+      }
+    ],
+    "contrast": [],
+    "imageErrors": [],
+    "occluded": []
+  },
+  {
+    "slide": 19,
+    "available": [
+      374,
+      643
+    ],
+    "slideHeight": 722,
+    "scroll": 81,
+    "kind": "meme",
+    "failures": [],
+    "clipped": [
+      {
+        "text": "19 / 37",
+        "element": "slide-counter",
+        "clip": "stage-meta",
+        "textRect": {
+          "left": 306.40625,
+          "top": 61.90625,
+          "right": 378,
+          "bottom": 87.90625,
+          "width": 71.59375,
+          "height": 26
+        },
+        "bounds": {
+          "left": 8,
+          "top": 64,
+          "right": 382,
+          "bottom": 86,
+          "width": 374,
+          "height": 22
+        }
+      }
+    ],
+    "contrast": [],
+    "imageErrors": [],
+    "occluded": []
+  },
+  {
+    "slide": 20,
+    "available": [
+      374,
+      643
+    ],
+    "slideHeight": 722,
+    "scroll": 81,
+    "kind": "meme",
+    "failures": [],
+    "clipped": [
+      {
+        "text": "20 / 37",
+        "element": "slide-counter",
+        "clip": "stage-meta",
+        "textRect": {
+          "left": 306.40625,
+          "top": 61.90625,
+          "right": 378,
+          "bottom": 87.90625,
+          "width": 71.59375,
+          "height": 26
+        },
+        "bounds": {
+          "left": 8,
+          "top": 64,
+          "right": 382,
+          "bottom": 86,
+          "width": 374,
+          "height": 22
+        }
+      }
+    ],
+    "contrast": [],
+    "imageErrors": [],
+    "occluded": []
+  },
+  {
+    "slide": 21,
+    "available": [
+      374,
+      625.8125
+    ],
+    "slideHeight": 624,
+    "scroll": 0,
+    "kind": "practice",
+    "failures": [],
+    "clipped": [
+      {
+        "text": "21 / 37",
+        "element": "slide-counter",
+        "clip": "stage-meta",
+        "textRect": {
+          "left": 306.40625,
+          "top": 61.90625,
+          "right": 378,
+          "bottom": 87.90625,
+          "width": 71.59375,
+          "height": 26
+        },
+        "bounds": {
+          "left": 8,
+          "top": 64,
+          "right": 382,
+          "bottom": 86,
+          "width": 374,
+          "height": 22
+        }
+      }
+    ],
+    "contrast": [],
+    "imageErrors": [],
+    "occluded": []
+  },
+  {
+    "slide": 22,
+    "available": [
+      374,
+      643
+    ],
+    "slideHeight": 641,
+    "scroll": 0,
+    "kind": "wow",
+    "failures": [],
+    "clipped": [
+      {
+        "text": "22 / 37",
+        "element": "slide-counter",
+        "clip": "stage-meta",
+        "textRect": {
+          "left": 306.40625,
+          "top": 61.90625,
+          "right": 378,
+          "bottom": 87.90625,
+          "width": 71.59375,
+          "height": 26
+        },
+        "bounds": {
+          "left": 8,
+          "top": 64,
+          "right": 382,
+          "bottom": 86,
+          "width": 374,
+          "height": 22
+        }
+      }
+    ],
+    "contrast": [],
+    "imageErrors": [],
+    "occluded": []
+  },
+  {
+    "slide": 23,
+    "available": [
+      374,
+      643
+    ],
+    "slideHeight": 1105,
+    "scroll": 464,
+    "kind": "concept",
+    "failures": [],
+    "clipped": [
+      {
+        "text": "23 / 37",
+        "element": "slide-counter",
+        "clip": "stage-meta",
+        "textRect": {
+          "left": 306.40625,
+          "top": 61.90625,
+          "right": 378,
+          "bottom": 87.90625,
+          "width": 71.59375,
+          "height": 26
+        },
+        "bounds": {
+          "left": 8,
+          "top": 64,
+          "right": 382,
+          "bottom": 86,
+          "width": 374,
+          "height": 22
+        }
+      }
+    ],
+    "contrast": [],
+    "imageErrors": [],
+    "occluded": []
+  },
+  {
+    "slide": 24,
+    "available": [
+      374,
+      643
+    ],
+    "slideHeight": 641,
+    "scroll": 0,
+    "kind": "wow",
+    "failures": [],
+    "clipped": [
+      {
+        "text": "24 / 37",
+        "element": "slide-counter",
+        "clip": "stage-meta",
+        "textRect": {
+          "left": 306.40625,
+          "top": 61.90625,
+          "right": 378,
+          "bottom": 87.90625,
+          "width": 71.59375,
+          "height": 26
+        },
+        "bounds": {
+          "left": 8,
+          "top": 64,
+          "right": 382,
+          "bottom": 86,
+          "width": 374,
+          "height": 22
+        }
+      }
+    ],
+    "contrast": [],
+    "imageErrors": [],
+    "occluded": []
+  },
+  {
+    "slide": 25,
+    "available": [
+      374,
+      625.8125
+    ],
+    "slideHeight": 794,
+    "scroll": 170,
+    "kind": "practice",
+    "failures": [],
+    "clipped": [
+      {
+        "text": "25 / 37",
+        "element": "slide-counter",
+        "clip": "stage-meta",
+        "textRect": {
+          "left": 306.40625,
+          "top": 61.90625,
+          "right": 378,
+          "bottom": 87.90625,
+          "width": 71.59375,
+          "height": 26
+        },
+        "bounds": {
+          "left": 8,
+          "top": 64,
+          "right": 382,
+          "bottom": 86,
+          "width": 374,
+          "height": 22
+        }
+      }
+    ],
+    "contrast": [],
+    "imageErrors": [],
+    "occluded": []
+  },
+  {
+    "slide": 26,
+    "available": [
+      374,
+      643
+    ],
+    "slideHeight": 765,
+    "scroll": 124,
+    "kind": "meme",
+    "failures": [],
+    "clipped": [
+      {
+        "text": "26 / 37",
+        "element": "slide-counter",
+        "clip": "stage-meta",
+        "textRect": {
+          "left": 306.40625,
+          "top": 61.90625,
+          "right": 378,
+          "bottom": 87.90625,
+          "width": 71.59375,
+          "height": 26
+        },
+        "bounds": {
+          "left": 8,
+          "top": 64,
+          "right": 382,
+          "bottom": 86,
+          "width": 374,
+          "height": 22
+        }
+      }
+    ],
+    "contrast": [],
+    "imageErrors": [],
+    "occluded": []
+  },
+  {
+    "slide": 27,
+    "available": [
+      374,
+      640.109375
+    ],
+    "slideHeight": 760,
+    "scroll": 122,
+    "kind": "practice",
+    "failures": [],
+    "clipped": [
+      {
+        "text": "27 / 37",
+        "element": "slide-counter",
+        "clip": "stage-meta",
+        "textRect": {
+          "left": 306.40625,
+          "top": 61.90625,
+          "right": 378,
+          "bottom": 87.90625,
+          "width": 71.59375,
+          "height": 26
+        },
+        "bounds": {
+          "left": 8,
+          "top": 64,
+          "right": 382,
+          "bottom": 86,
+          "width": 374,
+          "height": 22
+        }
+      }
+    ],
+    "contrast": [],
+    "imageErrors": [],
+    "occluded": []
+  },
+  {
+    "slide": 28,
+    "available": [
+      374,
+      643
+    ],
+    "slideHeight": 641,
+    "scroll": 0,
+    "kind": "concept",
+    "failures": [],
+    "clipped": [
+      {
+        "text": "28 / 37",
+        "element": "slide-counter",
+        "clip": "stage-meta",
+        "textRect": {
+          "left": 306.40625,
+          "top": 61.90625,
+          "right": 378,
+          "bottom": 87.90625,
+          "width": 71.59375,
+          "height": 26
+        },
+        "bounds": {
+          "left": 8,
+          "top": 64,
+          "right": 382,
+          "bottom": 86,
+          "width": 374,
+          "height": 22
+        }
+      }
+    ],
+    "contrast": [],
+    "imageErrors": [],
+    "occluded": []
+  },
+  {
+    "slide": 29,
+    "available": [
+      374,
+      643
+    ],
+    "slideHeight": 765,
+    "scroll": 124,
+    "kind": "meme",
+    "failures": [],
+    "clipped": [
+      {
+        "text": "29 / 37",
+        "element": "slide-counter",
+        "clip": "stage-meta",
+        "textRect": {
+          "left": 306.40625,
+          "top": 61.90625,
+          "right": 378,
+          "bottom": 87.90625,
+          "width": 71.59375,
+          "height": 26
+        },
+        "bounds": {
+          "left": 8,
+          "top": 64,
+          "right": 382,
+          "bottom": 86,
+          "width": 374,
+          "height": 22
+        }
+      }
+    ],
+    "contrast": [],
+    "imageErrors": [],
+    "occluded": []
+  },
+  {
+    "slide": 30,
+    "available": [
+      374,
+      625.8125
+    ],
+    "slideHeight": 1207,
+    "scroll": 583,
+    "kind": "practice",
+    "failures": [],
+    "clipped": [
+      {
+        "text": "30 / 37",
+        "element": "slide-counter",
+        "clip": "stage-meta",
+        "textRect": {
+          "left": 306.40625,
+          "top": 61.90625,
+          "right": 378,
+          "bottom": 87.90625,
+          "width": 71.59375,
+          "height": 26
+        },
+        "bounds": {
+          "left": 8,
+          "top": 64,
+          "right": 382,
+          "bottom": 86,
+          "width": 374,
+          "height": 22
+        }
+      }
+    ],
+    "contrast": [],
+    "imageErrors": [],
+    "occluded": []
+  },
+  {
+    "slide": 31,
+    "available": [
+      374,
+      643
+    ],
+    "slideHeight": 722,
+    "scroll": 81,
+    "kind": "meme",
+    "failures": [],
+    "clipped": [
+      {
+        "text": "31 / 37",
+        "element": "slide-counter",
+        "clip": "stage-meta",
+        "textRect": {
+          "left": 306.40625,
+          "top": 61.90625,
+          "right": 378,
+          "bottom": 87.90625,
+          "width": 71.59375,
+          "height": 26
+        },
+        "bounds": {
+          "left": 8,
+          "top": 64,
+          "right": 382,
+          "bottom": 86,
+          "width": 374,
+          "height": 22
+        }
+      }
+    ],
+    "contrast": [],
+    "imageErrors": [],
+    "occluded": []
+  },
+  {
+    "slide": 32,
+    "available": [
+      374,
+      643
+    ],
+    "slideHeight": 645,
+    "scroll": 4,
+    "kind": "wow",
+    "failures": [],
+    "clipped": [
+      {
+        "text": "32 / 37",
+        "element": "slide-counter",
+        "clip": "stage-meta",
+        "textRect": {
+          "left": 306.40625,
+          "top": 61.90625,
+          "right": 378,
+          "bottom": 87.90625,
+          "width": 71.59375,
+          "height": 26
+        },
+        "bounds": {
+          "left": 8,
+          "top": 64,
+          "right": 382,
+          "bottom": 86,
+          "width": 374,
+          "height": 22
+        }
+      }
+    ],
+    "contrast": [],
+    "imageErrors": [],
+    "occluded": []
+  },
+  {
+    "slide": 33,
+    "available": [
+      374,
+      611.515625
+    ],
+    "slideHeight": 779,
+    "scroll": 169,
+    "kind": "practice",
+    "failures": [],
+    "clipped": [
+      {
+        "text": "33 / 37",
+        "element": "slide-counter",
+        "clip": "stage-meta",
+        "textRect": {
+          "left": 306.40625,
+          "top": 61.90625,
+          "right": 378,
+          "bottom": 87.90625,
+          "width": 71.59375,
+          "height": 26
+        },
+        "bounds": {
+          "left": 8,
+          "top": 64,
+          "right": 382,
+          "bottom": 86,
+          "width": 374,
+          "height": 22
+        }
+      }
+    ],
+    "contrast": [],
+    "imageErrors": [],
+    "occluded": []
+  },
+  {
+    "slide": 34,
+    "available": [
+      374,
+      643
+    ],
+    "slideHeight": 829,
+    "scroll": 188,
+    "kind": "concept",
+    "failures": [],
+    "clipped": [
+      {
+        "text": "34 / 37",
+        "element": "slide-counter",
+        "clip": "stage-meta",
+        "textRect": {
+          "left": 306.40625,
+          "top": 61.90625,
+          "right": 378,
+          "bottom": 87.90625,
+          "width": 71.59375,
+          "height": 26
+        },
+        "bounds": {
+          "left": 8,
+          "top": 64,
+          "right": 382,
+          "bottom": 86,
+          "width": 374,
+          "height": 22
+        }
+      }
+    ],
+    "contrast": [],
+    "imageErrors": [],
+    "occluded": []
+  },
+  {
+    "slide": 35,
+    "available": [
+      374,
+      643
+    ],
+    "slideHeight": 829,
+    "scroll": 188,
+    "kind": "concept",
+    "failures": [],
+    "clipped": [
+      {
+        "text": "35 / 37",
+        "element": "slide-counter",
+        "clip": "stage-meta",
+        "textRect": {
+          "left": 306.40625,
+          "top": 61.90625,
+          "right": 378,
+          "bottom": 87.90625,
+          "width": 71.59375,
+          "height": 26
+        },
+        "bounds": {
+          "left": 8,
+          "top": 64,
+          "right": 382,
+          "bottom": 86,
+          "width": 374,
+          "height": 22
+        }
+      }
+    ],
+    "contrast": [],
+    "imageErrors": [],
+    "occluded": []
+  },
+  {
+    "slide": 36,
+    "available": [
+      374,
+      643
+    ],
+    "slideHeight": 806,
+    "scroll": 165,
+    "kind": "wow",
+    "failures": [],
+    "clipped": [
+      {
+        "text": "36 / 37",
+        "element": "slide-counter",
+        "clip": "stage-meta",
+        "textRect": {
+          "left": 306.40625,
+          "top": 61.90625,
+          "right": 378,
+          "bottom": 87.90625,
+          "width": 71.59375,
+          "height": 26
+        },
+        "bounds": {
+          "left": 8,
+          "top": 64,
+          "right": 382,
+          "bottom": 86,
+          "width": 374,
+          "height": 22
+        }
+      }
+    ],
+    "contrast": [],
+    "imageErrors": [],
+    "occluded": []
+  },
+  {
+    "slide": 37,
+    "available": [
+      374,
+      643
+    ],
+    "slideHeight": 835,
+    "scroll": 194,
+    "kind": "wow",
+    "failures": [],
+    "clipped": [
+      {
+        "text": "37 / 37",
+        "element": "slide-counter",
+        "clip": "stage-meta",
+        "textRect": {
+          "left": 306.40625,
+          "top": 61.90625,
+          "right": 378,
+          "bottom": 87.90625,
+          "width": 71.59375,
+          "height": 26
+        },
+        "bounds": {
+          "left": 8,
+          "top": 64,
+          "right": 382,
+          "bottom": 86,
+          "width": 374,
+          "height": 22
+        }
+      }
+    ],
+    "contrast": [],
+    "imageErrors": [],
+    "occluded": []
+  }
+]

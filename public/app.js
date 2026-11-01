@@ -1,4 +1,4 @@
-import { splitSlides, escapeHTML } from './markdown.js';
+import { splitSlides, escapeHTML, flowText } from './markdown.js';
 import { mountScenes } from './scenes.js';
 
 const $ = selector => document.querySelector(selector);
@@ -7,6 +7,7 @@ let slides=[], room=null, socket=null, reconnectTimer, heartbeat, toastTimer, at
 let code='', role='', identity=null, connected=false, finished=false, following=true, viewIndex=0;
 let modalController=null, modalOpener=null;
 let renderedIndex=-1, lastPointer=0, lastPong=Date.now(), sceneController=null, clockInterval, serverOffset=0;
+let lastSharedDemoView='';
 const reduceMotion=matchMedia('(prefers-reduced-motion: reduce)');
 const codePattern=/^[A-HJ-NP-Z2-9]{6}$/;
 const stored = {
@@ -83,7 +84,7 @@ function roomScreen() {
     $('#timer-form').onsubmit=e=>{e.preventDefault();send({type:'timer',action:'start',seconds:Number($('#timer-minutes').value)*60});};
     $('#timer-stop').onclick=()=>send({type:'timer',action:'stop'});$('#timer-extend').onclick=()=>send({type:'timer',action:'extend'});
   } else {
-    $('#follow').onclick=()=>{following=true;viewIndex=room.index;renderCurrent();};
+    $('#follow').onclick=()=>{following=true;viewIndex=room.index;lastSharedDemoView='';renderCurrent();};
     $('#check-done').onclick=()=>send({type:'checkin',index:viewIndex,status:room.checks?.[viewIndex]==='done'?null:'done'});
     $('#check-help').onclick=()=>{
       if(room.checks?.[viewIndex]==='help'){send({type:'checkin',index:viewIndex,status:null});$('#help-reasons').hidden=true;$('#check-help').setAttribute('aria-expanded','false');return;}
@@ -101,6 +102,22 @@ function roomScreen() {
   new ResizeObserver(updateScrollCue).observe($('#slide'));
   $('#slide').addEventListener('toggle',updateScrollCue,true);
   $('#slide').addEventListener('click',async event=>{
+    const wowOpen=event.target.closest('.wow-open-demo');
+    const wowBack=event.target.closest('.wow-back');
+    if(wowOpen||wowBack){
+      const view=wowOpen?'demo':'wow';
+      if(role==='host'){
+        const demo=slides[room.index].scenes.find(scene=>scene.kind==='demo');
+        if(demo)send({type:'demoView',index:room.index,id:demo.data.fields.id?.[0],view});
+        return;
+      }
+      // Student previews stay local until the teacher changes the shared view.
+      $('#slide').dataset.demoView=view;$('.slide-scroll').scrollTop=0;
+      if(wowOpen){const scene=$('#slide [data-scene=demo]');if(!following)sceneController?.play(scene);else sceneController?.sync(room);}
+      requestAnimationFrame(updateScrollCue);return;
+    }
+    const briefCopy=event.target.closest('.brief-copy');
+    if(briefCopy){const card=briefCopy.closest('.practice-card'),prompts=[...card.querySelectorAll('.practice-original-prompts .prompt-card code')];const prompt=prompts[Number(briefCopy.dataset.promptIndex)];if(prompt)await copyText(prompt.textContent,'지시문을 복사했어요.');return;}
     const demo=event.target.closest('.open-demo');if(demo){openDemo(demo.dataset.demoId,demo);return;}
     const quick=event.target.closest('.quick-copy');if(quick){await copyText(quick.closest('.practice-card').querySelector('.practice-copy code').textContent,'지시문을 복사했어요.');return;}
     const jump=event.target.closest('.jump-copy');
@@ -110,7 +127,7 @@ function roomScreen() {
     if(copy){const ok=await copyText(copy.closest('.prompt-card').querySelector('code').textContent);if(ok){copy.textContent='✓ 복사됨';copy.classList.add('copied');setTimeout(()=>{copy.textContent='복사';copy.classList.remove('copied');},2200);}return;}
     const flip=event.target.closest('.flip-card');
     if(flip){const pressed=flip.getAttribute('aria-pressed')!=='true';flip.setAttribute('aria-pressed',String(pressed));flip.querySelector('.flip-front').hidden=pressed;flip.querySelector('.flip-back').hidden=!pressed;return;}
-    if(role==='host' && !event.target.closest('a,button,input,label,summary') && (!event.target.closest('[data-scene]') || event.target.closest('.rule-card'))){const el=event.target.closest('[data-element]');if(el)send({type:'pointer',element:el.dataset.element});}
+    if(role==='host' && !event.target.closest('a,button,input,textarea,select,label,summary') && (!event.target.closest('[data-scene]') || event.target.closest('.rule-card'))){const el=event.target.closest('[data-element]');if(el)send({type:'pointer',element:el.dataset.element});}
   });
   $('#slide').addEventListener('change',event=>{if(event.target.matches('[data-check],[data-watch]')){const card=event.target.closest('.practice-card');const values=[...card.querySelectorAll('[data-check],[data-watch]')].map(c=>c.checked);stored.set(`practice:${code}:${viewIndex}:${card.dataset.practiceIndex}`,values);updatePracticeReady();}});
   clearInterval(clockInterval);clockInterval=setInterval(updateClock,250);updateConnection(false);
@@ -139,6 +156,7 @@ function setupPractice() {
   cards.forEach(card=>{
     const prep=document.createElement('section');prep.className='practice-prep';
     prep.append(card.querySelector('.practice-steps'),card.querySelector('.practice-materials'));
+    for(const extra of card.querySelectorAll('.practice-details,.practice-original-prompts'))prep.append(extra);
     card.querySelector('.practice-top').after(prep);
     const nav=document.createElement('nav');nav.className='practice-sections';nav.setAttribute('aria-label','실습 단계');
     const panels=[['지시문','.practice-copy'],['순서·자료','.practice-prep'],['확인','.practice-bottom'],['도움','.practice-help']];
@@ -154,7 +172,32 @@ function setupPractice() {
     }
 
   });
-  if(cards.length>1){
+  const trackCards=cards.filter(card=>card.dataset.track);
+  if(trackCards.length){
+    const selector=document.createElement('section');selector.className='practice-track-picker';
+    selector.innerHTML='<div><strong>내 수업 준비 트랙</strong><p>선택과 메모는 이 탭에만 저장돼요. 강사에게 보내지 않아요.</p></div><nav class="practice-track-options" aria-label="수업 준비 트랙 선택"></nav>';
+    const nav=selector.querySelector('nav'),tracks=[...new Set(trackCards.map(card=>card.dataset.track))];
+    trackCards.forEach((card,i)=>{
+      const id=card.dataset.practiceId || card.dataset.track;
+      const memo=document.createElement('label');memo.className='practice-track-memo';
+      const label=document.createElement('span');label.textContent='내 검토 메모 · 이 탭에만 저장';
+      const input=document.createElement('textarea');input.rows=2;input.maxLength=600;input.dataset.trackMemo=id;
+      input.setAttribute('aria-label',`${card.dataset.track==='elementary'?'초등':'중등'} 검토 메모`);
+      input.placeholder='고친 기준이나 다음 입력에서 확인할 것을 적어요. 실제 학생 정보는 쓰지 않아요.';
+      const key=`practice-memo:${code}:${id}`;
+      const saved=stored.get(key);input.value=typeof saved==='string'?saved:'';
+      input.addEventListener('input',()=>stored.set(key,input.value));
+      memo.append(label,input);card.querySelector('.practice-bottom').append(memo);
+    });
+    const choose=track=>{
+      trackCards.forEach(card=>{card.hidden=card.dataset.track!==track;card.closest('.slide-block').classList.toggle('track-inactive',card.hidden);});
+      nav.querySelectorAll('button').forEach(button=>button.setAttribute('aria-pressed',String(button.dataset.trackChoice===track)));
+      stored.set(`practice-track:${code}`,track);updatePracticeReady();requestAnimationFrame(updateScrollCue);
+    };
+    tracks.forEach(track=>{const button=document.createElement('button');button.type='button';button.dataset.trackChoice=track;button.textContent=track==='elementary'?'초등 담임':'중등 교과';button.onclick=()=>choose(track);nav.append(button);});
+    trackCards[0].closest('.slide-block').before(selector);
+    const saved=stored.get(`practice-track:${code}`);choose(tracks.includes(saved)?saved:tracks[0]);
+  } else if(cards.length>1){
     const nav=document.createElement('nav');nav.className='practice-tabs';nav.setAttribute('aria-label','실습 업무 선택');
     let selected=stored.get(`practice-choice:${code}:${viewIndex}`) || 0;selected=Math.min(selected,cards.length-1);
     const choose=i=>{cards.forEach((c,j)=>c.hidden=i!==j);nav.querySelectorAll('button').forEach((b,j)=>b.setAttribute('aria-pressed',String(i===j)));stored.set(`practice-choice:${code}:${viewIndex}`,i);updatePracticeReady();requestAnimationFrame(updateScrollCue);};
@@ -203,6 +246,17 @@ function navigate(direction) {
   if(role==='host'){const index=room.index+direction;if(index>=0 && index<slides.length)send({type:'move',index});}
   else{const next=viewIndex+direction;if(next>=0 && next<=room.maxVisited){following=false;viewIndex=next;renderCurrent();}}
 }
+function applySharedDemoView() {
+  const index=role==='host'?room?.index:viewIndex;
+  if(!room || index!==room.index || (role!=='host'&&!following) || !$('#slide [data-scene=assembly],#slide [data-scene=reuse]'))return;
+  const id=slides[index].scenes.find(scene=>scene.kind==='demo')?.data.fields.id?.[0];
+  if(!id)return;
+  const shared=room.demoView?.index===index&&room.demoView.id===id?room.demoView:null;
+  const view=shared?.view==='demo'?'demo':'wow',revision=`${index}:${id}:${shared?.revision || 0}:${view}`;
+  if(lastSharedDemoView===revision)return;
+  lastSharedDemoView=revision;
+  if($('#slide').dataset.demoView!==view){$('#slide').dataset.demoView=view;$('.slide-scroll').scrollTop=0;}
+}
 function kineticHeading() {
   const heading=$('#slide h1');if(!heading)return;
   const walker=document.createTreeWalker(heading,NodeFilter.SHOW_TEXT);const nodes=[];while(walker.nextNode())nodes.push(walker.currentNode);
@@ -214,9 +268,17 @@ function renderCurrent() {
   if(renderedIndex!==index) {
     const direction=index<renderedIndex?-1:1;
     closeDemo();sceneController?.dispose();
-    $('#slide').innerHTML=slides[index].html;$('#slide').classList.toggle('hero-slide',!!$('#slide [data-scene=hero]'));kineticHeading();
+    $('#slide').innerHTML=slides[index].html;
+    $('#slide').dataset.slide=String(index+1);$('#slide').dataset.demoView='wow';lastSharedDemoView='';
+    if($('#slide [data-scene=assembly],#slide [data-scene=reuse]')){
+      const demo=$('#slide [data-scene=demo]');if(demo){const back=document.createElement('button');back.type='button';back.className='wow-back';back.textContent='← 큰 그림으로 돌아가기';demo.prepend(back);}
+    }
+    $('#slide').dataset.slideKind=$('#slide .practice-card')?'practice':$('#slide [data-meme-id]')?'meme':$('#slide [data-scene=hero],#slide [data-scene=chapter],#slide [data-scene=assembly],#slide [data-scene=reuse],#slide [data-scene=journey],#slide [data-scene=finale],#slide [data-scene=secretary],#slide [data-scene=anatomy]')?'wow':'concept';
+    document.body.dataset.slideKind=$('#slide').dataset.slideKind;
+    $('#slide').classList.toggle('hero-slide',!!$('#slide [data-scene=hero]'));kineticHeading();
     $('.slide-scroll').scrollTop=0;
     if(role==='student'){$('#help-reasons').hidden=true;$('#check-help').setAttribute('aria-expanded','false');}
+    applySharedDemoView();
     setupPractice();sceneController=mountScenes($('#slide'),reduceMotion.matches,{role,storageKey:code+':'+viewIndex,onControl:send,now:()=>Date.now()+serverOffset});
     if(!reduceMotion.matches) {
       $('#slide').animate([{transform:`translateX(${direction*55}px)`,opacity:0},{transform:'translateX(0)',opacity:1}],{duration:420,easing:'cubic-bezier(.2,.8,.2,1)'});
@@ -257,12 +319,14 @@ function renderCurrent() {
       button.parentElement.dataset.revealAvailable=String(canReveal);
     }
     $('#end-class').disabled=!connected;
-    $('#host-note').textContent=slides[index].note.split('\n').slice(1).join(' ');
+    $('#host-note').innerHTML=flowText(slides[index].note.split('\n').slice(1).join(' '));
     const next=slides[index+1];
     $('#preview').innerHTML=next?`<span class="preview-number">${String(index+2).padStart(2,'0')}</span><h3>${escapeHTML(next.title)}</h3>`:'<p>마지막 슬라이드예요.<br>함께한 배움을 나눠 주세요.</p>';
     $('#preview').querySelectorAll('button,a').forEach(el=>{el.setAttribute('tabindex','-1');});
     $('#preview').inert=true;
   }
+  // Reveal the shared surface before the existing player measures and synchronizes it.
+  applySharedDemoView();
   if(index===room.index)sceneController?.sync(room);
   updateClock();updatePracticeReady();requestAnimationFrame(updateScrollCue);
   if(room.pointer && room.pointer.at!==lastPointer && index===room.index && Date.now()-room.pointer.at<2200) {
@@ -322,7 +386,7 @@ function connect() {
   const url=new URL(`/api/rooms/${code}/ws`,location.origin);url.protocol=location.protocol==='https:'?'wss:':'ws:';url.searchParams.set('role',role);
   if(identity){url.searchParams.set('id',identity.id);url.searchParams.set('name',identity.name);}
   socket=new WebSocket(url);
-  const current=socket;
+  const current=socket;let initialSnapshot=true;
   current.onopen=()=>{if(current!==socket)return;attempt=0;lastPong=Date.now();updateConnection(true);clearInterval(heartbeat);heartbeat=setInterval(()=>{if(Date.now()-lastPong>45000){current.close();return;}if(current.readyState===WebSocket.OPEN)current.send('ping');},20000);};
   current.onmessage=event=> {
     if(current!==socket)return;
@@ -331,6 +395,7 @@ function connect() {
     if(data.type==='ended'){endScreen();return;}
     if(data.type==='error'){toast(data.message);return;}
     if(data.type==='state') {
+      if(initialSnapshot){lastSharedDemoView='';initialSnapshot=false;}
       const moved=room && data.index!==room.index;room=data;serverOffset=data.serverNow-Date.now();
       if(role==='host' || following)viewIndex=room.index;
       renderCurrent();renderStats();

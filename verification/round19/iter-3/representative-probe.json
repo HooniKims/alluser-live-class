@@ -1,0 +1,78 @@
+{
+  "code": "9ELZWD",
+  "records": [
+    {
+      "slide": 1,
+      "role": "host",
+      "width": 1366,
+      "theme": "light",
+      "result": {
+        "failures": [],
+        "clipped": [],
+        "contrast": [],
+        "imageErrors": [],
+        "occluded": [],
+        "pseudoTextNodes": 0,
+        "textNodes": 58,
+        "title": "ChatGPT 앱의 Codex로 내 업무 에이전트 만들기",
+        "scrollable": false,
+        "practiceCards": 0
+      }
+    },
+    {
+      "slide": 29,
+      "role": "host",
+      "width": 1366,
+      "theme": "light",
+      "result": {
+        "failures": [],
+        "clipped": [],
+        "contrast": [],
+        "imageErrors": [],
+        "occluded": [],
+        "pseudoTextNodes": 0,
+        "textNodes": 71,
+        "title": "지침은 약속, 스킬은 업무 순서",
+        "scrollable": true,
+        "practiceCards": 0
+      }
+    },
+    {
+      "slide": 24,
+      "role": "host",
+      "width": 1366,
+      "theme": "light",
+      "position": 8.7,
+      "result": {
+        "failures": [],
+        "clipped": [],
+        "contrast": [],
+        "imageErrors": [],
+        "occluded": [],
+        "pseudoTextNodes": 1,
+        "textNodes": 63,
+        "title": "실습 1 미리 보기",
+        "scrollable": false,
+        "practiceCards": 0
+      }
+    },
+    {
+      "slide": 33,
+      "role": "student",
+      "width": 390,
+      "theme": "dark",
+      "result": {
+        "failures": [],
+        "clipped": [],
+        "contrast": [],
+        "imageErrors": [],
+        "occluded": [],
+        "pseudoTextNodes": 0,
+        "textNodes": 67,
+        "title": "수업 준비 · 내 트랙을 골라요",
+        "scrollable": true,
+        "practiceCards": 2
+      }
+    }
+  ]
+}

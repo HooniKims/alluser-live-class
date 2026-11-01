@@ -1,0 +1,15 @@
+{
+  "at": "2026-10-31T22:06:23.590263+00:00",
+  "round": 20,
+  "iteration": 5,
+  "score": 96,
+  "consecutive95": 2,
+  "commit": "9bd521a8aa340114add6bccb839fb3e1c6c95a20",
+  "remoteBackup": "9bd521a8aa340114add6bccb839fb3e1c6c95a20",
+  "remoteMain": "4c43672908c0658ae5f9ea44a34f3bab1596afe8",
+  "trackedWorktreeCleanBeforeReceipt": true,
+  "previousPassingCommit": "215706c707ac41a2555977e36ac78cd758443b15",
+  "previousPassingCommitIsAncestor": true,
+  "formalProof": "This receipt attests to the score-and-evidence commit. A following documentation-only commit records this receipt and final requirement statuses.",
+  "productAndValidationChangedSinceFormalSnapshot": []
+}

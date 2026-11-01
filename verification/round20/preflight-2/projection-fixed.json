@@ -1,0 +1,247 @@
+{
+  "checks": [
+    {
+      "name": "projection fills and fits",
+      "ok": true,
+      "width": 1920,
+      "height": 1080,
+      "theme": "light",
+      "slide": 9,
+      "state": "final",
+      "failures": [],
+      "scroll": {
+        "scrollHeight": 849,
+        "clientHeight": 849
+      }
+    },
+    {
+      "name": "projection fills and fits",
+      "ok": true,
+      "width": 1920,
+      "height": 1080,
+      "theme": "light",
+      "slide": 9,
+      "state": "expanded",
+      "failures": [],
+      "scroll": {
+        "scrollHeight": 849,
+        "clientHeight": 849
+      }
+    },
+    {
+      "name": "projection fills and fits",
+      "ok": true,
+      "width": 1920,
+      "height": 1080,
+      "theme": "dark",
+      "slide": 9,
+      "state": "final",
+      "failures": [],
+      "scroll": {
+        "scrollHeight": 849,
+        "clientHeight": 849
+      }
+    },
+    {
+      "name": "projection fills and fits",
+      "ok": true,
+      "width": 1920,
+      "height": 1080,
+      "theme": "dark",
+      "slide": 9,
+      "state": "expanded",
+      "failures": [],
+      "scroll": {
+        "scrollHeight": 849,
+        "clientHeight": 849
+      }
+    },
+    {
+      "name": "projection fills and fits",
+      "ok": false,
+      "width": 1600,
+      "height": 900,
+      "theme": "light",
+      "slide": 9,
+      "state": "final",
+      "failures": [
+        {
+          "kind": "slide-horizontal-overflow",
+          "width": 1810,
+          "viewport": 1542
+        }
+      ],
+      "scroll": {
+        "scrollHeight": 651,
+        "clientHeight": 651
+      }
+    },
+    {
+      "name": "projection fills and fits",
+      "ok": true,
+      "width": 1600,
+      "height": 900,
+      "theme": "light",
+      "slide": 9,
+      "state": "expanded",
+      "failures": [],
+      "scroll": {
+        "scrollHeight": 666,
+        "clientHeight": 666
+      }
+    },
+    {
+      "name": "projection fills and fits",
+      "ok": true,
+      "width": 1600,
+      "height": 900,
+      "theme": "dark",
+      "slide": 9,
+      "state": "final",
+      "failures": [],
+      "scroll": {
+        "scrollHeight": 666,
+        "clientHeight": 666
+      }
+    },
+    {
+      "name": "projection fills and fits",
+      "ok": true,
+      "width": 1600,
+      "height": 900,
+      "theme": "dark",
+      "slide": 9,
+      "state": "expanded",
+      "failures": [],
+      "scroll": {
+        "scrollHeight": 666,
+        "clientHeight": 666
+      }
+    }
+  ],
+  "failures": [
+    {
+      "name": "projection fills and fits",
+      "width": 1600,
+      "height": 900,
+      "theme": "light",
+      "slide": 9,
+      "state": "final",
+      "failures": [
+        {
+          "kind": "slide-horizontal-overflow",
+          "width": 1810,
+          "viewport": 1542
+        }
+      ],
+      "scroll": {
+        "scrollHeight": 651,
+        "clientHeight": 651
+      }
+    }
+  ],
+  "projection": [
+    {
+      "width": 1920,
+      "height": 1080,
+      "theme": "light",
+      "slide": 9,
+      "state": "final",
+      "failures": [],
+      "scroll": {
+        "scrollHeight": 849,
+        "clientHeight": 849
+      }
+    },
+    {
+      "width": 1920,
+      "height": 1080,
+      "theme": "light",
+      "slide": 9,
+      "state": "expanded",
+      "failures": [],
+      "scroll": {
+        "scrollHeight": 849,
+        "clientHeight": 849
+      }
+    },
+    {
+      "width": 1920,
+      "height": 1080,
+      "theme": "dark",
+      "slide": 9,
+      "state": "final",
+      "failures": [],
+      "scroll": {
+        "scrollHeight": 849,
+        "clientHeight": 849
+      }
+    },
+    {
+      "width": 1920,
+      "height": 1080,
+      "theme": "dark",
+      "slide": 9,
+      "state": "expanded",
+      "failures": [],
+      "scroll": {
+        "scrollHeight": 849,
+        "clientHeight": 849
+      }
+    },
+    {
+      "width": 1600,
+      "height": 900,
+      "theme": "light",
+      "slide": 9,
+      "state": "final",
+      "failures": [
+        {
+          "kind": "slide-horizontal-overflow",
+          "width": 1810,
+          "viewport": 1542
+        }
+      ],
+      "scroll": {
+        "scrollHeight": 651,
+        "clientHeight": 651
+      }
+    },
+    {
+      "width": 1600,
+      "height": 900,
+      "theme": "light",
+      "slide": 9,
+      "state": "expanded",
+      "failures": [],
+      "scroll": {
+        "scrollHeight": 666,
+        "clientHeight": 666
+      }
+    },
+    {
+      "width": 1600,
+      "height": 900,
+      "theme": "dark",
+      "slide": 9,
+      "state": "final",
+      "failures": [],
+      "scroll": {
+        "scrollHeight": 666,
+        "clientHeight": 666
+      }
+    },
+    {
+      "width": 1600,
+      "height": 900,
+      "theme": "dark",
+      "slide": 9,
+      "state": "expanded",
+      "failures": [],
+      "scroll": {
+        "scrollHeight": 666,
+        "clientHeight": 666
+      }
+    }
+  ]
+}

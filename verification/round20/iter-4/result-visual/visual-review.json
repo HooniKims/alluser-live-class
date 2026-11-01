@@ -1,0 +1,64 @@
+{
+  "reviewedAt": "2026-10-31T21:19:33.658876+00:00",
+  "reviewedBy": "Codex root",
+  "imageHashProvenance": "SHA values attest to files at manual-review time, not an independently captured baseline.",
+  "reviewedImages": [
+    {
+      "file": "result-visual/result-1366x768-student-light-24-frame.jpg",
+      "sha256": "8a0ce08df6266cbf6ac26b1d698de1425ad6a903d2ad237c46d46039bf46b401",
+      "bytes": 85399
+    },
+    {
+      "file": "result-visual/result-1366x768-student-light-24-workspace.jpg",
+      "sha256": "fca486e52a436b02e63fc5ab0a386a325ba0619a8e01cbc4204a83b78cdba8fa",
+      "bytes": 22915
+    },
+    {
+      "file": "result-visual/result-1366x768-student-light-32-frame.jpg",
+      "sha256": "7382643dc3bea7fc8f7caa212f288d35bc56755243a3df20d7b6d8413789e309",
+      "bytes": 96162
+    },
+    {
+      "file": "result-visual/result-1366x768-student-light-32-workspace.jpg",
+      "sha256": "349fbfe854bb5340fd59469b0294194429965bcb531ad445b239275a59269ed2",
+      "bytes": 29408
+    },
+    {
+      "file": "result-visual/result-760x860-student-light-24-frame.jpg",
+      "sha256": "1943a5f180e89441ebe788c07d8dae263d25969f081602832d9df93aaa159158",
+      "bytes": 67612
+    },
+    {
+      "file": "result-visual/result-760x860-student-light-24-workspace.jpg",
+      "sha256": "6c37a8bf907aed109ef0afef1ce969a2d51d74de741c45e6e8a69d46c6e98ccc",
+      "bytes": 17684
+    },
+    {
+      "file": "result-visual/result-760x860-student-light-32-frame.jpg",
+      "sha256": "f83a661613f6303c177ff014bb408cacabe0c0cdbe6eb317f4e8ea5d4f18c5ad",
+      "bytes": 75503
+    },
+    {
+      "file": "result-visual/result-760x860-student-light-32-workspace.jpg",
+      "sha256": "d6ecf2d41fe9e9aea56608b0528f0d290ce8e10da3d5597190b789345b06e483",
+      "bytes": 22421
+    }
+  ],
+  "observations": [
+    "All three filenames are fully legible inside their cards in the 760x860 slides 24 and 32 frame/workspace images. The 32 paths break after slash separators and preserve whole filenames.",
+    "All 1366x768 filenames remain whole at 26px; the existing slide 32 internal workspace vertical scroll is 23px and is not claimed as zero.",
+    "760x860 result workspace maxX/maxY are both zero for slides 24 and 32. Four probe states have zero outsideCardPx.",
+    "The 760px whole frames intentionally scroll to the result workspace; the partially offscreen title is not an initial-slide first-screen defect."
+  ],
+  "retractedObservation": {
+    "initial": "A multi-image visual inspection suggested missing 760px slide 32 new-file badges.",
+    "resolution": "Reopening each unchanged original separately shows all three badges intact. Pixel analysis of the first badge ROI found exactly 382 dark pixels in both 760px full frames and 384 in both workspace crops. No source or image modification and no further browser diagnostic was needed.",
+    "method": "Pillow RGB pixels with max(channel)<140; frame box=(67,349,240,388), workspace box=(20,20,200,65)."
+  },
+  "failures": [],
+  "independentReview": {
+    "reviewer": "Codex strict_review",
+    "result": "All filenames and badges confirmed whole. Typography 10/10; images14/15 and motion9/10 retained. Initial badge observation retracted after single-image review and SHA match.",
+    "pixelReviewer": "Codex scale_review confirmed identical RGB pixels in slide24 and32 first-badge ROI."
+  }
+}

@@ -1,0 +1,50 @@
+{
+  "query_id": "Q13",
+  "query": "ChatGPT data analysis teachers survey 2025",
+  "searched_at": "2026-10-28T14:42:52.627607+00:00",
+  "method": "yt-dlp ytsearch5 flat-playlist",
+  "returncode": 0,
+  "error": "",
+  "results": [
+    {
+      "id": "ZHoVFkKs4sI",
+      "title": "The only PROMPTS for Data Analysis and Reports with ChatGPT that you’ll ever need!",
+      "channel": "AI and Tech for Education",
+      "duration": 565,
+      "view_count": 18165,
+      "url": "https://www.youtube.com/watch?v=ZHoVFkKs4sI"
+    },
+    {
+      "id": "K3bPO9CPQy4",
+      "title": "ChatGPT in Research | 2025 Algorithm Exposed | Use 3 Simple Techniques |  NO AI Score & Similarity",
+      "channel": "My Research Support",
+      "duration": 815,
+      "view_count": 451391,
+      "url": "https://www.youtube.com/watch?v=K3bPO9CPQy4"
+    },
+    {
+      "id": "jlAlrMgJXDI",
+      "title": "Analyze and Visualize Qualitative Data with ChatGPT",
+      "channel": "Moses Udoisoh",
+      "duration": 902,
+      "view_count": 799,
+      "url": "https://www.youtube.com/watch?v=jlAlrMgJXDI"
+    },
+    {
+      "id": "zNqlVUUFwTk",
+      "title": "The Exact Prompt I Use to Turn Teacher Survey Data Into Clear PD Insights",
+      "channel": "Gruvy Education",
+      "duration": 423,
+      "view_count": 61,
+      "url": "https://www.youtube.com/watch?v=zNqlVUUFwTk"
+    },
+    {
+      "id": "YHcKgcoseM8",
+      "title": "How to Do Qualitative Survey Analysis with ChatGPT (Step-by-Step Tutorial)",
+      "channel": "Zonka Feedback",
+      "duration": 496,
+      "view_count": 110,
+      "url": "https://www.youtube.com/watch?v=YHcKgcoseM8"
+    }
+  ]
+}

@@ -1,0 +1,24 @@
+{
+  "at": "2026-10-31T20:26:25.944550+00:00",
+  "productFiles": 159,
+  "validationFiles": 34,
+  "changed": [],
+  "auditorFile": "verification/round20/final-audit.py",
+  "auditorSha256": "7bc3e40d2836d995fe4fdd5ed33a668dc1661d0c77c49ffc320649de7e8aba24",
+  "auditorScopeNote": "The standalone final auditor is outside the 34 pre-run behavioral validation files; its exact version is recorded here and in the iteration commit.",
+  "score": {
+    "accuracy": 14,
+    "practice": 19,
+    "flow": 10,
+    "wording": 10,
+    "images": 14,
+    "motion": 9,
+    "typography": 7,
+    "technical": 9,
+    "raw": 92,
+    "cap": 80,
+    "final": 80,
+    "consecutive95": 0,
+    "reason": "Actual filename letters clipped in the initial 760px result workspace on slides 24 and 32."
+  }
+}

@@ -1,0 +1,24 @@
+{
+  "at": "2026-10-31T21:19:57.288651+00:00",
+  "productFiles": 159,
+  "validationFiles": 34,
+  "changed": [],
+  "auditorFile": "verification/round20/final-audit.py",
+  "auditorSha256": "4e2dc2adda33a146fbe5848d2f8903423b10f367722d503175ed0547c4ecea68",
+  "auditorScopeNote": "The standalone final auditor is outside the 34 pre-run behavioral validation files; its exact version is recorded here and in the iteration commit.",
+  "score": {
+    "accuracy": 14,
+    "practice": 19,
+    "flow": 10,
+    "wording": 10,
+    "images": 14,
+    "motion": 9,
+    "typography": 10,
+    "technical": 10,
+    "raw": 96,
+    "cap": null,
+    "final": 96,
+    "consecutive95": 1,
+    "reason": "All formal and manual checks pass. Four points remain for uncompleted real-account/curriculum rehearsal, novice timing rehearsal, repeated paperwork metaphor, and relatively weak slide37 motion. The real novice timing limitation supports practice19 despite a visual reviewer recommending20."
+  }
+}

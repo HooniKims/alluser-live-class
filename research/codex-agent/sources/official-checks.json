@@ -1,0 +1,51 @@
+[
+  {
+    "url": "https://learn.chatgpt.com/docs/pricing.md",
+    "retrieved_at": "2026-10-31T15:28:58.213366+00:00",
+    "bytes": 46961,
+    "sha256": "a0c502cccae440c42e790e4fec0a3733d670328dce9eb2d3904d1bce647cb246",
+    "method": "HTTPS urllib after web tool rejected text/markdown"
+  },
+  {
+    "url": "https://learn.chatgpt.com/docs/enterprise/managed-configuration.md",
+    "retrieved_at": "2026-10-31T15:28:58.213797+00:00",
+    "bytes": 84133,
+    "sha256": "010a4367bbbab933db49dadf237fc95fe2188eb9e93e18f2a032e1f5775ecea3",
+    "method": "HTTPS urllib after web tool rejected text/markdown"
+  },
+  {
+    "url": "https://learn.chatgpt.com/docs/permissions.md",
+    "retrieved_at": "2026-10-31T15:28:58.213867+00:00",
+    "bytes": 39390,
+    "sha256": "1af24fb0126aba2d5eb43f8a1094bcf9e465e21c94ffeae78ba7dad874466318",
+    "method": "HTTPS urllib after web tool rejected text/markdown"
+  },
+  {
+    "url": "https://learn.chatgpt.com/docs/app.md",
+    "retrieved_at": "2026-10-31T15:28:58.213917+00:00",
+    "bytes": 3624,
+    "sha256": "078985b0a2fedec6e187a68284122033a95ae39cd976fbbfd7537e1684c54a1e",
+    "method": "HTTPS urllib after web tool rejected text/markdown"
+  },
+  {
+    "url": "https://learn.chatgpt.com/docs/build-skills.md",
+    "retrieved_at": "2026-10-31T15:28:58.214048+00:00",
+    "bytes": 11035,
+    "sha256": "ed6e324f747d47adf6f60ee1fca13ba469b3671f55f58c3a78f35947af6919d5",
+    "method": "HTTPS urllib after web tool rejected text/markdown"
+  },
+  {
+    "url": "https://learn.chatgpt.com/docs/environments/modes.md",
+    "retrieved_at": "2026-10-31T15:28:58.214178+00:00",
+    "bytes": 2378,
+    "sha256": "64d4650883e84046be1dd727c0af6605be3dc9391006ce920114f68d15e470a8",
+    "method": "HTTPS urllib after web tool rejected text/markdown"
+  },
+  {
+    "url": "https://learn.chatgpt.com/docs/agent-configuration/agents-md.md",
+    "retrieved_at": "2026-10-31T15:28:58.214296+00:00",
+    "bytes": 9149,
+    "sha256": "9d1f87a2d1cb55b4782b95abe710692b35b9659789c2db31a22c7074a3383e8e",
+    "method": "HTTPS urllib after web tool rejected text/markdown"
+  }
+]

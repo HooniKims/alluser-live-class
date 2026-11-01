@@ -1,0 +1,13 @@
+/* Track state stays local to this participant tab; shared slide state is unchanged. */
+.practice-track-picker{display:flex;align-items:center;justify-content:space-between;flex-wrap:wrap;gap:12px;margin:0 0 12px;padding:12px 16px;border:1px solid var(--line);border-radius:14px;background:var(--surface)}
+.practice-track-picker strong{font-size:18px;word-break:keep-all}
+.practice-track-picker p{font-size:13px;margin:5px 0 0;color:var(--muted);word-break:keep-all}
+.practice-track-options{display:flex;flex-wrap:wrap;gap:8px}
+.practice-track-options button{min-height:44px;padding:8px 18px;border:1px solid currentColor;font-weight:700}
+.practice-track-options button[aria-pressed="true"]{background:var(--ink);color:var(--surface)}
+.practice-track-memo{display:grid;gap:8px;grid-column:1/-1;min-width:0;font-size:14px;word-break:keep-all}
+.practice-track-memo textarea{box-sizing:border-box;width:100%;min-width:0;max-width:100%;resize:vertical;font:inherit;line-height:1.5;padding:12px;color:var(--ink);background:var(--surface);border:1px solid var(--line);border-radius:8px;overflow-wrap:anywhere}
+.slide-block.track-inactive,.practice-card[hidden]{display:none!important}
+.practice-card .practice-copy pre{overflow-wrap:anywhere;word-break:keep-all}
+.practice-card .folder-card li{overflow-wrap:anywhere;word-break:keep-all}
+@media(max-width:760px){.practice-track-picker{align-items:stretch;padding:12px}.practice-track-picker>div,.practice-track-options{width:100%}.practice-track-options button{flex:1}.practice-track-picker p{line-height:1.6}}

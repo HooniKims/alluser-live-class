@@ -1,0 +1,16 @@
+npm warn Unknown env config "store-dir". This will stop working in the next major version of npm. See `npm help npmrc` for supported config options.
+npm warn Unknown user config "store-dir". This will stop working in the next major version of npm. See `npm help npmrc` for supported config options.
+
+Running 7 tests using 1 worker
+
+(node:58206) Warning: The 'NO_COLOR' env is ignored due to the 'FORCE_COLOR' env being set.
+(Use `node --trace-warnings ...` to show where the warning was created)
+  ✓  1 tests/classroom.spec.js:29:1 › 강사 1 + 참가자 2 탭: 동기화, 체크인, 복습, 단계 공개, 포인터, 재연결, 종료 (13.7s)
+  ✓  2 tests/classroom.spec.js:78:1 › 모바일 360px, 다크 모드, reduced motion, 전 슬라이드 가로 넘침 없음 (20.4s)
+  ✓  3 tests/classroom.spec.js:101:1 › 서버 권한, CSRF, 이름 이스케이프, 메시지 제한, 수업 격리 (1.3s)
+  ✓  4 tests/classroom.spec.js:129:1 › 정원 300명 제한은 서버에서 적용되고 기존 참가자는 재접속 가능 (5.2s)
+  ✓  5 tests/v2.spec.js:4:1 › V2 타이머·도움 사유·practice·복사·새로고침·발표 모드 (7.3s)
+  ✓  6 tests/v2.spec.js:34:1 › V2 샘플: JavaScript 없이 읽기, TXT, 답안 인증과 로그아웃, notes 비공개 (549ms)
+  ✓  7 tests/v2.spec.js:50:1 › V2 모션: 재생·재시작·reduced-motion 즉시 최종 상태 (6.5s)
+
+  7 passed (55.5s)

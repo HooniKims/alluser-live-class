@@ -1,0 +1,171 @@
+{
+  "removedAt": "2026-10-31T20:25:22.167342+00:00",
+  "reason": "Keep only current iteration contact sheets, wow phases and actual problem photographs; preserve all JSON/logs and failed preflight evidence metadata.",
+  "previousFormalCommit": "e447caea5ea82639f158ceec332f1cb4b41d0792",
+  "removed": [
+    {
+      "file": "verification/round20/iter-2/wow-01-hero-mid.jpg",
+      "sha256": "ae0c38f366152444b09bc2a2bd1bb20ffe690601421a1a95855444c2a2562f3d"
+    },
+    {
+      "file": "verification/round20/iter-2/wow-36-journey-start.jpg",
+      "sha256": "a67b686dfb8f6fab3ebd3b6dd05eaa093785fac5beb02f9728ff550bd465bd71"
+    },
+    {
+      "file": "verification/round20/iter-2/wow-05-secretary-end.jpg",
+      "sha256": "5219f73a82076c7ea8a0974cf039711491d877916ed619f0981cce80353d4077"
+    },
+    {
+      "file": "verification/round20/iter-2/wow-09-anatomy-mid.jpg",
+      "sha256": "b75bf60d61084712345727bf0edc8953a298d5a690625d4743b60351688456f6"
+    },
+    {
+      "file": "verification/round20/iter-2/supplement-mobile-caption-12-autonomy-host-390x844-light-reduce.jpg",
+      "sha256": "f87a2887628282ab7b3c479ccdc2d1434e451b7f1124fb3d874a6e2f3cafd4c1"
+    },
+    {
+      "file": "verification/round20/iter-2/wow-24-assembly-end.jpg",
+      "sha256": "02cd2f714b87a266e695dc571c3122373790ffebf78a9f438bc562b3a49855e7"
+    },
+    {
+      "file": "verification/round20/iter-2/wow-36-journey-end.jpg",
+      "sha256": "5e6e4cc7fe70cafd15fccf0b3214d5835274c5ac1a0db025e0270a8a4df6fc5f"
+    },
+    {
+      "file": "verification/round20/iter-2/supplement-mobile-caption-19-watch-host-390x844-light-reduce.jpg",
+      "sha256": "68dbeed454b2c34517becf56f158378df5da65a27e42da792411d1c2e1a7a651"
+    },
+    {
+      "file": "verification/round20/iter-2/contact-presentation-1920x1080.jpg",
+      "sha256": "661a5333d199570eba678358a7495d3c249b51a4e3f5e68a612a610b8053053f"
+    },
+    {
+      "file": "verification/round20/iter-2/wow-32-reuse-end.jpg",
+      "sha256": "a2da421d81d51454aec8021e187293edfa4dc53a9ba5afd8ed34c52688da53af"
+    },
+    {
+      "file": "verification/round20/iter-2/wow-09-anatomy-start.jpg",
+      "sha256": "ac0711faeb2a9e07ee4a1cfa5c859973477dc9957a08fbc256d8b8e785f39643"
+    },
+    {
+      "file": "verification/round20/iter-2/wow-37-finale-mid.jpg",
+      "sha256": "a7ff5676a180b760299adfa5545537ed21f9e235fe6307191c6f27f3d2c1c66d"
+    },
+    {
+      "file": "verification/round20/iter-2/wow-01-hero-start.jpg",
+      "sha256": "a74d2359e7d9199534727f450055d7913e77cae965630af1de788a4117302c16"
+    },
+    {
+      "file": "verification/round20/iter-2/wow-05-secretary-start.jpg",
+      "sha256": "3947b97531f850ee756e49af2f51d94c9e5cf46167950d1d07638ea7c6a84d99"
+    },
+    {
+      "file": "verification/round20/iter-2/wow-36-journey-mid.jpg",
+      "sha256": "f89d0535c2aed23b79ef88f9dd53acc40e23db3d0332d58bf8e45098a4b63c6d"
+    },
+    {
+      "file": "verification/round20/iter-2/supplement-mobile-caption-06-compare-host-390x844-light-reduce.jpg",
+      "sha256": "e4ce5dc0384fa4e4a886588ee205f81ae3ed3aa1c5d9d89dc84b7ae1f7183968"
+    },
+    {
+      "file": "verification/round20/iter-2/contact-participant-1366x768.jpg",
+      "sha256": "0b9ae726ecac142e0cce4cb515c85c928a53416e2073276c647811c8da973387"
+    },
+    {
+      "file": "verification/round20/iter-2/wow-01-hero-end.jpg",
+      "sha256": "da5e85f5cc1faac85f63b000d2aa4c5a619330efdc78c6ed745c94c7aa5d710b"
+    },
+    {
+      "file": "verification/round20/iter-2/wow-05-secretary-mid.jpg",
+      "sha256": "a8d86f045cab2517ec710beefe732dbb901ad9aba6673dc1a058be2c517abd44"
+    },
+    {
+      "file": "verification/round20/iter-2/wow-32-reuse-start.jpg",
+      "sha256": "21e4770042f3cd251abf2e3a7edc772ab406ef630970b0c7ed9b50daf94c5fe2"
+    },
+    {
+      "file": "verification/round20/iter-2/supplement-mobile-caption-29-skill-host-390x844-light-reduce.jpg",
+      "sha256": "c3ae4166a0ee61009f1920140c815191c5898e3c4461bde7ed6a779f709db5eb"
+    },
+    {
+      "file": "verification/round20/iter-2/wow-09-anatomy-end.jpg",
+      "sha256": "ad26b474bbcdf90374b0dc7122e13e1d23e5e6648b74e96e8a95f1a78e30289a"
+    },
+    {
+      "file": "verification/round20/iter-2/wow-24-assembly-mid.jpg",
+      "sha256": "3a1e07f734d2be7b36a311133bf6bd98516a557a05855b76272355ac00470e96"
+    },
+    {
+      "file": "verification/round20/iter-2/wow-37-finale-start.jpg",
+      "sha256": "2fa1375994b6b4ee4d9f8cd55033dbbd457b30c78b1c394fd4df0aa62a6131fc"
+    },
+    {
+      "file": "verification/round20/iter-2/wow-24-assembly-start.jpg",
+      "sha256": "e432f67d72b64eaa6e6eeb1fe63b0770fe39ec5ce1996b6899e6a9c3b5989bf1"
+    },
+    {
+      "file": "verification/round20/iter-2/wow-32-reuse-mid.jpg",
+      "sha256": "19cbaea0379471f0546ac4b79cf37c1fc2268b501d56e41a98dc1eca04c09df0"
+    },
+    {
+      "file": "verification/round20/iter-2/wow-37-finale-end.jpg",
+      "sha256": "28bca5c5a87338008c4c40cd7730038cbf900d3c7063995e2b57ba256ce78009"
+    },
+    {
+      "file": "verification/round20/iter-2/help-problem/active-help-problem-390x844-dark.jpg",
+      "sha256": "baa37988996014242e91b0037b8b2bc90e4c98f3a425fe71e66dbc78dce3fd77"
+    },
+    {
+      "file": "verification/round20/iter-2/help-problem/active-help-problem-390x844-light.jpg",
+      "sha256": "50cef01ba9014494f0f74948cd476059a343fe1b9cfed030ecfe2f63493492db"
+    },
+    {
+      "file": "verification/round20/preflight-3/preflight-phone-host-06-compare-390x844-light-reduce.jpg",
+      "sha256": "0911b4eeb5e5136a3c56620c0f442792d1dc15212cb6d7e65a770250a301828c"
+    },
+    {
+      "file": "verification/round20/preflight-3/preflight-phone-host-19-watch-390x844-light-reduce.jpg",
+      "sha256": "f72b454afa0438366b0b64e24a1e675c14de1c345454a6eaa98a7bce65d3238a"
+    },
+    {
+      "file": "verification/round20/preflight-3/preflight-phone-host-29-skill-390x844-light-reduce.jpg",
+      "sha256": "874b467a67b60712b466dfbdc75b1172b424c3c4626f504b9443726da4935643"
+    },
+    {
+      "file": "verification/round20/preflight-3/attempt-3/preflight-phone-host-06-compare-390x844-light-reduce.jpg",
+      "sha256": "d4266aff85d79f652bc1897897164ef3fe6ebf6ffda4ce086437a723f7b3a2d4"
+    },
+    {
+      "file": "verification/round20/preflight-3/attempt-3/preflight-phone-host-19-watch-390x844-light-reduce.jpg",
+      "sha256": "4d8d6dc9e123ed20229e18f94484798a3ade444273ce2a7b040e8f38750e78dc"
+    },
+    {
+      "file": "verification/round20/preflight-3/attempt-3/preflight-fatal-01-expanded-transcripts-host-32.jpg",
+      "sha256": "4afda746f62472edca78741be1d273ec2881ed18742ce5bdfb15cd3087d80712"
+    },
+    {
+      "file": "verification/round20/preflight-3/attempt-3/preflight-phone-host-29-skill-390x844-light-reduce.jpg",
+      "sha256": "00bb59ebec4fe948c524a27d1660213dfde9070a606a1cd868fbc9b539821dab"
+    },
+    {
+      "file": "verification/round20/preflight-3/attempt-1-failed/preflight-phone-host-06-compare-390x844-light-reduce.jpg",
+      "sha256": "0911b4eeb5e5136a3c56620c0f442792d1dc15212cb6d7e65a770250a301828c"
+    },
+    {
+      "file": "verification/round20/preflight-3/attempt-1-failed/preflight-phone-host-19-watch-390x844-light-reduce.jpg",
+      "sha256": "f72b454afa0438366b0b64e24a1e675c14de1c345454a6eaa98a7bce65d3238a"
+    },
+    {
+      "file": "verification/round20/preflight-3/attempt-1-failed/preflight-phone-host-29-skill-390x844-light-reduce.jpg",
+      "sha256": "874b467a67b60712b466dfbdc75b1172b424c3c4626f504b9443726da4935643"
+    },
+    {
+      "file": "verification/round20/preflight-3/probe31/preflight-host31-before-wheel-390x844-light-reduce.jpg",
+      "sha256": "72a6a2f020f247a2606ad328f86712ccb673c183435900cf7bd673c5545f7769"
+    },
+    {
+      "file": "verification/round20/preflight-3/probe31/preflight-host31-after-wheel-390x844-light-reduce.jpg",
+      "sha256": "057cfe58206e6aa4e2dbd32310d39b8abf3205277e86b5949f3b3416983c0133"
+    }
+  ]
+}

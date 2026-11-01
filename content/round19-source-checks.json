@@ -1,0 +1,48 @@
+[
+  {
+    "url": "https://learn.chatgpt.com/docs/app.md",
+    "retrieved_at": "2026-10-31T15:58:56.960219+00:00",
+    "bytes": 3624,
+    "sha256": "078985b0a2fedec6e187a68284122033a95ae39cd976fbbfd7537e1684c54a1e",
+    "method": "curl HTTPS with certificate verification"
+  },
+  {
+    "url": "https://learn.chatgpt.com/docs/build-skills.md",
+    "retrieved_at": "2026-10-31T15:58:56.984782+00:00",
+    "bytes": 11035,
+    "sha256": "ed6e324f747d47adf6f60ee1fca13ba469b3671f55f58c3a78f35947af6919d5",
+    "method": "curl HTTPS with certificate verification"
+  },
+  {
+    "url": "https://learn.chatgpt.com/docs/agent-configuration/agents-md.md",
+    "retrieved_at": "2026-10-31T15:58:56.970000+00:00",
+    "bytes": 9149,
+    "sha256": "9d1f87a2d1cb55b4782b95abe710692b35b9659789c2db31a22c7074a3383e8e",
+    "method": "curl HTTPS with certificate verification"
+  },
+  {
+    "url": "https://learn.chatgpt.com/docs/permissions.md",
+    "retrieved_at": "2026-10-31T15:58:57.140784+00:00",
+    "bytes": 39390,
+    "sha256": "1af24fb0126aba2d5eb43f8a1094bcf9e465e21c94ffeae78ba7dad874466318",
+    "method": "curl HTTPS with certificate verification"
+  },
+  {
+    "url": "https://learn.chatgpt.com/docs/pricing.md",
+    "retrieved_at": "2026-10-31T15:58:57.146093+00:00",
+    "bytes": 46961,
+    "sha256": "a0c502cccae440c42e790e4fec0a3733d670328dce9eb2d3904d1bce647cb246",
+    "method": "curl HTTPS with certificate verification"
+  },
+  {
+    "url": "https://help.openai.com/en/articles/11369540-using-codex-with-your-chatgpt-plan",
+    "retrieved_at": "2026-10-31T15:58:56Z",
+    "method": "web open: successful official HTML; curl returned 403",
+    "verified": [
+      "ChatGPT desktop app (Codex mode)",
+      "Free and Go included; limits vary",
+      "Cloud excluded for Free/Go; no cloud exercise",
+      "auto-review does not replace all approvals"
+    ]
+  }
+]

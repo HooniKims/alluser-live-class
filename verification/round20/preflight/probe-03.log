@@ -1,0 +1,14 @@
+Error: page.waitForFunction timed out after 10000ms on page p2; last URL was "http://127.0.0.1:8787/c/D298PA"; last title was "올유저 라이브 클래스".
+    at waitForFunctionTimeoutError (file:////[eval1]:19509:12)
+    at file:////[eval1]:18834:19
+    at async file:////[eval1]:16940:28
+[ego-browser:notice] Ego Lite update is available (current 0.6.1.13). Finish the current browser task, then ask the user before running `ego-browser upgrade`; re-read the ego-browser Skill afterward.
+{"slide":1,"available":[1326,598],"slideHeight":596,"scroll":0,"kind":"wow","defects":0}
+{"slide":2,"available":[1326,598],"slideHeight":596,"scroll":0,"kind":"wow","defects":1}
+{"slide":3,"available":[1326,598],"slideHeight":596,"scroll":0,"kind":"concept","defects":0}
+{"slide":4,"available":[1326,598],"slideHeight":596,"scroll":0,"kind":"concept","defects":0}
+{"slide":5,"available":[1326,598],"slideHeight":596,"scroll":0,"kind":"wow","defects":0}
+{"slide":6,"available":[1326,598],"slideHeight":596,"scroll":0,"kind":"meme","defects":0}
+{"slide":7,"available":[1326,549.609375],"slideHeight":548,"scroll":0,"kind":"concept","defects":0}
+
+ego's nodejs process exited with code 1.

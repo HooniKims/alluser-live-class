@@ -1,0 +1,55 @@
+{
+  "query_id": "Q12",
+  "query": "Codex skill creator tutorial",
+  "searched_at": "2026-10-31T15:19:58.544736+00:00",
+  "method": "yt-dlp ytsearch5 flat-playlist",
+  "returncode": 0,
+  "error": "",
+  "results": [
+    {
+      "id": "utODI3bPWw4",
+      "title": "Codex skills: the 5-minute beginner guide",
+      "channel": "No Code MBA",
+      "duration": 307,
+      "view_count": 13676,
+      "url": "https://www.youtube.com/watch?v=utODI3bPWw4",
+      "description": "Stay up to date with all things AI with our daily newsletter → https://nocode.mba/newsletter?refer=youtube-video/utODI3bPWw4 If ..."
+    },
+    {
+      "id": "d3Ydt6LyGeY",
+      "title": "Codex Skills Tutorial: Stop Repeating Prompts use BEST SKILLS.md",
+      "channel": "proflead",
+      "duration": 484,
+      "view_count": 29210,
+      "url": "https://www.youtube.com/watch?v=d3Ydt6LyGeY",
+      "description": "Codex Skills are one of the most powerful and underrated features in OpenAI Codex. Instead of repeating prompts, skills let you ..."
+    },
+    {
+      "id": "8-ACHnMIA90",
+      "title": "Codex Skills Explained: Install Curated Skills and Build Custom Skills !",
+      "channel": "TechyTacos",
+      "duration": 721,
+      "view_count": 5568,
+      "url": "https://www.youtube.com/watch?v=8-ACHnMIA90",
+      "description": "Finally, we create our own custom Codex skill using Skill Creator. As an example, we build a transcript-to-social-post skill that can ..."
+    },
+    {
+      "id": "7XzjQa8z0uc",
+      "title": "How to Use OpenAI Codex (Step-by-Step Tutorial)",
+      "channel": "Kevin Stratvert",
+      "duration": 1031,
+      "view_count": 169685,
+      "url": "https://www.youtube.com/watch?v=7XzjQa8z0uc",
+      "description": "Learn how to use OpenAI Codex step by step. In this beginner-friendly tutorial, I'll show you how to use Codex to turn an idea into ..."
+    },
+    {
+      "id": "cTiP900ghk0",
+      "title": "Master These 7 Codex Skills to Build Your First App in Minutes",
+      "channel": "Mikey No Code",
+      "duration": 1867,
+      "view_count": 28840,
+      "url": "https://www.youtube.com/watch?v=cTiP900ghk0",
+      "description": "Claim your FREE $499 Masterclass: Build & Sell Apps, AI Agents & Websites with AI https://mikeyno-code.com/Skool-base44 ..."
+    }
+  ]
+}

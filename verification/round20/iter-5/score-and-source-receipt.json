@@ -1,0 +1,24 @@
+{
+  "at": "2026-10-31T22:04:12.977632+00:00",
+  "productFiles": 159,
+  "validationFiles": 34,
+  "changed": [],
+  "auditorFile": "verification/round20/final-audit.py",
+  "auditorSha256": "4e2dc2adda33a146fbe5848d2f8903423b10f367722d503175ed0547c4ecea68",
+  "auditorScopeNote": "The standalone final auditor is outside the 34 pre-run behavioral validation files; its exact version is recorded here and in the iteration commit.",
+  "score": {
+    "accuracy": 14,
+    "practice": 19,
+    "flow": 10,
+    "wording": 10,
+    "images": 14,
+    "motion": 9,
+    "typography": 10,
+    "technical": 10,
+    "raw": 96,
+    "cap": null,
+    "final": 96,
+    "consecutive95": 2,
+    "reason": "Fresh full 4330, supplement 1321, result probe 19 and final audit 186 all pass with zero manual failures. Independent fresh visual evidence supports images14/motion9/typography10. Four remaining points cover real-account/curriculum confirmation, novice timing rehearsal, repeated paperwork metaphor and relatively weak slide37 motion. This is Codex self-scoring, not Claude final independent judgment."
+  }
+}

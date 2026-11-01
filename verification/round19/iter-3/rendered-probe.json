@@ -1,0 +1,799 @@
+{
+  "checks": [
+    {
+      "name": "GSAP replay resets rendered scene",
+      "ok": true,
+      "playing": "playing",
+      "opacities": [
+        0,
+        0,
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "name": "GSAP replay reaches visible final scene",
+      "ok": true,
+      "playing": "final",
+      "opacities": [
+        1,
+        1,
+        1,
+        1,
+        1
+      ]
+    },
+    {
+      "name": "interactive state layout",
+      "ok": true,
+      "width": 1366,
+      "theme": "light",
+      "role": "host",
+      "slide": 5,
+      "state": "normal replay final",
+      "defects": 0
+    },
+    {
+      "name": "normal playback advances at 1x",
+      "ok": true,
+      "start": {
+        "position": 1.926,
+        "playing": "true",
+        "speed": "1×",
+        "visibility": "visible",
+        "focused": true,
+        "at": 15396
+      },
+      "end": {
+        "position": 2.827,
+        "playing": "true",
+        "speed": "1×",
+        "visibility": "visible",
+        "focused": true,
+        "at": 16297.40000000596
+      },
+      "seconds": 0.9014000000059604,
+      "rate": 0.9995562458331952,
+      "renderOpportunity": "CDP JPEG frame"
+    },
+    {
+      "name": "speed control advances at 2x",
+      "ok": true,
+      "start": {
+        "position": 3.191,
+        "playing": "true",
+        "speed": "2×",
+        "visibility": "visible",
+        "focused": true,
+        "at": 16530.5
+      },
+      "end": {
+        "position": 4.988,
+        "playing": "true",
+        "speed": "2×",
+        "visibility": "visible",
+        "focused": true,
+        "at": 17428.30000001192
+      },
+      "seconds": 0.897800000011921,
+      "rate": 2.0015593673158167,
+      "renderOpportunity": "CDP JPEG frame"
+    },
+    {
+      "name": "participant receives live playback and speed",
+      "ok": true,
+      "start": {
+        "position": 5.268,
+        "playing": "true",
+        "speed": "2×",
+        "visibility": "visible",
+        "focused": true,
+        "at": 17379.5
+      },
+      "end": {
+        "position": 7.069,
+        "playing": "true",
+        "speed": "2×",
+        "visibility": "visible",
+        "focused": true,
+        "at": 18283.09999999404
+      },
+      "seconds": 0.9035999999940395,
+      "rate": 1.9931385568967246,
+      "renderOpportunity": "CDP JPEG frame"
+    },
+    {
+      "name": "pause synchronizes exact participant position",
+      "ok": true,
+      "host": {
+        "start": {
+          "position": 7.225,
+          "playing": "false",
+          "speed": "2×",
+          "visibility": "visible",
+          "focused": false,
+          "at": 18774.5
+        },
+        "end": {
+          "position": 7.225,
+          "playing": "false",
+          "speed": "2×",
+          "visibility": "visible",
+          "focused": false,
+          "at": 19745.40000000596
+        },
+        "seconds": 0.9709000000059604,
+        "rate": 0,
+        "renderOpportunity": "CDP JPEG frame"
+      },
+      "student": {
+        "start": {
+          "position": 7.225,
+          "playing": "false",
+          "speed": "2×",
+          "visibility": "visible",
+          "focused": false,
+          "at": 18594.79999998212
+        },
+        "end": {
+          "position": 7.225,
+          "playing": "false",
+          "speed": "2×",
+          "visibility": "visible",
+          "focused": false,
+          "at": 19568.19999998808
+        },
+        "seconds": 0.9734000000059605,
+        "rate": 0,
+        "renderOpportunity": "CDP JPEG frame"
+      }
+    },
+    {
+      "name": "mobile shell expansion is visible",
+      "ok": true,
+      "slide": 1,
+      "width": 300,
+      "theme": "light",
+      "role": "host",
+      "surface": "mobile classroom toolbox",
+      "visible": true,
+      "height": 692,
+      "inViewport": true
+    },
+    {
+      "name": "expanded mobile shell text and geometry",
+      "ok": true,
+      "slide": 1,
+      "width": 390,
+      "theme": "light",
+      "role": "host",
+      "surface": "mobile classroom toolbox",
+      "defects": 0,
+      "textNodes": 60
+    },
+    {
+      "name": "expanded mobile shell scroll content reachable",
+      "ok": true,
+      "slide": 1,
+      "width": 390,
+      "theme": "light",
+      "role": "host",
+      "surface": "mobile classroom toolbox",
+      "scrolls": [
+        {
+          "element": "slide-scroll",
+          "axis": "y",
+          "overflow": "auto",
+          "max": 273,
+          "end": 273,
+          "start": 0,
+          "reachable": true
+        },
+        {
+          "element": "host-notes",
+          "axis": "y",
+          "overflow": "auto",
+          "max": 30,
+          "end": 30,
+          "start": 0,
+          "reachable": true
+        },
+        {
+          "element": "host-sidebar",
+          "axis": "y",
+          "overflow": "auto",
+          "max": 258,
+          "end": 258,
+          "start": 0,
+          "reachable": true
+        }
+      ]
+    },
+    {
+      "name": "mobile shell expansion closes",
+      "ok": true,
+      "slide": 1,
+      "width": 390,
+      "theme": "light",
+      "role": "host",
+      "surface": "mobile classroom toolbox"
+    },
+    {
+      "name": "mobile shell expansion is visible",
+      "ok": true,
+      "slide": 1,
+      "width": 366,
+      "theme": "light",
+      "role": "student",
+      "surface": "participant help reasons",
+      "visible": true,
+      "height": 94.390625,
+      "inViewport": true
+    },
+    {
+      "name": "expanded mobile shell text and geometry",
+      "ok": true,
+      "slide": 1,
+      "width": 390,
+      "theme": "light",
+      "role": "student",
+      "surface": "participant help reasons",
+      "defects": 0,
+      "textNodes": 31
+    },
+    {
+      "name": "expanded mobile shell scroll content reachable",
+      "ok": true,
+      "slide": 1,
+      "width": 390,
+      "theme": "light",
+      "role": "student",
+      "surface": "participant help reasons",
+      "scrolls": [
+        {
+          "element": "slide-scroll",
+          "axis": "y",
+          "overflow": "auto",
+          "max": 198,
+          "end": 198,
+          "start": 0,
+          "reachable": true
+        }
+      ]
+    },
+    {
+      "name": "mobile shell expansion closes",
+      "ok": true,
+      "slide": 1,
+      "width": 390,
+      "theme": "light",
+      "role": "student",
+      "surface": "participant help reasons"
+    },
+    {
+      "name": "mobile shell expansion is visible",
+      "ok": true,
+      "slide": 1,
+      "width": 300,
+      "theme": "dark",
+      "role": "host",
+      "surface": "mobile classroom toolbox",
+      "visible": true,
+      "height": 692,
+      "inViewport": true
+    },
+    {
+      "name": "expanded mobile shell text and geometry",
+      "ok": true,
+      "slide": 1,
+      "width": 390,
+      "theme": "dark",
+      "role": "host",
+      "surface": "mobile classroom toolbox",
+      "defects": 0,
+      "textNodes": 60
+    },
+    {
+      "name": "expanded mobile shell scroll content reachable",
+      "ok": true,
+      "slide": 1,
+      "width": 390,
+      "theme": "dark",
+      "role": "host",
+      "surface": "mobile classroom toolbox",
+      "scrolls": [
+        {
+          "element": "slide-scroll",
+          "axis": "y",
+          "overflow": "auto",
+          "max": 273,
+          "end": 273,
+          "start": 0,
+          "reachable": true
+        },
+        {
+          "element": "host-notes",
+          "axis": "y",
+          "overflow": "auto",
+          "max": 30,
+          "end": 30,
+          "start": 0,
+          "reachable": true
+        },
+        {
+          "element": "host-sidebar",
+          "axis": "y",
+          "overflow": "auto",
+          "max": 258,
+          "end": 258,
+          "start": 0,
+          "reachable": true
+        }
+      ]
+    },
+    {
+      "name": "mobile shell expansion closes",
+      "ok": true,
+      "slide": 1,
+      "width": 390,
+      "theme": "dark",
+      "role": "host",
+      "surface": "mobile classroom toolbox"
+    },
+    {
+      "name": "mobile shell expansion is visible",
+      "ok": true,
+      "slide": 1,
+      "width": 366,
+      "theme": "dark",
+      "role": "student",
+      "surface": "participant help reasons",
+      "visible": true,
+      "height": 94.390625,
+      "inViewport": true
+    },
+    {
+      "name": "expanded mobile shell text and geometry",
+      "ok": true,
+      "slide": 1,
+      "width": 390,
+      "theme": "dark",
+      "role": "student",
+      "surface": "participant help reasons",
+      "defects": 0,
+      "textNodes": 31
+    },
+    {
+      "name": "expanded mobile shell scroll content reachable",
+      "ok": true,
+      "slide": 1,
+      "width": 390,
+      "theme": "dark",
+      "role": "student",
+      "surface": "participant help reasons",
+      "scrolls": [
+        {
+          "element": "slide-scroll",
+          "axis": "y",
+          "overflow": "auto",
+          "max": 198,
+          "end": 198,
+          "start": 0,
+          "reachable": true
+        }
+      ]
+    },
+    {
+      "name": "mobile shell expansion closes",
+      "ok": true,
+      "slide": 1,
+      "width": 390,
+      "theme": "dark",
+      "role": "student",
+      "surface": "participant help reasons"
+    }
+  ],
+  "failures": [],
+  "midpoints": [],
+  "scrolls": [],
+  "interactions": [
+    {
+      "kind": "GSAP replay",
+      "start": {
+        "playing": "playing",
+        "opacities": [
+          0,
+          0,
+          0,
+          0,
+          0
+        ]
+      },
+      "end": {
+        "playing": "final",
+        "opacities": [
+          1,
+          1,
+          1,
+          1,
+          1
+        ]
+      }
+    },
+    {
+      "width": 1366,
+      "theme": "light",
+      "role": "host",
+      "slide": 5,
+      "state": "normal replay final",
+      "stability": {
+        "fonts": "loaded",
+        "pendingImages": [],
+        "geometry": {
+          "samples": 3,
+          "matches": 2,
+          "dockReady": true,
+          "demoReady": true,
+          "demos": [],
+          "dockHeight": 0,
+          "cssDock": null,
+          "elapsed": 66.40000000596046
+        }
+      },
+      "failures": [],
+      "clipped": [],
+      "contrast": [],
+      "imageErrors": [],
+      "occluded": [],
+      "pseudoTextNodes": 0,
+      "textNodes": 66,
+      "title": "나의 완벽한 비서처럼",
+      "scrollable": false,
+      "practiceCards": 0
+    },
+    {
+      "kind": "live playback",
+      "slide": 24,
+      "width": 1366,
+      "theme": "light",
+      "normal": {
+        "start": {
+          "position": 1.926,
+          "playing": "true",
+          "speed": "1×",
+          "visibility": "visible",
+          "focused": true,
+          "at": 15396
+        },
+        "end": {
+          "position": 2.827,
+          "playing": "true",
+          "speed": "1×",
+          "visibility": "visible",
+          "focused": true,
+          "at": 16297.40000000596
+        },
+        "seconds": 0.9014000000059604,
+        "rate": 0.9995562458331952,
+        "renderOpportunity": "CDP JPEG frame"
+      },
+      "fast": {
+        "start": {
+          "position": 3.191,
+          "playing": "true",
+          "speed": "2×",
+          "visibility": "visible",
+          "focused": true,
+          "at": 16530.5
+        },
+        "end": {
+          "position": 4.988,
+          "playing": "true",
+          "speed": "2×",
+          "visibility": "visible",
+          "focused": true,
+          "at": 17428.30000001192
+        },
+        "seconds": 0.897800000011921,
+        "rate": 2.0015593673158167,
+        "renderOpportunity": "CDP JPEG frame"
+      },
+      "following": {
+        "start": {
+          "position": 5.268,
+          "playing": "true",
+          "speed": "2×",
+          "visibility": "visible",
+          "focused": true,
+          "at": 17379.5
+        },
+        "end": {
+          "position": 7.069,
+          "playing": "true",
+          "speed": "2×",
+          "visibility": "visible",
+          "focused": true,
+          "at": 18283.09999999404
+        },
+        "seconds": 0.9035999999940395,
+        "rate": 1.9931385568967246,
+        "renderOpportunity": "CDP JPEG frame"
+      },
+      "paused": [
+        {
+          "start": {
+            "position": 7.225,
+            "playing": "false",
+            "speed": "2×",
+            "visibility": "visible",
+            "focused": false,
+            "at": 18774.5
+          },
+          "end": {
+            "position": 7.225,
+            "playing": "false",
+            "speed": "2×",
+            "visibility": "visible",
+            "focused": false,
+            "at": 19745.40000000596
+          },
+          "seconds": 0.9709000000059604,
+          "rate": 0,
+          "renderOpportunity": "CDP JPEG frame"
+        },
+        {
+          "start": {
+            "position": 7.225,
+            "playing": "false",
+            "speed": "2×",
+            "visibility": "visible",
+            "focused": false,
+            "at": 18594.79999998212
+          },
+          "end": {
+            "position": 7.225,
+            "playing": "false",
+            "speed": "2×",
+            "visibility": "visible",
+            "focused": false,
+            "at": 19568.19999998808
+          },
+          "seconds": 0.9734000000059605,
+          "rate": 0,
+          "renderOpportunity": "CDP JPEG frame"
+        }
+      ]
+    }
+  ],
+  "shellLayouts": [
+    {
+      "slide": 1,
+      "width": 390,
+      "theme": "light",
+      "role": "host",
+      "surface": "mobile classroom toolbox",
+      "stability": {
+        "fonts": "loaded",
+        "pendingImages": [],
+        "geometry": {
+          "samples": 3,
+          "matches": 2,
+          "dockReady": true,
+          "demoReady": true,
+          "demos": [],
+          "dockHeight": 0,
+          "cssDock": null,
+          "elapsed": 69.40000000596046
+        }
+      },
+      "visible": {
+        "visible": true,
+        "width": 300,
+        "height": 692,
+        "inViewport": true
+      },
+      "failures": [],
+      "clipped": [],
+      "contrast": [],
+      "imageErrors": [],
+      "occluded": [],
+      "pseudoTextNodes": 0,
+      "textNodes": 60,
+      "title": "ChatGPT 앱의 Codex로 내 업무 에이전트 만들기",
+      "scrollable": true,
+      "practiceCards": 0,
+      "scrolls": [
+        {
+          "element": "slide-scroll",
+          "axis": "y",
+          "overflow": "auto",
+          "max": 273,
+          "end": 273,
+          "start": 0,
+          "reachable": true
+        },
+        {
+          "element": "host-notes",
+          "axis": "y",
+          "overflow": "auto",
+          "max": 30,
+          "end": 30,
+          "start": 0,
+          "reachable": true
+        },
+        {
+          "element": "host-sidebar",
+          "axis": "y",
+          "overflow": "auto",
+          "max": 258,
+          "end": 258,
+          "start": 0,
+          "reachable": true
+        }
+      ]
+    },
+    {
+      "slide": 1,
+      "width": 390,
+      "theme": "light",
+      "role": "student",
+      "surface": "participant help reasons",
+      "stability": {
+        "fonts": "loaded",
+        "pendingImages": [],
+        "geometry": {
+          "samples": 3,
+          "matches": 2,
+          "dockReady": true,
+          "demoReady": true,
+          "demos": [],
+          "dockHeight": 127.6875,
+          "cssDock": 127.6875,
+          "elapsed": 68.69999998807907
+        }
+      },
+      "visible": {
+        "visible": true,
+        "width": 366,
+        "height": 94.390625,
+        "inViewport": true
+      },
+      "failures": [],
+      "clipped": [],
+      "contrast": [],
+      "imageErrors": [],
+      "occluded": [],
+      "pseudoTextNodes": 0,
+      "textNodes": 31,
+      "title": "ChatGPT 앱의 Codex로 내 업무 에이전트 만들기",
+      "scrollable": true,
+      "practiceCards": 0,
+      "scrolls": [
+        {
+          "element": "slide-scroll",
+          "axis": "y",
+          "overflow": "auto",
+          "max": 198,
+          "end": 198,
+          "start": 0,
+          "reachable": true
+        }
+      ]
+    },
+    {
+      "slide": 1,
+      "width": 390,
+      "theme": "dark",
+      "role": "host",
+      "surface": "mobile classroom toolbox",
+      "stability": {
+        "fonts": "loaded",
+        "pendingImages": [],
+        "geometry": {
+          "samples": 3,
+          "matches": 2,
+          "dockReady": true,
+          "demoReady": true,
+          "demos": [],
+          "dockHeight": 0,
+          "cssDock": null,
+          "elapsed": 67.40000000596046
+        }
+      },
+      "visible": {
+        "visible": true,
+        "width": 300,
+        "height": 692,
+        "inViewport": true
+      },
+      "failures": [],
+      "clipped": [],
+      "contrast": [],
+      "imageErrors": [],
+      "occluded": [],
+      "pseudoTextNodes": 0,
+      "textNodes": 60,
+      "title": "ChatGPT 앱의 Codex로 내 업무 에이전트 만들기",
+      "scrollable": true,
+      "practiceCards": 0,
+      "scrolls": [
+        {
+          "element": "slide-scroll",
+          "axis": "y",
+          "overflow": "auto",
+          "max": 273,
+          "end": 273,
+          "start": 0,
+          "reachable": true
+        },
+        {
+          "element": "host-notes",
+          "axis": "y",
+          "overflow": "auto",
+          "max": 30,
+          "end": 30,
+          "start": 0,
+          "reachable": true
+        },
+        {
+          "element": "host-sidebar",
+          "axis": "y",
+          "overflow": "auto",
+          "max": 258,
+          "end": 258,
+          "start": 0,
+          "reachable": true
+        }
+      ]
+    },
+    {
+      "slide": 1,
+      "width": 390,
+      "theme": "dark",
+      "role": "student",
+      "surface": "participant help reasons",
+      "stability": {
+        "fonts": "loaded",
+        "pendingImages": [],
+        "geometry": {
+          "samples": 3,
+          "matches": 2,
+          "dockReady": true,
+          "demoReady": true,
+          "demos": [],
+          "dockHeight": 127.6875,
+          "cssDock": 127.6875,
+          "elapsed": 67.09999999403954
+        }
+      },
+      "visible": {
+        "visible": true,
+        "width": 366,
+        "height": 94.390625,
+        "inViewport": true
+      },
+      "failures": [],
+      "clipped": [],
+      "contrast": [],
+      "imageErrors": [],
+      "occluded": [],
+      "pseudoTextNodes": 0,
+      "textNodes": 31,
+      "title": "ChatGPT 앱의 Codex로 내 업무 에이전트 만들기",
+      "scrollable": true,
+      "practiceCards": 0,
+      "scrolls": [
+        {
+          "element": "slide-scroll",
+          "axis": "y",
+          "overflow": "auto",
+          "max": 198,
+          "end": 198,
+          "start": 0,
+          "reachable": true
+        }
+      ]
+    }
+  ]
+}

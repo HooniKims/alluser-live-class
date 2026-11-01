@@ -1,0 +1,351 @@
+{
+  "round": 20,
+  "scope": "preflight",
+  "iteration": 4,
+  "checks": {
+    "fourteen_copy_prompts_byte_identical": true,
+    "thirty_seven_titles_unchanged": true,
+    "one_hundred_twenty_four_minutes_unchanged": true,
+    "eight_new_meme_images": true,
+    "generated_images_are_webp_under_300kb": true,
+    "backup_branch": true,
+    "main_unchanged": true
+  },
+  "prompt_sha256": "3b38e8d45cd4c5645b6ea849c44e954cdee956a792b9962aa4e5a56541594c2c",
+  "main": "4c43672908c0658ae5f9ea44a34f3bab1596afe8",
+  "assets": [
+    {
+      "file": "public/assets/gen/agent-studio.webp",
+      "bytes": 74574,
+      "format": "WEBP",
+      "size": [
+        1200,
+        800
+      ]
+    },
+    {
+      "file": "public/assets/gen/approval-tray.webp",
+      "bytes": 60154,
+      "format": "WEBP",
+      "size": [
+        1200,
+        800
+      ]
+    },
+    {
+      "file": "public/assets/gen/changed-calendar.webp",
+      "bytes": 69712,
+      "format": "WEBP",
+      "size": [
+        1200,
+        800
+      ]
+    },
+    {
+      "file": "public/assets/gen/meme-approval.webp",
+      "bytes": 88540,
+      "format": "WEBP",
+      "size": [
+        1200,
+        900
+      ]
+    },
+    {
+      "file": "public/assets/gen/meme-coffee.webp",
+      "bytes": 119262,
+      "format": "WEBP",
+      "size": [
+        1200,
+        900
+      ]
+    },
+    {
+      "file": "public/assets/gen/meme-confident-error.webp",
+      "bytes": 118346,
+      "format": "WEBP",
+      "size": [
+        1200,
+        900
+      ]
+    },
+    {
+      "file": "public/assets/gen/meme-date-conflict.webp",
+      "bytes": 103248,
+      "format": "WEBP",
+      "size": [
+        1200,
+        900
+      ]
+    },
+    {
+      "file": "public/assets/gen/meme-keys.webp",
+      "bytes": 130634,
+      "format": "WEBP",
+      "size": [
+        1200,
+        900
+      ]
+    },
+    {
+      "file": "public/assets/gen/meme-no-instructions.webp",
+      "bytes": 116538,
+      "format": "WEBP",
+      "size": [
+        1200,
+        900
+      ]
+    },
+    {
+      "file": "public/assets/gen/meme-overdelivery.webp",
+      "bytes": 120504,
+      "format": "WEBP",
+      "size": [
+        1200,
+        900
+      ]
+    },
+    {
+      "file": "public/assets/gen/meme-stop-send.webp",
+      "bytes": 99120,
+      "format": "WEBP",
+      "size": [
+        1200,
+        900
+      ]
+    },
+    {
+      "file": "public/assets/gen/new-colleague.webp",
+      "bytes": 59512,
+      "format": "WEBP",
+      "size": [
+        1200,
+        800
+      ]
+    },
+    {
+      "file": "public/assets/gen/reuse-kit.webp",
+      "bytes": 53214,
+      "format": "WEBP",
+      "size": [
+        1200,
+        676
+      ]
+    },
+    {
+      "file": "public/assets/gen/unchecked-notice.webp",
+      "bytes": 73726,
+      "format": "WEBP",
+      "size": [
+        1200,
+        800
+      ]
+    },
+    {
+      "file": "public/assets/gen/worn-manual.webp",
+      "bytes": 85966,
+      "format": "WEBP",
+      "size": [
+        1200,
+        800
+      ]
+    }
+  ],
+  "product_sha256": {
+    "content/ROUND19-SOURCES.md": "c4372721d3a7770699d507a2e85fd4e4fb6fd9957c8f0227fe101fae7dd48946",
+    "content/folders/A/START-HERE.md": "ab7e5773665c2a143893b9f163af58b447030eec0dff03997c57279aec8275ae",
+    "content/folders/A/inputs/meeting.txt": "c478e875a031f34f009ed9333ab07703a796c7728a928c6a114cf98d4871d6a0",
+    "content/folders/A/inputs/notice-update.txt": "d9bea8516435feea63ed8b9fc0fcee6a7bdb5148f0962d52517179dbf08b4875",
+    "content/folders/A/next-meeting.txt": "0af7b0c2e6cd3038af284875d298b09792eebf5f32177276d193221e17cd0aa0",
+    "content/folders/A/outputs/README.txt": "d3d40cb2bf882cf72cd13c9b6e2b476e328232b8ef99cf25fb151b206c1a4f12",
+    "content/folders/A/reference/AGENTS-example.txt": "716d07809fccce6f54f91cdaf6e27ec9b62d52cb560abde189620841a52ad2c2",
+    "content/folders/A/reference/SKILL-example.txt": "00d04fe7eb82277105d4f8a60df14c39f01f08475925893ce4d6b469f10633a2",
+    "content/folders/A/timing.csv": "9bf5197d23f781b31fe2de4ace4dd16325a799f037b5e00af013baf81a43f005",
+    "content/folders/B/START-HERE.md": "008a460bf914d04eb58a38be7ea684d24634dd7dc0650edeacc2ee667f28433f",
+    "content/folders/B/inputs/survey.csv": "1189f7f8fc539fd6babecdaf456707162d5a5d8668abe00eb22738feeb37b551",
+    "content/folders/B/next-survey.csv": "ade513e9059abfd6df2108d600e1402d0ebf9251464e1d11cca8a95747ebb681",
+    "content/folders/B/outputs/README.txt": "d3d40cb2bf882cf72cd13c9b6e2b476e328232b8ef99cf25fb151b206c1a4f12",
+    "content/folders/B/reference/AGENTS-example.txt": "6d8ea408cc2d42f3beb7fb145c2dcbab229d47133cd2d4e94ca56f113e51cb6f",
+    "content/folders/B/reference/SKILL-example.txt": "8af19fc465cde615b8eecacc56b56d44a6e81e8097d9d1cd69a8565a0eba633f",
+    "content/folders/B/timing.csv": "9bf5197d23f781b31fe2de4ace4dd16325a799f037b5e00af013baf81a43f005",
+    "content/folders/C/START-HERE.md": "6d885dbd0960eb170cdc0341f52b2a3de0a16f7bf896dcd773f2329603f2ddec",
+    "content/folders/C/inputs/plan.txt": "81ea03dfe9a5b5891fff42dc6cf76545b645fca358b9edec59edda34cb632607",
+    "content/folders/C/inputs/update.txt": "45385648304dabe0fa7a75eadb913d40bb2dafd2dd9bbbf8c356f085eb520736",
+    "content/folders/C/next-update.txt": "8183ed85104d7e97221dfe0d9e1953dc603b8865e9f5777aee9e0a91ea43ec84",
+    "content/folders/C/outputs/README.txt": "d3d40cb2bf882cf72cd13c9b6e2b476e328232b8ef99cf25fb151b206c1a4f12",
+    "content/folders/C/reference/AGENTS-example.txt": "656fa66d227d2f15cfdc0eb65ae6e93f743bac3e503f6861006c5ae91ecf0ac8",
+    "content/folders/C/reference/SKILL-example.txt": "027124ba5c94e78a8d062ae101d7bd6e053a15512e40645377134e791745008c",
+    "content/folders/C/timing.csv": "9bf5197d23f781b31fe2de4ace4dd16325a799f037b5e00af013baf81a43f005",
+    "content/folders/E1/START-HERE.md": "448acd5011bb2a9c08b1c142c5a6cc85149073d413c891a044f1a439baeebd70",
+    "content/folders/E1/inputs/teacher-brief.md": "3da53a8399e788ec9ed0fc2b6dee9b26a1be9b43cc36481e139dab20dbf4ed56",
+    "content/folders/E1/inputs/water.csv": "0f11b926ca64c29bfdab85d1c125d4514dfbd046056934e87b69c2d1e77e82f0",
+    "content/folders/E1/next-brief.txt": "5c0e146a1309b15c6b1ff4c0861ff8fc4f1d1c863ad5eaa4d71f064b5fe0f106",
+    "content/folders/E1/outputs/README.txt": "d3d40cb2bf882cf72cd13c9b6e2b476e328232b8ef99cf25fb151b206c1a4f12",
+    "content/folders/E1/reference/AGENTS-example.txt": "0a211720ef9662f9cf2a79e900f46282cc8057430213e17e3a8c7e66e22a7a7c",
+    "content/folders/E1/reference/SKILL-example.txt": "1613d6f0f27b1d08d0670c263a11092656e76b9c5bc96ab53c9ec47ba56b70e3",
+    "content/folders/E1/timing.csv": "9bf5197d23f781b31fe2de4ace4dd16325a799f037b5e00af013baf81a43f005",
+    "content/folders/E2/START-HERE.md": "f0469d849bdd98fdac60952b2c77d414a1411b6c2f9089c749384c1d9457971c",
+    "content/folders/E2/inputs/brief.md": "fef2feb128c85653cb5e2435762092abe4ee6e412d04cf893ec867db24eb07d7",
+    "content/folders/E2/inputs/week.csv": "856849086f95ce86df9d1bd49cda79a871f83fc661524e250de7e778288955b8",
+    "content/folders/E2/next-week.txt": "fe7480ba277e4b8a38f45439828ad93d0b8d10f59fa0929e9505d02df226534a",
+    "content/folders/E2/outputs/README.txt": "d3d40cb2bf882cf72cd13c9b6e2b476e328232b8ef99cf25fb151b206c1a4f12",
+    "content/folders/E2/reference/AGENTS-example.txt": "d6ee80412805bdabc0ebacd02bcb43497a3fd6000c8fc3549c45a6da689411f0",
+    "content/folders/E2/reference/SKILL-example.txt": "e8c503696d8ae968683425fc0920700ea81b5396ed1012c45c0aaf9e2f76660b",
+    "content/folders/E2/timing.csv": "9bf5197d23f781b31fe2de4ace4dd16325a799f037b5e00af013baf81a43f005",
+    "content/folders/F1/01_공문_현장체험학습_운영_안내.txt": "cc18c87a2eba589e6fe98d682c263464332c6df2b0fc97c50455437602d333c2",
+    "content/folders/F1/02_체험학습_운영안_v1.txt": "a906e1f2807a7dd1ca5c2c8b6bfdae7ca06a15d3dc591448e60fc4c900529162",
+    "content/folders/F1/03_변경공지_v2.txt": "3921578d43d5751f1820daa9668a8db2387066515d3c30b00d2f5f43ec372c3a",
+    "content/folders/F1/04_안내문_작성기준.txt": "72d0d864c677835acd97345f6b9f3ac6c639081116fb61fec98fc8635d8e1779",
+    "content/folders/F1/05_학부모회신_현황.csv": "c6a524123b3296783d3db33c254cfd6c9460ef3240e6528efc3909fe372bad5c",
+    "content/folders/F1/06_작년_안내문_참고.txt": "1f85a21bb57f2ebad7f8a08c02a11ff0734d6744df0820d8ae1d3043097d5804",
+    "content/folders/F2/01_체육대회_운영안.txt": "d364504ab2243a466ee8981fe7a904bc90f1d76b71d852aa65caf4dcf3be0b04",
+    "content/folders/F2/02_학부모회신_현황.csv": "7aa52a85188e31c3396a6e6558f2b8ae37ccdc7c485d7caeb38055de381fc6cf",
+    "content/folders/F2/03_안내문_작성기준.txt": "ea265f9e98bb6b044cd81684414f60d2ae9f2aae01bf355e42ea9493fc67f259",
+    "content/folders/M1/START-HERE.md": "323a62f55948895c73a8ec0945980aec38542212196573656820190ea35929f1",
+    "content/folders/M1/inputs/brief.md": "970c1d4cc42aaf166698323a21ff51f0c0621f6758e3e1b646bbfb2652d785be",
+    "content/folders/M1/inputs/reading.txt": "262674e2eebfcb727db86c448df8a6e30695da6b13c1565b5a96c3ae0f9a0718",
+    "content/folders/M1/next-brief.txt": "1fb98772d06a556899322a09ce78793ffde4b2470ca02fe80b5a23faf4bf3998",
+    "content/folders/M1/outputs/README.txt": "d3d40cb2bf882cf72cd13c9b6e2b476e328232b8ef99cf25fb151b206c1a4f12",
+    "content/folders/M1/reference/AGENTS-example.txt": "109f62b2b1259f0e8d3c6d90e8f554c208353756232659f8acc37f22ccede34b",
+    "content/folders/M1/reference/SKILL-example.txt": "dc75ed052240001566b71105ec50b097632d30965fdcd20e315cc0d1a846daf0",
+    "content/folders/M1/timing.csv": "9bf5197d23f781b31fe2de4ace4dd16325a799f037b5e00af013baf81a43f005",
+    "content/folders/M2/START-HERE.md": "3bcc6aac82cb32de0bb66dd97e89b7a355fd12be1a4b27a1db7bdab6f09adfb1",
+    "content/folders/M2/inputs/brief.md": "9676635442e7ca57d44418e9570d20ee94beb760f2927a9dcc1e1f6710d0ffa3",
+    "content/folders/M2/inputs/classes.csv": "812df963fa3d2b27f2b707187f641421a2d6c59ff0591fa26dfdcb5109e14bbf",
+    "content/folders/M2/inputs/reading.txt": "262674e2eebfcb727db86c448df8a6e30695da6b13c1565b5a96c3ae0f9a0718",
+    "content/folders/M2/next-classes.csv": "a49b0869ef2e68457710b1be3ce612d9288e4fd37c1c44f6c7fb074cff16b240",
+    "content/folders/M2/outputs/README.txt": "d3d40cb2bf882cf72cd13c9b6e2b476e328232b8ef99cf25fb151b206c1a4f12",
+    "content/folders/M2/reference/AGENTS-example.txt": "4b6f04d2f634db760ace43fc93465938eb235e1bb1f3fbb88d42964653d5b5a6",
+    "content/folders/M2/reference/SKILL-example.txt": "5cbab7289b2f18872c1354394cd91ae96d08dd3bf85ad98f0b164577ac06704f",
+    "content/folders/M2/timing.csv": "9bf5197d23f781b31fe2de4ace4dd16325a799f037b5e00af013baf81a43f005",
+    "content/lecture.md": "8756b96e9a837ff1c64307f52f9d83d4e5420a48968a1c0261b2295488ee8156",
+    "content/lecture.v2-backup.md": "36d2af7478f0d83e5c66cbac0ffb6e9b9891c719e50a0391f1371e2b60314d16",
+    "content/round19-source-checks.json": "4af6f6efc24932a4bbb3d0a434fe06e5ecb826104913a6540ebb55511a1be99e",
+    "content/samples/S0.md": "454dd0fa482201f8be23641979bd9ff88d34880401a427ae32dd4f86e9145c2c",
+    "content/samples/S11.md": "42346cd6dcf67aaa51a72d9f4e94354b68ebabf6b6e20178cc2519f2e442dac2",
+    "content/samples/S9.md": "c9addb13cbfb16ad94aad6e53aaec6841524b8add05b34dd0ebaea187bf312c6",
+    "content/samples/archive/S1.md": "876d42c66848d1ed86ef445a5533745bb786ea69ca2f1ab8ff0f3ed0a06a54b2",
+    "content/samples/archive/S10.md": "0326cee2c3873fc8b19325b2c12ab2a29bb03177e26e04b74ccc39241acad90b",
+    "content/samples/archive/S2.md": "352383df556d1358650ae35d2611b9da44038137e4c62bcbeb2c227e546cc31e",
+    "content/samples/archive/S3.md": "9a67f5e80ba2e50092604897f4444ba39a0c8ce022560b519c5fb74173449e9e",
+    "content/samples/archive/S4.md": "b8796e137f623167a5cd82321beb02e84a889a2aed59b25549f93d8d45d7db32",
+    "content/samples/archive/S5.md": "60fcd4e023e5c6524c0a829c15dd3296c8c43e7f2d14231410980c8aa7cdd592",
+    "content/samples/archive/S6.md": "65fa219dba860bb05c12f8ad2bbbcab84c2586d52dcbeb0ecaed6c212a400bf2",
+    "content/samples/archive/S7.md": "b54f5b08de7c36d43a2a23653eaf3c086240364e1f5341e548b0b990d4ff9930",
+    "content/samples/archive/S8.md": "69fe759dd51ed8c93cfc5356e979d885cbb63ea3abb7c4cc646ece74f3af2cab",
+    "content/samples.json": "3422fa77b984bf25df0f8b0f90250d1a9af31b634bf027056f04cd5c0956daa0",
+    "content/script.html": "80e1faa280ed97f9900c54e614471f116ce380886165ac72284c72f728a3a61e",
+    "content/script.md": "7107f3a1b5d0fb26c40a1f30faa55ba5d34f9f6fed29d2525f17cfa40db640ad",
+    "public/.assetsignore": "7f388690235353dee0ba8cef3c93dab1a1b8342f9a0c4d5caa272e8122012f28",
+    "public/app.js": "7bbe0cef7a6dbe4c8b4fd6a3ac9de550e1be017bb54458d1933c474f2dc3a168",
+    "public/assets/SOURCES.md": "933262d01f8b38bed8f705fa88655a27d0f4f4d9ca0a755d462f1537df67749d",
+    "public/assets/gen/PROMPTS.md": "1b567cc38fa621d1557e87a7875637898b147e909d41127edc361251be141522",
+    "public/assets/gen/agent-studio.webp": "50c28a0123284f2f403f37ecd22b276b262bf080fdb4ba8864b80e494d45e4c4",
+    "public/assets/gen/approval-tray.webp": "cdb27bfe246a676d3212512009fc7668ce02e7a4b30f1b4f5e2bcf8bc5453f0f",
+    "public/assets/gen/changed-calendar.webp": "9bd89d3697cde9a53dda981f490030f73a5c998139b75d38e7f6fd315c3d6491",
+    "public/assets/gen/meme-approval.webp": "2bd947fe4959cc166a821474ea51405940158d9b0befa8beb09fd2b32028ccb3",
+    "public/assets/gen/meme-coffee.webp": "8246d6fbeb98c6fbf900cec6a753b3a433ea56a2d62529b0762cd69677598054",
+    "public/assets/gen/meme-confident-error.webp": "6cd950164561d98f2d5872efc4e4fc9e9354c2f0a9d777fc6e427d52f7e4d65e",
+    "public/assets/gen/meme-date-conflict.webp": "d98adf7e2c5a71f0129890dcc66c375ecfeeaac3ef96bfe05a61d70e17ea965a",
+    "public/assets/gen/meme-keys.webp": "8eb5e335a7d676ea3939c6b22cf4d1f3e378bca10d1a86f142f6d53b1acf966f",
+    "public/assets/gen/meme-no-instructions.webp": "64d3e67dfc912a043d2efe91ad716bede49ea647ae4d46b2105d4bff180bca2a",
+    "public/assets/gen/meme-overdelivery.webp": "bc48b35ce04546c4e92c84e10c19b2dc64a7681d08e7e19ee6a84ad47013e129",
+    "public/assets/gen/meme-stop-send.webp": "4f3c6094b88bd9acf7dc6f0c1089f428d727a3e425f633d3f7c32f26a40678a2",
+    "public/assets/gen/new-colleague.webp": "6e50b6d1e92b255ac8b21138966fb91f4999418bf5b9f9ebf3ec8ea3a7e786fd",
+    "public/assets/gen/reuse-kit.webp": "2dd0d3c5ad0a8ff295ccb614dab5b7547f1bbf6cf8324c72ddea18c47a4e5f7a",
+    "public/assets/gen/unchecked-notice.webp": "7759b5eddbd1f7a259eaad6bc18d7f016fc6aab319322207da0304c80104d82e",
+    "public/assets/gen/worn-manual.webp": "63e84bc579bd09d6f832d0c5330a32b76813fe72ad08aef80176f5f452925124",
+    "public/assets/love-scout-official-poster.jpg": "99212f27e346ac903c5c6efec1035624478e22e9c532ab54640608aeff31eaf4",
+    "public/block-data.js": "c9b4e8e25fdf162dcec3e5f866ad03325be969a9b6b8986eec876cfa7ad7fd62",
+    "public/brand/SOURCES.md": "5513ff8f17e135b4ab111dc749cd109fc584898e2c5e4c3c8e68477d2b937ef0",
+    "public/brand/claude-logo.png": "1033149d3c2c269de02ad97200e29ae120bce497869767dec81281f0dff1166e",
+    "public/brand/openai-blossom.svg": "7be72f1fea831d3ba81a545cee79b7e0ae69449d5d7837c9571ccbfb4aa1e00b",
+    "public/demo.js": "0c934bfbc980e3a17f9f36dc0be2302938bc808c5cd3ad04d3bf39e2441b268e",
+    "public/downloads/A.zip": "8dca5f8d3c28d698e26f8d2e1ca28e62e3356b51cab324f727f93eebd39708ba",
+    "public/downloads/B.zip": "7c6747c719a00c4e448b3178799cb97038a8d461a9f20f2f67591ff2972c04e5",
+    "public/downloads/C.zip": "fc76324fdd25aee7b343d4f6c1444f42a0f6361dd6bea37bbb119b78ca23784e",
+    "public/downloads/E1.zip": "2830b983cba59b165a5c1d3cc70b126c6c84ea1f594a89722690d53bef4aaae3",
+    "public/downloads/E2.zip": "b28c02f2d56d51a4d5fddbc4dc20508d4c5bd02b86ad31dd16a6fb83bf6355b3",
+    "public/downloads/F1.zip": "ee97dfc373c6c943eb4e2b70e8a1f1a7c8f4cf521eeea53543d9687050e9c03d",
+    "public/downloads/F2.zip": "b5b1460f7fa12482b1094fcccc01095a522a7bf6afc38ef52aab2eb1ff9a2467",
+    "public/downloads/M1.zip": "d8bac114c3115f3750c8057820cf0233e206674ce533a4597c4a0252a4d897dd",
+    "public/downloads/M2.zip": "8478f3226c7fd0194d833f3f6231725ec9f6b99af26fcd5991bf4898631d30aa",
+    "public/folders.js": "971a9e43a5dae60d3bc39198b56a2f3599f9b82e32eb4e9ff8b8451514d8343c",
+    "public/fonts/OFL-license.txt": "603b2e7ef9effb9037b0b67f0530cacdc05e71a4e569032d7e4d98c2e6763135",
+    "public/fonts/Paperlogy-1Thin.woff2": "15befc3649b4b6c61425e19bd4e72053a31c17d8628cf68130168bdcbb9cced7",
+    "public/fonts/Paperlogy-2ExtraLight.woff2": "0c59adb3f6e4fb03f45b0b09632473c9eb4fc1ac2115b10efbde3b625543b10e",
+    "public/fonts/Paperlogy-3Light.woff2": "23ab3363629d3f67c18eeea77f7fb755d5a311f5f646c18a5852e250390e1e4f",
+    "public/fonts/Paperlogy-4Regular.woff2": "3d712114df6d81dd07928d7a4d5f79511b52315654b72de800d139d25a89d608",
+    "public/fonts/Paperlogy-5Medium.woff2": "6cb4c72dd06d824d1e037c25fd1b8dd81a6e4971a0d49b29fb0140177b7b6c1f",
+    "public/fonts/Paperlogy-6SemiBold.woff2": "b21ba975d7bd194d530b17159f66cb7e6666d50bb99349636a2e9c7aaedfe35a",
+    "public/fonts/Paperlogy-7Bold.woff2": "37fa0fde3f43f2a8b5e90d0d36dcf14442ffdef63f98bf9d0a94d5565e215185",
+    "public/fonts/Paperlogy-8ExtraBold.woff2": "62ff77cafdae202394920cffd083eed80b49f4156a6526a4659b1168ff9f8540",
+    "public/fonts/Paperlogy-9Black.woff2": "662f6e76c6f4467a0fff38f8fa90c65b9f750f5b5a633117fb61c773bcd02e42",
+    "public/fonts/README.md": "8e89ec736551a24924f9f14e9df384583ff8dbe0b836480c54029137d9930fac",
+    "public/fonts/manifest.json": "778aa586185dd2251d8495378856eed2315fc0637645f4dfa01b4df64efd0852",
+    "public/images/class-notes.svg": "177c4a36d0f0c78e8b5090361139f40cdbf986bb1ba486157211f413f2e7d50a",
+    "public/index.html": "efe57192f4987e38529634b66aa1594c9de8bdcff2bccd63f50d0bd564112ce7",
+    "public/intro.js": "f4a065f5ca5882da4d4edf7f093755ed8aa88307083ba94da0f217973fd41f3c",
+    "public/markdown.js": "6a768eee63d622b3c5a65de8aecaaf184d67c427408535e5108097af8702b5f9",
+    "public/practice.css": "040b25703f691031ff19c73d532a638021e04b5f375bde1654a8763878958a1d",
+    "public/round10.css": "581c1afa2bf0c76261e2b47b1d1fb4db666b26e61c28550b356109af2c69a76d",
+    "public/round11.css": "23a7afe6b4966f579ee535e421d6428994db12f85c9ff3049e5aac6569591303",
+    "public/round12.css": "bfa5aea3f406e72064968480985e38cd69011ce2602af86027db67fa545149da",
+    "public/round14.css": "45a0e84800633d3423a81668ea5a9149bc1f06f2b8d8d3f98ec6e6813f0be698",
+    "public/round19.css": "9b37153c1f5f262d71877e43a4a915f2299d48d300945717728bd48aff86f9b6",
+    "public/round20.css": "f6a3cfcdef4797bf2cedda91bd9d156510384566c8c9427a670ca83fce1ca78d",
+    "public/round7.css": "f53df00936f76cbf3d86ae867d93436c1070b56b10713370d3a5ab45475b9279",
+    "public/round8.css": "89730ac3de05be92d5d3dd23468a0e96d449e9a1ffad308f0d23759207c41567",
+    "public/round9.css": "684241e80166ca5c244ae587d665a9f8c7d017e7ff6983c4e201bb88ae99ef50",
+    "public/scenes.js": "fed57ac90c4c47900f78db018430e5df0e1a821613454bd8607effe66f78a4d7",
+    "public/styles.css": "ca5092e4aae615af02b07612c38771498192bb40af3bd17126827f450d372576",
+    "public/v5.css": "cf8d1d55026936c185ca4de3b34e86d5f5666eb20b37cfe7c60f56ecaf4c38f4",
+    "public/vendor/GSAP-LICENSE.txt": "71a75cb6a895ea82cfa51789f57ce87a129df1ae43c5c3a7a1583d6793d98acb",
+    "public/vendor/MorphSVGPlugin.min.js": "19c891a412240d8521b13330813d9b551ea5b0f707907c365ffecaf1dfa0f5cf",
+    "public/vendor/README.md": "f4e989c58504fff7b93386a48bda9159803f0f4ba782fb7516cd890bdd9ce3bb",
+    "public/vendor/gsap.min.js": "92bb9a96476f983d212a2bc4f54c889039c1696dd4461d40a736860938570fbb",
+    "public/wow20-markup.js": "adb59b2024c857d0e4adce363d9380bf27fa0220addff459a7106c1c6692c34c",
+    "public/wow20.css": "c304caf803ee746d22fcd74e80098cf4b474b0b970e262540454e36fc6dfd041",
+    "src/auth.ts": "3b75d096eed61acc5c7935017583120f4942bb7f6d3b3f6468407d475610adb6",
+    "src/content.d.ts": "650fb01ad3f1cfaeff1a11c7e314ad8e0380b4b1a1772cf929d19adadea18cec",
+    "src/index.ts": "50792b5edb762384abc6e56667023c2861fb52026e3abb49610baaa90293a79c",
+    "src/museum.ts": "6f6455efac7f04e3f25751a2c7e1749b37d96b21bff74249161965c8bfd23a32",
+    "src/samples.ts": "79acc33c22cd5a78678d02f30b63b47347a7ce5fc550d43811257139811741f4"
+  },
+  "validation_sha256": {
+    "package-lock.json": "9705df03e4d7df0e69dd6b6dfc57db79e651f9f13879f651134545cd59211938",
+    "package.json": "c488c3888c6e0a248999fff53d697181c4b1ad3ac85e6ce95b923e7e6988d288",
+    "scripts/build-folders.py": "a7bd0be7d3c39f3bd01232735eda4497a4de13ee7dcea92b3821648f84a09857",
+    "tests/demo-view.test.js": "4c539cecaa2aab3fa5bc739b42a337896658716c0f799d5ab72622079913f30b",
+    "tests/ego/active-states.mjs": "269d0a8cc07ae1ff50e4520b8f24c2c5c25e9f641c6475f98cb0ce08a7f9c7aa",
+    "tests/ego/audit.mjs": "f9a8872d8f2e4cb0636d232e71ba446c6aa6afd881404f1467635db1b6244039",
+    "tests/ego/color-controls.mjs": "001a760d175978bc48109ddec8f37d91361dc84dda90c6575bd8cc073a57d3a9",
+    "tests/ego/contact.py": "f557a1fb146f9cf4830afc14019ac384fc77a7f387c4414d0be0f8a92819e504",
+    "tests/ego/covers.mjs": "415cda5947cba6af085a18411e16470150b3eea4d6e7bf18b1bcf149a2d5dd40",
+    "tests/ego/first-screen.mjs": "4ab9ab7589e2f1fe84192443de6028c4c7907e86f288bbc622c89c41ef75d3fc",
+    "tests/ego/interactions.mjs": "1a451c2e10e73eb88f87c3375ea54e890f69f3f2dab5724595e5add83d5d7325",
+    "tests/ego/matrix.mjs": "13bfdde3035e92229008f62edc2f1b3a6c90486620a982c7718377a3f9b91385",
+    "tests/ego/measurement-controls.mjs": "6a2a1ebbac674184ea057a766d1f412dfab34a8c11055f5a0a570762e246e1d2",
+    "tests/ego/midpoints.mjs": "e8a64d979de64ee15db9b8757a10eeb42da6729c01308b302065040a02c225e9",
+    "tests/ego/native-visibility-controls.mjs": "41e3129e83cbd60e8cd4f3988a0948b6d152a158d6c6cb8b5610ab02bd4fdbe2",
+    "tests/ego/practice-copy.mjs": "da5d60fbb043f3374c5abfcc92de5564065fdad55821bdc7247dd02c59c26b46",
+    "tests/ego/run.mjs": "11126f9b0164bd6de2b0e1f4b70f06ec6e151b4c5eb50deb5401892b3e5d6507",
+    "tests/ego/scroll.mjs": "de5f612788552930a9758cdfe90b78d50135b03b5114c21efec6c131caadd6fb",
+    "tests/ego/settle.mjs": "66fbb7bf176739f415b09edde15f77c8f11a64a2568f4f8f7309348bb9eeb79d",
+    "tests/ego/shared-view.mjs": "b139781a06a66198849176c18f47a79b48a57911350c45aef891a98be13587fa",
+    "tests/ego/suite.mjs": "fcde1db1203d1721873b167cd6ed8881d86b13fda8183ad94d579646b1925d52",
+    "tests/ego/typography.mjs": "420f34c7b5ae62098b1007f02130e5aa7f8d85396eda3cb3c44181fbc7af6105",
+    "tests/ego/visual-scenes.mjs": "9615a07654ec2f250b888ffdfda0c9f2a91f0a66ff2a0d9d1e1dab0804dd64f9",
+    "tests/ego/wow-geometry.mjs": "ce72d91a7536f1b7a121d4c3139cb684eb94d8817da120aa3b28bcb0b4c258ce",
+    "tests/lifecycle.test.js": "ecdc35bd1de3d3f135db7e7b9d791bf51b20a10f431e1fa5e4d4993fc87493a1",
+    "tests/markdown.test.js": "51f0f85092bb44fdfd6066424dc31235238e0b795736915bac3ab673667560e3",
+    "tests/materials.test.js": "461216cc4ed322e0ec688d384fa2cb783c80f040fa8a67ae8291eff01f0dd3cb",
+    "tests/v5-data.test.js": "a96e595dfe4619bec1faab98508b38d58f5a14ed1708c1a1767deb584e555c30",
+    "tsconfig.json": "b40dc27e6e8df6737f146cba5e9a64005ed5fa3f5faab94d72dafd7c6d31dccb",
+    "verification/round20/active-help-probe.mjs": "014547db3008338060dbc2996a257de8924eb6a551c2f38757ba3c712366cf1b",
+    "verification/round20/normal-supplement.mjs": "ef04511f40eb62327aab053f0dd3818107b9156edb27a7b51cf4948dda5f908c",
+    "verification/round20/source-audit.py": "df1a0362b8c6d52f5bf505b7966b63120b3a2423ffe6acc3c3b021c561165f95",
+    "verification/round20/transcript-open-checks.mjs": "94b1a389850218c478ba9176d0610372c2f5e93eed29982c259e04682fd67b51",
+    "wrangler.jsonc": "b55bcc291ea697351e124e17e1a0efdf54194ad4aa7de9693a9170994dc691ed"
+  },
+  "capturedAt": "2026-10-31T20:33:42.568Z"
+}

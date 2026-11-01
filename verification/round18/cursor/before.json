@@ -1,0 +1,68 @@
+[
+  {
+    "slide": 20,
+    "shot": "복사",
+    "width": 1366,
+    "tip": {
+      "x": 105.83749694824219,
+      "y": 292.590625
+    },
+    "target": {
+      "x": 600.3125,
+      "y": 459.390625,
+      "width": 55.203125,
+      "height": 32,
+      "top": 459.390625,
+      "right": 655.515625,
+      "bottom": 491.390625,
+      "left": 600.3125
+    },
+    "outsidePx": 521.8503316498284,
+    "pulseOffset": 5.768882040742393,
+    "reason": "scene cursor has no target animation"
+  },
+  {
+    "slide": 20,
+    "shot": "복사",
+    "width": 760,
+    "tip": {
+      "x": 75.39999694824219,
+      "y": 272.98125
+    },
+    "target": {
+      "x": 402.453125,
+      "y": 439.78125,
+      "width": 55.203125,
+      "height": 32,
+      "top": 439.78125,
+      "right": 457.65625,
+      "bottom": 471.78125,
+      "left": 402.453125
+    },
+    "outsidePx": 367.1321132350581,
+    "pulseOffset": 5.768882040742393,
+    "reason": "scene cursor has no target animation"
+  },
+  {
+    "slide": 20,
+    "shot": "복사",
+    "width": 390,
+    "tip": {
+      "x": 57.400000762939456,
+      "y": 312.66875
+    },
+    "target": {
+      "x": 209.4375,
+      "y": 699.90625,
+      "width": 51.203125,
+      "height": 30,
+      "top": 699.90625,
+      "right": 260.640625,
+      "bottom": 729.90625,
+      "left": 209.4375
+    },
+    "outsidePx": 416.014762455023,
+    "pulseOffset": 5.76888204074239,
+    "reason": "scene cursor has no target animation"
+  }
+]

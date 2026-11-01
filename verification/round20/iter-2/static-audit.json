@@ -1,0 +1,178 @@
+{
+  "checks": {
+    "fourteen_copy_prompts_byte_identical": true,
+    "thirty_seven_titles_unchanged": true,
+    "one_hundred_twenty_four_minutes_unchanged": true,
+    "eight_new_meme_images": true,
+    "generated_images_are_webp_under_300kb": true,
+    "backup_branch": true,
+    "main_unchanged": true
+  },
+  "prompt_sha256": "3b38e8d45cd4c5645b6ea849c44e954cdee956a792b9962aa4e5a56541594c2c",
+  "main": "4c43672908c0658ae5f9ea44a34f3bab1596afe8",
+  "assets": [
+    {
+      "file": "public/assets/gen/agent-studio.webp",
+      "bytes": 74574,
+      "format": "WEBP",
+      "size": [
+        1200,
+        800
+      ]
+    },
+    {
+      "file": "public/assets/gen/approval-tray.webp",
+      "bytes": 60154,
+      "format": "WEBP",
+      "size": [
+        1200,
+        800
+      ]
+    },
+    {
+      "file": "public/assets/gen/changed-calendar.webp",
+      "bytes": 69712,
+      "format": "WEBP",
+      "size": [
+        1200,
+        800
+      ]
+    },
+    {
+      "file": "public/assets/gen/meme-approval.webp",
+      "bytes": 88540,
+      "format": "WEBP",
+      "size": [
+        1200,
+        900
+      ]
+    },
+    {
+      "file": "public/assets/gen/meme-coffee.webp",
+      "bytes": 119262,
+      "format": "WEBP",
+      "size": [
+        1200,
+        900
+      ]
+    },
+    {
+      "file": "public/assets/gen/meme-confident-error.webp",
+      "bytes": 118346,
+      "format": "WEBP",
+      "size": [
+        1200,
+        900
+      ]
+    },
+    {
+      "file": "public/assets/gen/meme-date-conflict.webp",
+      "bytes": 103248,
+      "format": "WEBP",
+      "size": [
+        1200,
+        900
+      ]
+    },
+    {
+      "file": "public/assets/gen/meme-keys.webp",
+      "bytes": 130634,
+      "format": "WEBP",
+      "size": [
+        1200,
+        900
+      ]
+    },
+    {
+      "file": "public/assets/gen/meme-no-instructions.webp",
+      "bytes": 116538,
+      "format": "WEBP",
+      "size": [
+        1200,
+        900
+      ]
+    },
+    {
+      "file": "public/assets/gen/meme-overdelivery.webp",
+      "bytes": 120504,
+      "format": "WEBP",
+      "size": [
+        1200,
+        900
+      ]
+    },
+    {
+      "file": "public/assets/gen/meme-stop-send.webp",
+      "bytes": 99120,
+      "format": "WEBP",
+      "size": [
+        1200,
+        900
+      ]
+    },
+    {
+      "file": "public/assets/gen/new-colleague.webp",
+      "bytes": 59512,
+      "format": "WEBP",
+      "size": [
+        1200,
+        800
+      ]
+    },
+    {
+      "file": "public/assets/gen/reuse-kit.webp",
+      "bytes": 53214,
+      "format": "WEBP",
+      "size": [
+        1200,
+        676
+      ]
+    },
+    {
+      "file": "public/assets/gen/unchecked-notice.webp",
+      "bytes": 73726,
+      "format": "WEBP",
+      "size": [
+        1200,
+        800
+      ]
+    },
+    {
+      "file": "public/assets/gen/worn-manual.webp",
+      "bytes": 85966,
+      "format": "WEBP",
+      "size": [
+        1200,
+        800
+      ]
+    }
+  ],
+  "product_sha256": {
+    "content/lecture.md": "8756b96e9a837ff1c64307f52f9d83d4e5420a48968a1c0261b2295488ee8156",
+    "content/script.html": "a83b1ff2936c0cc0ae230bfc5e4ab381759e725582cca6ea6fcf9469fcbbee78",
+    "content/script.md": "7bdfa492170ba38025d10ee7971658f54653d7e0413d2741f01c187eeb1cdc6d",
+    "public/app.js": "7bbe0cef7a6dbe4c8b4fd6a3ac9de550e1be017bb54458d1933c474f2dc3a168",
+    "public/block-data.js": "c9b4e8e25fdf162dcec3e5f866ad03325be969a9b6b8986eec876cfa7ad7fd62",
+    "public/demo.js": "8e191314f3f24b86cab69f875c1f2ebec5cfa10da1fd95912dc56bab0ac8d00a",
+    "public/folders.js": "971a9e43a5dae60d3bc39198b56a2f3599f9b82e32eb4e9ff8b8451514d8343c",
+    "public/index.html": "efe57192f4987e38529634b66aa1594c9de8bdcff2bccd63f50d0bd564112ce7",
+    "public/intro.js": "f4a065f5ca5882da4d4edf7f093755ed8aa88307083ba94da0f217973fd41f3c",
+    "public/markdown.js": "6a768eee63d622b3c5a65de8aecaaf184d67c427408535e5108097af8702b5f9",
+    "public/practice.css": "040b25703f691031ff19c73d532a638021e04b5f375bde1654a8763878958a1d",
+    "public/round10.css": "581c1afa2bf0c76261e2b47b1d1fb4db666b26e61c28550b356109af2c69a76d",
+    "public/round11.css": "23a7afe6b4966f579ee535e421d6428994db12f85c9ff3049e5aac6569591303",
+    "public/round12.css": "bfa5aea3f406e72064968480985e38cd69011ce2602af86027db67fa545149da",
+    "public/round14.css": "45a0e84800633d3423a81668ea5a9149bc1f06f2b8d8d3f98ec6e6813f0be698",
+    "public/round19.css": "9b37153c1f5f262d71877e43a4a915f2299d48d300945717728bd48aff86f9b6",
+    "public/round20.css": "cd6f929a2183b025c6e0509324fa2a7d40bd6bed652d1088a08b92208acd9f6e",
+    "public/round7.css": "f53df00936f76cbf3d86ae867d93436c1070b56b10713370d3a5ab45475b9279",
+    "public/round8.css": "89730ac3de05be92d5d3dd23468a0e96d449e9a1ffad308f0d23759207c41567",
+    "public/round9.css": "684241e80166ca5c244ae587d665a9f8c7d017e7ff6983c4e201bb88ae99ef50",
+    "public/scenes.js": "fed57ac90c4c47900f78db018430e5df0e1a821613454bd8607effe66f78a4d7",
+    "public/styles.css": "ca5092e4aae615af02b07612c38771498192bb40af3bd17126827f450d372576",
+    "public/v5.css": "cf8d1d55026936c185ca4de3b34e86d5f5666eb20b37cfe7c60f56ecaf4c38f4",
+    "public/wow20-markup.js": "adb59b2024c857d0e4adce363d9380bf27fa0220addff459a7106c1c6692c34c",
+    "public/wow20.css": "c304caf803ee746d22fcd74e80098cf4b474b0b970e262540454e36fc6dfd041",
+    "src/index.ts": "50792b5edb762384abc6e56667023c2861fb52026e3abb49610baaa90293a79c"
+  }
+}

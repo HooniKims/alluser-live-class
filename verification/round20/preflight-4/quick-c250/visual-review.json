@@ -1,0 +1,13 @@
+{
+  "at": "2026-10-31T20:29:02.295061+00:00",
+  "reviewer": "Codex",
+  "formalScore": false,
+  "decision": "reject candidate",
+  "observations": [
+    "Horizontal overflow became zero and every filename fit its card.",
+    "At 760px slide32, the third result filename intersects the workspace bottom and is partially cut; the two-row layout is not accepted.",
+    "Slide24 filenames fit, but the explanatory paragraph crosses the workspace bottom.",
+    "1366 reference geometry remains unchanged."
+  ],
+  "nextCandidate": "202px minimum columns, filename22px, secondary label20px within 601–900px only; existing compact mobile and desktop stay unchanged."
+}

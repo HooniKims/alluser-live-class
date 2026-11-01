@@ -1,0 +1,115 @@
+{
+  "sourceCommit": "0e02fbbe79c8a6c71659971a755fa8cbac61ad70",
+  "branch": "backup",
+  "mainStart": "4c43672908c0658ae5f9ea44a34f3bab1596afe8",
+  "remoteRefsBeforeFinalCommit": {
+    "refs/heads/backup": "0e02fbbe79c8a6c71659971a755fa8cbac61ad70",
+    "refs/heads/main": "4c43672908c0658ae5f9ea44a34f3bab1596afe8"
+  },
+  "mainUnchanged": true,
+  "slides": 37,
+  "totalMinutes": 124,
+  "timelineContiguous": true,
+  "generatedImages": [
+    {
+      "name": "agent-studio.webp",
+      "bytes": 74574,
+      "sha256": "50c28a0123284f2f403f37ecd22b276b262bf080fdb4ba8864b80e494d45e4c4"
+    },
+    {
+      "name": "approval-tray.webp",
+      "bytes": 60154,
+      "sha256": "cdb27bfe246a676d3212512009fc7668ce02e7a4b30f1b4f5e2bcf8bc5453f0f"
+    },
+    {
+      "name": "changed-calendar.webp",
+      "bytes": 69712,
+      "sha256": "9bd89d3697cde9a53dda981f490030f73a5c998139b75d38e7f6fd315c3d6491"
+    },
+    {
+      "name": "new-colleague.webp",
+      "bytes": 59512,
+      "sha256": "6e50b6d1e92b255ac8b21138966fb91f4999418bf5b9f9ebf3ec8ea3a7e786fd"
+    },
+    {
+      "name": "reuse-kit.webp",
+      "bytes": 53214,
+      "sha256": "2dd0d3c5ad0a8ff295ccb614dab5b7547f1bbf6cf8324c72ddea18c47a4e5f7a"
+    },
+    {
+      "name": "unchecked-notice.webp",
+      "bytes": 73726,
+      "sha256": "7759b5eddbd1f7a259eaad6bc18d7f016fc6aab319322207da0304c80104d82e"
+    },
+    {
+      "name": "worn-manual.webp",
+      "bytes": 85966,
+      "sha256": "63e84bc579bd09d6f832d0c5330a32b76813fe72ad08aef80176f5f452925124"
+    }
+  ],
+  "retainedPlaywrightFiles": [],
+  "playwrightInPackage": false,
+  "playwrightNamespaceExists": false,
+  "status": "complete: two consecutive self-assessments at 95/100",
+  "allGeneratedImagesUnder300KB": true,
+  "reportTimelineMatchesLecture": true,
+  "reportSlideCount": 37,
+  "iterations": {
+    "4": {
+      "layoutCases": 666,
+      "practicePanelCases": 1170,
+      "cursorCases": 576,
+      "midpointCases": 54,
+      "interactionCases": 57,
+      "modalCases": 4,
+      "shellCases": 4,
+      "activeStateCases": 16,
+      "colorControlChecks": 6,
+      "colorFixtureCases": 5,
+      "scrollCases": 144,
+      "checks": 1071,
+      "failures": 0,
+      "completed": "2026-10-31T17:38:34.019Z",
+      "allChecksPassed": true,
+      "unitTestsPassed": 13,
+      "typecheckPassed": true,
+      "score": 95
+    },
+    "5": {
+      "layoutCases": 666,
+      "practicePanelCases": 1170,
+      "cursorCases": 576,
+      "midpointCases": 54,
+      "interactionCases": 57,
+      "modalCases": 4,
+      "shellCases": 4,
+      "activeStateCases": 16,
+      "colorControlChecks": 6,
+      "colorFixtureCases": 5,
+      "scrollCases": 144,
+      "checks": 1071,
+      "failures": 0,
+      "completed": "2026-10-31T17:56:13.140Z",
+      "allChecksPassed": true,
+      "unitTestsPassed": 13,
+      "typecheckPassed": true,
+      "score": 95
+    }
+  },
+  "consecutiveScores": [
+    95,
+    95
+  ],
+  "automaticScoreCapTriggered": false,
+  "productAndTestCodeUnchangedFromSourceCommit": true,
+  "verificationImages": [
+    "verification/round19/iter-5/contact.jpg"
+  ],
+  "contactSheetReviewed": true,
+  "remainingChecks": [
+    "Actual teacher-account rehearsal: folder permission, AGENTS.md application, skill discovery/invocation and usage limits",
+    "School PC playback and projector readability",
+    "Claude independent final review"
+  ],
+  "prohibitedActionsPerformed": []
+}

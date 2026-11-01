@@ -1,0 +1,67 @@
+{
+  "round": 20,
+  "iteration": 5,
+  "space": 4,
+  "invokedAt": "2026-10-31T21:23:01.979Z",
+  "full": {
+    "file": "/Volumes/exDisk/AI-Work/261024_에이전트강의/live-class/verification/round20/iter-5/manifest.json",
+    "status": "passed",
+    "manifest": {
+      "started": "2026-10-31T21:23:01.984Z",
+      "completed": "2026-10-31T21:51:30.309Z",
+      "summary": {
+        "nativeVisibilityControlChecks": 8,
+        "sharedDemoSurfaceCases": 70,
+        "sharedDemoMotionCases": 14,
+        "sharedDemoMessageSegments": 3,
+        "coverImageAreaCases": 16,
+        "coverLayoutCases": 36,
+        "coverReducedReplayCases": 16,
+        "coverNormalReplayCases": 4,
+        "firstScreenCases": 90,
+        "memeStateCases": 480,
+        "wowCaptureCases": 21,
+        "wowLayoutCases": 7,
+        "practiceCopyCases": 7,
+        "layoutCases": 740,
+        "practicePanelCases": 1300,
+        "cursorCases": 640,
+        "midpointCases": 60,
+        "interactionCases": 63,
+        "modalCases": 4,
+        "shellCases": 4,
+        "activeStateCases": 16,
+        "colorControlChecks": 6,
+        "colorFixtureCases": 5,
+        "scrollCases": 160,
+        "checks": 4330,
+        "failures": 0
+      },
+      "failures": 0
+    },
+    "scopeCompleted": true
+  },
+  "supplement": {
+    "file": "/Volumes/exDisk/AI-Work/261024_에이전트강의/live-class/verification/round20/iter-5/normal-supplement.json",
+    "status": "passed",
+    "started": "2026-10-31T21:51:31.092Z",
+    "reportCurrent": true,
+    "manifest": {
+      "started": "2026-10-31T21:51:31.158Z",
+      "completed": "2026-10-31T22:02:37.768Z",
+      "summary": {
+        "mobileCaptionCases": 4,
+        "normalFinalCases": 74,
+        "normalPracticeCases": 16,
+        "keyboardCases": 32,
+        "transcriptCases": 40,
+        "downloadCases": 7,
+        "checks": 1321,
+        "failures": 0
+      },
+      "failures": 0
+    }
+  },
+  "completed": "2026-10-31T22:02:37.809Z",
+  "ok": true
+}

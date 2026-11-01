@@ -1,0 +1,55 @@
+{
+  "query_id": "Q11",
+  "query": "Codex spreadsheet meeting notes automation",
+  "searched_at": "2026-10-31T15:19:58.130325+00:00",
+  "method": "yt-dlp ytsearch5 flat-playlist",
+  "returncode": 0,
+  "error": "",
+  "results": [
+    {
+      "id": "BU3llOqYy8k",
+      "title": "Ultimate Guide To ChatGPT Codex for Everyday People",
+      "channel": "Skill Leap AI",
+      "duration": 1463,
+      "view_count": 125523,
+      "url": "https://www.youtube.com/watch?v=BU3llOqYy8k",
+      "description": "Free Codex Prompt Pack:* https://clickhubspot.com/7gyw I walk through how I use ChatGPT Codex to get real work done on my ..."
+    },
+    {
+      "id": "xHnlzAPD9QI",
+      "title": "Automate tasks with the Codex app",
+      "channel": "OpenAI",
+      "duration": 276,
+      "view_count": 133754,
+      "url": "https://www.youtube.com/watch?v=xHnlzAPD9QI",
+      "description": "Andrew from the Codex engineering team shows how he uses automations in the Codex app to take care of the least fun parts of ..."
+    },
+    {
+      "id": "Cuw0pBjZUOM",
+      "title": "Full Codex Tutorial: Beginner to Advanced",
+      "channel": "Futurepedia",
+      "duration": 1326,
+      "view_count": 91510,
+      "url": "https://www.youtube.com/watch?v=Cuw0pBjZUOM",
+      "description": "Free Codex Prompt Pack:* https://clickhubspot.com/h6bt More from Futurepedia: Join the Skill Leap AI education platform!"
+    },
+    {
+      "id": "rqte_LEu2Y8",
+      "title": "Claude Cowork Can NOW Automate Your Excel! (Full Walkthrough)",
+      "channel": "Ryan & Matt Data Science",
+      "duration": 1869,
+      "view_count": 23272,
+      "url": "https://www.youtube.com/watch?v=rqte_LEu2Y8",
+      "description": "Business owner or operator with a team? We build AI automation systems that cut costs and scale ops — done for you: ..."
+    },
+    {
+      "id": "WqVrzzVSIcA",
+      "title": "Excel’s New AI Agent Does Your Job For You",
+      "channel": "Excel Campus - Jon",
+      "duration": 635,
+      "view_count": 138838,
+      "url": "https://www.youtube.com/watch?v=WqVrzzVSIcA",
+      "description": "Excel's new AI Agent Mode performs complex multi-step task in Excel workbooks. It's a mind-blowing feature that you have to see."
+    }
+  ]
+}

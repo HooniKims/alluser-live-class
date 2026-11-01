@@ -1,0 +1,50 @@
+{
+  "query_id": "Q07",
+  "query": "ChatGPT connectors Google Drive 2025",
+  "searched_at": "2026-10-28T14:42:49.696373+00:00",
+  "method": "yt-dlp ytsearch5 flat-playlist",
+  "returncode": 0,
+  "error": "",
+  "results": [
+    {
+      "id": "CTyS8fkVKwc",
+      "title": "How to Connect Google Drive to ChatGPT?",
+      "channel": "Meeting intelligence for teams that move fast.",
+      "duration": 153,
+      "view_count": 3582,
+      "url": "https://www.youtube.com/watch?v=CTyS8fkVKwc"
+    },
+    {
+      "id": "jAYvNjVLWUE",
+      "title": "GOOGLE DRIVE + CHATGPT = Your Ultimate Productivity Upgrade",
+      "channel": "Online Training for Everyone",
+      "duration": 151,
+      "view_count": 6335,
+      "url": "https://www.youtube.com/watch?v=jAYvNjVLWUE"
+    },
+    {
+      "id": "mHOLzwe4sMQ",
+      "title": "ChatGPT Connectors EXPLAINED: 5 Best Use Cases and Limitations Revealed!",
+      "channel": "Tim Cakir",
+      "duration": 527,
+      "view_count": 50818,
+      "url": "https://www.youtube.com/watch?v=mHOLzwe4sMQ"
+    },
+    {
+      "id": "-OegpTf1xDM",
+      "title": "How to Connect Google Drive to ChatGPT",
+      "channel": "Tactiq",
+      "duration": 99,
+      "view_count": 6898,
+      "url": "https://www.youtube.com/watch?v=-OegpTf1xDM"
+    },
+    {
+      "id": "8bAtx3WuRZw",
+      "title": "Connect internal knowledge from Google Drive",
+      "channel": "OpenAI",
+      "duration": 125,
+      "view_count": 42868,
+      "url": "https://www.youtube.com/watch?v=8bAtx3WuRZw"
+    }
+  ]
+}

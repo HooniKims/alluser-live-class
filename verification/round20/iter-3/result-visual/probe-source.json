@@ -1,0 +1,5 @@
+{
+  "file": "probe.mjs",
+  "sha256": "74af0e0330bcb2af53459d5b4fee5bb4c694160ec555d2604d1ddb92c499b76d",
+  "scope": "Separate actual-result visual probe after formal full and supplement; no formal manifest mutation."
+}

@@ -1,0 +1,48 @@
+{
+  "checks": [
+    {
+      "name": "replay button receives input",
+      "ok": false,
+      "presenting": true,
+      "slide": "26 / 37",
+      "state": "concept",
+      "button": {
+        "left": 1215.96875,
+        "top": 244.578125,
+        "right": 1313,
+        "bottom": 273.375
+      },
+      "hit": "<article class=\"finding-card\" data-element=\"e1\" data-step=\"1\" style=\"translate: none; rotate: none; scale: none; transform: translate(0px, 0px); opacity: 1;\"><span class=\"finding-number\">01</span><div><h2>기한</h2><p>도서 목록 11월 8일. 변경 공지의 해당 항목만 바뀌었나요?</p></div><small>찾았나요?</small></article>",
+      "clickable": false
+    }
+  ],
+  "failures": [
+    {
+      "name": "replay button receives input",
+      "presenting": true,
+      "slide": "26 / 37",
+      "state": "concept",
+      "button": {
+        "left": 1215.96875,
+        "top": 244.578125,
+        "right": 1313,
+        "bottom": 273.375
+      },
+      "hit": "<article class=\"finding-card\" data-element=\"e1\" data-step=\"1\" style=\"translate: none; rotate: none; scale: none; transform: translate(0px, 0px); opacity: 1;\"><span class=\"finding-number\">01</span><div><h2>기한</h2><p>도서 목록 11월 8일. 변경 공지의 해당 항목만 바뀌었나요?</p></div><small>찾았나요?</small></article>",
+      "clickable": false
+    }
+  ],
+  "replayOcclusion": {
+    "presenting": true,
+    "slide": "26 / 37",
+    "state": "concept",
+    "button": {
+      "left": 1215.96875,
+      "top": 244.578125,
+      "right": 1313,
+      "bottom": 273.375
+    },
+    "hit": "<article class=\"finding-card\" data-element=\"e1\" data-step=\"1\" style=\"translate: none; rotate: none; scale: none; transform: translate(0px, 0px); opacity: 1;\"><span class=\"finding-number\">01</span><div><h2>기한</h2><p>도서 목록 11월 8일. 변경 공지의 해당 항목만 바뀌었나요?</p></div><small>찾았나요?</small></article>",
+    "clickable": false
+  }
+}

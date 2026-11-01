@@ -1,0 +1,63 @@
+{
+  "checks": [
+    {
+      "name": "negative control detects pseudo text behind outer viewport",
+      "ok": true,
+      "normalPseudo": 1,
+      "clipped": [
+        {
+          "text": "압축을 푼 업무 폴더를 열어요",
+          "element": "demo-typed::before",
+          "clip": "demo-app",
+          "textRect": {
+            "left": 106.56625366210938,
+            "right": 466.063232421875,
+            "top": 23.142547607421875,
+            "bottom": 59.40007019042969
+          },
+          "bounds": {
+            "left": -104.93589782714844,
+            "top": 175.42410278320312,
+            "right": 987.7747955322266,
+            "bottom": 175.42410278320312,
+            "width": 1092.710693359375,
+            "height": 0
+          }
+        },
+        {
+          "text": "압축을 푼 업무 폴더를 열어요",
+          "element": "demo-typed::before",
+          "clip": "demo-viewport",
+          "textRect": {
+            "left": 106.56625366210938,
+            "right": 466.063232421875,
+            "top": 23.142547607421875,
+            "bottom": 59.40007019042969
+          },
+          "bounds": {
+            "left": 75.4375,
+            "top": 285.390625,
+            "right": 981.5625,
+            "bottom": 287.390625,
+            "width": 906.125,
+            "height": 2
+          }
+        }
+      ]
+    },
+    {
+      "name": "negative control detects continuous opacity contrast",
+      "ok": false,
+      "matches": []
+    }
+  ],
+  "failures": [
+    {
+      "name": "negative control detects continuous opacity contrast",
+      "matches": []
+    }
+  ],
+  "midpoints": [],
+  "scrolls": [],
+  "fatal": "JavaScript evaluation failed at line 0, column 0: Error: UI settling deadline: {\"stage\":\"layout-sampling\",\"elapsed\":8000.399999976158,\"visibility\":\"visible\",\"fonts\":\"loaded\",\"geometry\":{\"samples\":233,\"matches\":0,\"dockReady\":true,\"demoReady\":false,\"demos\":[{\"stage\":\"folder\",\"sizeReady\":false,\"camera\":[1,532],\"viewport\":[904,532],\"cursorOutside\":0,\"pulseOffset\":0,\"ready\":false}],\"dockHeight\":0,\"cssDock\":null,\"elapsed\":7995.299999982119}}\n    at failure (<anonymous>:6:23)\n    at <anonymous>:9:95; expression: async function settleLayout({entry=false}={}){\\n const started=performance.now(),deadline=started+8000;\\n const state=window.__auditStep?.state||null;window...."
+}

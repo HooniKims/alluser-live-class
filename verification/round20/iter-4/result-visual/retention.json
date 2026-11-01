@@ -1,0 +1,47 @@
+{
+  "at": "2026-10-31T21:19:46.055479+00:00",
+  "retained": [],
+  "discarded": [
+    {
+      "file": "result-visual/result-1366x768-student-light-24-frame.jpg",
+      "sha256": "8a0ce08df6266cbf6ac26b1d698de1425ad6a903d2ad237c46d46039bf46b401",
+      "reason": "Positive reference reviewed by root and strict reviewer; retain only actual problem photos."
+    },
+    {
+      "file": "result-visual/result-1366x768-student-light-24-workspace.jpg",
+      "sha256": "fca486e52a436b02e63fc5ab0a386a325ba0619a8e01cbc4204a83b78cdba8fa",
+      "reason": "Positive reference reviewed by root and strict reviewer; retain only actual problem photos."
+    },
+    {
+      "file": "result-visual/result-1366x768-student-light-32-frame.jpg",
+      "sha256": "7382643dc3bea7fc8f7caa212f288d35bc56755243a3df20d7b6d8413789e309",
+      "reason": "Positive reference reviewed by root and strict reviewer; retain only actual problem photos."
+    },
+    {
+      "file": "result-visual/result-1366x768-student-light-32-workspace.jpg",
+      "sha256": "349fbfe854bb5340fd59469b0294194429965bcb531ad445b239275a59269ed2",
+      "reason": "Positive reference reviewed by root and strict reviewer; retain only actual problem photos."
+    },
+    {
+      "file": "result-visual/result-760x860-student-light-24-frame.jpg",
+      "sha256": "1943a5f180e89441ebe788c07d8dae263d25969f081602832d9df93aaa159158",
+      "reason": "Positive reference reviewed by root and strict reviewer; retain only actual problem photos."
+    },
+    {
+      "file": "result-visual/result-760x860-student-light-24-workspace.jpg",
+      "sha256": "6c37a8bf907aed109ef0afef1ce969a2d51d74de741c45e6e8a69d46c6e98ccc",
+      "reason": "Positive reference reviewed by root and strict reviewer; retain only actual problem photos."
+    },
+    {
+      "file": "result-visual/result-760x860-student-light-32-frame.jpg",
+      "sha256": "f83a661613f6303c177ff014bb408cacabe0c0cdbe6eb317f4e8ea5d4f18c5ad",
+      "reason": "Positive reference reviewed by root and strict reviewer; retain only actual problem photos."
+    },
+    {
+      "file": "result-visual/result-760x860-student-light-32-workspace.jpg",
+      "sha256": "d6ecf2d41fe9e9aea56608b0528f0d290ce8e10da3d5597190b789345b06e483",
+      "reason": "Positive reference reviewed by root and strict reviewer; retain only actual problem photos."
+    }
+  ],
+  "originalProbeManifestUnchanged": true
+}

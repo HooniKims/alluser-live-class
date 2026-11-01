@@ -1,0 +1,55 @@
+{
+  "query_id": "Q07",
+  "query": "Codex personal assistant agent",
+  "searched_at": "2026-10-31T15:19:56.829795+00:00",
+  "method": "yt-dlp ytsearch5 flat-playlist",
+  "returncode": 0,
+  "error": "",
+  "results": [
+    {
+      "id": "xqGCbEDbny8",
+      "title": "Codex Tutorial: Build Your First AI Agent Delegation Loop",
+      "channel": "AI News & Strategy Daily | Nate B Jones",
+      "duration": 1177,
+      "view_count": 83075,
+      "url": "https://www.youtube.com/watch?v=xqGCbEDbny8",
+      "description": "A Codex tutorial for building your first personal AI agent delegation loop. How to set it up, what to hand it, and how to keep work ..."
+    },
+    {
+      "id": "5jD-0r59W8o",
+      "title": "How I Built a Personal Assistant Using ChatGPT-6 Astra (AI Agents)",
+      "channel": "Zinho Automates",
+      "duration": 811,
+      "view_count": 56890,
+      "url": "https://www.youtube.com/watch?v=5jD-0r59W8o",
+      "description": "How I Built a Personal Assistant Using ChatGPT-6 Astra (AI Agents). Sign in with your existing ChatGPT plan, or choose a paid ..."
+    },
+    {
+      "id": "HdI_aYzgJIg",
+      "title": "Personal Agents, Clearly Explained",
+      "channel": "Jeff Su",
+      "duration": 921,
+      "view_count": 294931,
+      "url": "https://www.youtube.com/watch?v=HdI_aYzgJIg",
+      "description": "Join my free AI Essentials newsletter ..."
+    },
+    {
+      "id": "V_1Vn2WfpEY",
+      "title": "I Tested OpenAI's New Personal Assistant Agent: DOTS",
+      "channel": "Futurepedia",
+      "duration": 664,
+      "view_count": 229415,
+      "url": "https://www.youtube.com/watch?v=V_1Vn2WfpEY",
+      "description": "Free dots guide:* https://clickhubspot.com/efbx More from Futurepedia: Join the Skill Leap AI education platform! Try it free and ..."
+    },
+    {
+      "id": "Y6T4oA89KxQ",
+      "title": "AI Assistant in Codex - Building a Personal AI Command Center with Codex",
+      "channel": "Artin Ion",
+      "duration": 503,
+      "view_count": 798,
+      "url": "https://www.youtube.com/watch?v=Y6T4oA89KxQ",
+      "description": "AI Assistant in Codex – Building a Personal AI Command Center with Codex Discover how to build your own personal AI ..."
+    }
+  ]
+}

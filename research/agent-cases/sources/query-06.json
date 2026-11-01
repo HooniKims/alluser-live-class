@@ -1,0 +1,50 @@
+{
+  "query_id": "Q06",
+  "query": "GPTs 학교 업무",
+  "searched_at": "2026-10-28T14:42:48.176310+00:00",
+  "method": "yt-dlp ytsearch5 flat-playlist",
+  "returncode": 0,
+  "error": "",
+  "results": [
+    {
+      "id": "v6pDubPbpqQ",
+      "title": "Life-changing ChatGPT tips no one told you. (Not the usual stuff)",
+      "channel": "허성범 Horang",
+      "duration": 770,
+      "view_count": 1151447,
+      "url": "https://www.youtube.com/watch?v=v6pDubPbpqQ"
+    },
+    {
+      "id": "zs5_XRdcvbk",
+      "title": "Top 5 Gemini & ChatGPT Prompting Hacks Only the Top 0.1% Use (No Basic Stuff)",
+      "channel": "소소한 AI 입문노트 | 소에노",
+      "duration": 515,
+      "view_count": 363445,
+      "url": "https://www.youtube.com/watch?v=zs5_XRdcvbk"
+    },
+    {
+      "id": "rIgHMGAQ4Zg",
+      "title": "ChatGPT의 모든 것(2) AI, 단순한 채팅을 넘어 '실행 플랫폼'으로 진화하는 업무 자동화",
+      "channel": "아름다운학교운동본부",
+      "duration": 428,
+      "view_count": 23,
+      "url": "https://www.youtube.com/watch?v=rIgHMGAQ4Zg"
+    },
+    {
+      "id": "BtDoFG6DIkA",
+      "title": "ChatGPT의 모든 것(3): GPT 스토어, 나만의 AI 전문가 팀을 만들다",
+      "channel": "아름다운학교운동본부",
+      "duration": 473,
+      "view_count": 77,
+      "url": "https://www.youtube.com/watch?v=BtDoFG6DIkA"
+    },
+    {
+      "id": "N0NRncFcjFk",
+      "title": "교사라면 알아야 할 챗 GPT설명서(회원가입, 나만의 설정)",
+      "channel": "math-tong  ",
+      "duration": 179,
+      "view_count": 99,
+      "url": "https://www.youtube.com/watch?v=N0NRncFcjFk"
+    }
+  ]
+}

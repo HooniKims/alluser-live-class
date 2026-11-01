@@ -1,0 +1,14 @@
+{
+  "video_id": "Q3L-5KXX2SE",
+  "checked_at": "2026-10-31T15:20:51.899761+00:00",
+  "status": "full_transcript_reviewed",
+  "language": "en-orig",
+  "kind": "auto",
+  "sha256": "6cb3691653af5a0e5f745c0086937e806f44e76c03c24615bc247c3a8c8106d3",
+  "event_count": 159,
+  "last_caption_seconds": 344.28,
+  "reviewed_start_seconds": 0,
+  "reviewed_end_seconds": 350,
+  "method": "Full downloaded captions read from first to last event; native Chrome screenshots sampled across complete duration after explicit 0:00 reset.",
+  "continuous_video_watch": false
+}

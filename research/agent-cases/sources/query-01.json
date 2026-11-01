@@ -1,0 +1,50 @@
+{
+  "query_id": "Q01",
+  "query": "ChatGPT 에이전트 교사 2025",
+  "searched_at": "2026-10-28T14:42:46.670669+00:00",
+  "method": "yt-dlp ytsearch5 flat-playlist",
+  "returncode": 0,
+  "error": "",
+  "results": [
+    {
+      "id": "uoGCZIsVda8",
+      "title": "(Free Resources Included) Master ChatGPT in 15 Minutes (2026 Version)",
+      "channel": "신영선의 AI탐구",
+      "duration": 901,
+      "view_count": 92102,
+      "url": "https://www.youtube.com/watch?v=uoGCZIsVda8"
+    },
+    {
+      "id": "cE7kpWFxn0I",
+      "title": "영어 모의고사 ChatGPT 지문분석/내신대비 문제생성기 | 2025 ver.",
+      "channel": "스터디하운드",
+      "duration": 1130,
+      "view_count": 7934,
+      "url": "https://www.youtube.com/watch?v=cE7kpWFxn0I"
+    },
+    {
+      "id": "QfIonXS5zqs",
+      "title": "Mastering Prompts: Creating Your Own AI Assistant with ChatGPT + NotebookLM (2025 Version)",
+      "channel": "홍아린 AI",
+      "duration": 534,
+      "view_count": 164440,
+      "url": "https://www.youtube.com/watch?v=QfIonXS5zqs"
+    },
+    {
+      "id": "OtDKbauJUJY",
+      "title": "[Research Methods] How to Write a Research Paper Using ChatGPT (2025) - Professor Kwon Jung-min, ...",
+      "channel": "권정민 교수가 확인해 드립니다.",
+      "duration": 1224,
+      "view_count": 96042,
+      "url": "https://www.youtube.com/watch?v=OtDKbauJUJY"
+    },
+    {
+      "id": "zs5_XRdcvbk",
+      "title": "Top 5 Gemini & ChatGPT Prompting Hacks Only the Top 0.1% Use (No Basic Stuff)",
+      "channel": "소소한 AI 입문노트 | 소에노",
+      "duration": 515,
+      "view_count": 363445,
+      "url": "https://www.youtube.com/watch?v=zs5_XRdcvbk"
+    }
+  ]
+}

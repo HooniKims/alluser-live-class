@@ -1,0 +1,50 @@
+{
+  "query_id": "Q04",
+  "query": "ChatGPT tasks 예약 작업",
+  "searched_at": "2026-10-28T14:42:48.088616+00:00",
+  "method": "yt-dlp ytsearch5 flat-playlist",
+  "returncode": 0,
+  "error": "",
+  "results": [
+    {
+      "id": "zoBq-W46Fz8",
+      "title": "(Sept. '26 Update) ChatGPT Work: Open a New World in 12 Minutes | Automate Your Meeting Minutes, ...",
+      "channel": "이동훈의 루트AI",
+      "duration": 735,
+      "view_count": 107858,
+      "url": "https://www.youtube.com/watch?v=zoBq-W46Fz8"
+    },
+    {
+      "id": "-LMN51M4AOo",
+      "title": "[ChatGPT 신기능!] 챗GPT \"테스크\" (일정 예약) 써서 내 하루 일과 5분만에 다 끝내기 (뉴스레터, 주식 알람, 운동 자동 추천, 쓰레드 주제 자동화)",
+      "channel": "커리어해커 알렉스",
+      "duration": 950,
+      "view_count": 98290,
+      "url": "https://www.youtube.com/watch?v=-LMN51M4AOo"
+    },
+    {
+      "id": "-qNPPDEEExQ",
+      "title": "The Ultimate Guide to ChatGPT Work: From Setup to Automation in One Video",
+      "channel": "Jay Choi | 인디해커 라이프",
+      "duration": 956,
+      "view_count": 138939,
+      "url": "https://www.youtube.com/watch?v=-qNPPDEEExQ"
+    },
+    {
+      "id": "0CNv4dt8D5w",
+      "title": "10 Latest ChatGPT Work Hacks to Get You Home Faster (Free Prompts Included) | ChatGPT Work, GPT-6...",
+      "channel": "에이커, 돈이되는 AI와 이커머스",
+      "duration": 1025,
+      "view_count": 111247,
+      "url": "https://www.youtube.com/watch?v=0CNv4dt8D5w"
+    },
+    {
+      "id": "yEciwJHnWKU",
+      "title": "5 Ways to Use ChatGPT Work to Eliminate Overtime | ChatGPT Work GPT-5.6 Sol",
+      "channel": "에이커, 돈이되는 AI와 이커머스",
+      "duration": 550,
+      "view_count": 122671,
+      "url": "https://www.youtube.com/watch?v=yEciwJHnWKU"
+    }
+  ]
+}

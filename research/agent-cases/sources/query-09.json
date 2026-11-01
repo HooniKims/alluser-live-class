@@ -1,0 +1,50 @@
+{
+  "query_id": "Q09",
+  "query": "ChatGPT Work 2026 tutorial",
+  "searched_at": "2026-10-28T14:42:49.936352+00:00",
+  "method": "yt-dlp ytsearch5 flat-playlist",
+  "returncode": 0,
+  "error": "",
+  "results": [
+    {
+      "id": "KmcTu2EigTs",
+      "title": "Learn 95% of ChatGPT Work in Under 20 Minutes",
+      "channel": "Jeff Su",
+      "duration": 1175,
+      "view_count": 485253,
+      "url": "https://www.youtube.com/watch?v=KmcTu2EigTs"
+    },
+    {
+      "id": "Risal7sjYms",
+      "title": "How To Use ChatGPT Work: The Complete Beginner's Guide (2026)",
+      "channel": "AI News & Strategy Daily | Nate B Jones",
+      "duration": 4075,
+      "view_count": 68877,
+      "url": "https://www.youtube.com/watch?v=Risal7sjYms"
+    },
+    {
+      "id": "hTAsWGTK6wY",
+      "title": "FULL ChatGPT Tutorial For Beginners in 2026! (FULL COURSE)",
+      "channel": "Productive Dude",
+      "duration": 6641,
+      "view_count": 106611,
+      "url": "https://www.youtube.com/watch?v=hTAsWGTK6wY"
+    },
+    {
+      "id": "1XwbIoO1RqM",
+      "title": "FULL ChatGPT Tutorial For Beginners in 2026! (Become a PRO)",
+      "channel": "AI Foundations",
+      "duration": 5498,
+      "view_count": 28058,
+      "url": "https://www.youtube.com/watch?v=1XwbIoO1RqM"
+    },
+    {
+      "id": "_ZrgK_JmRUg",
+      "title": "The Only ChatGPT Tutorial You Need in 2026",
+      "channel": "The AI Productivity Coach",
+      "duration": 707,
+      "view_count": 6692,
+      "url": "https://www.youtube.com/watch?v=_ZrgK_JmRUg"
+    }
+  ]
+}

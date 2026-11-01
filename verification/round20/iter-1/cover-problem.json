@@ -1,0 +1,13 @@
+{
+  "width": 1920,
+  "height": 1080,
+  "presenting": true,
+  "button": {
+    "left": 1803.6875,
+    "top": 99.390625,
+    "right": 1879,
+    "bottom": 129.390625
+  },
+  "hit": "<span id=\"slide-counter\" class=\"slide-counter\">01 / 37</span>",
+  "clickable": false
+}

@@ -1,0 +1,14 @@
+{
+  "video_id": "utODI3bPWw4",
+  "checked_at": "2026-10-31T15:20:52.775080+00:00",
+  "status": "full_transcript_reviewed",
+  "language": "en",
+  "kind": "manual",
+  "sha256": "3edde887bfa0ec81b56ad3d2cac43815d5b0a6cca7a45280dd29fe1d12c548c2",
+  "event_count": 105,
+  "last_caption_seconds": 305.41,
+  "reviewed_start_seconds": 0,
+  "reviewed_end_seconds": 307,
+  "method": "Full downloaded captions read from first to last event; native Chrome screenshots sampled across complete duration after explicit 0:00 reset.",
+  "continuous_video_watch": false
+}

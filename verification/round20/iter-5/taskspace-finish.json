@@ -1,0 +1,10 @@
+{
+  "recordedAt": "2026-10-31T22:04:31.146617+00:00",
+  "taskSpace": 4,
+  "operation": "finish({keep:[]})",
+  "invocations": 1,
+  "exitCode": 0,
+  "log": "taskspace-finish.log",
+  "logSha256": "c8fad6f74e9762b51c26fda90a01f0af15eb4743ff796eac6ff7b0f881ca77f0",
+  "scope": "After full, supplement and result visual probe closed their own synthetic classes and all visual reviews completed; no further browser work."
+}

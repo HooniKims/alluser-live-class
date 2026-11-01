@@ -1,0 +1,30 @@
+npm warn Unknown env config "store-dir". This will stop working in the next major version of npm. See `npm help npmrc` for supported config options.
+npm warn Unknown user config "store-dir". This will stop working in the next major version of npm. See `npm help npmrc` for supported config options.
+
+> alluser-live-class@1.0.0 test
+> node --test tests/*.test.js
+
+✔ shared demo surface: atomic playback, authorization, stale commands, hibernation and reconnect (1047.532792ms)
+✔ real workerd: Hibernation attachment, runtime restart, 24-hour alarm registration and cleanup (1469.335958ms)
+✔ raw HTML, script links, quoted attributes cannot become executable markup (1.966833ms)
+✔ slide separators inside fenced code remain content (1.131041ms)
+✔ all supported blocks render safely with stable reveal IDs (5.37825ms)
+✔ authored 37-slide lecture: 124 minutes, complete block coverage, notes and site tokens (9.266042ms)
+✔ origin substitution is absolute, only substitutes known token syntax, rejects unsafe origin (0.169708ms)
+✔ practice schema escapes markup, safe links, local checkbox and recovery copy cards (0.152458ms)
+✔ all six motion scenes provide a replay control and readable final content (0.16525ms)
+✔ brief practice instructions keep every copy payload and escape labels (0.148666ms)
+✔ cover emphasis preserves the Korean particle without adding a space (0.116208ms)
+✔ starter ZIPs preserve every input and next-run file without preinstalling the agent (41.628666ms)
+✔ track metadata selects only supported tracks, and local memo IDs remain escaped (6.774041ms)
+✔ new schemas preserve repeated fields, bold words and rows; every authored block renders (12.231792ms)
+✔ museum token resolves only to the current http(s) origin (0.31125ms)
+✔ ZIP build is deterministic, UTF-8, rooted, and matches original files and all intended discrepancies (92.505125ms)
+ℹ tests 16
+ℹ suites 0
+ℹ pass 16
+ℹ fail 0
+ℹ cancelled 0
+ℹ skipped 0
+ℹ todo 0
+ℹ duration_ms 1729.815416

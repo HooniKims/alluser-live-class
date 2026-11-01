@@ -1,0 +1,319 @@
+{
+  "removedAt": "2026-10-31T21:19:39.746746+00:00",
+  "reason": "Keep only current formal iteration contact sheets, wow phases and actual problem photos. All historical JSON/logs remain; prior formal images are retained in their commit.",
+  "previousFormalCommit": "2bd02d297eeb9fe37bc00b1bab87366e2c287338",
+  "removed": [
+    {
+      "file": "verification/round20/iter-3/contact-participant-1366x768.jpg",
+      "sha256": "2186005326318679949e1686fa0800fc90110a54523ba3585d083f689d0cbb55"
+    },
+    {
+      "file": "verification/round20/iter-3/contact-presentation-1920x1080.jpg",
+      "sha256": "4d703da315b156404928d2b4a598570183ed978377826afd7fd400b2bf755059"
+    },
+    {
+      "file": "verification/round20/iter-3/result-visual/result-760x860-student-light-24-frame.jpg",
+      "sha256": "b90f3982135d54aa6fddfb98477ebd56c5e5a9febe4d50d623f4d2db4b1d4a9b"
+    },
+    {
+      "file": "verification/round20/iter-3/result-visual/result-760x860-student-light-24-workspace.jpg",
+      "sha256": "c8a12cce93743f8f2e4cb64ea7ee7b634dd4cd114f03a16aa2e6a2f62f7d1b70"
+    },
+    {
+      "file": "verification/round20/iter-3/result-visual/result-760x860-student-light-32-frame.jpg",
+      "sha256": "599f8f15e05461898eb9310edc882c30c0ab15758c2a36763a7e65defcb94324"
+    },
+    {
+      "file": "verification/round20/iter-3/result-visual/result-760x860-student-light-32-workspace.jpg",
+      "sha256": "4f1e3fb3ae09f84826645776689b20f74282b62ee384efcaf34768581ed44e90"
+    },
+    {
+      "file": "verification/round20/iter-3/wow-01-hero-end.jpg",
+      "sha256": "238eb9f7695ac0e465d8b5ff34bcb17ff86c6df1db7dc33ed3e1da26957c7473"
+    },
+    {
+      "file": "verification/round20/iter-3/wow-01-hero-mid.jpg",
+      "sha256": "b731c7fb08ddf6a762fa9c75188741764e6df637f6921c5041c4c6195ecc0cf9"
+    },
+    {
+      "file": "verification/round20/iter-3/wow-01-hero-start.jpg",
+      "sha256": "df2bc048a0026699a3868e929dee9352aa84edf444b6b0dfa6466560659347fc"
+    },
+    {
+      "file": "verification/round20/iter-3/wow-05-secretary-end.jpg",
+      "sha256": "2e1a2571e295b354607ab9433af8a6bd8e6e0ee5a527aa6a3785186e5482e288"
+    },
+    {
+      "file": "verification/round20/iter-3/wow-05-secretary-mid.jpg",
+      "sha256": "29415d7e547847ae001af8edd4b373d3339ed090d2c4ec26a2cda1e9fa9d7b4d"
+    },
+    {
+      "file": "verification/round20/iter-3/wow-05-secretary-start.jpg",
+      "sha256": "2437894b0d58d7266d53f137d38e1434b45bc1476f175bdf2ca8ed720dbf8f27"
+    },
+    {
+      "file": "verification/round20/iter-3/wow-09-anatomy-end.jpg",
+      "sha256": "6bb6ac5dafb98dad455668ef7a80efb053d1274b384962e17ac8a577328c7792"
+    },
+    {
+      "file": "verification/round20/iter-3/wow-09-anatomy-mid.jpg",
+      "sha256": "682ac8002a846ae4b60c876e4f938525e6729730b8eae720419c66ef389ff65f"
+    },
+    {
+      "file": "verification/round20/iter-3/wow-09-anatomy-start.jpg",
+      "sha256": "944ba68b7fd31839b3bcd45555ba8db09eda7bad8c67383670909ba639ad9d11"
+    },
+    {
+      "file": "verification/round20/iter-3/wow-24-assembly-end.jpg",
+      "sha256": "29382f4ece829b22cafd5f7f962250d50e4f06713fce9b496f4d6ed13a9d233e"
+    },
+    {
+      "file": "verification/round20/iter-3/wow-24-assembly-mid.jpg",
+      "sha256": "43ad641e3edf307c6e3f9370dfc2d71b43a77384d975b01a548d34bb1fc89b30"
+    },
+    {
+      "file": "verification/round20/iter-3/wow-24-assembly-start.jpg",
+      "sha256": "34f1f018ec18327fd41872980b275a8b946f0cf7ed22a040666cc1fec317d37a"
+    },
+    {
+      "file": "verification/round20/iter-3/wow-32-reuse-end.jpg",
+      "sha256": "42d5ca8919a80226660c39c10acd5a62dcf81cf7b0dcc9740056fb5b317390ca"
+    },
+    {
+      "file": "verification/round20/iter-3/wow-32-reuse-mid.jpg",
+      "sha256": "8089a9c235785c39ba59b5770274f810e2905698661f066004e1a1b58c2b5f91"
+    },
+    {
+      "file": "verification/round20/iter-3/wow-32-reuse-start.jpg",
+      "sha256": "25ad4fb7b340bd0ce3847bb0a797e42e0c8bbd580bba87bab74ac75a1f5065b9"
+    },
+    {
+      "file": "verification/round20/iter-3/wow-36-journey-end.jpg",
+      "sha256": "351983055db9c25d6e8feff4b3e19629e7f10098a7ad7d6fa738e0f3e3846443"
+    },
+    {
+      "file": "verification/round20/iter-3/wow-36-journey-mid.jpg",
+      "sha256": "71f18c00422891b2f4a04c88723d8afdc798843cc60835c2fa59f38305283d16"
+    },
+    {
+      "file": "verification/round20/iter-3/wow-36-journey-start.jpg",
+      "sha256": "f622b01e63507cacfdfd92323ff3a1f3192aad143acb452530207029f8a5ac26"
+    },
+    {
+      "file": "verification/round20/iter-3/wow-37-finale-end.jpg",
+      "sha256": "945146560727c0dc3321b7de7cadfa7ee03b78340f8146b3b1e2195c073faaea"
+    },
+    {
+      "file": "verification/round20/iter-3/wow-37-finale-mid.jpg",
+      "sha256": "4cddc7bc0ca7c00c3198b54494c7255df434ca7e37d24579080a4e80803e4b33"
+    },
+    {
+      "file": "verification/round20/iter-3/wow-37-finale-start.jpg",
+      "sha256": "47871d68da2ecbd5ec7176e74b1badfd31457cf09d39721369054e2fa4e0b5ae"
+    },
+    {
+      "file": "verification/round20/preflight-4/attempt-1/projection-brief-21-setup-1920x1080-light.jpg",
+      "sha256": "5bdfcc542fc1dd673c8b3aa32db3fbeb25a4c1f4626000b4b59a59a688abe51d"
+    },
+    {
+      "file": "verification/round20/preflight-4/attempt-1/projection-brief-33-E1-1920x1080-light.jpg",
+      "sha256": "7f2fcaaac870b8f2ee455e04006d431770c5194f4893647639b52638807eb56a"
+    },
+    {
+      "file": "verification/round20/preflight-4/attempt-1/projection-brief-33-M1-1920x1080-light.jpg",
+      "sha256": "a1c1d42a8d38b97110e27bf01ec79298ab7686c496d8751c9ccb280352eeeae6"
+    },
+    {
+      "file": "verification/round20/preflight-4/attempt-1/result-main-1366x768-24-initial.jpg",
+      "sha256": "5cea911a59e9ef764d874a3412c4821548b0047e696313b7afa51b06bbd346b8"
+    },
+    {
+      "file": "verification/round20/preflight-4/attempt-1/result-main-1366x768-24-workspace-initial.jpg",
+      "sha256": "fca486e52a436b02e63fc5ab0a386a325ba0619a8e01cbc4204a83b78cdba8fa"
+    },
+    {
+      "file": "verification/round20/preflight-4/attempt-1/result-main-1366x768-32-initial.jpg",
+      "sha256": "fc0e34fd6823039f0d9c41952dc3827b50ea585da2001fa051447a155ee75ba7"
+    },
+    {
+      "file": "verification/round20/preflight-4/attempt-1/result-main-1366x768-32-workspace-initial.jpg",
+      "sha256": "349fbfe854bb5340fd59469b0294194429965bcb531ad445b239275a59269ed2"
+    },
+    {
+      "file": "verification/round20/preflight-4/attempt-1/result-main-601x860-24-initial.jpg",
+      "sha256": "8cc21344ef3144e9bc8c58bd56f976e8b5c89a1dcd7753a68edbf48d5d755e86"
+    },
+    {
+      "file": "verification/round20/preflight-4/attempt-1/result-main-601x860-24-workspace-bottom.jpg",
+      "sha256": "6346e370797a8babd1740a3c1e040b586d5bd248cd44d58c41f45a3aa7f99aeb"
+    },
+    {
+      "file": "verification/round20/preflight-4/attempt-1/result-main-601x860-24-workspace-initial.jpg",
+      "sha256": "e9b805af7214b7870c0adc423f986461b0c05cc432011f1bfef0c5f7a70b3a9e"
+    },
+    {
+      "file": "verification/round20/preflight-4/attempt-1/result-main-601x860-32-initial.jpg",
+      "sha256": "8f3aae2e782fda0241b749d3b3b82de99f573d27d274fe0d6d687bd12add8680"
+    },
+    {
+      "file": "verification/round20/preflight-4/attempt-1/result-main-601x860-32-workspace-bottom.jpg",
+      "sha256": "b053176a102adf1664c92ef7fd4dad20dabaa72b9c67761ad8f887db4acfda12"
+    },
+    {
+      "file": "verification/round20/preflight-4/attempt-1/result-main-601x860-32-workspace-initial.jpg",
+      "sha256": "a846e6531be2cd941356fc96900bf5fa50c346a3d3ed03c36eff1c5fcaf38db1"
+    },
+    {
+      "file": "verification/round20/preflight-4/attempt-1/result-main-760x860-24-initial.jpg",
+      "sha256": "195f562cf1a881d9e1df2f7597b5889bd4c59eeb6e7f5d71bd06ea0809a00b03"
+    },
+    {
+      "file": "verification/round20/preflight-4/attempt-1/result-main-760x860-24-workspace-initial.jpg",
+      "sha256": "1a0b099f13e771c630a8adcf56f7414d97575824551b0ebde25887a4c5520c56"
+    },
+    {
+      "file": "verification/round20/preflight-4/attempt-1/result-main-760x860-32-initial.jpg",
+      "sha256": "34ae46c189753ee7898188bb02777e1dbe41662027dd8926ac9526ca90cd61dd"
+    },
+    {
+      "file": "verification/round20/preflight-4/attempt-1/result-main-760x860-32-workspace-initial.jpg",
+      "sha256": "c9ccb85b461fc87f346e00e2103f1b0a9768265e806c7444760a25dcba84d6d9"
+    },
+    {
+      "file": "verification/round20/preflight-4/attempt-1/result-modal-760x860-24-initial.jpg",
+      "sha256": "35d51bfda93246dfa7a134d7290151c1a83fe7d3924d2c15d36c6f0733380978"
+    },
+    {
+      "file": "verification/round20/preflight-4/attempt-1/result-modal-760x860-24-workspace-initial.jpg",
+      "sha256": "0aa08bfbcfe95b41a0bddd3c34817f5cb27e007e3345e216128a95e8b0aefb4a"
+    },
+    {
+      "file": "verification/round20/preflight-4/attempt-2/result-main-1366x768-24-initial.jpg",
+      "sha256": "031c9bb0164036dfffb7f77e2948b980fa195f5535e2b33eb3f4db6563c10a3e"
+    },
+    {
+      "file": "verification/round20/preflight-4/attempt-2/result-main-1366x768-24-workspace-initial.jpg",
+      "sha256": "fca486e52a436b02e63fc5ab0a386a325ba0619a8e01cbc4204a83b78cdba8fa"
+    },
+    {
+      "file": "verification/round20/preflight-4/attempt-2/result-main-1366x768-32-initial.jpg",
+      "sha256": "3b24d13f18e41b361f8729756812687764c0e1050a0e79e2c92627954828abd4"
+    },
+    {
+      "file": "verification/round20/preflight-4/attempt-2/result-main-1366x768-32-workspace-initial.jpg",
+      "sha256": "349fbfe854bb5340fd59469b0294194429965bcb531ad445b239275a59269ed2"
+    },
+    {
+      "file": "verification/round20/preflight-4/attempt-2/result-main-601x860-24-initial.jpg",
+      "sha256": "62e4e08362520f6a46c69d39d056567b5425557c74e9777fa964125e6ed988ef"
+    },
+    {
+      "file": "verification/round20/preflight-4/attempt-2/result-main-601x860-24-workspace-initial.jpg",
+      "sha256": "d67854a17bf249d18771e6517d1a6b4f5d46c61264c5f9210f8aa94e3c3a27d3"
+    },
+    {
+      "file": "verification/round20/preflight-4/attempt-2/result-main-601x860-32-initial.jpg",
+      "sha256": "53ecc95a6882af768d88a06a14abdf6b7247b4fd4767a1e5b891736b03e41da0"
+    },
+    {
+      "file": "verification/round20/preflight-4/attempt-2/result-main-601x860-32-workspace-initial.jpg",
+      "sha256": "b06c41ac20595cedad2dae26d00d5a89b8b61046922c2b9da95bf8ad456babac"
+    },
+    {
+      "file": "verification/round20/preflight-4/attempt-2/result-main-760x860-24-initial.jpg",
+      "sha256": "63b5adba2d2ed920ee88b30e2da2b1a5091fb252580e2cfc6de841d9fe1c8aea"
+    },
+    {
+      "file": "verification/round20/preflight-4/attempt-2/result-main-760x860-24-workspace-initial.jpg",
+      "sha256": "6c37a8bf907aed109ef0afef1ce969a2d51d74de741c45e6e8a69d46c6e98ccc"
+    },
+    {
+      "file": "verification/round20/preflight-4/attempt-2/result-main-760x860-32-initial.jpg",
+      "sha256": "8f599dc73ef299dd060e7a00e1eeb1980a4609a3d43f60d12cc8a26f6a5d8bb1"
+    },
+    {
+      "file": "verification/round20/preflight-4/attempt-2/result-main-760x860-32-workspace-initial.jpg",
+      "sha256": "d6ecf2d41fe9e9aea56608b0528f0d290ce8e10da3d5597190b789345b06e483"
+    },
+    {
+      "file": "verification/round20/preflight-4/attempt-2/result-modal-601x860-24-initial.jpg",
+      "sha256": "24f0650fde3b08bc0dcce747c1b0ae452069285c69eac55c9095740c4dd51420"
+    },
+    {
+      "file": "verification/round20/preflight-4/attempt-2/result-modal-601x860-24-workspace-initial.jpg",
+      "sha256": "b6b7e852e0d9f2486deec058e701d2be9a49ea2d07278512c570fcc9c850f16a"
+    },
+    {
+      "file": "verification/round20/preflight-4/attempt-2/result-modal-760x860-24-initial.jpg",
+      "sha256": "6bbc86a2016073871b03d2d0eba0cba18d1c4598272349c064ee62f57e70423e"
+    },
+    {
+      "file": "verification/round20/preflight-4/attempt-2/result-modal-760x860-24-workspace-initial.jpg",
+      "sha256": "5a8a15deaf2db0bf879cb0c52406177f754668d8878204f137f473cb578fc3ae"
+    },
+    {
+      "file": "verification/round20/preflight-4/quick-b202/result-1366x768-student-light-24-frame.jpg",
+      "sha256": "85cd9106edbe3f17295474791260cf195ebd9dc214d481d48d97075e728f5a64"
+    },
+    {
+      "file": "verification/round20/preflight-4/quick-b202/result-1366x768-student-light-24-workspace.jpg",
+      "sha256": "fca486e52a436b02e63fc5ab0a386a325ba0619a8e01cbc4204a83b78cdba8fa"
+    },
+    {
+      "file": "verification/round20/preflight-4/quick-b202/result-1366x768-student-light-32-frame.jpg",
+      "sha256": "e725000dc6f9c6996fe403ff1f31970cdf9433c79bc8ea358e6a10eb440faae1"
+    },
+    {
+      "file": "verification/round20/preflight-4/quick-b202/result-1366x768-student-light-32-workspace.jpg",
+      "sha256": "349fbfe854bb5340fd59469b0294194429965bcb531ad445b239275a59269ed2"
+    },
+    {
+      "file": "verification/round20/preflight-4/quick-b202/result-760x860-student-light-24-frame.jpg",
+      "sha256": "9478720173d608ec37d70d70b3d00626fb88089c39f89ca31d2a95e6d640f4cb"
+    },
+    {
+      "file": "verification/round20/preflight-4/quick-b202/result-760x860-student-light-24-workspace.jpg",
+      "sha256": "1a0b099f13e771c630a8adcf56f7414d97575824551b0ebde25887a4c5520c56"
+    },
+    {
+      "file": "verification/round20/preflight-4/quick-b202/result-760x860-student-light-32-frame.jpg",
+      "sha256": "4a3458899ff345a2760ca512fdd3bb9540d15d611d6c3fb75754f23a8864b045"
+    },
+    {
+      "file": "verification/round20/preflight-4/quick-b202/result-760x860-student-light-32-workspace.jpg",
+      "sha256": "c9ccb85b461fc87f346e00e2103f1b0a9768265e806c7444760a25dcba84d6d9"
+    },
+    {
+      "file": "verification/round20/preflight-4/quick-c250/result-1366x768-student-light-24-frame.jpg",
+      "sha256": "33c82a491c3de58954ffc84141cb9ee693d470139c8c66f24815b46c11811031"
+    },
+    {
+      "file": "verification/round20/preflight-4/quick-c250/result-1366x768-student-light-24-workspace.jpg",
+      "sha256": "fca486e52a436b02e63fc5ab0a386a325ba0619a8e01cbc4204a83b78cdba8fa"
+    },
+    {
+      "file": "verification/round20/preflight-4/quick-c250/result-1366x768-student-light-32-frame.jpg",
+      "sha256": "51af39b3ffc18f14762e340f293f73a44caa676e970deeb1ddeed801548d06ea"
+    },
+    {
+      "file": "verification/round20/preflight-4/quick-c250/result-1366x768-student-light-32-workspace.jpg",
+      "sha256": "349fbfe854bb5340fd59469b0294194429965bcb531ad445b239275a59269ed2"
+    },
+    {
+      "file": "verification/round20/preflight-4/quick-c250/result-760x860-student-light-24-frame.jpg",
+      "sha256": "0ef6e69e5e6798c0dde6313279613a379501510bedd915fd6bebd22c61d6bc54"
+    },
+    {
+      "file": "verification/round20/preflight-4/quick-c250/result-760x860-student-light-24-workspace.jpg",
+      "sha256": "f6daa9b164b7b63bc57a9bd1e4fd8ba079bc05c7410913dbeab89793a0d131da"
+    },
+    {
+      "file": "verification/round20/preflight-4/quick-c250/result-760x860-student-light-32-frame.jpg",
+      "sha256": "808ab0332400a0e1b738a7190795ee9e3b1b074d12545377f932848a484a1102"
+    },
+    {
+      "file": "verification/round20/preflight-4/quick-c250/result-760x860-student-light-32-workspace.jpg",
+      "sha256": "c37497eba81481822f9cf7409d234598e6c7a3e11ace69e94f2b66f2468e9fa9"
+    }
+  ]
+}

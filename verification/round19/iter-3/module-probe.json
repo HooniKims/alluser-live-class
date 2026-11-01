@@ -1,0 +1,2163 @@
+{
+  "checks": [
+    {
+      "name": "midpoint exposes its authored panel",
+      "ok": true,
+      "slide": 24,
+      "width": 1366,
+      "theme": "light",
+      "role": "host",
+      "id": "practice1",
+      "speed": 1,
+      "stage": "instruction",
+      "position": 16.8,
+      "duration": 8,
+      "playing": "false",
+      "panelVisible": true,
+      "text": "AGENTS.md · 미리 만든 지침 확인원본 보존 · 근거 표시 · 미정 유지먼저 읽은 지침의 경로와 기준을 알려 줘.",
+      "visibleLogLines": 7
+    },
+    {
+      "name": "normal midpoint text and geometry",
+      "ok": true,
+      "slide": 24,
+      "width": 1366,
+      "theme": "light",
+      "role": "host",
+      "id": "practice1",
+      "speed": 1,
+      "stage": "instruction",
+      "position": 16.8,
+      "duration": 8,
+      "defects": 0,
+      "textNodes": 66,
+      "pseudoTextNodes": 0
+    },
+    {
+      "name": "normal midpoint scroll content reachable",
+      "ok": true,
+      "slide": 24,
+      "width": 1366,
+      "theme": "light",
+      "role": "host",
+      "id": "practice1",
+      "speed": 1,
+      "stage": "instruction",
+      "position": 16.8,
+      "duration": 8,
+      "scrolls": [
+        {
+          "element": "host-sidebar",
+          "axis": "y",
+          "overflow": "auto",
+          "max": 347,
+          "end": 347,
+          "start": 0,
+          "reachable": true
+        }
+      ]
+    },
+    {
+      "name": "midpoint exposes its authored panel",
+      "ok": true,
+      "slide": 24,
+      "width": 1366,
+      "theme": "light",
+      "role": "host",
+      "id": "practice1",
+      "speed": 1,
+      "stage": "log",
+      "position": 42.4,
+      "duration": 14,
+      "playing": "false",
+      "panelVisible": true,
+      "text": "계획먼저 입력과 지침을 확인해요행동AGENTS.md와 inputs의 두 파일 읽기확인회의록과 최신 변경 공지가 있어요계획바뀐 기한만 새 공지로 대조해요행동도서 목록 기한을 11월 8일로 반영확인안내 담당과 인쇄 담당은 미정이에요계산필요한 30부 − 있는 12부 = 부족 18부행동actions.csv · questions.md · change-log.md 작성확인기한·담당·수량을 근거 줄과 대조보고파일 3개를 저장했어요. 미정은 질문으로 남겼어요",
+      "visibleLogLines": 7
+    },
+    {
+      "name": "normal midpoint text and geometry",
+      "ok": true,
+      "slide": 24,
+      "width": 1366,
+      "theme": "light",
+      "role": "host",
+      "id": "practice1",
+      "speed": 1,
+      "stage": "log",
+      "position": 42.4,
+      "duration": 14,
+      "defects": 0,
+      "textNodes": 82,
+      "pseudoTextNodes": 0
+    },
+    {
+      "name": "normal midpoint scroll content reachable",
+      "ok": true,
+      "slide": 24,
+      "width": 1366,
+      "theme": "light",
+      "role": "host",
+      "id": "practice1",
+      "speed": 1,
+      "stage": "log",
+      "position": 42.4,
+      "duration": 14,
+      "scrolls": [
+        {
+          "element": "host-sidebar",
+          "axis": "y",
+          "overflow": "auto",
+          "max": 347,
+          "end": 347,
+          "start": 0,
+          "reachable": true
+        }
+      ]
+    },
+    {
+      "name": "midpoint exposes its authored panel",
+      "ok": true,
+      "slide": 32,
+      "width": 1366,
+      "theme": "light",
+      "role": "host",
+      "id": "practice3b",
+      "speed": 1,
+      "stage": "log",
+      "position": 42.4,
+      "duration": 14,
+      "playing": "false",
+      "panelVisible": true,
+      "text": "행동Codex에서 같은 업무 폴더의 새 대화를 열어요행동연수_회의록_에이전트 안의 next-meeting.txt를 확인해요행동meeting-actions의 이름과 경로를 알려 줘요행동새 자료를 처리해 달라고 부탁해요행동새 숫자와 근거를 읽는지 봐요행동부족 18부가 아닌 이번 부족 15부인지 검산해요",
+      "visibleLogLines": 4
+    },
+    {
+      "name": "normal midpoint text and geometry",
+      "ok": true,
+      "slide": 32,
+      "width": 1366,
+      "theme": "light",
+      "role": "host",
+      "id": "practice3b",
+      "speed": 1,
+      "stage": "log",
+      "position": 42.4,
+      "duration": 14,
+      "defects": 0,
+      "textNodes": 77,
+      "pseudoTextNodes": 0
+    },
+    {
+      "name": "normal midpoint scroll content reachable",
+      "ok": true,
+      "slide": 32,
+      "width": 1366,
+      "theme": "light",
+      "role": "host",
+      "id": "practice3b",
+      "speed": 1,
+      "stage": "log",
+      "position": 42.4,
+      "duration": 14,
+      "scrolls": [
+        {
+          "element": "host-sidebar",
+          "axis": "y",
+          "overflow": "auto",
+          "max": 395,
+          "end": 395,
+          "start": 0,
+          "reachable": true
+        }
+      ]
+    },
+    {
+      "name": "midpoint exposes its authored panel",
+      "ok": true,
+      "slide": 24,
+      "width": 390,
+      "theme": "dark",
+      "role": "student",
+      "id": "practice1",
+      "speed": 1,
+      "stage": "instruction",
+      "position": 16.8,
+      "duration": 8,
+      "playing": "false",
+      "panelVisible": true,
+      "text": "AGENTS.md · 미리 만든 지침 확인원본 보존 · 근거 표시 · 미정 유지먼저 읽은 지침의 경로와 기준을 알려 줘.",
+      "visibleLogLines": 7
+    },
+    {
+      "name": "normal midpoint text and geometry",
+      "ok": true,
+      "slide": 24,
+      "width": 390,
+      "theme": "dark",
+      "role": "student",
+      "id": "practice1",
+      "speed": 1,
+      "stage": "instruction",
+      "position": 16.8,
+      "duration": 8,
+      "defects": 0,
+      "textNodes": 34,
+      "pseudoTextNodes": 0
+    },
+    {
+      "name": "normal midpoint scroll content reachable",
+      "ok": true,
+      "slide": 24,
+      "width": 390,
+      "theme": "dark",
+      "role": "student",
+      "id": "practice1",
+      "speed": 1,
+      "stage": "instruction",
+      "position": 16.8,
+      "duration": 8,
+      "scrolls": [
+        {
+          "element": "slide-scroll",
+          "axis": "y",
+          "overflow": "auto",
+          "max": 327,
+          "end": 327,
+          "start": 0,
+          "reachable": true
+        }
+      ]
+    },
+    {
+      "name": "midpoint exposes its authored panel",
+      "ok": true,
+      "slide": 24,
+      "width": 390,
+      "theme": "dark",
+      "role": "student",
+      "id": "practice1",
+      "speed": 1,
+      "stage": "log",
+      "position": 42.4,
+      "duration": 14,
+      "playing": "false",
+      "panelVisible": true,
+      "text": "계획먼저 입력과 지침을 확인해요행동AGENTS.md와 inputs의 두 파일 읽기확인회의록과 최신 변경 공지가 있어요계획바뀐 기한만 새 공지로 대조해요행동도서 목록 기한을 11월 8일로 반영확인안내 담당과 인쇄 담당은 미정이에요계산필요한 30부 − 있는 12부 = 부족 18부행동actions.csv · questions.md · change-log.md 작성확인기한·담당·수량을 근거 줄과 대조보고파일 3개를 저장했어요. 미정은 질문으로 남겼어요",
+      "visibleLogLines": 7
+    },
+    {
+      "name": "normal midpoint text and geometry",
+      "ok": true,
+      "slide": 24,
+      "width": 390,
+      "theme": "dark",
+      "role": "student",
+      "id": "practice1",
+      "speed": 1,
+      "stage": "log",
+      "position": 42.4,
+      "duration": 14,
+      "defects": 0,
+      "textNodes": 46,
+      "pseudoTextNodes": 0
+    },
+    {
+      "name": "normal midpoint scroll content reachable",
+      "ok": true,
+      "slide": 24,
+      "width": 390,
+      "theme": "dark",
+      "role": "student",
+      "id": "practice1",
+      "speed": 1,
+      "stage": "log",
+      "position": 42.4,
+      "duration": 14,
+      "scrolls": [
+        {
+          "element": "slide-scroll",
+          "axis": "y",
+          "overflow": "auto",
+          "max": 300,
+          "end": 300,
+          "start": 0,
+          "reachable": true
+        },
+        {
+          "element": "demo-workspace has-scrolled-log",
+          "axis": "y",
+          "overflow": "auto",
+          "max": 188,
+          "end": 188,
+          "start": 0,
+          "reachable": true
+        }
+      ]
+    },
+    {
+      "name": "midpoint exposes its authored panel",
+      "ok": true,
+      "slide": 32,
+      "width": 390,
+      "theme": "dark",
+      "role": "student",
+      "id": "practice3b",
+      "speed": 1,
+      "stage": "log",
+      "position": 42.4,
+      "duration": 14,
+      "playing": "false",
+      "panelVisible": true,
+      "text": "행동Codex에서 같은 업무 폴더의 새 대화를 열어요행동연수_회의록_에이전트 안의 next-meeting.txt를 확인해요행동meeting-actions의 이름과 경로를 알려 줘요행동새 자료를 처리해 달라고 부탁해요행동새 숫자와 근거를 읽는지 봐요행동부족 18부가 아닌 이번 부족 15부인지 검산해요",
+      "visibleLogLines": 4
+    },
+    {
+      "name": "normal midpoint text and geometry",
+      "ok": true,
+      "slide": 32,
+      "width": 390,
+      "theme": "dark",
+      "role": "student",
+      "id": "practice3b",
+      "speed": 1,
+      "stage": "log",
+      "position": 42.4,
+      "duration": 14,
+      "defects": 0,
+      "textNodes": 41,
+      "pseudoTextNodes": 0
+    },
+    {
+      "name": "normal midpoint scroll content reachable",
+      "ok": true,
+      "slide": 32,
+      "width": 390,
+      "theme": "dark",
+      "role": "student",
+      "id": "practice3b",
+      "speed": 1,
+      "stage": "log",
+      "position": 42.4,
+      "duration": 14,
+      "scrolls": [
+        {
+          "element": "slide-scroll",
+          "axis": "y",
+          "overflow": "auto",
+          "max": 273,
+          "end": 273,
+          "start": 0,
+          "reachable": true
+        },
+        {
+          "element": "demo-workspace has-scrolled-log",
+          "axis": "y",
+          "overflow": "auto",
+          "max": 26,
+          "end": 26,
+          "start": 0,
+          "reachable": true
+        }
+      ]
+    },
+    {
+      "name": "modal cursor remains aligned after UI step and resize",
+      "ok": true,
+      "role": "host",
+      "width": 1366,
+      "theme": "light",
+      "resized": false,
+      "slide": 25,
+      "id": "practice1",
+      "stage": "folder",
+      "surface": "replay modal",
+      "cursor": {
+        "selector": ".demo-attach",
+        "tip": {
+          "x": 217.24069468180338,
+          "y": 821.911865234375
+        },
+        "outsidePx": 0,
+        "pulseOffset": 0,
+        "pulse": 0,
+        "visible": true,
+        "position": "6.000"
+      },
+      "geometry": {
+        "camera": [
+          1037,
+          722
+        ],
+        "viewport": [
+          1037,
+          722
+        ],
+        "tipInside": true,
+        "playing": "false"
+      }
+    },
+    {
+      "name": "normal midpoint text and geometry",
+      "ok": true,
+      "role": "host",
+      "width": 1366,
+      "theme": "light",
+      "resized": false,
+      "slide": 25,
+      "id": "practice1",
+      "stage": "folder",
+      "surface": "replay modal",
+      "defects": 0,
+      "textNodes": 80,
+      "pseudoTextNodes": 1
+    },
+    {
+      "name": "normal midpoint scroll content reachable",
+      "ok": true,
+      "role": "host",
+      "width": 1366,
+      "theme": "light",
+      "resized": false,
+      "slide": 25,
+      "id": "practice1",
+      "stage": "folder",
+      "surface": "replay modal",
+      "scrolls": [
+        {
+          "element": "host-sidebar",
+          "axis": "y",
+          "overflow": "auto",
+          "max": 371,
+          "end": 371,
+          "start": 0,
+          "reachable": true
+        }
+      ]
+    },
+    {
+      "name": "modal cursor remains aligned after UI step and resize",
+      "ok": true,
+      "role": "host",
+      "width": 1379,
+      "theme": "light",
+      "resized": true,
+      "slide": 25,
+      "id": "practice1",
+      "stage": "folder",
+      "surface": "replay modal",
+      "cursor": {
+        "selector": ".demo-attach",
+        "tip": {
+          "x": 223.74069468180338,
+          "y": 780.708740234375
+        },
+        "outsidePx": 0,
+        "pulseOffset": 0,
+        "pulse": 0,
+        "visible": true,
+        "position": "6.000"
+      },
+      "geometry": {
+        "camera": [
+          1037,
+          682
+        ],
+        "viewport": [
+          1037,
+          682
+        ],
+        "tipInside": true,
+        "playing": "false"
+      }
+    },
+    {
+      "name": "normal midpoint text and geometry",
+      "ok": true,
+      "role": "host",
+      "width": 1379,
+      "theme": "light",
+      "resized": true,
+      "slide": 25,
+      "id": "practice1",
+      "stage": "folder",
+      "surface": "replay modal",
+      "defects": 0,
+      "textNodes": 80,
+      "pseudoTextNodes": 1
+    },
+    {
+      "name": "normal midpoint scroll content reachable",
+      "ok": true,
+      "role": "host",
+      "width": 1379,
+      "theme": "light",
+      "resized": true,
+      "slide": 25,
+      "id": "practice1",
+      "stage": "folder",
+      "surface": "replay modal",
+      "scrolls": [
+        {
+          "element": "host-sidebar",
+          "axis": "y",
+          "overflow": "auto",
+          "max": 411,
+          "end": 411,
+          "start": 0,
+          "reachable": true
+        }
+      ]
+    },
+    {
+      "name": "replay modal closes with Escape",
+      "ok": true,
+      "role": "host",
+      "width": 1366,
+      "theme": "light"
+    },
+    {
+      "name": "modal cursor remains aligned after UI step and resize",
+      "ok": true,
+      "role": "student",
+      "width": 390,
+      "theme": "dark",
+      "resized": false,
+      "slide": 25,
+      "id": "practice1",
+      "stage": "folder",
+      "surface": "replay modal",
+      "cursor": {
+        "selector": ".demo-attach",
+        "tip": {
+          "x": 78.82105127970378,
+          "y": 753.296875
+        },
+        "outsidePx": 0,
+        "pulseOffset": 0,
+        "pulse": 0,
+        "visible": true,
+        "position": "6.000"
+      },
+      "geometry": {
+        "camera": [
+          324,
+          566
+        ],
+        "viewport": [
+          324,
+          566
+        ],
+        "tipInside": true,
+        "playing": "false"
+      }
+    },
+    {
+      "name": "normal midpoint text and geometry",
+      "ok": true,
+      "role": "student",
+      "width": 390,
+      "theme": "dark",
+      "resized": false,
+      "slide": 25,
+      "id": "practice1",
+      "stage": "folder",
+      "surface": "replay modal",
+      "defects": 0,
+      "textNodes": 75,
+      "pseudoTextNodes": 1
+    },
+    {
+      "name": "normal midpoint scroll content reachable",
+      "ok": true,
+      "role": "student",
+      "width": 390,
+      "theme": "dark",
+      "resized": false,
+      "slide": 25,
+      "id": "practice1",
+      "stage": "folder",
+      "surface": "replay modal",
+      "scrolls": [
+        {
+          "element": "slide-scroll",
+          "axis": "y",
+          "overflow": "auto",
+          "max": 1264,
+          "end": 1264,
+          "start": 0,
+          "reachable": true
+        }
+      ]
+    },
+    {
+      "name": "modal cursor remains aligned after UI step and resize",
+      "ok": true,
+      "role": "student",
+      "width": 403,
+      "theme": "dark",
+      "resized": true,
+      "slide": 25,
+      "id": "practice1",
+      "stage": "folder",
+      "surface": "replay modal",
+      "cursor": {
+        "selector": ".demo-attach",
+        "tip": {
+          "x": 79.10127131144206,
+          "y": 753.3406372070312
+        },
+        "outsidePx": 0,
+        "pulseOffset": 0,
+        "pulse": 0,
+        "visible": true,
+        "position": "6.000"
+      },
+      "geometry": {
+        "camera": [
+          336,
+          566
+        ],
+        "viewport": [
+          336,
+          566
+        ],
+        "tipInside": true,
+        "playing": "false"
+      }
+    },
+    {
+      "name": "normal midpoint text and geometry",
+      "ok": true,
+      "role": "student",
+      "width": 403,
+      "theme": "dark",
+      "resized": true,
+      "slide": 25,
+      "id": "practice1",
+      "stage": "folder",
+      "surface": "replay modal",
+      "defects": 0,
+      "textNodes": 75,
+      "pseudoTextNodes": 1
+    },
+    {
+      "name": "normal midpoint scroll content reachable",
+      "ok": true,
+      "role": "student",
+      "width": 403,
+      "theme": "dark",
+      "resized": true,
+      "slide": 25,
+      "id": "practice1",
+      "stage": "folder",
+      "surface": "replay modal",
+      "scrolls": [
+        {
+          "element": "slide-scroll",
+          "axis": "y",
+          "overflow": "auto",
+          "max": 1264,
+          "end": 1264,
+          "start": 0,
+          "reachable": true
+        }
+      ]
+    },
+    {
+      "name": "replay modal closes with Escape",
+      "ok": true,
+      "role": "student",
+      "width": 390,
+      "theme": "dark"
+    },
+    {
+      "name": "anatomy selects expanded part",
+      "ok": true,
+      "width": 1366,
+      "theme": "light",
+      "role": "host",
+      "parts": 6,
+      "visibleLabels": 6,
+      "selected": [
+        5
+      ],
+      "detail": "울타리 · 허용된 파일·행동 범위를 확인해요",
+      "expected": "울타리 · 허용된 파일·행동 범위를 확인해요"
+    },
+    {
+      "name": "interactive state layout",
+      "ok": true,
+      "width": 1366,
+      "theme": "light",
+      "role": "host",
+      "slide": 9,
+      "state": "anatomy expanded and selected",
+      "defects": 0
+    },
+    {
+      "name": "anatomy collapses after selection",
+      "ok": true,
+      "width": 1366,
+      "theme": "light",
+      "role": "host",
+      "expanded": "false",
+      "visibleLabels": 0
+    },
+    {
+      "name": "flip cards reveal every back",
+      "ok": true,
+      "width": 1366,
+      "theme": "light",
+      "role": "host",
+      "cards": 2,
+      "backs": [
+        {
+          "pressed": "true",
+          "frontHidden": true,
+          "backHidden": false,
+          "text": "이렇게 이해해요코드는 직접 쓰지 않아요. Codex에게 말로 요청하고 만들어진 글을 읽어요."
+        },
+        {
+          "pressed": "true",
+          "frontHidden": true,
+          "backHidden": false,
+          "text": "이렇게 이해해요날짜·숫자·빠진 조건을 원문과 대조해야 해요."
+        }
+      ]
+    },
+    {
+      "name": "interactive state layout",
+      "ok": true,
+      "width": 1366,
+      "theme": "light",
+      "role": "host",
+      "slide": 13,
+      "state": "all flip backs",
+      "defects": 0
+    },
+    {
+      "name": "flip replay restores front faces",
+      "ok": true,
+      "width": 1366,
+      "theme": "light",
+      "role": "host"
+    },
+    {
+      "name": "usecases expose all responsibilities",
+      "ok": true,
+      "width": 1366,
+      "theme": "light",
+      "role": "host",
+      "cases": 5,
+      "expanded": [
+        {
+          "open": true,
+          "sections": 2,
+          "copy": [
+            "할 일·담당·기한을 표로 만들어요",
+            "변경 공지와 미정 담당을 대조해요"
+          ]
+        },
+        {
+          "open": true,
+          "sections": 2,
+          "copy": [
+            "중복·빈칸을 점검하고 분모를 밝혀요",
+            "같은 ID와 평균 계산을 확인해요"
+          ]
+        },
+        {
+          "open": true,
+          "sections": 2,
+          "copy": [
+            "3차시 계획과 기본·도전 활동지를 만들어요",
+            "40분 구성과 표의 답을 검산해요"
+          ]
+        },
+        {
+          "open": true,
+          "sections": 2,
+          "copy": [
+            "45분 수업과 형성평가 초안을 만들어요",
+            "목표·문항·정답 근거를 대조해요"
+          ]
+        },
+        {
+          "open": true,
+          "sections": 2,
+          "copy": [
+            "같은 사실로 안내문·알림·FAQ를 만들어요",
+            "날짜·장소가 모두 같은지 봐요"
+          ]
+        }
+      ]
+    },
+    {
+      "name": "interactive state layout",
+      "ok": true,
+      "width": 1366,
+      "theme": "light",
+      "role": "host",
+      "slide": 15,
+      "state": "all usecases expanded",
+      "defects": 0
+    },
+    {
+      "name": "anatomy selects expanded part",
+      "ok": true,
+      "width": 390,
+      "theme": "dark",
+      "role": "student",
+      "parts": 6,
+      "visibleLabels": 6,
+      "selected": [
+        5
+      ],
+      "detail": "울타리 · 허용된 파일·행동 범위를 확인해요",
+      "expected": "울타리 · 허용된 파일·행동 범위를 확인해요"
+    },
+    {
+      "name": "interactive state layout",
+      "ok": true,
+      "width": 390,
+      "theme": "dark",
+      "role": "student",
+      "slide": 9,
+      "state": "anatomy expanded and selected",
+      "defects": 0
+    },
+    {
+      "name": "anatomy collapses after selection",
+      "ok": true,
+      "width": 390,
+      "theme": "dark",
+      "role": "student",
+      "expanded": "false",
+      "visibleLabels": 0
+    },
+    {
+      "name": "flip cards reveal every back",
+      "ok": true,
+      "width": 390,
+      "theme": "dark",
+      "role": "student",
+      "cards": 2,
+      "backs": [
+        {
+          "pressed": "true",
+          "frontHidden": true,
+          "backHidden": false,
+          "text": "이렇게 이해해요코드는 직접 쓰지 않아요. Codex에게 말로 요청하고 만들어진 글을 읽어요."
+        },
+        {
+          "pressed": "true",
+          "frontHidden": true,
+          "backHidden": false,
+          "text": "이렇게 이해해요날짜·숫자·빠진 조건을 원문과 대조해야 해요."
+        }
+      ]
+    },
+    {
+      "name": "interactive state layout",
+      "ok": true,
+      "width": 390,
+      "theme": "dark",
+      "role": "student",
+      "slide": 13,
+      "state": "all flip backs",
+      "defects": 0
+    },
+    {
+      "name": "flip replay restores front faces",
+      "ok": true,
+      "width": 390,
+      "theme": "dark",
+      "role": "student"
+    },
+    {
+      "name": "usecases expose all responsibilities",
+      "ok": true,
+      "width": 390,
+      "theme": "dark",
+      "role": "student",
+      "cases": 5,
+      "expanded": [
+        {
+          "open": true,
+          "sections": 2,
+          "copy": [
+            "할 일·담당·기한을 표로 만들어요",
+            "변경 공지와 미정 담당을 대조해요"
+          ]
+        },
+        {
+          "open": true,
+          "sections": 2,
+          "copy": [
+            "중복·빈칸을 점검하고 분모를 밝혀요",
+            "같은 ID와 평균 계산을 확인해요"
+          ]
+        },
+        {
+          "open": true,
+          "sections": 2,
+          "copy": [
+            "3차시 계획과 기본·도전 활동지를 만들어요",
+            "40분 구성과 표의 답을 검산해요"
+          ]
+        },
+        {
+          "open": true,
+          "sections": 2,
+          "copy": [
+            "45분 수업과 형성평가 초안을 만들어요",
+            "목표·문항·정답 근거를 대조해요"
+          ]
+        },
+        {
+          "open": true,
+          "sections": 2,
+          "copy": [
+            "같은 사실로 안내문·알림·FAQ를 만들어요",
+            "날짜·장소가 모두 같은지 봐요"
+          ]
+        }
+      ]
+    },
+    {
+      "name": "interactive state layout",
+      "ok": true,
+      "width": 390,
+      "theme": "dark",
+      "role": "student",
+      "slide": 15,
+      "state": "all usecases expanded",
+      "defects": 0
+    },
+    {
+      "name": "GSAP replay resets rendered scene",
+      "ok": true,
+      "playing": "playing",
+      "opacities": [
+        0,
+        0,
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "name": "GSAP replay reaches visible final scene",
+      "ok": true,
+      "playing": "final",
+      "opacities": [
+        1,
+        1,
+        1,
+        1,
+        1
+      ]
+    },
+    {
+      "name": "interactive state layout",
+      "ok": true,
+      "width": 1366,
+      "theme": "light",
+      "role": "host",
+      "slide": 5,
+      "state": "normal replay final",
+      "defects": 0
+    },
+    {
+      "name": "normal playback advances at 1x",
+      "ok": false,
+      "start": {
+        "position": 1.001,
+        "playing": "true",
+        "speed": "1×",
+        "at": 70665.69999998808
+      },
+      "end": {
+        "position": 1.001,
+        "playing": "true",
+        "speed": "1×",
+        "at": 71468
+      },
+      "seconds": 0.8023000000119209,
+      "rate": 0
+    },
+    {
+      "name": "speed control advances at 2x",
+      "ok": false,
+      "start": {
+        "position": 1.967,
+        "playing": "true",
+        "speed": "2×",
+        "at": 71756.19999998808
+      },
+      "end": {
+        "position": 1.967,
+        "playing": "true",
+        "speed": "2×",
+        "at": 72558.30000001192
+      },
+      "seconds": 0.8021000000238419,
+      "rate": 0
+    },
+    {
+      "name": "participant receives live playback and speed",
+      "ok": true,
+      "start": {
+        "position": 3.706,
+        "playing": "true",
+        "speed": "2×",
+        "at": 72403
+      },
+      "end": {
+        "position": 5.3,
+        "playing": "true",
+        "speed": "2×",
+        "at": 73206.09999999404
+      },
+      "seconds": 0.8030999999940396,
+      "rate": 1.9848088656603537
+    },
+    {
+      "name": "pause synchronizes exact participant position",
+      "ok": true,
+      "host": {
+        "start": {
+          "position": 5.576,
+          "playing": "false",
+          "speed": "2×",
+          "at": 73637.59999999404
+        },
+        "end": {
+          "position": 5.576,
+          "playing": "false",
+          "speed": "2×",
+          "at": 74439.90000000596
+        },
+        "seconds": 0.8023000000119209,
+        "rate": 0
+      },
+      "student": {
+        "start": {
+          "position": 5.576,
+          "playing": "false",
+          "speed": "2×",
+          "at": 74271.09999999404
+        },
+        "end": {
+          "position": 5.576,
+          "playing": "false",
+          "speed": "2×",
+          "at": 75073.79999998212
+        },
+        "seconds": 0.8026999999880791,
+        "rate": 0
+      }
+    }
+  ],
+  "failures": [
+    {
+      "name": "normal playback advances at 1x",
+      "start": {
+        "position": 1.001,
+        "playing": "true",
+        "speed": "1×",
+        "at": 70665.69999998808
+      },
+      "end": {
+        "position": 1.001,
+        "playing": "true",
+        "speed": "1×",
+        "at": 71468
+      },
+      "seconds": 0.8023000000119209,
+      "rate": 0
+    },
+    {
+      "name": "speed control advances at 2x",
+      "start": {
+        "position": 1.967,
+        "playing": "true",
+        "speed": "2×",
+        "at": 71756.19999998808
+      },
+      "end": {
+        "position": 1.967,
+        "playing": "true",
+        "speed": "2×",
+        "at": 72558.30000001192
+      },
+      "seconds": 0.8021000000238419,
+      "rate": 0
+    }
+  ],
+  "midpoints": [
+    {
+      "slide": 24,
+      "width": 1366,
+      "theme": "light",
+      "role": "host",
+      "id": "practice1",
+      "speed": 1,
+      "stage": "instruction",
+      "position": 16.8,
+      "duration": 8,
+      "stability": {
+        "fonts": "loaded",
+        "pendingImages": [],
+        "geometry": {
+          "samples": 3,
+          "matches": 2,
+          "dockReady": true,
+          "demoReady": true,
+          "demos": [
+            {
+              "stage": "instruction",
+              "sizeReady": true,
+              "camera": [
+                904,
+                532
+              ],
+              "viewport": [
+                904,
+                532
+              ],
+              "cursorOutside": 0,
+              "pulseOffset": 0,
+              "ready": true
+            }
+          ],
+          "dockHeight": 0,
+          "cssDock": null,
+          "elapsed": 68
+        }
+      },
+      "failures": [],
+      "clipped": [],
+      "contrast": [],
+      "imageErrors": [],
+      "occluded": [],
+      "pseudoTextNodes": 0,
+      "textNodes": 66,
+      "title": "실습 1 미리 보기",
+      "scrollable": false,
+      "practiceCards": 0,
+      "scrolls": [
+        {
+          "element": "host-sidebar",
+          "axis": "y",
+          "overflow": "auto",
+          "max": 347,
+          "end": 347,
+          "start": 0,
+          "reachable": true
+        }
+      ]
+    },
+    {
+      "slide": 24,
+      "width": 1366,
+      "theme": "light",
+      "role": "host",
+      "id": "practice1",
+      "speed": 1,
+      "stage": "log",
+      "position": 42.4,
+      "duration": 14,
+      "stability": {
+        "fonts": "loaded",
+        "pendingImages": [],
+        "geometry": {
+          "samples": 3,
+          "matches": 2,
+          "dockReady": true,
+          "demoReady": true,
+          "demos": [
+            {
+              "stage": "log",
+              "sizeReady": true,
+              "camera": [
+                904,
+                532
+              ],
+              "viewport": [
+                904,
+                532
+              ],
+              "cursorOutside": 0,
+              "pulseOffset": 0,
+              "ready": true
+            }
+          ],
+          "dockHeight": 0,
+          "cssDock": null,
+          "elapsed": 69.69999998807907
+        }
+      },
+      "failures": [],
+      "clipped": [],
+      "contrast": [],
+      "imageErrors": [],
+      "occluded": [],
+      "pseudoTextNodes": 0,
+      "textNodes": 82,
+      "title": "실습 1 미리 보기",
+      "scrollable": false,
+      "practiceCards": 0,
+      "scrolls": [
+        {
+          "element": "host-sidebar",
+          "axis": "y",
+          "overflow": "auto",
+          "max": 347,
+          "end": 347,
+          "start": 0,
+          "reachable": true
+        }
+      ]
+    },
+    {
+      "slide": 32,
+      "width": 1366,
+      "theme": "light",
+      "role": "host",
+      "id": "practice3b",
+      "speed": 1,
+      "stage": "log",
+      "position": 42.4,
+      "duration": 14,
+      "stability": {
+        "fonts": "loaded",
+        "pendingImages": [],
+        "geometry": {
+          "samples": 3,
+          "matches": 2,
+          "dockReady": true,
+          "demoReady": true,
+          "demos": [
+            {
+              "stage": "log",
+              "sizeReady": true,
+              "camera": [
+                904,
+                532
+              ],
+              "viewport": [
+                904,
+                532
+              ],
+              "cursorOutside": 0,
+              "pulseOffset": 0,
+              "ready": true
+            }
+          ],
+          "dockHeight": 0,
+          "cssDock": null,
+          "elapsed": 72.19999998807907
+        }
+      },
+      "failures": [],
+      "clipped": [],
+      "contrast": [],
+      "imageErrors": [],
+      "occluded": [],
+      "pseudoTextNodes": 0,
+      "textNodes": 77,
+      "title": "같은 스킬, 새 자료로 다시",
+      "scrollable": false,
+      "practiceCards": 0,
+      "scrolls": [
+        {
+          "element": "host-sidebar",
+          "axis": "y",
+          "overflow": "auto",
+          "max": 395,
+          "end": 395,
+          "start": 0,
+          "reachable": true
+        }
+      ]
+    },
+    {
+      "slide": 24,
+      "width": 390,
+      "theme": "dark",
+      "role": "student",
+      "id": "practice1",
+      "speed": 1,
+      "stage": "instruction",
+      "position": 16.8,
+      "duration": 8,
+      "stability": {
+        "fonts": "loaded",
+        "pendingImages": [],
+        "geometry": {
+          "samples": 3,
+          "matches": 2,
+          "dockReady": true,
+          "demoReady": true,
+          "demos": [
+            {
+              "stage": "instruction",
+              "sizeReady": true,
+              "camera": [
+                319,
+                458
+              ],
+              "viewport": [
+                319,
+                458
+              ],
+              "cursorOutside": 0,
+              "pulseOffset": 0,
+              "ready": true
+            }
+          ],
+          "dockHeight": 127.6875,
+          "cssDock": 127.6875,
+          "elapsed": 262.59999999403954
+        }
+      },
+      "failures": [],
+      "clipped": [],
+      "contrast": [],
+      "imageErrors": [],
+      "occluded": [],
+      "pseudoTextNodes": 0,
+      "textNodes": 34,
+      "title": "실습 1 미리 보기",
+      "scrollable": true,
+      "practiceCards": 0,
+      "scrolls": [
+        {
+          "element": "slide-scroll",
+          "axis": "y",
+          "overflow": "auto",
+          "max": 327,
+          "end": 327,
+          "start": 0,
+          "reachable": true
+        }
+      ]
+    },
+    {
+      "slide": 24,
+      "width": 390,
+      "theme": "dark",
+      "role": "student",
+      "id": "practice1",
+      "speed": 1,
+      "stage": "log",
+      "position": 42.4,
+      "duration": 14,
+      "stability": {
+        "fonts": "loaded",
+        "pendingImages": [],
+        "geometry": {
+          "samples": 3,
+          "matches": 2,
+          "dockReady": true,
+          "demoReady": true,
+          "demos": [
+            {
+              "stage": "log",
+              "sizeReady": true,
+              "camera": [
+                319,
+                458
+              ],
+              "viewport": [
+                319,
+                458
+              ],
+              "cursorOutside": 0,
+              "pulseOffset": 0,
+              "ready": true
+            }
+          ],
+          "dockHeight": 127.6875,
+          "cssDock": 127.6875,
+          "elapsed": 419.90000000596046
+        }
+      },
+      "failures": [],
+      "clipped": [],
+      "contrast": [],
+      "imageErrors": [],
+      "occluded": [],
+      "pseudoTextNodes": 0,
+      "textNodes": 46,
+      "title": "실습 1 미리 보기",
+      "scrollable": true,
+      "practiceCards": 0,
+      "scrolls": [
+        {
+          "element": "slide-scroll",
+          "axis": "y",
+          "overflow": "auto",
+          "max": 300,
+          "end": 300,
+          "start": 0,
+          "reachable": true
+        },
+        {
+          "element": "demo-workspace has-scrolled-log",
+          "axis": "y",
+          "overflow": "auto",
+          "max": 188,
+          "end": 188,
+          "start": 0,
+          "reachable": true
+        }
+      ]
+    },
+    {
+      "slide": 32,
+      "width": 390,
+      "theme": "dark",
+      "role": "student",
+      "id": "practice3b",
+      "speed": 1,
+      "stage": "log",
+      "position": 42.4,
+      "duration": 14,
+      "stability": {
+        "fonts": "loaded",
+        "pendingImages": [],
+        "geometry": {
+          "samples": 3,
+          "matches": 2,
+          "dockReady": true,
+          "demoReady": true,
+          "demos": [
+            {
+              "stage": "log",
+              "sizeReady": true,
+              "camera": [
+                319,
+                458
+              ],
+              "viewport": [
+                319,
+                458
+              ],
+              "cursorOutside": 0,
+              "pulseOffset": 0,
+              "ready": true
+            }
+          ],
+          "dockHeight": 127.6875,
+          "cssDock": 127.6875,
+          "elapsed": 431.90000000596046
+        }
+      },
+      "failures": [],
+      "clipped": [],
+      "contrast": [],
+      "imageErrors": [],
+      "occluded": [],
+      "pseudoTextNodes": 0,
+      "textNodes": 41,
+      "title": "같은 스킬, 새 자료로 다시",
+      "scrollable": true,
+      "practiceCards": 0,
+      "scrolls": [
+        {
+          "element": "slide-scroll",
+          "axis": "y",
+          "overflow": "auto",
+          "max": 273,
+          "end": 273,
+          "start": 0,
+          "reachable": true
+        },
+        {
+          "element": "demo-workspace has-scrolled-log",
+          "axis": "y",
+          "overflow": "auto",
+          "max": 26,
+          "end": 26,
+          "start": 0,
+          "reachable": true
+        }
+      ]
+    }
+  ],
+  "scrolls": [],
+  "modalLayouts": [
+    {
+      "role": "host",
+      "width": 1366,
+      "theme": "light",
+      "resized": false,
+      "slide": 25,
+      "id": "practice1",
+      "stage": "folder",
+      "surface": "replay modal",
+      "stability": {
+        "fonts": "loaded",
+        "pendingImages": [],
+        "geometry": {
+          "samples": 3,
+          "matches": 2,
+          "dockReady": true,
+          "demoReady": true,
+          "demos": [
+            {
+              "stage": "folder",
+              "sizeReady": true,
+              "camera": [
+                1037,
+                722
+              ],
+              "viewport": [
+                1037,
+                722
+              ],
+              "cursorOutside": 0,
+              "pulseOffset": 0,
+              "ready": true
+            }
+          ],
+          "dockHeight": 0,
+          "cssDock": null,
+          "elapsed": 68.19999998807907
+        }
+      },
+      "failures": [],
+      "clipped": [],
+      "contrast": [],
+      "imageErrors": [],
+      "occluded": [],
+      "pseudoTextNodes": 1,
+      "textNodes": 80,
+      "title": "실습 1 · 매주 회의 정리를 맡기기",
+      "scrollable": false,
+      "practiceCards": 2,
+      "scrolls": [
+        {
+          "element": "host-sidebar",
+          "axis": "y",
+          "overflow": "auto",
+          "max": 371,
+          "end": 371,
+          "start": 0,
+          "reachable": true
+        }
+      ],
+      "cursor": {
+        "selector": ".demo-attach",
+        "tip": {
+          "x": 217.24069468180338,
+          "y": 821.911865234375
+        },
+        "outsidePx": 0,
+        "pulseOffset": 0,
+        "pulse": 0,
+        "visible": true,
+        "position": "6.000"
+      },
+      "geometry": {
+        "camera": [
+          1037,
+          722
+        ],
+        "viewport": [
+          1037,
+          722
+        ],
+        "tipInside": true,
+        "playing": "false"
+      }
+    },
+    {
+      "role": "host",
+      "width": 1379,
+      "theme": "light",
+      "resized": true,
+      "slide": 25,
+      "id": "practice1",
+      "stage": "folder",
+      "surface": "replay modal",
+      "stability": {
+        "fonts": "loaded",
+        "pendingImages": [],
+        "geometry": {
+          "samples": 3,
+          "matches": 2,
+          "dockReady": true,
+          "demoReady": true,
+          "demos": [
+            {
+              "stage": "folder",
+              "sizeReady": true,
+              "camera": [
+                1037,
+                682
+              ],
+              "viewport": [
+                1037,
+                682
+              ],
+              "cursorOutside": 0,
+              "pulseOffset": 0,
+              "ready": true
+            }
+          ],
+          "dockHeight": 0,
+          "cssDock": null,
+          "elapsed": 68.10000002384186
+        }
+      },
+      "failures": [],
+      "clipped": [],
+      "contrast": [],
+      "imageErrors": [],
+      "occluded": [],
+      "pseudoTextNodes": 1,
+      "textNodes": 80,
+      "title": "실습 1 · 매주 회의 정리를 맡기기",
+      "scrollable": false,
+      "practiceCards": 2,
+      "scrolls": [
+        {
+          "element": "host-sidebar",
+          "axis": "y",
+          "overflow": "auto",
+          "max": 411,
+          "end": 411,
+          "start": 0,
+          "reachable": true
+        }
+      ],
+      "cursor": {
+        "selector": ".demo-attach",
+        "tip": {
+          "x": 223.74069468180338,
+          "y": 780.708740234375
+        },
+        "outsidePx": 0,
+        "pulseOffset": 0,
+        "pulse": 0,
+        "visible": true,
+        "position": "6.000"
+      },
+      "geometry": {
+        "camera": [
+          1037,
+          682
+        ],
+        "viewport": [
+          1037,
+          682
+        ],
+        "tipInside": true,
+        "playing": "false"
+      }
+    },
+    {
+      "role": "student",
+      "width": 390,
+      "theme": "dark",
+      "resized": false,
+      "slide": 25,
+      "id": "practice1",
+      "stage": "folder",
+      "surface": "replay modal",
+      "stability": {
+        "fonts": "loaded",
+        "pendingImages": [],
+        "geometry": {
+          "samples": 3,
+          "matches": 2,
+          "dockReady": true,
+          "demoReady": true,
+          "demos": [
+            {
+              "stage": "folder",
+              "sizeReady": true,
+              "camera": [
+                324,
+                566
+              ],
+              "viewport": [
+                324,
+                566
+              ],
+              "cursorOutside": 0,
+              "pulseOffset": 0,
+              "ready": true
+            }
+          ],
+          "dockHeight": 168.28125,
+          "cssDock": 168.28125,
+          "elapsed": 279.09999999403954
+        }
+      },
+      "failures": [],
+      "clipped": [],
+      "contrast": [],
+      "imageErrors": [],
+      "occluded": [],
+      "pseudoTextNodes": 1,
+      "textNodes": 75,
+      "title": "실습 1 · 매주 회의 정리를 맡기기",
+      "scrollable": true,
+      "practiceCards": 2,
+      "scrolls": [
+        {
+          "element": "slide-scroll",
+          "axis": "y",
+          "overflow": "auto",
+          "max": 1264,
+          "end": 1264,
+          "start": 0,
+          "reachable": true
+        }
+      ],
+      "cursor": {
+        "selector": ".demo-attach",
+        "tip": {
+          "x": 78.82105127970378,
+          "y": 753.296875
+        },
+        "outsidePx": 0,
+        "pulseOffset": 0,
+        "pulse": 0,
+        "visible": true,
+        "position": "6.000"
+      },
+      "geometry": {
+        "camera": [
+          324,
+          566
+        ],
+        "viewport": [
+          324,
+          566
+        ],
+        "tipInside": true,
+        "playing": "false"
+      }
+    },
+    {
+      "role": "student",
+      "width": 403,
+      "theme": "dark",
+      "resized": true,
+      "slide": 25,
+      "id": "practice1",
+      "stage": "folder",
+      "surface": "replay modal",
+      "stability": {
+        "fonts": "loaded",
+        "pendingImages": [],
+        "geometry": {
+          "samples": 3,
+          "matches": 2,
+          "dockReady": true,
+          "demoReady": true,
+          "demos": [
+            {
+              "stage": "folder",
+              "sizeReady": true,
+              "camera": [
+                336,
+                566
+              ],
+              "viewport": [
+                336,
+                566
+              ],
+              "cursorOutside": 0,
+              "pulseOffset": 0,
+              "ready": true
+            }
+          ],
+          "dockHeight": 168.28125,
+          "cssDock": 168.28125,
+          "elapsed": 145.2999999821186
+        }
+      },
+      "failures": [],
+      "clipped": [],
+      "contrast": [],
+      "imageErrors": [],
+      "occluded": [],
+      "pseudoTextNodes": 1,
+      "textNodes": 75,
+      "title": "실습 1 · 매주 회의 정리를 맡기기",
+      "scrollable": true,
+      "practiceCards": 2,
+      "scrolls": [
+        {
+          "element": "slide-scroll",
+          "axis": "y",
+          "overflow": "auto",
+          "max": 1264,
+          "end": 1264,
+          "start": 0,
+          "reachable": true
+        }
+      ],
+      "cursor": {
+        "selector": ".demo-attach",
+        "tip": {
+          "x": 79.10127131144206,
+          "y": 753.3406372070312
+        },
+        "outsidePx": 0,
+        "pulseOffset": 0,
+        "pulse": 0,
+        "visible": true,
+        "position": "6.000"
+      },
+      "geometry": {
+        "camera": [
+          336,
+          566
+        ],
+        "viewport": [
+          336,
+          566
+        ],
+        "tipInside": true,
+        "playing": "false"
+      }
+    }
+  ],
+  "interactions": [
+    {
+      "width": 1366,
+      "theme": "light",
+      "role": "host",
+      "slide": 9,
+      "state": "anatomy expanded and selected",
+      "stability": {
+        "fonts": "loaded",
+        "pendingImages": [],
+        "geometry": {
+          "samples": 3,
+          "matches": 2,
+          "dockReady": true,
+          "demoReady": true,
+          "demos": [],
+          "dockHeight": 0,
+          "cssDock": null,
+          "elapsed": 68.60000002384186
+        }
+      },
+      "failures": [],
+      "clipped": [],
+      "contrast": [],
+      "imageErrors": [],
+      "occluded": [],
+      "pseudoTextNodes": 0,
+      "textNodes": 80,
+      "title": "에이전트를 분해해 보면",
+      "scrollable": false,
+      "practiceCards": 0
+    },
+    {
+      "width": 1366,
+      "theme": "light",
+      "role": "host",
+      "slide": 13,
+      "state": "all flip backs",
+      "stability": {
+        "fonts": "loaded",
+        "pendingImages": [],
+        "geometry": {
+          "samples": 3,
+          "matches": 2,
+          "dockReady": true,
+          "demoReady": true,
+          "demos": [],
+          "dockHeight": 0,
+          "cssDock": null,
+          "elapsed": 69.89999997615814
+        }
+      },
+      "failures": [],
+      "clipped": [],
+      "contrast": [],
+      "imageErrors": [],
+      "occluded": [],
+      "pseudoTextNodes": 0,
+      "textNodes": 56,
+      "title": "오해와 진실",
+      "scrollable": false,
+      "practiceCards": 0
+    },
+    {
+      "width": 1366,
+      "theme": "light",
+      "role": "host",
+      "slide": 15,
+      "state": "all usecases expanded",
+      "stability": {
+        "fonts": "loaded",
+        "pendingImages": [],
+        "geometry": {
+          "samples": 3,
+          "matches": 2,
+          "dockReady": true,
+          "demoReady": true,
+          "demos": [],
+          "dockHeight": 0,
+          "cssDock": null,
+          "elapsed": 69.19999998807907
+        }
+      },
+      "failures": [],
+      "clipped": [],
+      "contrast": [],
+      "imageErrors": [],
+      "occluded": [],
+      "pseudoTextNodes": 0,
+      "textNodes": 89,
+      "title": "학교에서는 어디에 쓸까",
+      "scrollable": true,
+      "practiceCards": 0
+    },
+    {
+      "width": 390,
+      "theme": "dark",
+      "role": "student",
+      "slide": 9,
+      "state": "anatomy expanded and selected",
+      "stability": {
+        "fonts": "loaded",
+        "pendingImages": [],
+        "geometry": {
+          "samples": 3,
+          "matches": 2,
+          "dockReady": true,
+          "demoReady": true,
+          "demos": [],
+          "dockHeight": 127.6875,
+          "cssDock": 127.6875,
+          "elapsed": 69
+        }
+      },
+      "failures": [],
+      "clipped": [],
+      "contrast": [],
+      "imageErrors": [],
+      "occluded": [],
+      "pseudoTextNodes": 0,
+      "textNodes": 45,
+      "title": "에이전트를 분해해 보면",
+      "scrollable": true,
+      "practiceCards": 0
+    },
+    {
+      "width": 390,
+      "theme": "dark",
+      "role": "student",
+      "slide": 13,
+      "state": "all flip backs",
+      "stability": {
+        "fonts": "loaded",
+        "pendingImages": [],
+        "geometry": {
+          "samples": 3,
+          "matches": 2,
+          "dockReady": true,
+          "demoReady": true,
+          "demos": [],
+          "dockHeight": 127.6875,
+          "cssDock": 127.6875,
+          "elapsed": 68.30000001192093
+        }
+      },
+      "failures": [],
+      "clipped": [],
+      "contrast": [],
+      "imageErrors": [],
+      "occluded": [],
+      "pseudoTextNodes": 0,
+      "textNodes": 21,
+      "title": "오해와 진실",
+      "scrollable": false,
+      "practiceCards": 0
+    },
+    {
+      "width": 390,
+      "theme": "dark",
+      "role": "student",
+      "slide": 15,
+      "state": "all usecases expanded",
+      "stability": {
+        "fonts": "loaded",
+        "pendingImages": [],
+        "geometry": {
+          "samples": 3,
+          "matches": 2,
+          "dockReady": true,
+          "demoReady": true,
+          "demos": [],
+          "dockHeight": 127.6875,
+          "cssDock": 127.6875,
+          "elapsed": 69.90000000596046
+        }
+      },
+      "failures": [],
+      "clipped": [],
+      "contrast": [],
+      "imageErrors": [],
+      "occluded": [],
+      "pseudoTextNodes": 0,
+      "textNodes": 54,
+      "title": "학교에서는 어디에 쓸까",
+      "scrollable": true,
+      "practiceCards": 0
+    },
+    {
+      "kind": "GSAP replay",
+      "start": {
+        "playing": "playing",
+        "opacities": [
+          0,
+          0,
+          0,
+          0,
+          0
+        ]
+      },
+      "end": {
+        "playing": "final",
+        "opacities": [
+          1,
+          1,
+          1,
+          1,
+          1
+        ]
+      }
+    },
+    {
+      "width": 1366,
+      "theme": "light",
+      "role": "host",
+      "slide": 5,
+      "state": "normal replay final",
+      "stability": {
+        "fonts": "loaded",
+        "pendingImages": [],
+        "geometry": {
+          "samples": 3,
+          "matches": 2,
+          "dockReady": true,
+          "demoReady": true,
+          "demos": [],
+          "dockHeight": 0,
+          "cssDock": null,
+          "elapsed": 69.5
+        }
+      },
+      "failures": [],
+      "clipped": [],
+      "contrast": [],
+      "imageErrors": [],
+      "occluded": [],
+      "pseudoTextNodes": 0,
+      "textNodes": 66,
+      "title": "나의 완벽한 비서처럼",
+      "scrollable": false,
+      "practiceCards": 0
+    },
+    {
+      "kind": "live playback",
+      "slide": 24,
+      "width": 1366,
+      "theme": "light",
+      "normal": {
+        "start": {
+          "position": 1.001,
+          "playing": "true",
+          "speed": "1×",
+          "at": 70665.69999998808
+        },
+        "end": {
+          "position": 1.001,
+          "playing": "true",
+          "speed": "1×",
+          "at": 71468
+        },
+        "seconds": 0.8023000000119209,
+        "rate": 0
+      },
+      "fast": {
+        "start": {
+          "position": 1.967,
+          "playing": "true",
+          "speed": "2×",
+          "at": 71756.19999998808
+        },
+        "end": {
+          "position": 1.967,
+          "playing": "true",
+          "speed": "2×",
+          "at": 72558.30000001192
+        },
+        "seconds": 0.8021000000238419,
+        "rate": 0
+      },
+      "following": {
+        "start": {
+          "position": 3.706,
+          "playing": "true",
+          "speed": "2×",
+          "at": 72403
+        },
+        "end": {
+          "position": 5.3,
+          "playing": "true",
+          "speed": "2×",
+          "at": 73206.09999999404
+        },
+        "seconds": 0.8030999999940396,
+        "rate": 1.9848088656603537
+      },
+      "paused": [
+        {
+          "start": {
+            "position": 5.576,
+            "playing": "false",
+            "speed": "2×",
+            "at": 73637.59999999404
+          },
+          "end": {
+            "position": 5.576,
+            "playing": "false",
+            "speed": "2×",
+            "at": 74439.90000000596
+          },
+          "seconds": 0.8023000000119209,
+          "rate": 0
+        },
+        {
+          "start": {
+            "position": 5.576,
+            "playing": "false",
+            "speed": "2×",
+            "at": 74271.09999999404
+          },
+          "end": {
+            "position": 5.576,
+            "playing": "false",
+            "speed": "2×",
+            "at": 75073.79999998212
+          },
+          "seconds": 0.8026999999880791,
+          "rate": 0
+        }
+      ]
+    }
+  ]
+}

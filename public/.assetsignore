@@ -3,3 +3,5 @@ fonts/manifest.json
 .DS_Store
 
 brand/SOURCES.md
+
+assets/gen/PROMPTS.md

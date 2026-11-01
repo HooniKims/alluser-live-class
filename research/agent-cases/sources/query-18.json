@@ -1,0 +1,50 @@
+{
+  "query_id": "Q18",
+  "query": "ChatGPT deep research education 2025",
+  "searched_at": "2026-10-28T14:42:54.897568+00:00",
+  "method": "yt-dlp ytsearch5 flat-playlist",
+  "returncode": 0,
+  "error": "",
+  "results": [
+    {
+      "id": "5MWT_doo68k",
+      "title": "OpenAI’s Sam Altman Talks ChatGPT, AI Agents and Superintelligence — Live at TED2025",
+      "channel": "TED",
+      "duration": 2850,
+      "view_count": 2489802,
+      "url": "https://www.youtube.com/watch?v=5MWT_doo68k"
+    },
+    {
+      "id": "ewRC6q1_Yd0",
+      "title": "ChatGPT Has Changed Completely. (Ultimate 2025 Beginner Guide)",
+      "channel": "AI Pathways",
+      "duration": 969,
+      "view_count": 2184,
+      "url": "https://www.youtube.com/watch?v=ewRC6q1_Yd0"
+    },
+    {
+      "id": "onhkRHYNPxM",
+      "title": "ChatGPT Edu | How Universities Are Adopting AI in 2025",
+      "channel": "Brilliant World",
+      "duration": 733,
+      "view_count": 161,
+      "url": "https://www.youtube.com/watch?v=onhkRHYNPxM"
+    },
+    {
+      "id": "7xTGNNLPyMI",
+      "title": "Deep Dive into LLMs like ChatGPT",
+      "channel": "Andrej Karpathy",
+      "duration": 12684,
+      "view_count": 10126410,
+      "url": "https://www.youtube.com/watch?v=7xTGNNLPyMI"
+    },
+    {
+      "id": "QCLkJra0PjY",
+      "title": "Leah Belsky on how AI is transforming education — the OpenAI Podcast Ep. 4",
+      "channel": "OpenAI",
+      "duration": 3579,
+      "view_count": 55426,
+      "url": "https://www.youtube.com/watch?v=QCLkJra0PjY"
+    }
+  ]
+}

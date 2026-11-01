@@ -1,0 +1,31 @@
+{
+  "before": {
+    "w": 904,
+    "h": 532,
+    "style": "width: 904px; height: 532px; transform: translate(-181.407px, -111.077px) scale(1.20879);"
+  },
+  "viewport": {
+    "x": 75.4375,
+    "y": 285.390625,
+    "width": 906.125,
+    "height": 493.609375,
+    "bottom": 779
+  },
+  "camera": {
+    "x": -104.96910095214844,
+    "y": 175.31370544433594,
+    "width": 1092.747314453125,
+    "height": 643.0769653320312,
+    "bottom": 818.3906707763672
+  },
+  "cameraStyle": "width: 904px; height: 532px; transform: translate(-181.407px, -111.077px) scale(1.20879);",
+  "text": {
+    "x": 122.03811645507812,
+    "y": 759.7642822265625,
+    "width": 31.919631958007812,
+    "height": 21.75823974609375,
+    "bottom": 781.5225219726562
+  },
+  "visibility": "visible",
+  "focus": false
+}

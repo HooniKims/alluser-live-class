@@ -1,0 +1,38 @@
+npm warn Unknown env config "store-dir". This will stop working in the next major version of npm. See `npm help npmrc` for supported config options.
+npm warn Unknown user config "store-dir". This will stop working in the next major version of npm. See `npm help npmrc` for supported config options.
+
+Running 29 tests using 1 worker
+
+(node:55702) Warning: The 'NO_COLOR' env is ignored due to the 'FORCE_COLOR' env being set.
+(Use `node --trace-warnings ...` to show where the warning was created)
+  ✓   1 tests/classroom.spec.js:29:1 › 강사 1 + 참가자 2 탭: 동기화, 체크인, 복습, 단계 공개, 포인터, 재연결, 종료 (13.9s)
+  ✓   2 tests/classroom.spec.js:78:1 › 모바일 360px, 다크 모드, reduced motion, 전 슬라이드 가로 넘침 없음 (20.9s)
+  ✓   3 tests/classroom.spec.js:101:1 › 서버 권한, CSRF, 이름 이스케이프, 메시지 제한, 수업 격리 (1.6s)
+  ✓   4 tests/classroom.spec.js:129:1 › 정원 300명 제한은 서버에서 적용되고 기존 참가자는 재접속 가능 (5.1s)
+  ✓   5 tests/round10.spec.js:11:1 › round10: new teaching beats, migrated navigation and readable slide captures (17.8s)
+  ✓   6 tests/round10.spec.js:34:1 › round10: practice panels retain instructions, materials, checks and targeted recovery (3.7s)
+  ✓   7 tests/round11.spec.js:25:1 › round11: scenes fit, replay, reduce motion and keep worksheet answers (14.1s)
+  ✓   8 tests/round12.spec.js:28:1 › round12: scenes fit, replay, reduce motion and keep worksheet answers (8.3s)
+  ✓   9 tests/round14-replay.spec.js:5:1 › round14: 24 and 32 replay modals preserve target geometry at every step (46.2s)
+  ✓  10 tests/round14.spec.js:34:1 › round14 windows and demos: measured targets, cursor tip and viewport matrix (1.9m)
+  ✓  11 tests/round15.spec.js:8:1 › round15: no text straddles the demo frame, including placeholders and replay (3.3m)
+  ✓  12 tests/round18.spec.js:19:1 › round18 every click: SVG tip and ripple, roles/themes/speeds/resizes/shot navigation (2.8m)
+  ✓  13 tests/round18.spec.js:73:1 › round18 poster sequence and reduced motion (5.4s)
+  ✓  14 tests/round7.spec.js:5:1 › round7: paired local classroom, responsive captures and all-slide audit (44.6s)
+  ✓  15 tests/round7.spec.js:63:1 › round7: help survives reconnect, stale acknowledgements and student actions cannot clear requests (2.1s)
+  ✓  16 tests/round8.spec.js:6:1 › round8: authoritative intro playback, replay, reconnect, reduced motion and responsive frames (14.4s)
+  ✓  17 tests/round9.spec.js:11:1 › round9: reviewed slides fit, ring labels are symmetric, and demo headers and fading logs remain readable (31.5s)
+  ✓  18 tests/round9.spec.js:62:1 › round9: help tile follows all unresolved requests and resets on resolution or withdrawal (2.5s)
+  ✓  19 tests/v2.spec.js:4:1 › V2 타이머·도움 사유·practice·복사·새로고침·발표 모드 (7.5s)
+  ✓  20 tests/v2.spec.js:34:1 › V2 샘플: JavaScript 없이 읽기, TXT, 답안 인증과 로그아웃, notes 비공개 (558ms)
+  ✓  21 tests/v2.spec.js:50:1 › V2 모션: 재생·재시작·reduced-motion 즉시 최종 상태 (6.5s)
+  ✓  22 tests/v3.spec.js:4:1 › V3 timer visibility, expiry, break synchronization, practice sticky and jump (10.6s)
+  ✓  23 tests/v3.spec.js:27:1 › V3 entry, host entry and sample labels meet text size and AA contrast in both themes (454ms)
+  ✓  24 tests/v5.spec.js:4:1 › V5 anatomy, autonomy, use cases, findings, local observation and demo modal (2.4s)
+  ✓  25 tests/v5.spec.js:22:1 › V5 demo sync: play/pause, all shots, speed, reconnect, detached replay and return (6.3s)
+  ✓  26 tests/v5.spec.js:44:1 › V5 museum SSR, navigation, downloads, archive isolation and CSP (389ms)
+  ✓  27 tests/v5.spec.js:56:1 › V5 replay restores every card; demo types progressively and pauses at the exact position (5.8s)
+  ✓  28 tests/verification-v5.spec.js:12:1 › V5 complete 37-slide capture, five views, motion frames and every demo shot (1.1m)
+  ✓  29 tests/verification-v6.spec.js:14:1 › V6 review captures and responsive geometry, readable demo and intact numbers (18.2s)
+
+  29 passed (14.1m)

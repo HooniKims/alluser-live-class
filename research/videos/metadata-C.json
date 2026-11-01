@@ -1,0 +1,99 @@
+{
+  "id": "wSIy25_JWYI",
+  "title": "에이전트끼리 일하게 만드는 자비스 관제 시스템 구축 과정 전체 시연",
+  "channel": "양실장의 바이브코딩대학",
+  "upload_date": "20260902",
+  "duration": 2686,
+  "chapters": [
+    {
+      "start_time": 0,
+      "title": "비개발자가 만드는 탑 레벨 AI 에이전트",
+      "end_time": 88
+    },
+    {
+      "start_time": 88,
+      "title": "블랙박스 에이전트에 LLMOps가 필요한 이유",
+      "end_time": 158
+    },
+    {
+      "start_time": 158,
+      "title": "LangGraph와 LangSmith 실제로 이해하기",
+      "end_time": 338
+    },
+    {
+      "start_time": 338,
+      "title": "설계→PRD→승인→목업→구축 전체 프로세스",
+      "end_time": 449
+    },
+    {
+      "start_time": 449,
+      "title": "Find Skills로 필요한 능력을 추가하는 방법",
+      "end_time": 504
+    },
+    {
+      "start_time": 504,
+      "title": "설계와 PRD를 먼저 승인받아야 하는 이유",
+      "end_time": 722
+    },
+    {
+      "start_time": 722,
+      "title": "단일 구조에서 Supervisor 멀티 에이전트로 재설계",
+      "end_time": 1008
+    },
+    {
+      "start_time": 1008,
+      "title": "설계 승인 후 UI 목업 제작 시작",
+      "end_time": 1410
+    },
+    {
+      "start_time": 1410,
+      "title": "목업을 직접 검수하고 피드백하는 방법",
+      "end_time": 1558
+    },
+    {
+      "start_time": 1558,
+      "title": "툴 셋업·보안·외부 서비스 연동 시작",
+      "end_time": 1820
+    },
+    {
+      "start_time": 1820,
+      "title": "Google OAuth와 Gmail 인증 연결하기",
+      "end_time": 1880
+    },
+    {
+      "start_time": 1880,
+      "title": "Hermes와 에이전트 게이트웨이 연결",
+      "end_time": 1999
+    },
+    {
+      "start_time": 1999,
+      "title": "LangSmith에서 실제 에이전트 실행 추적하기",
+      "end_time": 2143
+    },
+    {
+      "start_time": 2143,
+      "title": "Supervisor 기반 멀티 에이전트 실제 실행",
+      "end_time": 2520
+    },
+    {
+      "start_time": 2520,
+      "title": "최종 기능 검증과 LLMOps 진단",
+      "end_time": 2686
+    }
+  ],
+  "webpage_url": "https://www.youtube.com/watch?v=wSIy25_JWYI",
+  "review": {
+    "method": "full auto-caption read + native Chrome chapter screenshots",
+    "start": 0,
+    "end": 2686,
+    "continuous_video_watch": false,
+    "restart_url": "https://www.youtube.com/watch?v=wSIy25_JWYI&t=0s"
+  },
+  "captions": {
+    "language": "ko-orig",
+    "kind": "auto",
+    "sha256": "31121bcf698f5243e6755cc587fd3624007f78e2e184f120d6948b4b67a507fa",
+    "events": 2468,
+    "retention": "원문은 로컬 임시 파일. 저장소에는 분석과 해시만 보관."
+  }
+}

@@ -1,0 +1,5 @@
+{
+  "reason": "Only result CSS at 601\u2013900px changed. Recheck10 result states with the same geometry criteria; include601 success photos.",
+  "notRepeated": "Projection18states and7copy checks passed in attempt1. The changed CSS media range cannot match those1600/1920 viewports. Formal iteration will still repeat the full matrix.",
+  "prior": "../attempt-1/preflight4-manifest.json"
+}

@@ -1,0 +1,6 @@
+{
+  "preparedAt": "2026-10-31T21:23:22.405238+00:00",
+  "copiedFrom": "verification/round20/iter-4/result-visual/probe.mjs",
+  "sha256": "74af0e0330bcb2af53459d5b4fee5bb4c694160ec555d2604d1ddb92c499b76d",
+  "status": "Prepared only; root will run this fresh after the complete full-plus-supplement command exits. Original comment refers to earlier reuse; runtime output directory is explicitly iter-5/result-visual. No browser execution yet."
+}

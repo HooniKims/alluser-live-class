@@ -1,0 +1,111 @@
+/* Round 19 — one illustrated school workbench, readable at every viewport. */
+.slide{word-break:keep-all;overflow-wrap:break-word}
+.slide :is(h1,h2,h3,.hero-line,.school-metaphor strong){text-wrap:balance}
+.slide :is(p,li,figcaption){text-wrap:pretty}
+.slide .motion-scene{overflow:visible}
+.studio-hero{display:grid;grid-template-columns:minmax(0,1.35fr) minmax(180px,.65fr);gap:28px;align-items:center}
+.studio-copy{min-width:0;z-index:1}
+.scene-hero .hero-line{font-size:clamp(42px,4.8vw,74px);white-space:normal;overflow:visible;line-height:1.25;letter-spacing:-.055em}
+.scene-hero .hero-kicker{letter-spacing:.03em;line-height:1.5;margin-bottom:22px;color:var(--muted)}
+.studio-image{width:100%;height:auto;aspect-ratio:1;object-fit:cover;border-radius:28px;box-shadow:0 12px 35px #102c2a14}
+.scene-hero .hero-outcomes{margin-top:30px;gap:18px}
+.scene-hero .outcome{min-width:0;line-height:1.5}
+.scene-hero .outcome-number{font-weight:700;color:var(--success)}
+.chapter-camera{min-height:330px;padding:24px 12px;overflow:visible;gap:28px}
+.chapter-shape{display:none}
+.chapter-art{width:34%;max-height:300px;object-fit:cover;border-radius:28px;order:3;margin-left:auto}
+.chapter-number{position:static!important;font-size:clamp(90px,12vw,170px)!important;line-height:1;font-weight:900;color:var(--success);opacity:1!important;flex:0 0 auto}
+.chapter-copy{position:static;max-width:50%;z-index:1}
+.slide .chapter-copy h2{font-size:clamp(30px,3.8vw,54px);line-height:1.25;letter-spacing:-.05em}
+.chapter-copy p{font-size:18px;line-height:1.5;color:var(--muted)}
+.school-metaphor{display:grid;grid-template-columns:110px minmax(0,1fr);align-items:center;gap:20px;padding:12px 18px 12px 12px;margin:20px 0 0;border:1px solid var(--line);border-radius:18px;background:var(--soft);min-width:0}
+.school-metaphor img{width:110px;height:110px;object-fit:contain;background:#eee1cb;border-radius:12px}
+.school-metaphor figcaption{display:grid;gap:8px;line-height:1.5;min-width:0}
+.school-metaphor strong{font-size:clamp(18px,1.8vw,25px);font-weight:700;color:var(--ink)}
+.school-metaphor span{font-size:16px;color:var(--muted)}
+.scene-skill .school-metaphor{margin-top:0}
+.scene-flow .flow-path{padding-bottom:30px}
+.demo-instruction{position:absolute;left:18%;top:100px;width:70%;padding:20px;display:grid;gap:14px;background:var(--surface);border:2px solid var(--success);border-radius:14px;z-index:3;max-height:calc(100% - 112px);overflow:auto}
+.demo-instruction[hidden]{display:none}
+.demo-instruction small{font-size:18px;color:var(--muted)}
+.demo-instruction strong{font-size:26px;line-height:1.4;color:var(--ink)}
+.demo-instruction p{font-size:20px!important;line-height:1.4}
+.demo-player[data-stage=instruction] .demo-workspace{display:none}
+.demo-player[data-stage=instruction] .demo-composer{visibility:hidden}
+.demo-camera .demo-attach{width:auto;min-width:48px;padding-inline:8px;font-size:15px;border-radius:8px;color:var(--ink);background:var(--soft)}
+.demo-player[data-compact=true] .demo-instruction{left:12px;width:calc(100% - 24px);top:70px;padding:14px}
+.demo-player[data-compact=true] .demo-instruction strong{font-size:22px}
+.demo-player[data-compact=true] .demo-instruction small{font-size:16px}
+.demo-player[data-compact=true] .demo-instruction p{font-size:18px!important}
+.demo-disclaimer{line-height:1.5;word-break:keep-all}
+.demo-controls{flex-wrap:wrap}
+.demo-camera .demo-mode>span{width:100px}
+.demo-player[data-compact=true] .demo-mode>span{width:85px}
+.demo-camera .demo-sidebar{font-size:16px}
+/* Keep captions above 4.5:1 on both surfaces; images carry no instructional text. */
+:root{--round19-teal:#166358}
+:root[data-theme=dark]{--round19-teal:#87d5c3}
+@media(max-width:800px){
+ .studio-hero{grid-template-columns:minmax(0,1.4fr) minmax(140px,.6fr);gap:18px}
+ .scene-hero .hero-line{font-size:clamp(34px,5vw,52px)}
+ .chapter-camera{gap:16px;min-height:270px}
+ .chapter-art{width:28%;border-radius:18px}
+ .chapter-copy{max-width:55%}
+ .slide .chapter-copy h2{font-size:36px}
+ .school-metaphor{grid-template-columns:88px minmax(0,1fr);gap:14px;padding:10px}
+ .school-metaphor img{width:88px;height:88px}
+ .school-metaphor strong{font-size:20px}
+ .school-metaphor span{font-size:15px}
+}
+@media(max-width:600px){
+ .studio-hero{grid-template-columns:1fr;gap:20px}
+ .studio-image{width:100%;height:180px;object-fit:cover;object-position:center 48%;border-radius:18px;order:-1}
+ .scene-hero .hero-line{font-size:38px}
+ .scene-hero .hero-kicker{font-size:15px;margin-bottom:14px}
+ .scene-hero .hero-outcomes{margin-top:24px;grid-template-columns:1fr;gap:12px;padding-top:18px}
+ .scene-hero .outcome{flex-direction:row;align-items:center;gap:14px;font-size:17px}
+ .scene-hero .outcome-number{font-size:26px;min-width:34px}
+ .chapter-camera{display:grid;grid-template-columns:auto minmax(0,1fr);padding:0;gap:18px}
+ .chapter-art{width:100%;max-height:180px;grid-column:1/-1;grid-row:1;order:0;object-position:center 48%}
+ .chapter-number{font-size:80px!important;grid-row:2}
+ .chapter-copy{max-width:none;grid-row:2}
+ .slide .chapter-copy h2{font-size:32px}
+ .chapter-copy p{font-size:15px}
+ .school-metaphor{grid-template-columns:76px minmax(0,1fr);gap:12px;margin-top:20px;align-items:start}
+ .school-metaphor img{width:76px;height:92px}
+ .school-metaphor strong{font-size:18px;line-height:1.45}
+ .school-metaphor span{font-size:15px}
+ .scene-secretary .secretary-cards article b{white-space:normal}
+ .demo-camera .demo-window-bar{font-size:17px}
+}
+@media(prefers-reduced-motion:reduce){.school-metaphor,.studio-image,.chapter-art{animation:none;transition:none}}
+@media(min-width:601px){
+ .chapter-camera{display:grid;grid-template-columns:auto minmax(0,1fr) minmax(120px,.65fr)}
+ .chapter-art{width:100%;max-width:100%;min-width:0;order:0}
+ .chapter-copy{max-width:none;min-width:0;grid-column:2;grid-row:1}
+ .chapter-number{grid-column:1;grid-row:1;font-size:clamp(85px,9vw,140px)!important}
+}
+@media(max-width:600px){.slide .scene-agentlog .agent-lines li{grid-template-columns:44px 36px minmax(0,1fr);gap:8px}}
+/* Disabled remains visibly inactive without fading its label below text contrast. */
+button:disabled{opacity:1;color:var(--muted);background:var(--soft);cursor:not-allowed}
+
+/* Shared guidance stays present while the procedure becomes a reusable manual. */
+.shared-guidance{min-width:0;padding-right:24px;border-right:1px solid var(--line)}
+.guidance-document{padding:22px;background:var(--soft);border:1px solid var(--line);border-top:4px solid var(--success);border-radius:4px 4px 16px 16px}
+.slide .guidance-document h2{font-size:25px;line-height:1.4;margin:0 0 18px}
+.guidance-document ul{list-style:none;padding:0;margin:0;display:grid;gap:12px}
+.slide .guidance-document li{font-size:20px;line-height:1.5;margin:0;display:flex;gap:10px;align-items:baseline}
+.guidance-document li>span{color:var(--success)}
+.slide .guidance-document p{font-size:16px!important;color:var(--muted);line-height:1.5;margin:20px 0 0}
+@media(max-width:600px){
+ .shared-guidance{border-right:0;padding-right:0}
+ .guidance-document{padding:18px}
+ .slide .guidance-document h2{font-size:23px}
+ .slide .guidance-document li{font-size:18px}
+}
+
+/* A paused demo must resize with the frame before ResizeObserver delivery. */
+.demo-camera{width:100%;height:100%;top:0;left:0}
+
+/* Warning captions use the warning ink on its tinted surface. */
+.timer-display.urgent small{color:var(--help)}

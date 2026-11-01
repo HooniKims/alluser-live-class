@@ -1,0 +1,55 @@
+{
+  "query_id": "Q10",
+  "query": "Codex app teacher lesson planning",
+  "searched_at": "2026-10-31T15:19:58.231878+00:00",
+  "method": "yt-dlp ytsearch5 flat-playlist",
+  "returncode": 0,
+  "error": "",
+  "results": [
+    {
+      "id": "6OiE0jIY93c",
+      "title": "How PMs use the Codex app",
+      "channel": "OpenAI",
+      "duration": 140,
+      "view_count": 31648,
+      "url": "https://www.youtube.com/watch?v=6OiE0jIY93c",
+      "description": "Alexander Embiricos (a Product Manager on the Codex team) shows how he uses Codex skills to make a small product change, ..."
+    },
+    {
+      "id": "HFM3se4lNiw",
+      "title": "Introducing the Codex app",
+      "channel": "OpenAI",
+      "duration": 262,
+      "view_count": 524549,
+      "url": "https://www.youtube.com/watch?v=HFM3se4lNiw",
+      "description": "The Codex app is a powerful command center for building with agents. • Multitask effortlessly: Work with multiple agents in parallel ..."
+    },
+    {
+      "id": "xHnlzAPD9QI",
+      "title": "Automate tasks with the Codex app",
+      "channel": "OpenAI",
+      "duration": 276,
+      "view_count": 133767,
+      "url": "https://www.youtube.com/watch?v=xHnlzAPD9QI",
+      "description": "Andrew from the Codex engineering team shows how he uses automations in the Codex app to take care of the least fun parts of ..."
+    },
+    {
+      "id": "0TitiOk7hbI",
+      "title": "The Ultimate Codex Tutorial: How To Use Codex For Beginners 2026",
+      "channel": "Charlie Chang",
+      "duration": 830,
+      "view_count": 245310,
+      "url": "https://www.youtube.com/watch?v=0TitiOk7hbI",
+      "description": "Join our free AI Community (templates, workflows, AI news, making money with AI, etc): https://www.skool.com/ai-os/ ➡️ Get ..."
+    },
+    {
+      "id": "BU3llOqYy8k",
+      "title": "Ultimate Guide To ChatGPT Codex for Everyday People",
+      "channel": "Skill Leap AI",
+      "duration": 1463,
+      "view_count": 125526,
+      "url": "https://www.youtube.com/watch?v=BU3llOqYy8k",
+      "description": "Free Codex Prompt Pack:* https://clickhubspot.com/7gyw I walk through how I use ChatGPT Codex to get real work done on my ..."
+    }
+  ]
+}

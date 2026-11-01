@@ -1,0 +1,7 @@
+[ego-browser:notice] Ego Lite update is available (current 0.6.1.13). Finish the current browser task, then ask the user before running `ego-browser upgrade`; re-read the ego-browser Skill afterward.
+typography 15 0
+FAIL first-screen negative control rejects scrollable explanation {}
+first-screen/copy 26 1
+memes 155 1
+wow 196 1
+{ checks: 197, failures: 1 }

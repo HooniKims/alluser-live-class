@@ -1,0 +1,8368 @@
+{
+  "started": "2026-10-31T18:31:02.163Z",
+  "checks": [
+    {
+      "name": "cover viewport matches required dimensions",
+      "ok": true,
+      "role": "student",
+      "width": 1366,
+      "height": 768,
+      "theme": "light"
+    },
+    {
+      "name": "cover generated image paints at least half the usable slide viewport",
+      "ok": true,
+      "role": "student",
+      "width": 1366,
+      "height": 768,
+      "theme": "light",
+      "slide": 1,
+      "kind": "hero",
+      "words": 5,
+      "missing": false,
+      "viewport": {
+        "width": 1366,
+        "height": 768
+      },
+      "loaded": true,
+      "source": "/assets/gen/agent-studio.webp",
+      "natural": [
+        1200,
+        800
+      ],
+      "visible": true,
+      "opacity": 1,
+      "objectFit": "cover",
+      "fitSupported": true,
+      "objectPosition": "50% 50%",
+      "positionSupported": true,
+      "unsupportedClips": [],
+      "nonAxisTransforms": [],
+      "usable": {
+        "left": 21,
+        "top": 99,
+        "right": 1345,
+        "bottom": 695,
+        "width": 1324,
+        "height": 596
+      },
+      "contentBox": {
+        "left": 590.3125,
+        "top": 99,
+        "right": 1345,
+        "bottom": 695,
+        "width": 754.6875,
+        "height": 596
+      },
+      "object": {
+        "left": 520.8412665562914,
+        "top": 99,
+        "right": 1414.4712334437086,
+        "bottom": 695,
+        "width": 893.6299668874171,
+        "height": 596
+      },
+      "painted": {
+        "left": 590.3125,
+        "top": 99,
+        "right": 1345,
+        "bottom": 695,
+        "width": 754.6875,
+        "height": 596
+      },
+      "onScreen": {
+        "left": 590.3125,
+        "top": 99,
+        "right": 1345,
+        "bottom": 695,
+        "width": 754.6875,
+        "height": 596
+      },
+      "visibleArea": 449793.75,
+      "usableArea": 789104,
+      "areaFraction": 0.570005664652568,
+      "visibleFraction": 1
+    },
+    {
+      "name": "reduced cover initially exposes every complete title word",
+      "ok": true,
+      "role": "student",
+      "width": 1366,
+      "height": 768,
+      "theme": "light",
+      "slide": 1,
+      "kind": "hero",
+      "words": 5,
+      "initial": {
+        "kind": "hero",
+        "missing": false,
+        "at": 247.80000001192093,
+        "playing": "final",
+        "reduced": true,
+        "words": [
+          {
+            "index": 0,
+            "text": "내",
+            "opacity": 1,
+            "transform": "matrix(1, 0, 0, 1, 0, 0)",
+            "matrix": [
+              1,
+              0,
+              0,
+              0,
+              0,
+              1,
+              0,
+              0,
+              0,
+              0,
+              1,
+              0,
+              0,
+              0,
+              0,
+              1
+            ],
+            "identityError": 0,
+            "rendered": true,
+            "outside": false,
+            "rectangles": [
+              {
+                "left": 51,
+                "top": 264.296875,
+                "right": 98.90625,
+                "bottom": 333.296875
+              }
+            ]
+          },
+          {
+            "index": 1,
+            "text": "업무",
+            "opacity": 1,
+            "transform": "matrix(1, 0, 0, 1, 0, 0)",
+            "matrix": [
+              1,
+              0,
+              0,
+              0,
+              0,
+              1,
+              0,
+              0,
+              0,
+              0,
+              1,
+              0,
+              0,
+              0,
+              0,
+              1
+            ],
+            "identityError": 0,
+            "rendered": true,
+            "outside": false,
+            "rectangles": [
+              {
+                "left": 108.484375,
+                "top": 264.296875,
+                "right": 204.28125,
+                "bottom": 333.296875
+              }
+            ]
+          },
+          {
+            "index": 2,
+            "text": "에이전트",
+            "opacity": 1,
+            "transform": "matrix(1, 0, 0, 1, 0, 0)",
+            "matrix": [
+              1,
+              0,
+              0,
+              0,
+              0,
+              1,
+              0,
+              0,
+              0,
+              0,
+              1,
+              0,
+              0,
+              0,
+              0,
+              1
+            ],
+            "identityError": 0,
+            "rendered": true,
+            "outside": false,
+            "rectangles": [
+              {
+                "left": 51,
+                "top": 333.96875,
+                "right": 242.578125,
+                "bottom": 402.96875
+              },
+              {
+                "left": 51,
+                "top": 333.96875,
+                "right": 242.578125,
+                "bottom": 402.96875
+              }
+            ]
+          },
+          {
+            "index": 3,
+            "text": "를",
+            "opacity": 1,
+            "transform": "matrix(1, 0, 0, 1, 0, 0)",
+            "matrix": [
+              1,
+              0,
+              0,
+              0,
+              0,
+              1,
+              0,
+              0,
+              0,
+              0,
+              1,
+              0,
+              0,
+              0,
+              0,
+              1
+            ],
+            "identityError": 0,
+            "rendered": true,
+            "outside": false,
+            "rectangles": [
+              {
+                "left": 252.15625,
+                "top": 333.96875,
+                "right": 300.0625,
+                "bottom": 402.96875
+              }
+            ]
+          },
+          {
+            "index": 4,
+            "text": "만들어요.",
+            "opacity": 1,
+            "transform": "matrix(1, 0, 0, 1, 0, 0)",
+            "matrix": [
+              1,
+              0,
+              0,
+              0,
+              0,
+              1,
+              0,
+              0,
+              0,
+              0,
+              1,
+              0,
+              0,
+              0,
+              0,
+              1
+            ],
+            "identityError": 0,
+            "rendered": true,
+            "outside": false,
+            "rectangles": [
+              {
+                "left": 309.640625,
+                "top": 333.96875,
+                "right": 514.921875,
+                "bottom": 402.96875
+              }
+            ]
+          }
+        ],
+        "view": {
+          "left": 21,
+          "top": 99,
+          "right": 1345,
+          "bottom": 695
+        },
+        "scrollTop": 0
+      }
+    },
+    {
+      "name": "cover final text and first-screen geometry",
+      "ok": true,
+      "role": "student",
+      "width": 1366,
+      "height": 768,
+      "theme": "light",
+      "slide": 1,
+      "kind": "hero",
+      "words": 5,
+      "phase": "reduced initial",
+      "defects": 0,
+      "typography": {
+        "failures": [],
+        "tokensMeasured": 52,
+        "pseudoTokens": 0,
+        "flowRuns": 27,
+        "textNodes": 37,
+        "candidateTokens": 0
+      },
+      "firstScreen": {
+        "applies": true,
+        "practice": false,
+        "failures": [],
+        "scrollHeight": 596,
+        "clientHeight": 596,
+        "scrollTop": 0,
+        "view": {
+          "left": 21,
+          "top": 99,
+          "right": 1345,
+          "bottom": 695
+        }
+      }
+    },
+    {
+      "name": "reduced cover replay stays fully readable without title motion",
+      "ok": true,
+      "role": "student",
+      "width": 1366,
+      "height": 768,
+      "theme": "light",
+      "slide": 1,
+      "kind": "hero",
+      "words": 5,
+      "before": {
+        "kind": "hero",
+        "missing": false,
+        "at": 1356.4000000059605,
+        "playing": "final",
+        "reduced": true,
+        "words": [
+          {
+            "index": 0,
+            "text": "내",
+            "opacity": 1,
+            "transform": "matrix(1, 0, 0, 1, 0, 0)",
+            "matrix": [
+              1,
+              0,
+              0,
+              0,
+              0,
+              1,
+              0,
+              0,
+              0,
+              0,
+              1,
+              0,
+              0,
+              0,
+              0,
+              1
+            ],
+            "identityError": 0,
+            "rendered": true,
+            "outside": false,
+            "rectangles": [
+              {
+                "left": 51,
+                "top": 264.296875,
+                "right": 98.90625,
+                "bottom": 333.296875
+              }
+            ]
+          },
+          {
+            "index": 1,
+            "text": "업무",
+            "opacity": 1,
+            "transform": "matrix(1, 0, 0, 1, 0, 0)",
+            "matrix": [
+              1,
+              0,
+              0,
+              0,
+              0,
+              1,
+              0,
+              0,
+              0,
+              0,
+              1,
+              0,
+              0,
+              0,
+              0,
+              1
+            ],
+            "identityError": 0,
+            "rendered": true,
+            "outside": false,
+            "rectangles": [
+              {
+                "left": 108.484375,
+                "top": 264.296875,
+                "right": 204.28125,
+                "bottom": 333.296875
+              }
+            ]
+          },
+          {
+            "index": 2,
+            "text": "에이전트",
+            "opacity": 1,
+            "transform": "matrix(1, 0, 0, 1, 0, 0)",
+            "matrix": [
+              1,
+              0,
+              0,
+              0,
+              0,
+              1,
+              0,
+              0,
+              0,
+              0,
+              1,
+              0,
+              0,
+              0,
+              0,
+              1
+            ],
+            "identityError": 0,
+            "rendered": true,
+            "outside": false,
+            "rectangles": [
+              {
+                "left": 51,
+                "top": 333.96875,
+                "right": 242.578125,
+                "bottom": 402.96875
+              },
+              {
+                "left": 51,
+                "top": 333.96875,
+                "right": 242.578125,
+                "bottom": 402.96875
+              }
+            ]
+          },
+          {
+            "index": 3,
+            "text": "를",
+            "opacity": 1,
+            "transform": "matrix(1, 0, 0, 1, 0, 0)",
+            "matrix": [
+              1,
+              0,
+              0,
+              0,
+              0,
+              1,
+              0,
+              0,
+              0,
+              0,
+              1,
+              0,
+              0,
+              0,
+              0,
+              1
+            ],
+            "identityError": 0,
+            "rendered": true,
+            "outside": false,
+            "rectangles": [
+              {
+                "left": 252.15625,
+                "top": 333.96875,
+                "right": 300.0625,
+                "bottom": 402.96875
+              }
+            ]
+          },
+          {
+            "index": 4,
+            "text": "만들어요.",
+            "opacity": 1,
+            "transform": "matrix(1, 0, 0, 1, 0, 0)",
+            "matrix": [
+              1,
+              0,
+              0,
+              0,
+              0,
+              1,
+              0,
+              0,
+              0,
+              0,
+              1,
+              0,
+              0,
+              0,
+              0,
+              1
+            ],
+            "identityError": 0,
+            "rendered": true,
+            "outside": false,
+            "rectangles": [
+              {
+                "left": 309.640625,
+                "top": 333.96875,
+                "right": 514.921875,
+                "bottom": 402.96875
+              }
+            ]
+          }
+        ],
+        "view": {
+          "left": 21,
+          "top": 99,
+          "right": 1345,
+          "bottom": 695
+        },
+        "scrollTop": 0
+      },
+      "after": {
+        "kind": "hero",
+        "missing": false,
+        "at": 2319.5,
+        "playing": "final",
+        "reduced": true,
+        "words": [
+          {
+            "index": 0,
+            "text": "내",
+            "opacity": 1,
+            "transform": "matrix(1, 0, 0, 1, 0, 0)",
+            "matrix": [
+              1,
+              0,
+              0,
+              0,
+              0,
+              1,
+              0,
+              0,
+              0,
+              0,
+              1,
+              0,
+              0,
+              0,
+              0,
+              1
+            ],
+            "identityError": 0,
+            "rendered": true,
+            "outside": false,
+            "rectangles": [
+              {
+                "left": 51,
+                "top": 264.296875,
+                "right": 98.90625,
+                "bottom": 333.296875
+              }
+            ]
+          },
+          {
+            "index": 1,
+            "text": "업무",
+            "opacity": 1,
+            "transform": "matrix(1, 0, 0, 1, 0, 0)",
+            "matrix": [
+              1,
+              0,
+              0,
+              0,
+              0,
+              1,
+              0,
+              0,
+              0,
+              0,
+              1,
+              0,
+              0,
+              0,
+              0,
+              1
+            ],
+            "identityError": 0,
+            "rendered": true,
+            "outside": false,
+            "rectangles": [
+              {
+                "left": 108.484375,
+                "top": 264.296875,
+                "right": 204.28125,
+                "bottom": 333.296875
+              }
+            ]
+          },
+          {
+            "index": 2,
+            "text": "에이전트",
+            "opacity": 1,
+            "transform": "matrix(1, 0, 0, 1, 0, 0)",
+            "matrix": [
+              1,
+              0,
+              0,
+              0,
+              0,
+              1,
+              0,
+              0,
+              0,
+              0,
+              1,
+              0,
+              0,
+              0,
+              0,
+              1
+            ],
+            "identityError": 0,
+            "rendered": true,
+            "outside": false,
+            "rectangles": [
+              {
+                "left": 51,
+                "top": 333.96875,
+                "right": 242.578125,
+                "bottom": 402.96875
+              },
+              {
+                "left": 51,
+                "top": 333.96875,
+                "right": 242.578125,
+                "bottom": 402.96875
+              }
+            ]
+          },
+          {
+            "index": 3,
+            "text": "를",
+            "opacity": 1,
+            "transform": "matrix(1, 0, 0, 1, 0, 0)",
+            "matrix": [
+              1,
+              0,
+              0,
+              0,
+              0,
+              1,
+              0,
+              0,
+              0,
+              0,
+              1,
+              0,
+              0,
+              0,
+              0,
+              1
+            ],
+            "identityError": 0,
+            "rendered": true,
+            "outside": false,
+            "rectangles": [
+              {
+                "left": 252.15625,
+                "top": 333.96875,
+                "right": 300.0625,
+                "bottom": 402.96875
+              }
+            ]
+          },
+          {
+            "index": 4,
+            "text": "만들어요.",
+            "opacity": 1,
+            "transform": "matrix(1, 0, 0, 1, 0, 0)",
+            "matrix": [
+              1,
+              0,
+              0,
+              0,
+              0,
+              1,
+              0,
+              0,
+              0,
+              0,
+              1,
+              0,
+              0,
+              0,
+              0,
+              1
+            ],
+            "identityError": 0,
+            "rendered": true,
+            "outside": false,
+            "rectangles": [
+              {
+                "left": 309.640625,
+                "top": 333.96875,
+                "right": 514.921875,
+                "bottom": 402.96875
+              }
+            ]
+          }
+        ],
+        "view": {
+          "left": 21,
+          "top": 99,
+          "right": 1345,
+          "bottom": 695
+        },
+        "scrollTop": 0
+      },
+      "unchanged": true
+    },
+    {
+      "name": "cover final text and first-screen geometry",
+      "ok": true,
+      "role": "student",
+      "width": 1366,
+      "height": 768,
+      "theme": "light",
+      "slide": 1,
+      "kind": "hero",
+      "words": 5,
+      "phase": "reduced replay",
+      "defects": 0,
+      "typography": {
+        "failures": [],
+        "tokensMeasured": 52,
+        "pseudoTokens": 0,
+        "flowRuns": 27,
+        "textNodes": 37,
+        "candidateTokens": 0
+      },
+      "firstScreen": {
+        "applies": true,
+        "practice": false,
+        "failures": [],
+        "scrollHeight": 596,
+        "clientHeight": 596,
+        "scrollTop": 0,
+        "view": {
+          "left": 21,
+          "top": 99,
+          "right": 1345,
+          "bottom": 695
+        }
+      }
+    },
+    {
+      "name": "cover generated image paints at least half the usable slide viewport",
+      "ok": true,
+      "role": "student",
+      "width": 1366,
+      "height": 768,
+      "theme": "light",
+      "slide": 2,
+      "kind": "chapter",
+      "words": 2,
+      "missing": false,
+      "viewport": {
+        "width": 1366,
+        "height": 768
+      },
+      "loaded": true,
+      "source": "/assets/gen/agent-studio.webp",
+      "natural": [
+        1200,
+        800
+      ],
+      "visible": true,
+      "opacity": 1,
+      "objectFit": "cover",
+      "fitSupported": true,
+      "objectPosition": "50% 50%",
+      "positionSupported": true,
+      "unsupportedClips": [],
+      "nonAxisTransforms": [],
+      "usable": {
+        "left": 21,
+        "top": 99,
+        "right": 1345,
+        "bottom": 695,
+        "width": 1324,
+        "height": 596
+      },
+      "contentBox": {
+        "left": 21,
+        "top": 99,
+        "right": 775.671875,
+        "bottom": 695,
+        "width": 754.671875,
+        "height": 596
+      },
+      "object": {
+        "left": -48.469795115894044,
+        "top": 99,
+        "right": 845.141670115894,
+        "bottom": 695,
+        "width": 893.6114652317881,
+        "height": 596
+      },
+      "painted": {
+        "left": 21,
+        "top": 99,
+        "right": 775.671875,
+        "bottom": 695,
+        "width": 754.671875,
+        "height": 596
+      },
+      "onScreen": {
+        "left": 21,
+        "top": 99,
+        "right": 775.671875,
+        "bottom": 695,
+        "width": 754.671875,
+        "height": 596
+      },
+      "visibleArea": 449784.4375,
+      "usableArea": 789104,
+      "areaFraction": 0.5699938632930514,
+      "visibleFraction": 1
+    },
+    {
+      "name": "reduced cover initially exposes every complete title word",
+      "ok": true,
+      "role": "student",
+      "width": 1366,
+      "height": 768,
+      "theme": "light",
+      "slide": 2,
+      "kind": "chapter",
+      "words": 2,
+      "initial": {
+        "kind": "chapter",
+        "missing": false,
+        "at": 2607.5999999940395,
+        "playing": "final",
+        "reduced": true,
+        "words": [
+          {
+            "index": 0,
+            "text": "에이전트란",
+            "opacity": 1,
+            "transform": "matrix(1, 0, 0, 1, 0, 0)",
+            "matrix": [
+              1,
+              0,
+              0,
+              0,
+              0,
+              1,
+              0,
+              0,
+              0,
+              0,
+              1,
+              0,
+              0,
+              0,
+              0,
+              1
+            ],
+            "identityError": 0,
+            "rendered": true,
+            "outside": false,
+            "rectangles": [
+              {
+                "left": 807.671875,
+                "top": 467.578125,
+                "right": 1038.53125,
+                "bottom": 531.578125
+              }
+            ]
+          },
+          {
+            "index": 1,
+            "text": "무엇인가",
+            "opacity": 1,
+            "transform": "matrix(1, 0, 0, 1, 0, 0)",
+            "matrix": [
+              1,
+              0,
+              0,
+              0,
+              0,
+              1,
+              0,
+              0,
+              0,
+              0,
+              1,
+              0,
+              0,
+              0,
+              0,
+              1
+            ],
+            "identityError": 0,
+            "rendered": true,
+            "outside": false,
+            "rectangles": [
+              {
+                "left": 1048.640625,
+                "top": 467.578125,
+                "right": 1233.328125,
+                "bottom": 531.578125
+              }
+            ]
+          }
+        ],
+        "view": {
+          "left": 21,
+          "top": 99,
+          "right": 1345,
+          "bottom": 695
+        },
+        "scrollTop": 0
+      }
+    },
+    {
+      "name": "cover final text and first-screen geometry",
+      "ok": true,
+      "role": "student",
+      "width": 1366,
+      "height": 768,
+      "theme": "light",
+      "slide": 2,
+      "kind": "chapter",
+      "words": 2,
+      "phase": "reduced initial",
+      "defects": 0,
+      "typography": {
+        "failures": [],
+        "tokensMeasured": 34,
+        "pseudoTokens": 0,
+        "flowRuns": 23,
+        "textNodes": 28,
+        "candidateTokens": 0
+      },
+      "firstScreen": {
+        "applies": true,
+        "practice": false,
+        "failures": [],
+        "scrollHeight": 596,
+        "clientHeight": 596,
+        "scrollTop": 0,
+        "view": {
+          "left": 21,
+          "top": 99,
+          "right": 1345,
+          "bottom": 695
+        }
+      }
+    },
+    {
+      "name": "reduced cover replay stays fully readable without title motion",
+      "ok": true,
+      "role": "student",
+      "width": 1366,
+      "height": 768,
+      "theme": "light",
+      "slide": 2,
+      "kind": "chapter",
+      "words": 2,
+      "before": {
+        "kind": "chapter",
+        "missing": false,
+        "at": 2813.800000011921,
+        "playing": "final",
+        "reduced": true,
+        "words": [
+          {
+            "index": 0,
+            "text": "에이전트란",
+            "opacity": 1,
+            "transform": "matrix(1, 0, 0, 1, 0, 0)",
+            "matrix": [
+              1,
+              0,
+              0,
+              0,
+              0,
+              1,
+              0,
+              0,
+              0,
+              0,
+              1,
+              0,
+              0,
+              0,
+              0,
+              1
+            ],
+            "identityError": 0,
+            "rendered": true,
+            "outside": false,
+            "rectangles": [
+              {
+                "left": 807.671875,
+                "top": 467.578125,
+                "right": 1038.53125,
+                "bottom": 531.578125
+              }
+            ]
+          },
+          {
+            "index": 1,
+            "text": "무엇인가",
+            "opacity": 1,
+            "transform": "matrix(1, 0, 0, 1, 0, 0)",
+            "matrix": [
+              1,
+              0,
+              0,
+              0,
+              0,
+              1,
+              0,
+              0,
+              0,
+              0,
+              1,
+              0,
+              0,
+              0,
+              0,
+              1
+            ],
+            "identityError": 0,
+            "rendered": true,
+            "outside": false,
+            "rectangles": [
+              {
+                "left": 1048.640625,
+                "top": 467.578125,
+                "right": 1233.328125,
+                "bottom": 531.578125
+              }
+            ]
+          }
+        ],
+        "view": {
+          "left": 21,
+          "top": 99,
+          "right": 1345,
+          "bottom": 695
+        },
+        "scrollTop": 0
+      },
+      "after": {
+        "kind": "chapter",
+        "missing": false,
+        "at": 2868.5999999940395,
+        "playing": "final",
+        "reduced": true,
+        "words": [
+          {
+            "index": 0,
+            "text": "에이전트란",
+            "opacity": 1,
+            "transform": "matrix(1, 0, 0, 1, 0, 0)",
+            "matrix": [
+              1,
+              0,
+              0,
+              0,
+              0,
+              1,
+              0,
+              0,
+              0,
+              0,
+              1,
+              0,
+              0,
+              0,
+              0,
+              1
+            ],
+            "identityError": 0,
+            "rendered": true,
+            "outside": false,
+            "rectangles": [
+              {
+                "left": 807.671875,
+                "top": 467.578125,
+                "right": 1038.53125,
+                "bottom": 531.578125
+              }
+            ]
+          },
+          {
+            "index": 1,
+            "text": "무엇인가",
+            "opacity": 1,
+            "transform": "matrix(1, 0, 0, 1, 0, 0)",
+            "matrix": [
+              1,
+              0,
+              0,
+              0,
+              0,
+              1,
+              0,
+              0,
+              0,
+              0,
+              1,
+              0,
+              0,
+              0,
+              0,
+              1
+            ],
+            "identityError": 0,
+            "rendered": true,
+            "outside": false,
+            "rectangles": [
+              {
+                "left": 1048.640625,
+                "top": 467.578125,
+                "right": 1233.328125,
+                "bottom": 531.578125
+              }
+            ]
+          }
+        ],
+        "view": {
+          "left": 21,
+          "top": 99,
+          "right": 1345,
+          "bottom": 695
+        },
+        "scrollTop": 0
+      },
+      "unchanged": true
+    },
+    {
+      "name": "cover final text and first-screen geometry",
+      "ok": true,
+      "role": "student",
+      "width": 1366,
+      "height": 768,
+      "theme": "light",
+      "slide": 2,
+      "kind": "chapter",
+      "words": 2,
+      "phase": "reduced replay",
+      "defects": 0,
+      "typography": {
+        "failures": [],
+        "tokensMeasured": 34,
+        "pseudoTokens": 0,
+        "flowRuns": 23,
+        "textNodes": 28,
+        "candidateTokens": 0
+      },
+      "firstScreen": {
+        "applies": true,
+        "practice": false,
+        "failures": [],
+        "scrollHeight": 596,
+        "clientHeight": 596,
+        "scrollTop": 0,
+        "view": {
+          "left": 21,
+          "top": 99,
+          "right": 1345,
+          "bottom": 695
+        }
+      }
+    },
+    {
+      "name": "cover generated image paints at least half the usable slide viewport",
+      "ok": true,
+      "role": "student",
+      "width": 1366,
+      "height": 768,
+      "theme": "light",
+      "slide": 16,
+      "kind": "chapter",
+      "words": 3,
+      "missing": false,
+      "viewport": {
+        "width": 1366,
+        "height": 768
+      },
+      "loaded": true,
+      "source": "/assets/gen/agent-studio.webp",
+      "natural": [
+        1200,
+        800
+      ],
+      "visible": true,
+      "opacity": 1,
+      "objectFit": "cover",
+      "fitSupported": true,
+      "objectPosition": "50% 50%",
+      "positionSupported": true,
+      "unsupportedClips": [],
+      "nonAxisTransforms": [],
+      "usable": {
+        "left": 21,
+        "top": 99,
+        "right": 1345,
+        "bottom": 695,
+        "width": 1324,
+        "height": 596
+      },
+      "contentBox": {
+        "left": 21,
+        "top": 99,
+        "right": 775.671875,
+        "bottom": 695,
+        "width": 754.671875,
+        "height": 596
+      },
+      "object": {
+        "left": -48.469795115894044,
+        "top": 99,
+        "right": 845.141670115894,
+        "bottom": 695,
+        "width": 893.6114652317881,
+        "height": 596
+      },
+      "painted": {
+        "left": 21,
+        "top": 99,
+        "right": 775.671875,
+        "bottom": 695,
+        "width": 754.671875,
+        "height": 596
+      },
+      "onScreen": {
+        "left": 21,
+        "top": 99,
+        "right": 775.671875,
+        "bottom": 695,
+        "width": 754.671875,
+        "height": 596
+      },
+      "visibleArea": 449784.4375,
+      "usableArea": 789104,
+      "areaFraction": 0.5699938632930514,
+      "visibleFraction": 1
+    },
+    {
+      "name": "reduced cover initially exposes every complete title word",
+      "ok": true,
+      "role": "student",
+      "width": 1366,
+      "height": 768,
+      "theme": "light",
+      "slide": 16,
+      "kind": "chapter",
+      "words": 3,
+      "initial": {
+        "kind": "chapter",
+        "missing": false,
+        "at": 3152.5,
+        "playing": "final",
+        "reduced": true,
+        "words": [
+          {
+            "index": 0,
+            "text": "일을",
+            "opacity": 1,
+            "transform": "matrix(1, 0, 0, 1, 0, 0)",
+            "matrix": [
+              1,
+              0,
+              0,
+              0,
+              0,
+              1,
+              0,
+              0,
+              0,
+              0,
+              1,
+              0,
+              0,
+              0,
+              0,
+              1
+            ],
+            "identityError": 0,
+            "rendered": true,
+            "outside": false,
+            "rectangles": [
+              {
+                "left": 807.671875,
+                "top": 467.578125,
+                "right": 900.015625,
+                "bottom": 531.578125
+              }
+            ]
+          },
+          {
+            "index": 1,
+            "text": "맡기는",
+            "opacity": 1,
+            "transform": "matrix(1, 0, 0, 1, 0, 0)",
+            "matrix": [
+              1,
+              0,
+              0,
+              0,
+              0,
+              1,
+              0,
+              0,
+              0,
+              0,
+              1,
+              0,
+              0,
+              0,
+              0,
+              1
+            ],
+            "identityError": 0,
+            "rendered": true,
+            "outside": false,
+            "rectangles": [
+              {
+                "left": 910.125,
+                "top": 467.578125,
+                "right": 1048.640625,
+                "bottom": 531.578125
+              }
+            ]
+          },
+          {
+            "index": 2,
+            "text": "기본기",
+            "opacity": 1,
+            "transform": "matrix(1, 0, 0, 1, 0, 0)",
+            "matrix": [
+              1,
+              0,
+              0,
+              0,
+              0,
+              1,
+              0,
+              0,
+              0,
+              0,
+              1,
+              0,
+              0,
+              0,
+              0,
+              1
+            ],
+            "identityError": 0,
+            "rendered": true,
+            "outside": false,
+            "rectangles": [
+              {
+                "left": 1058.75,
+                "top": 467.578125,
+                "right": 1197.265625,
+                "bottom": 531.578125
+              }
+            ]
+          }
+        ],
+        "view": {
+          "left": 21,
+          "top": 99,
+          "right": 1345,
+          "bottom": 695
+        },
+        "scrollTop": 0
+      }
+    },
+    {
+      "name": "cover final text and first-screen geometry",
+      "ok": true,
+      "role": "student",
+      "width": 1366,
+      "height": 768,
+      "theme": "light",
+      "slide": 16,
+      "kind": "chapter",
+      "words": 3,
+      "phase": "reduced initial",
+      "defects": 0,
+      "typography": {
+        "failures": [],
+        "tokensMeasured": 36,
+        "pseudoTokens": 0,
+        "flowRuns": 23,
+        "textNodes": 30,
+        "candidateTokens": 0
+      },
+      "firstScreen": {
+        "applies": true,
+        "practice": false,
+        "failures": [],
+        "scrollHeight": 596,
+        "clientHeight": 596,
+        "scrollTop": 0,
+        "view": {
+          "left": 21,
+          "top": 99,
+          "right": 1345,
+          "bottom": 695
+        }
+      }
+    },
+    {
+      "name": "reduced cover replay stays fully readable without title motion",
+      "ok": true,
+      "role": "student",
+      "width": 1366,
+      "height": 768,
+      "theme": "light",
+      "slide": 16,
+      "kind": "chapter",
+      "words": 3,
+      "before": {
+        "kind": "chapter",
+        "missing": false,
+        "at": 3364.300000011921,
+        "playing": "final",
+        "reduced": true,
+        "words": [
+          {
+            "index": 0,
+            "text": "일을",
+            "opacity": 1,
+            "transform": "matrix(1, 0, 0, 1, 0, 0)",
+            "matrix": [
+              1,
+              0,
+              0,
+              0,
+              0,
+              1,
+              0,
+              0,
+              0,
+              0,
+              1,
+              0,
+              0,
+              0,
+              0,
+              1
+            ],
+            "identityError": 0,
+            "rendered": true,
+            "outside": false,
+            "rectangles": [
+              {
+                "left": 807.671875,
+                "top": 467.578125,
+                "right": 900.015625,
+                "bottom": 531.578125
+              }
+            ]
+          },
+          {
+            "index": 1,
+            "text": "맡기는",
+            "opacity": 1,
+            "transform": "matrix(1, 0, 0, 1, 0, 0)",
+            "matrix": [
+              1,
+              0,
+              0,
+              0,
+              0,
+              1,
+              0,
+              0,
+              0,
+              0,
+              1,
+              0,
+              0,
+              0,
+              0,
+              1
+            ],
+            "identityError": 0,
+            "rendered": true,
+            "outside": false,
+            "rectangles": [
+              {
+                "left": 910.125,
+                "top": 467.578125,
+                "right": 1048.640625,
+                "bottom": 531.578125
+              }
+            ]
+          },
+          {
+            "index": 2,
+            "text": "기본기",
+            "opacity": 1,
+            "transform": "matrix(1, 0, 0, 1, 0, 0)",
+            "matrix": [
+              1,
+              0,
+              0,
+              0,
+              0,
+              1,
+              0,
+              0,
+              0,
+              0,
+              1,
+              0,
+              0,
+              0,
+              0,
+              1
+            ],
+            "identityError": 0,
+            "rendered": true,
+            "outside": false,
+            "rectangles": [
+              {
+                "left": 1058.75,
+                "top": 467.578125,
+                "right": 1197.265625,
+                "bottom": 531.578125
+              }
+            ]
+          }
+        ],
+        "view": {
+          "left": 21,
+          "top": 99,
+          "right": 1345,
+          "bottom": 695
+        },
+        "scrollTop": 0
+      },
+      "after": {
+        "kind": "chapter",
+        "missing": false,
+        "at": 3417.800000011921,
+        "playing": "final",
+        "reduced": true,
+        "words": [
+          {
+            "index": 0,
+            "text": "일을",
+            "opacity": 1,
+            "transform": "matrix(1, 0, 0, 1, 0, 0)",
+            "matrix": [
+              1,
+              0,
+              0,
+              0,
+              0,
+              1,
+              0,
+              0,
+              0,
+              0,
+              1,
+              0,
+              0,
+              0,
+              0,
+              1
+            ],
+            "identityError": 0,
+            "rendered": true,
+            "outside": false,
+            "rectangles": [
+              {
+                "left": 807.671875,
+                "top": 467.578125,
+                "right": 900.015625,
+                "bottom": 531.578125
+              }
+            ]
+          },
+          {
+            "index": 1,
+            "text": "맡기는",
+            "opacity": 1,
+            "transform": "matrix(1, 0, 0, 1, 0, 0)",
+            "matrix": [
+              1,
+              0,
+              0,
+              0,
+              0,
+              1,
+              0,
+              0,
+              0,
+              0,
+              1,
+              0,
+              0,
+              0,
+              0,
+              1
+            ],
+            "identityError": 0,
+            "rendered": true,
+            "outside": false,
+            "rectangles": [
+              {
+                "left": 910.125,
+                "top": 467.578125,
+                "right": 1048.640625,
+                "bottom": 531.578125
+              }
+            ]
+          },
+          {
+            "index": 2,
+            "text": "기본기",
+            "opacity": 1,
+            "transform": "matrix(1, 0, 0, 1, 0, 0)",
+            "matrix": [
+              1,
+              0,
+              0,
+              0,
+              0,
+              1,
+              0,
+              0,
+              0,
+              0,
+              1,
+              0,
+              0,
+              0,
+              0,
+              1
+            ],
+            "identityError": 0,
+            "rendered": true,
+            "outside": false,
+            "rectangles": [
+              {
+                "left": 1058.75,
+                "top": 467.578125,
+                "right": 1197.265625,
+                "bottom": 531.578125
+              }
+            ]
+          }
+        ],
+        "view": {
+          "left": 21,
+          "top": 99,
+          "right": 1345,
+          "bottom": 695
+        },
+        "scrollTop": 0
+      },
+      "unchanged": true
+    },
+    {
+      "name": "cover final text and first-screen geometry",
+      "ok": true,
+      "role": "student",
+      "width": 1366,
+      "height": 768,
+      "theme": "light",
+      "slide": 16,
+      "kind": "chapter",
+      "words": 3,
+      "phase": "reduced replay",
+      "defects": 0,
+      "typography": {
+        "failures": [],
+        "tokensMeasured": 36,
+        "pseudoTokens": 0,
+        "flowRuns": 23,
+        "textNodes": 30,
+        "candidateTokens": 0
+      },
+      "firstScreen": {
+        "applies": true,
+        "practice": false,
+        "failures": [],
+        "scrollHeight": 596,
+        "clientHeight": 596,
+        "scrollTop": 0,
+        "view": {
+          "left": 21,
+          "top": 99,
+          "right": 1345,
+          "bottom": 695
+        }
+      }
+    },
+    {
+      "name": "cover generated image paints at least half the usable slide viewport",
+      "ok": true,
+      "role": "student",
+      "width": 1366,
+      "height": 768,
+      "theme": "light",
+      "slide": 22,
+      "kind": "chapter",
+      "words": 3,
+      "missing": false,
+      "viewport": {
+        "width": 1366,
+        "height": 768
+      },
+      "loaded": true,
+      "source": "/assets/gen/agent-studio.webp",
+      "natural": [
+        1200,
+        800
+      ],
+      "visible": true,
+      "opacity": 1,
+      "objectFit": "cover",
+      "fitSupported": true,
+      "objectPosition": "50% 50%",
+      "positionSupported": true,
+      "unsupportedClips": [],
+      "nonAxisTransforms": [],
+      "usable": {
+        "left": 21,
+        "top": 99,
+        "right": 1345,
+        "bottom": 695,
+        "width": 1324,
+        "height": 596
+      },
+      "contentBox": {
+        "left": 21,
+        "top": 99,
+        "right": 775.671875,
+        "bottom": 695,
+        "width": 754.671875,
+        "height": 596
+      },
+      "object": {
+        "left": -48.469795115894044,
+        "top": 99,
+        "right": 845.141670115894,
+        "bottom": 695,
+        "width": 893.6114652317881,
+        "height": 596
+      },
+      "painted": {
+        "left": 21,
+        "top": 99,
+        "right": 775.671875,
+        "bottom": 695,
+        "width": 754.671875,
+        "height": 596
+      },
+      "onScreen": {
+        "left": 21,
+        "top": 99,
+        "right": 775.671875,
+        "bottom": 695,
+        "width": 754.671875,
+        "height": 596
+      },
+      "visibleArea": 449784.4375,
+      "usableArea": 789104,
+      "areaFraction": 0.5699938632930514,
+      "visibleFraction": 1
+    },
+    {
+      "name": "reduced cover initially exposes every complete title word",
+      "ok": true,
+      "role": "student",
+      "width": 1366,
+      "height": 768,
+      "theme": "light",
+      "slide": 22,
+      "kind": "chapter",
+      "words": 3,
+      "initial": {
+        "kind": "chapter",
+        "missing": false,
+        "at": 3709.9000000059605,
+        "playing": "final",
+        "reduced": true,
+        "words": [
+          {
+            "index": 0,
+            "text": "직접",
+            "opacity": 1,
+            "transform": "matrix(1, 0, 0, 1, 0, 0)",
+            "matrix": [
+              1,
+              0,
+              0,
+              0,
+              0,
+              1,
+              0,
+              0,
+              0,
+              0,
+              1,
+              0,
+              0,
+              0,
+              0,
+              1
+            ],
+            "identityError": 0,
+            "rendered": true,
+            "outside": false,
+            "rectangles": [
+              {
+                "left": 807.671875,
+                "top": 467.578125,
+                "right": 900.015625,
+                "bottom": 531.578125
+              }
+            ]
+          },
+          {
+            "index": 1,
+            "text": "맡겨",
+            "opacity": 1,
+            "transform": "matrix(1, 0, 0, 1, 0, 0)",
+            "matrix": [
+              1,
+              0,
+              0,
+              0,
+              0,
+              1,
+              0,
+              0,
+              0,
+              0,
+              1,
+              0,
+              0,
+              0,
+              0,
+              1
+            ],
+            "identityError": 0,
+            "rendered": true,
+            "outside": false,
+            "rectangles": [
+              {
+                "left": 910.125,
+                "top": 467.578125,
+                "right": 1002.46875,
+                "bottom": 531.578125
+              }
+            ]
+          },
+          {
+            "index": 2,
+            "text": "보기",
+            "opacity": 1,
+            "transform": "matrix(1, 0, 0, 1, 0, 0)",
+            "matrix": [
+              1,
+              0,
+              0,
+              0,
+              0,
+              1,
+              0,
+              0,
+              0,
+              0,
+              1,
+              0,
+              0,
+              0,
+              0,
+              1
+            ],
+            "identityError": 0,
+            "rendered": true,
+            "outside": false,
+            "rectangles": [
+              {
+                "left": 1012.578125,
+                "top": 467.578125,
+                "right": 1104.921875,
+                "bottom": 531.578125
+              }
+            ]
+          }
+        ],
+        "view": {
+          "left": 21,
+          "top": 99,
+          "right": 1345,
+          "bottom": 695
+        },
+        "scrollTop": 0
+      }
+    },
+    {
+      "name": "cover final text and first-screen geometry",
+      "ok": true,
+      "role": "student",
+      "width": 1366,
+      "height": 768,
+      "theme": "light",
+      "slide": 22,
+      "kind": "chapter",
+      "words": 3,
+      "phase": "reduced initial",
+      "defects": 0,
+      "typography": {
+        "failures": [],
+        "tokensMeasured": 37,
+        "pseudoTokens": 0,
+        "flowRuns": 23,
+        "textNodes": 30,
+        "candidateTokens": 0
+      },
+      "firstScreen": {
+        "applies": true,
+        "practice": false,
+        "failures": [],
+        "scrollHeight": 596,
+        "clientHeight": 596,
+        "scrollTop": 0,
+        "view": {
+          "left": 21,
+          "top": 99,
+          "right": 1345,
+          "bottom": 695
+        }
+      }
+    },
+    {
+      "name": "reduced cover replay stays fully readable without title motion",
+      "ok": true,
+      "role": "student",
+      "width": 1366,
+      "height": 768,
+      "theme": "light",
+      "slide": 22,
+      "kind": "chapter",
+      "words": 3,
+      "before": {
+        "kind": "chapter",
+        "missing": false,
+        "at": 3913.199999988079,
+        "playing": "final",
+        "reduced": true,
+        "words": [
+          {
+            "index": 0,
+            "text": "직접",
+            "opacity": 1,
+            "transform": "matrix(1, 0, 0, 1, 0, 0)",
+            "matrix": [
+              1,
+              0,
+              0,
+              0,
+              0,
+              1,
+              0,
+              0,
+              0,
+              0,
+              1,
+              0,
+              0,
+              0,
+              0,
+              1
+            ],
+            "identityError": 0,
+            "rendered": true,
+            "outside": false,
+            "rectangles": [
+              {
+                "left": 807.671875,
+                "top": 467.578125,
+                "right": 900.015625,
+                "bottom": 531.578125
+              }
+            ]
+          },
+          {
+            "index": 1,
+            "text": "맡겨",
+            "opacity": 1,
+            "transform": "matrix(1, 0, 0, 1, 0, 0)",
+            "matrix": [
+              1,
+              0,
+              0,
+              0,
+              0,
+              1,
+              0,
+              0,
+              0,
+              0,
+              1,
+              0,
+              0,
+              0,
+              0,
+              1
+            ],
+            "identityError": 0,
+            "rendered": true,
+            "outside": false,
+            "rectangles": [
+              {
+                "left": 910.125,
+                "top": 467.578125,
+                "right": 1002.46875,
+                "bottom": 531.578125
+              }
+            ]
+          },
+          {
+            "index": 2,
+            "text": "보기",
+            "opacity": 1,
+            "transform": "matrix(1, 0, 0, 1, 0, 0)",
+            "matrix": [
+              1,
+              0,
+              0,
+              0,
+              0,
+              1,
+              0,
+              0,
+              0,
+              0,
+              1,
+              0,
+              0,
+              0,
+              0,
+              1
+            ],
+            "identityError": 0,
+            "rendered": true,
+            "outside": false,
+            "rectangles": [
+              {
+                "left": 1012.578125,
+                "top": 467.578125,
+                "right": 1104.921875,
+                "bottom": 531.578125
+              }
+            ]
+          }
+        ],
+        "view": {
+          "left": 21,
+          "top": 99,
+          "right": 1345,
+          "bottom": 695
+        },
+        "scrollTop": 0
+      },
+      "after": {
+        "kind": "chapter",
+        "missing": false,
+        "at": 3970.5,
+        "playing": "final",
+        "reduced": true,
+        "words": [
+          {
+            "index": 0,
+            "text": "직접",
+            "opacity": 1,
+            "transform": "matrix(1, 0, 0, 1, 0, 0)",
+            "matrix": [
+              1,
+              0,
+              0,
+              0,
+              0,
+              1,
+              0,
+              0,
+              0,
+              0,
+              1,
+              0,
+              0,
+              0,
+              0,
+              1
+            ],
+            "identityError": 0,
+            "rendered": true,
+            "outside": false,
+            "rectangles": [
+              {
+                "left": 807.671875,
+                "top": 467.578125,
+                "right": 900.015625,
+                "bottom": 531.578125
+              }
+            ]
+          },
+          {
+            "index": 1,
+            "text": "맡겨",
+            "opacity": 1,
+            "transform": "matrix(1, 0, 0, 1, 0, 0)",
+            "matrix": [
+              1,
+              0,
+              0,
+              0,
+              0,
+              1,
+              0,
+              0,
+              0,
+              0,
+              1,
+              0,
+              0,
+              0,
+              0,
+              1
+            ],
+            "identityError": 0,
+            "rendered": true,
+            "outside": false,
+            "rectangles": [
+              {
+                "left": 910.125,
+                "top": 467.578125,
+                "right": 1002.46875,
+                "bottom": 531.578125
+              }
+            ]
+          },
+          {
+            "index": 2,
+            "text": "보기",
+            "opacity": 1,
+            "transform": "matrix(1, 0, 0, 1, 0, 0)",
+            "matrix": [
+              1,
+              0,
+              0,
+              0,
+              0,
+              1,
+              0,
+              0,
+              0,
+              0,
+              1,
+              0,
+              0,
+              0,
+              0,
+              1
+            ],
+            "identityError": 0,
+            "rendered": true,
+            "outside": false,
+            "rectangles": [
+              {
+                "left": 1012.578125,
+                "top": 467.578125,
+                "right": 1104.921875,
+                "bottom": 531.578125
+              }
+            ]
+          }
+        ],
+        "view": {
+          "left": 21,
+          "top": 99,
+          "right": 1345,
+          "bottom": 695
+        },
+        "scrollTop": 0
+      },
+      "unchanged": true
+    },
+    {
+      "name": "cover final text and first-screen geometry",
+      "ok": true,
+      "role": "student",
+      "width": 1366,
+      "height": 768,
+      "theme": "light",
+      "slide": 22,
+      "kind": "chapter",
+      "words": 3,
+      "phase": "reduced replay",
+      "defects": 0,
+      "typography": {
+        "failures": [],
+        "tokensMeasured": 37,
+        "pseudoTokens": 0,
+        "flowRuns": 23,
+        "textNodes": 30,
+        "candidateTokens": 0
+      },
+      "firstScreen": {
+        "applies": true,
+        "practice": false,
+        "failures": [],
+        "scrollHeight": 596,
+        "clientHeight": 596,
+        "scrollTop": 0,
+        "view": {
+          "left": 21,
+          "top": 99,
+          "right": 1345,
+          "bottom": 695
+        }
+      }
+    },
+    {
+      "name": "cover viewport matches required dimensions",
+      "ok": true,
+      "role": "student",
+      "width": 1366,
+      "height": 768,
+      "theme": "dark"
+    },
+    {
+      "name": "cover generated image paints at least half the usable slide viewport",
+      "ok": true,
+      "role": "student",
+      "width": 1366,
+      "height": 768,
+      "theme": "dark",
+      "slide": 1,
+      "kind": "hero",
+      "words": 5,
+      "missing": false,
+      "viewport": {
+        "width": 1366,
+        "height": 768
+      },
+      "loaded": true,
+      "source": "/assets/gen/agent-studio.webp",
+      "natural": [
+        1200,
+        800
+      ],
+      "visible": true,
+      "opacity": 1,
+      "objectFit": "cover",
+      "fitSupported": true,
+      "objectPosition": "50% 50%",
+      "positionSupported": true,
+      "unsupportedClips": [],
+      "nonAxisTransforms": [],
+      "usable": {
+        "left": 21,
+        "top": 99,
+        "right": 1345,
+        "bottom": 695,
+        "width": 1324,
+        "height": 596
+      },
+      "contentBox": {
+        "left": 590.3125,
+        "top": 99,
+        "right": 1345,
+        "bottom": 695,
+        "width": 754.6875,
+        "height": 596
+      },
+      "object": {
+        "left": 520.8412665562914,
+        "top": 99,
+        "right": 1414.4712334437086,
+        "bottom": 695,
+        "width": 893.6299668874171,
+        "height": 596
+      },
+      "painted": {
+        "left": 590.3125,
+        "top": 99,
+        "right": 1345,
+        "bottom": 695,
+        "width": 754.6875,
+        "height": 596
+      },
+      "onScreen": {
+        "left": 590.3125,
+        "top": 99,
+        "right": 1345,
+        "bottom": 695,
+        "width": 754.6875,
+        "height": 596
+      },
+      "visibleArea": 449793.75,
+      "usableArea": 789104,
+      "areaFraction": 0.570005664652568,
+      "visibleFraction": 1
+    },
+    {
+      "name": "reduced cover initially exposes every complete title word",
+      "ok": true,
+      "role": "student",
+      "width": 1366,
+      "height": 768,
+      "theme": "dark",
+      "slide": 1,
+      "kind": "hero",
+      "words": 5,
+      "initial": {
+        "kind": "hero",
+        "missing": false,
+        "at": 4281,
+        "playing": "final",
+        "reduced": true,
+        "words": [
+          {
+            "index": 0,
+            "text": "내",
+            "opacity": 1,
+            "transform": "matrix(1, 0, 0, 1, 0, 0)",
+            "matrix": [
+              1,
+              0,
+              0,
+              0,
+              0,
+              1,
+              0,
+              0,
+              0,
+              0,
+              1,
+              0,
+              0,
+              0,
+              0,
+              1
+            ],
+            "identityError": 0,
+            "rendered": true,
+            "outside": false,
+            "rectangles": [
+              {
+                "left": 51,
+                "top": 264.296875,
+                "right": 98.90625,
+                "bottom": 333.296875
+              }
+            ]
+          },
+          {
+            "index": 1,
+            "text": "업무",
+            "opacity": 1,
+            "transform": "matrix(1, 0, 0, 1, 0, 0)",
+            "matrix": [
+              1,
+              0,
+              0,
+              0,
+              0,
+              1,
+              0,
+              0,
+              0,
+              0,
+              1,
+              0,
+              0,
+              0,
+              0,
+              1
+            ],
+            "identityError": 0,
+            "rendered": true,
+            "outside": false,
+            "rectangles": [
+              {
+                "left": 108.484375,
+                "top": 264.296875,
+                "right": 204.28125,
+                "bottom": 333.296875
+              }
+            ]
+          },
+          {
+            "index": 2,
+            "text": "에이전트",
+            "opacity": 1,
+            "transform": "matrix(1, 0, 0, 1, 0, 0)",
+            "matrix": [
+              1,
+              0,
+              0,
+              0,
+              0,
+              1,
+              0,
+              0,
+              0,
+              0,
+              1,
+              0,
+              0,
+              0,
+              0,
+              1
+            ],
+            "identityError": 0,
+            "rendered": true,
+            "outside": false,
+            "rectangles": [
+              {
+                "left": 51,
+                "top": 333.96875,
+                "right": 242.578125,
+                "bottom": 402.96875
+              },
+              {
+                "left": 51,
+                "top": 333.96875,
+                "right": 242.578125,
+                "bottom": 402.96875
+              }
+            ]
+          },
+          {
+            "index": 3,
+            "text": "를",
+            "opacity": 1,
+            "transform": "matrix(1, 0, 0, 1, 0, 0)",
+            "matrix": [
+              1,
+              0,
+              0,
+              0,
+              0,
+              1,
+              0,
+              0,
+              0,
+              0,
+              1,
+              0,
+              0,
+              0,
+              0,
+              1
+            ],
+            "identityError": 0,
+            "rendered": true,
+            "outside": false,
+            "rectangles": [
+              {
+                "left": 252.15625,
+                "top": 333.96875,
+                "right": 300.0625,
+                "bottom": 402.96875
+              }
+            ]
+          },
+          {
+            "index": 4,
+            "text": "만들어요.",
+            "opacity": 1,
+            "transform": "matrix(1, 0, 0, 1, 0, 0)",
+            "matrix": [
+              1,
+              0,
+              0,
+              0,
+              0,
+              1,
+              0,
+              0,
+              0,
+              0,
+              1,
+              0,
+              0,
+              0,
+              0,
+              1
+            ],
+            "identityError": 0,
+            "rendered": true,
+            "outside": false,
+            "rectangles": [
+              {
+                "left": 309.640625,
+                "top": 333.96875,
+                "right": 514.921875,
+                "bottom": 402.96875
+              }
+            ]
+          }
+        ],
+        "view": {
+          "left": 21,
+          "top": 99,
+          "right": 1345,
+          "bottom": 695
+        },
+        "scrollTop": 0
+      }
+    },
+    {
+      "name": "cover final text and first-screen geometry",
+      "ok": true,
+      "role": "student",
+      "width": 1366,
+      "height": 768,
+      "theme": "dark",
+      "slide": 1,
+      "kind": "hero",
+      "words": 5,
+      "phase": "reduced initial",
+      "defects": 0,
+      "typography": {
+        "failures": [],
+        "tokensMeasured": 54,
+        "pseudoTokens": 0,
+        "flowRuns": 29,
+        "textNodes": 38,
+        "candidateTokens": 0
+      },
+      "firstScreen": {
+        "applies": true,
+        "practice": false,
+        "failures": [],
+        "scrollHeight": 596,
+        "clientHeight": 596,
+        "scrollTop": 0,
+        "view": {
+          "left": 21,
+          "top": 99,
+          "right": 1345,
+          "bottom": 695
+        }
+      }
+    },
+    {
+      "name": "reduced cover replay stays fully readable without title motion",
+      "ok": true,
+      "role": "student",
+      "width": 1366,
+      "height": 768,
+      "theme": "dark",
+      "slide": 1,
+      "kind": "hero",
+      "words": 5,
+      "before": {
+        "kind": "hero",
+        "missing": false,
+        "at": 4495.9000000059605,
+        "playing": "final",
+        "reduced": true,
+        "words": [
+          {
+            "index": 0,
+            "text": "내",
+            "opacity": 1,
+            "transform": "matrix(1, 0, 0, 1, 0, 0)",
+            "matrix": [
+              1,
+              0,
+              0,
+              0,
+              0,
+              1,
+              0,
+              0,
+              0,
+              0,
+              1,
+              0,
+              0,
+              0,
+              0,
+              1
+            ],
+            "identityError": 0,
+            "rendered": true,
+            "outside": false,
+            "rectangles": [
+              {
+                "left": 51,
+                "top": 264.296875,
+                "right": 98.90625,
+                "bottom": 333.296875
+              }
+            ]
+          },
+          {
+            "index": 1,
+            "text": "업무",
+            "opacity": 1,
+            "transform": "matrix(1, 0, 0, 1, 0, 0)",
+            "matrix": [
+              1,
+              0,
+              0,
+              0,
+              0,
+              1,
+              0,
+              0,
+              0,
+              0,
+              1,
+              0,
+              0,
+              0,
+              0,
+              1
+            ],
+            "identityError": 0,
+            "rendered": true,
+            "outside": false,
+            "rectangles": [
+              {
+                "left": 108.484375,
+                "top": 264.296875,
+                "right": 204.28125,
+                "bottom": 333.296875
+              }
+            ]
+          },
+          {
+            "index": 2,
+            "text": "에이전트",
+            "opacity": 1,
+            "transform": "matrix(1, 0, 0, 1, 0, 0)",
+            "matrix": [
+              1,
+              0,
+              0,
+              0,
+              0,
+              1,
+              0,
+              0,
+              0,
+              0,
+              1,
+              0,
+              0,
+              0,
+              0,
+              1
+            ],
+            "identityError": 0,
+            "rendered": true,
+            "outside": false,
+            "rectangles": [
+              {
+                "left": 51,
+                "top": 333.96875,
+                "right": 242.578125,
+                "bottom": 402.96875
+              },
+              {
+                "left": 51,
+                "top": 333.96875,
+                "right": 242.578125,
+                "bottom": 402.96875
+              }
+            ]
+          },
+          {
+            "index": 3,
+            "text": "를",
+            "opacity": 1,
+            "transform": "matrix(1, 0, 0, 1, 0, 0)",
+            "matrix": [
+              1,
+              0,
+              0,
+              0,
+              0,
+              1,
+              0,
+              0,
+              0,
+              0,
+              1,
+              0,
+              0,
+              0,
+              0,
+              1
+            ],
+            "identityError": 0,
+            "rendered": true,
+            "outside": false,
+            "rectangles": [
+              {
+                "left": 252.15625,
+                "top": 333.96875,
+                "right": 300.0625,
+                "bottom": 402.96875
+              }
+            ]
+          },
+          {
+            "index": 4,
+            "text": "만들어요.",
+            "opacity": 1,
+            "transform": "matrix(1, 0, 0, 1, 0, 0)",
+            "matrix": [
+              1,
+              0,
+              0,
+              0,
+              0,
+              1,
+              0,
+              0,
+              0,
+              0,
+              1,
+              0,
+              0,
+              0,
+              0,
+              1
+            ],
+            "identityError": 0,
+            "rendered": true,
+            "outside": false,
+            "rectangles": [
+              {
+                "left": 309.640625,
+                "top": 333.96875,
+                "right": 514.921875,
+                "bottom": 402.96875
+              }
+            ]
+          }
+        ],
+        "view": {
+          "left": 21,
+          "top": 99,
+          "right": 1345,
+          "bottom": 695
+        },
+        "scrollTop": 0
+      },
+      "after": {
+        "kind": "hero",
+        "missing": false,
+        "at": 4550.699999988079,
+        "playing": "final",
+        "reduced": true,
+        "words": [
+          {
+            "index": 0,
+            "text": "내",
+            "opacity": 1,
+            "transform": "matrix(1, 0, 0, 1, 0, 0)",
+            "matrix": [
+              1,
+              0,
+              0,
+              0,
+              0,
+              1,
+              0,
+              0,
+              0,
+              0,
+              1,
+              0,
+              0,
+              0,
+              0,
+              1
+            ],
+            "identityError": 0,
+            "rendered": true,
+            "outside": false,
+            "rectangles": [
+              {
+                "left": 51,
+                "top": 264.296875,
+                "right": 98.90625,
+                "bottom": 333.296875
+              }
+            ]
+          },
+          {
+            "index": 1,
+            "text": "업무",
+            "opacity": 1,
+            "transform": "matrix(1, 0, 0, 1, 0, 0)",
+            "matrix": [
+              1,
+              0,
+              0,
+              0,
+              0,
+              1,
+              0,
+              0,
+              0,
+              0,
+              1,
+              0,
+              0,
+              0,
+              0,
+              1
+            ],
+            "identityError": 0,
+            "rendered": true,
+            "outside": false,
+            "rectangles": [
+              {
+                "left": 108.484375,
+                "top": 264.296875,
+                "right": 204.28125,
+                "bottom": 333.296875
+              }
+            ]
+          },
+          {
+            "index": 2,
+            "text": "에이전트",
+            "opacity": 1,
+            "transform": "matrix(1, 0, 0, 1, 0, 0)",
+            "matrix": [
+              1,
+              0,
+              0,
+              0,
+              0,
+              1,
+              0,
+              0,
+              0,
+              0,
+              1,
+              0,
+              0,
+              0,
+              0,
+              1
+            ],
+            "identityError": 0,
+            "rendered": true,
+            "outside": false,
+            "rectangles": [
+              {
+                "left": 51,
+                "top": 333.96875,
+                "right": 242.578125,
+                "bottom": 402.96875
+              },
+              {
+                "left": 51,
+                "top": 333.96875,
+                "right": 242.578125,
+                "bottom": 402.96875
+              }
+            ]
+          },
+          {
+            "index": 3,
+            "text": "를",
+            "opacity": 1,
+            "transform": "matrix(1, 0, 0, 1, 0, 0)",
+            "matrix": [
+              1,
+              0,
+              0,
+              0,
+              0,
+              1,
+              0,
+              0,
+              0,
+              0,
+              1,
+              0,
+              0,
+              0,
+              0,
+              1
+            ],
+            "identityError": 0,
+            "rendered": true,
+            "outside": false,
+            "rectangles": [
+              {
+                "left": 252.15625,
+                "top": 333.96875,
+                "right": 300.0625,
+                "bottom": 402.96875
+              }
+            ]
+          },
+          {
+            "index": 4,
+            "text": "만들어요.",
+            "opacity": 1,
+            "transform": "matrix(1, 0, 0, 1, 0, 0)",
+            "matrix": [
+              1,
+              0,
+              0,
+              0,
+              0,
+              1,
+              0,
+              0,
+              0,
+              0,
+              1,
+              0,
+              0,
+              0,
+              0,
+              1
+            ],
+            "identityError": 0,
+            "rendered": true,
+            "outside": false,
+            "rectangles": [
+              {
+                "left": 309.640625,
+                "top": 333.96875,
+                "right": 514.921875,
+                "bottom": 402.96875
+              }
+            ]
+          }
+        ],
+        "view": {
+          "left": 21,
+          "top": 99,
+          "right": 1345,
+          "bottom": 695
+        },
+        "scrollTop": 0
+      },
+      "unchanged": true
+    },
+    {
+      "name": "cover final text and first-screen geometry",
+      "ok": true,
+      "role": "student",
+      "width": 1366,
+      "height": 768,
+      "theme": "dark",
+      "slide": 1,
+      "kind": "hero",
+      "words": 5,
+      "phase": "reduced replay",
+      "defects": 0,
+      "typography": {
+        "failures": [],
+        "tokensMeasured": 54,
+        "pseudoTokens": 0,
+        "flowRuns": 29,
+        "textNodes": 38,
+        "candidateTokens": 0
+      },
+      "firstScreen": {
+        "applies": true,
+        "practice": false,
+        "failures": [],
+        "scrollHeight": 596,
+        "clientHeight": 596,
+        "scrollTop": 0,
+        "view": {
+          "left": 21,
+          "top": 99,
+          "right": 1345,
+          "bottom": 695
+        }
+      }
+    },
+    {
+      "name": "cover generated image paints at least half the usable slide viewport",
+      "ok": true,
+      "role": "student",
+      "width": 1366,
+      "height": 768,
+      "theme": "dark",
+      "slide": 2,
+      "kind": "chapter",
+      "words": 2,
+      "missing": false,
+      "viewport": {
+        "width": 1366,
+        "height": 768
+      },
+      "loaded": true,
+      "source": "/assets/gen/agent-studio.webp",
+      "natural": [
+        1200,
+        800
+      ],
+      "visible": true,
+      "opacity": 1,
+      "objectFit": "cover",
+      "fitSupported": true,
+      "objectPosition": "50% 50%",
+      "positionSupported": true,
+      "unsupportedClips": [],
+      "nonAxisTransforms": [],
+      "usable": {
+        "left": 21,
+        "top": 99,
+        "right": 1345,
+        "bottom": 695,
+        "width": 1324,
+        "height": 596
+      },
+      "contentBox": {
+        "left": 21,
+        "top": 99,
+        "right": 775.671875,
+        "bottom": 695,
+        "width": 754.671875,
+        "height": 596
+      },
+      "object": {
+        "left": -48.469795115894044,
+        "top": 99,
+        "right": 845.141670115894,
+        "bottom": 695,
+        "width": 893.6114652317881,
+        "height": 596
+      },
+      "painted": {
+        "left": 21,
+        "top": 99,
+        "right": 775.671875,
+        "bottom": 695,
+        "width": 754.671875,
+        "height": 596
+      },
+      "onScreen": {
+        "left": 21,
+        "top": 99,
+        "right": 775.671875,
+        "bottom": 695,
+        "width": 754.671875,
+        "height": 596
+      },
+      "visibleArea": 449784.4375,
+      "usableArea": 789104,
+      "areaFraction": 0.5699938632930514,
+      "visibleFraction": 1
+    },
+    {
+      "name": "reduced cover initially exposes every complete title word",
+      "ok": true,
+      "role": "student",
+      "width": 1366,
+      "height": 768,
+      "theme": "dark",
+      "slide": 2,
+      "kind": "chapter",
+      "words": 2,
+      "initial": {
+        "kind": "chapter",
+        "missing": false,
+        "at": 4836.4000000059605,
+        "playing": "final",
+        "reduced": true,
+        "words": [
+          {
+            "index": 0,
+            "text": "에이전트란",
+            "opacity": 1,
+            "transform": "matrix(1, 0, 0, 1, 0, 0)",
+            "matrix": [
+              1,
+              0,
+              0,
+              0,
+              0,
+              1,
+              0,
+              0,
+              0,
+              0,
+              1,
+              0,
+              0,
+              0,
+              0,
+              1
+            ],
+            "identityError": 0,
+            "rendered": true,
+            "outside": false,
+            "rectangles": [
+              {
+                "left": 807.671875,
+                "top": 467.578125,
+                "right": 1038.53125,
+                "bottom": 531.578125
+              }
+            ]
+          },
+          {
+            "index": 1,
+            "text": "무엇인가",
+            "opacity": 1,
+            "transform": "matrix(1, 0, 0, 1, 0, 0)",
+            "matrix": [
+              1,
+              0,
+              0,
+              0,
+              0,
+              1,
+              0,
+              0,
+              0,
+              0,
+              1,
+              0,
+              0,
+              0,
+              0,
+              1
+            ],
+            "identityError": 0,
+            "rendered": true,
+            "outside": false,
+            "rectangles": [
+              {
+                "left": 1048.640625,
+                "top": 467.578125,
+                "right": 1233.328125,
+                "bottom": 531.578125
+              }
+            ]
+          }
+        ],
+        "view": {
+          "left": 21,
+          "top": 99,
+          "right": 1345,
+          "bottom": 695
+        },
+        "scrollTop": 0
+      }
+    },
+    {
+      "name": "cover final text and first-screen geometry",
+      "ok": true,
+      "role": "student",
+      "width": 1366,
+      "height": 768,
+      "theme": "dark",
+      "slide": 2,
+      "kind": "chapter",
+      "words": 2,
+      "phase": "reduced initial",
+      "defects": 0,
+      "typography": {
+        "failures": [],
+        "tokensMeasured": 34,
+        "pseudoTokens": 0,
+        "flowRuns": 23,
+        "textNodes": 28,
+        "candidateTokens": 0
+      },
+      "firstScreen": {
+        "applies": true,
+        "practice": false,
+        "failures": [],
+        "scrollHeight": 596,
+        "clientHeight": 596,
+        "scrollTop": 0,
+        "view": {
+          "left": 21,
+          "top": 99,
+          "right": 1345,
+          "bottom": 695
+        }
+      }
+    },
+    {
+      "name": "reduced cover replay stays fully readable without title motion",
+      "ok": true,
+      "role": "student",
+      "width": 1366,
+      "height": 768,
+      "theme": "dark",
+      "slide": 2,
+      "kind": "chapter",
+      "words": 2,
+      "before": {
+        "kind": "chapter",
+        "missing": false,
+        "at": 5047.9000000059605,
+        "playing": "final",
+        "reduced": true,
+        "words": [
+          {
+            "index": 0,
+            "text": "에이전트란",
+            "opacity": 1,
+            "transform": "matrix(1, 0, 0, 1, 0, 0)",
+            "matrix": [
+              1,
+              0,
+              0,
+              0,
+              0,
+              1,
+              0,
+              0,
+              0,
+              0,
+              1,
+              0,
+              0,
+              0,
+              0,
+              1
+            ],
+            "identityError": 0,
+            "rendered": true,
+            "outside": false,
+            "rectangles": [
+              {
+                "left": 807.671875,
+                "top": 467.578125,
+                "right": 1038.53125,
+                "bottom": 531.578125
+              }
+            ]
+          },
+          {
+            "index": 1,
+            "text": "무엇인가",
+            "opacity": 1,
+            "transform": "matrix(1, 0, 0, 1, 0, 0)",
+            "matrix": [
+              1,
+              0,
+              0,
+              0,
+              0,
+              1,
+              0,
+              0,
+              0,
+              0,
+              1,
+              0,
+              0,
+              0,
+              0,
+              1
+            ],
+            "identityError": 0,
+            "rendered": true,
+            "outside": false,
+            "rectangles": [
+              {
+                "left": 1048.640625,
+                "top": 467.578125,
+                "right": 1233.328125,
+                "bottom": 531.578125
+              }
+            ]
+          }
+        ],
+        "view": {
+          "left": 21,
+          "top": 99,
+          "right": 1345,
+          "bottom": 695
+        },
+        "scrollTop": 0
+      },
+      "after": {
+        "kind": "chapter",
+        "missing": false,
+        "at": 6072.699999988079,
+        "playing": "final",
+        "reduced": true,
+        "words": [
+          {
+            "index": 0,
+            "text": "에이전트란",
+            "opacity": 1,
+            "transform": "matrix(1, 0, 0, 1, 0, 0)",
+            "matrix": [
+              1,
+              0,
+              0,
+              0,
+              0,
+              1,
+              0,
+              0,
+              0,
+              0,
+              1,
+              0,
+              0,
+              0,
+              0,
+              1
+            ],
+            "identityError": 0,
+            "rendered": true,
+            "outside": false,
+            "rectangles": [
+              {
+                "left": 807.671875,
+                "top": 467.578125,
+                "right": 1038.53125,
+                "bottom": 531.578125
+              }
+            ]
+          },
+          {
+            "index": 1,
+            "text": "무엇인가",
+            "opacity": 1,
+            "transform": "matrix(1, 0, 0, 1, 0, 0)",
+            "matrix": [
+              1,
+              0,
+              0,
+              0,
+              0,
+              1,
+              0,
+              0,
+              0,
+              0,
+              1,
+              0,
+              0,
+              0,
+              0,
+              1
+            ],
+            "identityError": 0,
+            "rendered": true,
+            "outside": false,
+            "rectangles": [
+              {
+                "left": 1048.640625,
+                "top": 467.578125,
+                "right": 1233.328125,
+                "bottom": 531.578125
+              }
+            ]
+          }
+        ],
+        "view": {
+          "left": 21,
+          "top": 99,
+          "right": 1345,
+          "bottom": 695
+        },
+        "scrollTop": 0
+      },
+      "unchanged": true
+    },
+    {
+      "name": "cover final text and first-screen geometry",
+      "ok": true,
+      "role": "student",
+      "width": 1366,
+      "height": 768,
+      "theme": "dark",
+      "slide": 2,
+      "kind": "chapter",
+      "words": 2,
+      "phase": "reduced replay",
+      "defects": 0,
+      "typography": {
+        "failures": [],
+        "tokensMeasured": 34,
+        "pseudoTokens": 0,
+        "flowRuns": 23,
+        "textNodes": 28,
+        "candidateTokens": 0
+      },
+      "firstScreen": {
+        "applies": true,
+        "practice": false,
+        "failures": [],
+        "scrollHeight": 596,
+        "clientHeight": 596,
+        "scrollTop": 0,
+        "view": {
+          "left": 21,
+          "top": 99,
+          "right": 1345,
+          "bottom": 695
+        }
+      }
+    },
+    {
+      "name": "cover generated image paints at least half the usable slide viewport",
+      "ok": true,
+      "role": "student",
+      "width": 1366,
+      "height": 768,
+      "theme": "dark",
+      "slide": 16,
+      "kind": "chapter",
+      "words": 3,
+      "missing": false,
+      "viewport": {
+        "width": 1366,
+        "height": 768
+      },
+      "loaded": true,
+      "source": "/assets/gen/agent-studio.webp",
+      "natural": [
+        1200,
+        800
+      ],
+      "visible": true,
+      "opacity": 1,
+      "objectFit": "cover",
+      "fitSupported": true,
+      "objectPosition": "50% 50%",
+      "positionSupported": true,
+      "unsupportedClips": [],
+      "nonAxisTransforms": [],
+      "usable": {
+        "left": 21,
+        "top": 99,
+        "right": 1345,
+        "bottom": 695,
+        "width": 1324,
+        "height": 596
+      },
+      "contentBox": {
+        "left": 21,
+        "top": 99,
+        "right": 775.671875,
+        "bottom": 695,
+        "width": 754.671875,
+        "height": 596
+      },
+      "object": {
+        "left": -48.469795115894044,
+        "top": 99,
+        "right": 845.141670115894,
+        "bottom": 695,
+        "width": 893.6114652317881,
+        "height": 596
+      },
+      "painted": {
+        "left": 21,
+        "top": 99,
+        "right": 775.671875,
+        "bottom": 695,
+        "width": 754.671875,
+        "height": 596
+      },
+      "onScreen": {
+        "left": 21,
+        "top": 99,
+        "right": 775.671875,
+        "bottom": 695,
+        "width": 754.671875,
+        "height": 596
+      },
+      "visibleArea": 449784.4375,
+      "usableArea": 789104,
+      "areaFraction": 0.5699938632930514,
+      "visibleFraction": 1
+    },
+    {
+      "name": "reduced cover initially exposes every complete title word",
+      "ok": true,
+      "role": "student",
+      "width": 1366,
+      "height": 768,
+      "theme": "dark",
+      "slide": 16,
+      "kind": "chapter",
+      "words": 3,
+      "initial": {
+        "kind": "chapter",
+        "missing": false,
+        "at": 6371.800000011921,
+        "playing": "final",
+        "reduced": true,
+        "words": [
+          {
+            "index": 0,
+            "text": "일을",
+            "opacity": 1,
+            "transform": "matrix(1, 0, 0, 1, 0, 0)",
+            "matrix": [
+              1,
+              0,
+              0,
+              0,
+              0,
+              1,
+              0,
+              0,
+              0,
+              0,
+              1,
+              0,
+              0,
+              0,
+              0,
+              1
+            ],
+            "identityError": 0,
+            "rendered": true,
+            "outside": false,
+            "rectangles": [
+              {
+                "left": 807.671875,
+                "top": 467.578125,
+                "right": 900.015625,
+                "bottom": 531.578125
+              }
+            ]
+          },
+          {
+            "index": 1,
+            "text": "맡기는",
+            "opacity": 1,
+            "transform": "matrix(1, 0, 0, 1, 0, 0)",
+            "matrix": [
+              1,
+              0,
+              0,
+              0,
+              0,
+              1,
+              0,
+              0,
+              0,
+              0,
+              1,
+              0,
+              0,
+              0,
+              0,
+              1
+            ],
+            "identityError": 0,
+            "rendered": true,
+            "outside": false,
+            "rectangles": [
+              {
+                "left": 910.125,
+                "top": 467.578125,
+                "right": 1048.640625,
+                "bottom": 531.578125
+              }
+            ]
+          },
+          {
+            "index": 2,
+            "text": "기본기",
+            "opacity": 1,
+            "transform": "matrix(1, 0, 0, 1, 0, 0)",
+            "matrix": [
+              1,
+              0,
+              0,
+              0,
+              0,
+              1,
+              0,
+              0,
+              0,
+              0,
+              1,
+              0,
+              0,
+              0,
+              0,
+              1
+            ],
+            "identityError": 0,
+            "rendered": true,
+            "outside": false,
+            "rectangles": [
+              {
+                "left": 1058.75,
+                "top": 467.578125,
+                "right": 1197.265625,
+                "bottom": 531.578125
+              }
+            ]
+          }
+        ],
+        "view": {
+          "left": 21,
+          "top": 99,
+          "right": 1345,
+          "bottom": 695
+        },
+        "scrollTop": 0
+      }
+    },
+    {
+      "name": "cover final text and first-screen geometry",
+      "ok": true,
+      "role": "student",
+      "width": 1366,
+      "height": 768,
+      "theme": "dark",
+      "slide": 16,
+      "kind": "chapter",
+      "words": 3,
+      "phase": "reduced initial",
+      "defects": 0,
+      "typography": {
+        "failures": [],
+        "tokensMeasured": 36,
+        "pseudoTokens": 0,
+        "flowRuns": 23,
+        "textNodes": 30,
+        "candidateTokens": 0
+      },
+      "firstScreen": {
+        "applies": true,
+        "practice": false,
+        "failures": [],
+        "scrollHeight": 596,
+        "clientHeight": 596,
+        "scrollTop": 0,
+        "view": {
+          "left": 21,
+          "top": 99,
+          "right": 1345,
+          "bottom": 695
+        }
+      }
+    },
+    {
+      "name": "reduced cover replay stays fully readable without title motion",
+      "ok": true,
+      "role": "student",
+      "width": 1366,
+      "height": 768,
+      "theme": "dark",
+      "slide": 16,
+      "kind": "chapter",
+      "words": 3,
+      "before": {
+        "kind": "chapter",
+        "missing": false,
+        "at": 6574.5,
+        "playing": "final",
+        "reduced": true,
+        "words": [
+          {
+            "index": 0,
+            "text": "일을",
+            "opacity": 1,
+            "transform": "matrix(1, 0, 0, 1, 0, 0)",
+            "matrix": [
+              1,
+              0,
+              0,
+              0,
+              0,
+              1,
+              0,
+              0,
+              0,
+              0,
+              1,
+              0,
+              0,
+              0,
+              0,
+              1
+            ],
+            "identityError": 0,
+            "rendered": true,
+            "outside": false,
+            "rectangles": [
+              {
+                "left": 807.671875,
+                "top": 467.578125,
+                "right": 900.015625,
+                "bottom": 531.578125
+              }
+            ]
+          },
+          {
+            "index": 1,
+            "text": "맡기는",
+            "opacity": 1,
+            "transform": "matrix(1, 0, 0, 1, 0, 0)",
+            "matrix": [
+              1,
+              0,
+              0,
+              0,
+              0,
+              1,
+              0,
+              0,
+              0,
+              0,
+              1,
+              0,
+              0,
+              0,
+              0,
+              1
+            ],
+            "identityError": 0,
+            "rendered": true,
+            "outside": false,
+            "rectangles": [
+              {
+                "left": 910.125,
+                "top": 467.578125,
+                "right": 1048.640625,
+                "bottom": 531.578125
+              }
+            ]
+          },
+          {
+            "index": 2,
+            "text": "기본기",
+            "opacity": 1,
+            "transform": "matrix(1, 0, 0, 1, 0, 0)",
+            "matrix": [
+              1,
+              0,
+              0,
+              0,
+              0,
+              1,
+              0,
+              0,
+              0,
+              0,
+              1,
+              0,
+              0,
+              0,
+              0,
+              1
+            ],
+            "identityError": 0,
+            "rendered": true,
+            "outside": false,
+            "rectangles": [
+              {
+                "left": 1058.75,
+                "top": 467.578125,
+                "right": 1197.265625,
+                "bottom": 531.578125
+              }
+            ]
+          }
+        ],
+        "view": {
+          "left": 21,
+          "top": 99,
+          "right": 1345,
+          "bottom": 695
+        },
+        "scrollTop": 0
+      },
+      "after": {
+        "kind": "chapter",
+        "missing": false,
+        "at": 6619.0999999940395,
+        "playing": "final",
+        "reduced": true,
+        "words": [
+          {
+            "index": 0,
+            "text": "일을",
+            "opacity": 1,
+            "transform": "matrix(1, 0, 0, 1, 0, 0)",
+            "matrix": [
+              1,
+              0,
+              0,
+              0,
+              0,
+              1,
+              0,
+              0,
+              0,
+              0,
+              1,
+              0,
+              0,
+              0,
+              0,
+              1
+            ],
+            "identityError": 0,
+            "rendered": true,
+            "outside": false,
+            "rectangles": [
+              {
+                "left": 807.671875,
+                "top": 467.578125,
+                "right": 900.015625,
+                "bottom": 531.578125
+              }
+            ]
+          },
+          {
+            "index": 1,
+            "text": "맡기는",
+            "opacity": 1,
+            "transform": "matrix(1, 0, 0, 1, 0, 0)",
+            "matrix": [
+              1,
+              0,
+              0,
+              0,
+              0,
+              1,
+              0,
+              0,
+              0,
+              0,
+              1,
+              0,
+              0,
+              0,
+              0,
+              1
+            ],
+            "identityError": 0,
+            "rendered": true,
+            "outside": false,
+            "rectangles": [
+              {
+                "left": 910.125,
+                "top": 467.578125,
+                "right": 1048.640625,
+                "bottom": 531.578125
+              }
+            ]
+          },
+          {
+            "index": 2,
+            "text": "기본기",
+            "opacity": 1,
+            "transform": "matrix(1, 0, 0, 1, 0, 0)",
+            "matrix": [
+              1,
+              0,
+              0,
+              0,
+              0,
+              1,
+              0,
+              0,
+              0,
+              0,
+              1,
+              0,
+              0,
+              0,
+              0,
+              1
+            ],
+            "identityError": 0,
+            "rendered": true,
+            "outside": false,
+            "rectangles": [
+              {
+                "left": 1058.75,
+                "top": 467.578125,
+                "right": 1197.265625,
+                "bottom": 531.578125
+              }
+            ]
+          }
+        ],
+        "view": {
+          "left": 21,
+          "top": 99,
+          "right": 1345,
+          "bottom": 695
+        },
+        "scrollTop": 0
+      },
+      "unchanged": true
+    },
+    {
+      "name": "cover final text and first-screen geometry",
+      "ok": true,
+      "role": "student",
+      "width": 1366,
+      "height": 768,
+      "theme": "dark",
+      "slide": 16,
+      "kind": "chapter",
+      "words": 3,
+      "phase": "reduced replay",
+      "defects": 0,
+      "typography": {
+        "failures": [],
+        "tokensMeasured": 36,
+        "pseudoTokens": 0,
+        "flowRuns": 23,
+        "textNodes": 30,
+        "candidateTokens": 0
+      },
+      "firstScreen": {
+        "applies": true,
+        "practice": false,
+        "failures": [],
+        "scrollHeight": 596,
+        "clientHeight": 596,
+        "scrollTop": 0,
+        "view": {
+          "left": 21,
+          "top": 99,
+          "right": 1345,
+          "bottom": 695
+        }
+      }
+    },
+    {
+      "name": "cover generated image paints at least half the usable slide viewport",
+      "ok": true,
+      "role": "student",
+      "width": 1366,
+      "height": 768,
+      "theme": "dark",
+      "slide": 22,
+      "kind": "chapter",
+      "words": 3,
+      "missing": false,
+      "viewport": {
+        "width": 1366,
+        "height": 768
+      },
+      "loaded": true,
+      "source": "/assets/gen/agent-studio.webp",
+      "natural": [
+        1200,
+        800
+      ],
+      "visible": true,
+      "opacity": 1,
+      "objectFit": "cover",
+      "fitSupported": true,
+      "objectPosition": "50% 50%",
+      "positionSupported": true,
+      "unsupportedClips": [],
+      "nonAxisTransforms": [],
+      "usable": {
+        "left": 21,
+        "top": 99,
+        "right": 1345,
+        "bottom": 695,
+        "width": 1324,
+        "height": 596
+      },
+      "contentBox": {
+        "left": 21,
+        "top": 99,
+        "right": 775.671875,
+        "bottom": 695,
+        "width": 754.671875,
+        "height": 596
+      },
+      "object": {
+        "left": -48.469795115894044,
+        "top": 99,
+        "right": 845.141670115894,
+        "bottom": 695,
+        "width": 893.6114652317881,
+        "height": 596
+      },
+      "painted": {
+        "left": 21,
+        "top": 99,
+        "right": 775.671875,
+        "bottom": 695,
+        "width": 754.671875,
+        "height": 596
+      },
+      "onScreen": {
+        "left": 21,
+        "top": 99,
+        "right": 775.671875,
+        "bottom": 695,
+        "width": 754.671875,
+        "height": 596
+      },
+      "visibleArea": 449784.4375,
+      "usableArea": 789104,
+      "areaFraction": 0.5699938632930514,
+      "visibleFraction": 1
+    },
+    {
+      "name": "reduced cover initially exposes every complete title word",
+      "ok": true,
+      "role": "student",
+      "width": 1366,
+      "height": 768,
+      "theme": "dark",
+      "slide": 22,
+      "kind": "chapter",
+      "words": 3,
+      "initial": {
+        "kind": "chapter",
+        "missing": false,
+        "at": 6908.800000011921,
+        "playing": "final",
+        "reduced": true,
+        "words": [
+          {
+            "index": 0,
+            "text": "직접",
+            "opacity": 1,
+            "transform": "matrix(1, 0, 0, 1, 0, 0)",
+            "matrix": [
+              1,
+              0,
+              0,
+              0,
+              0,
+              1,
+              0,
+              0,
+              0,
+              0,
+              1,
+              0,
+              0,
+              0,
+              0,
+              1
+            ],
+            "identityError": 0,
+            "rendered": true,
+            "outside": false,
+            "rectangles": [
+              {
+                "left": 807.671875,
+                "top": 467.578125,
+                "right": 900.015625,
+                "bottom": 531.578125
+              }
+            ]
+          },
+          {
+            "index": 1,
+            "text": "맡겨",
+            "opacity": 1,
+            "transform": "matrix(1, 0, 0, 1, 0, 0)",
+            "matrix": [
+              1,
+              0,
+              0,
+              0,
+              0,
+              1,
+              0,
+              0,
+              0,
+              0,
+              1,
+              0,
+              0,
+              0,
+              0,
+              1
+            ],
+            "identityError": 0,
+            "rendered": true,
+            "outside": false,
+            "rectangles": [
+              {
+                "left": 910.125,
+                "top": 467.578125,
+                "right": 1002.46875,
+                "bottom": 531.578125
+              }
+            ]
+          },
+          {
+            "index": 2,
+            "text": "보기",
+            "opacity": 1,
+            "transform": "matrix(1, 0, 0, 1, 0, 0)",
+            "matrix": [
+              1,
+              0,
+              0,
+              0,
+              0,
+              1,
+              0,
+              0,
+              0,
+              0,
+              1,
+              0,
+              0,
+              0,
+              0,
+              1
+            ],
+            "identityError": 0,
+            "rendered": true,
+            "outside": false,
+            "rectangles": [
+              {
+                "left": 1012.578125,
+                "top": 467.578125,
+                "right": 1104.921875,
+                "bottom": 531.578125
+              }
+            ]
+          }
+        ],
+        "view": {
+          "left": 21,
+          "top": 99,
+          "right": 1345,
+          "bottom": 695
+        },
+        "scrollTop": 0
+      }
+    },
+    {
+      "name": "cover final text and first-screen geometry",
+      "ok": true,
+      "role": "student",
+      "width": 1366,
+      "height": 768,
+      "theme": "dark",
+      "slide": 22,
+      "kind": "chapter",
+      "words": 3,
+      "phase": "reduced initial",
+      "defects": 0,
+      "typography": {
+        "failures": [],
+        "tokensMeasured": 37,
+        "pseudoTokens": 0,
+        "flowRuns": 23,
+        "textNodes": 30,
+        "candidateTokens": 0
+      },
+      "firstScreen": {
+        "applies": true,
+        "practice": false,
+        "failures": [],
+        "scrollHeight": 596,
+        "clientHeight": 596,
+        "scrollTop": 0,
+        "view": {
+          "left": 21,
+          "top": 99,
+          "right": 1345,
+          "bottom": 695
+        }
+      }
+    },
+    {
+      "name": "reduced cover replay stays fully readable without title motion",
+      "ok": true,
+      "role": "student",
+      "width": 1366,
+      "height": 768,
+      "theme": "dark",
+      "slide": 22,
+      "kind": "chapter",
+      "words": 3,
+      "before": {
+        "kind": "chapter",
+        "missing": false,
+        "at": 7109.699999988079,
+        "playing": "final",
+        "reduced": true,
+        "words": [
+          {
+            "index": 0,
+            "text": "직접",
+            "opacity": 1,
+            "transform": "matrix(1, 0, 0, 1, 0, 0)",
+            "matrix": [
+              1,
+              0,
+              0,
+              0,
+              0,
+              1,
+              0,
+              0,
+              0,
+              0,
+              1,
+              0,
+              0,
+              0,
+              0,
+              1
+            ],
+            "identityError": 0,
+            "rendered": true,
+            "outside": false,
+            "rectangles": [
+              {
+                "left": 807.671875,
+                "top": 467.578125,
+                "right": 900.015625,
+                "bottom": 531.578125
+              }
+            ]
+          },
+          {
+            "index": 1,
+            "text": "맡겨",
+            "opacity": 1,
+            "transform": "matrix(1, 0, 0, 1, 0, 0)",
+            "matrix": [
+              1,
+              0,
+              0,
+              0,
+              0,
+              1,
+              0,
+              0,
+              0,
+              0,
+              1,
+              0,
+              0,
+              0,
+              0,
+              1
+            ],
+            "identityError": 0,
+            "rendered": true,
+            "outside": false,
+            "rectangles": [
+              {
+                "left": 910.125,
+                "top": 467.578125,
+                "right": 1002.46875,
+                "bottom": 531.578125
+              }
+            ]
+          },
+          {
+            "index": 2,
+            "text": "보기",
+            "opacity": 1,
+            "transform": "matrix(1, 0, 0, 1, 0, 0)",
+            "matrix": [
+              1,
+              0,
+              0,
+              0,
+              0,
+              1,
+              0,
+              0,
+              0,
+              0,
+              1,
+              0,
+              0,
+              0,
+              0,
+              1
+            ],
+            "identityError": 0,
+            "rendered": true,
+            "outside": false,
+            "rectangles": [
+              {
+                "left": 1012.578125,
+                "top": 467.578125,
+                "right": 1104.921875,
+                "bottom": 531.578125
+              }
+            ]
+          }
+        ],
+        "view": {
+          "left": 21,
+          "top": 99,
+          "right": 1345,
+          "bottom": 695
+        },
+        "scrollTop": 0
+      },
+      "after": {
+        "kind": "chapter",
+        "missing": false,
+        "at": 7151.4000000059605,
+        "playing": "final",
+        "reduced": true,
+        "words": [
+          {
+            "index": 0,
+            "text": "직접",
+            "opacity": 1,
+            "transform": "matrix(1, 0, 0, 1, 0, 0)",
+            "matrix": [
+              1,
+              0,
+              0,
+              0,
+              0,
+              1,
+              0,
+              0,
+              0,
+              0,
+              1,
+              0,
+              0,
+              0,
+              0,
+              1
+            ],
+            "identityError": 0,
+            "rendered": true,
+            "outside": false,
+            "rectangles": [
+              {
+                "left": 807.671875,
+                "top": 467.578125,
+                "right": 900.015625,
+                "bottom": 531.578125
+              }
+            ]
+          },
+          {
+            "index": 1,
+            "text": "맡겨",
+            "opacity": 1,
+            "transform": "matrix(1, 0, 0, 1, 0, 0)",
+            "matrix": [
+              1,
+              0,
+              0,
+              0,
+              0,
+              1,
+              0,
+              0,
+              0,
+              0,
+              1,
+              0,
+              0,
+              0,
+              0,
+              1
+            ],
+            "identityError": 0,
+            "rendered": true,
+            "outside": false,
+            "rectangles": [
+              {
+                "left": 910.125,
+                "top": 467.578125,
+                "right": 1002.46875,
+                "bottom": 531.578125
+              }
+            ]
+          },
+          {
+            "index": 2,
+            "text": "보기",
+            "opacity": 1,
+            "transform": "matrix(1, 0, 0, 1, 0, 0)",
+            "matrix": [
+              1,
+              0,
+              0,
+              0,
+              0,
+              1,
+              0,
+              0,
+              0,
+              0,
+              1,
+              0,
+              0,
+              0,
+              0,
+              1
+            ],
+            "identityError": 0,
+            "rendered": true,
+            "outside": false,
+            "rectangles": [
+              {
+                "left": 1012.578125,
+                "top": 467.578125,
+                "right": 1104.921875,
+                "bottom": 531.578125
+              }
+            ]
+          }
+        ],
+        "view": {
+          "left": 21,
+          "top": 99,
+          "right": 1345,
+          "bottom": 695
+        },
+        "scrollTop": 0
+      },
+      "unchanged": true
+    },
+    {
+      "name": "cover final text and first-screen geometry",
+      "ok": true,
+      "role": "student",
+      "width": 1366,
+      "height": 768,
+      "theme": "dark",
+      "slide": 22,
+      "kind": "chapter",
+      "words": 3,
+      "phase": "reduced replay",
+      "defects": 0,
+      "typography": {
+        "failures": [],
+        "tokensMeasured": 37,
+        "pseudoTokens": 0,
+        "flowRuns": 23,
+        "textNodes": 30,
+        "candidateTokens": 0
+      },
+      "firstScreen": {
+        "applies": true,
+        "practice": false,
+        "failures": [],
+        "scrollHeight": 596,
+        "clientHeight": 596,
+        "scrollTop": 0,
+        "view": {
+          "left": 21,
+          "top": 99,
+          "right": 1345,
+          "bottom": 695
+        }
+      }
+    },
+    {
+      "name": "cover viewport matches required dimensions",
+      "ok": true,
+      "role": "presentation",
+      "width": 1920,
+      "height": 1080,
+      "theme": "light"
+    },
+    {
+      "name": "cover generated image paints at least half the usable slide viewport",
+      "ok": true,
+      "role": "presentation",
+      "width": 1920,
+      "height": 1080,
+      "theme": "light",
+      "slide": 1,
+      "kind": "hero",
+      "words": 5,
+      "missing": false,
+      "viewport": {
+        "width": 1920,
+        "height": 1080
+      },
+      "loaded": true,
+      "source": "/assets/gen/agent-studio.webp",
+      "natural": [
+        1200,
+        800
+      ],
+      "visible": true,
+      "opacity": 1,
+      "objectFit": "cover",
+      "fitSupported": true,
+      "objectPosition": "50% 50%",
+      "positionSupported": true,
+      "unsupportedClips": [],
+      "nonAxisTransforms": [],
+      "usable": {
+        "left": 29,
+        "top": 147.3910105757932,
+        "right": 1891,
+        "bottom": 996.7183644242068,
+        "width": 1862,
+        "height": 849.3273538484136
+      },
+      "contentBox": {
+        "left": 829.65625,
+        "top": 147.390625,
+        "right": 1891,
+        "bottom": 996.71875,
+        "width": 1061.34375,
+        "height": 849.328125
+      },
+      "object": {
+        "left": 723.3718264019792,
+        "top": 147.39062499999994,
+        "right": 1997.2844235980208,
+        "bottom": 996.71875,
+        "width": 1273.9125971960416,
+        "height": 849.328125
+      },
+      "painted": {
+        "left": 829.65625,
+        "top": 147.390625,
+        "right": 1891,
+        "bottom": 996.71875,
+        "width": 1061.34375,
+        "height": 849.328125
+      },
+      "onScreen": {
+        "left": 829.65625,
+        "top": 147.3910105757932,
+        "right": 1891,
+        "bottom": 996.7183644242068,
+        "width": 1061.34375,
+        "height": 849.3273538484136
+      },
+      "visibleArea": 901428.2787110523,
+      "usableArea": 1581447.5328657462,
+      "areaFraction": 0.5700020139634802,
+      "visibleFraction": 0.9999990920451547
+    },
+    {
+      "name": "reduced cover initially exposes every complete title word",
+      "ok": true,
+      "role": "presentation",
+      "width": 1920,
+      "height": 1080,
+      "theme": "light",
+      "slide": 1,
+      "kind": "hero",
+      "words": 5,
+      "initial": {
+        "kind": "hero",
+        "missing": false,
+        "at": 10061.5,
+        "playing": "final",
+        "reduced": true,
+        "words": [
+          {
+            "index": 0,
+            "text": "내",
+            "opacity": 1,
+            "transform": "matrix(1, 0, 0, 1, 0, 0)",
+            "matrix": [
+              1,
+              0,
+              0,
+              0,
+              0,
+              1,
+              0,
+              0,
+              0,
+              0,
+              1,
+              0,
+              0,
+              0,
+              0,
+              1
+            ],
+            "identityError": 0,
+            "rendered": true,
+            "outside": false,
+            "rectangles": [
+              {
+                "left": 77,
+                "top": 383.46875,
+                "right": 144.65625,
+                "bottom": 479.46875
+              }
+            ]
+          },
+          {
+            "index": 1,
+            "text": "업무",
+            "opacity": 1,
+            "transform": "matrix(1, 0, 0, 1, 0, 0)",
+            "matrix": [
+              1,
+              0,
+              0,
+              0,
+              0,
+              1,
+              0,
+              0,
+              0,
+              0,
+              1,
+              0,
+              0,
+              0,
+              0,
+              1
+            ],
+            "identityError": 0,
+            "rendered": true,
+            "outside": false,
+            "rectangles": [
+              {
+                "left": 158.1875,
+                "top": 383.46875,
+                "right": 293.5,
+                "bottom": 479.46875
+              }
+            ]
+          },
+          {
+            "index": 2,
+            "text": "에이전트",
+            "opacity": 1,
+            "transform": "matrix(1, 0, 0, 1, 0, 0)",
+            "matrix": [
+              1,
+              0,
+              0,
+              0,
+              0,
+              1,
+              0,
+              0,
+              0,
+              0,
+              1,
+              0,
+              0,
+              0,
+              0,
+              1
+            ],
+            "identityError": 0,
+            "rendered": true,
+            "outside": false,
+            "rectangles": [
+              {
+                "left": 77,
+                "top": 481.859375,
+                "right": 347.609375,
+                "bottom": 577.859375
+              },
+              {
+                "left": 77,
+                "top": 481.859375,
+                "right": 347.609375,
+                "bottom": 577.859375
+              }
+            ]
+          },
+          {
+            "index": 3,
+            "text": "를",
+            "opacity": 1,
+            "transform": "matrix(1, 0, 0, 1, 0, 0)",
+            "matrix": [
+              1,
+              0,
+              0,
+              0,
+              0,
+              1,
+              0,
+              0,
+              0,
+              0,
+              1,
+              0,
+              0,
+              0,
+              0,
+              1
+            ],
+            "identityError": 0,
+            "rendered": true,
+            "outside": false,
+            "rectangles": [
+              {
+                "left": 361.140625,
+                "top": 481.859375,
+                "right": 428.796875,
+                "bottom": 577.859375
+              }
+            ]
+          },
+          {
+            "index": 4,
+            "text": "만들어요.",
+            "opacity": 1,
+            "transform": "matrix(1, 0, 0, 1, 0, 0)",
+            "matrix": [
+              1,
+              0,
+              0,
+              0,
+              0,
+              1,
+              0,
+              0,
+              0,
+              0,
+              1,
+              0,
+              0,
+              0,
+              0,
+              1
+            ],
+            "identityError": 0,
+            "rendered": true,
+            "outside": false,
+            "rectangles": [
+              {
+                "left": 442.328125,
+                "top": 481.859375,
+                "right": 732.296875,
+                "bottom": 577.859375
+              }
+            ]
+          }
+        ],
+        "view": {
+          "left": 29,
+          "top": 147.390625,
+          "right": 1891,
+          "bottom": 996.390625
+        },
+        "scrollTop": 0
+      }
+    },
+    {
+      "name": "cover final text and first-screen geometry",
+      "ok": true,
+      "role": "presentation",
+      "width": 1920,
+      "height": 1080,
+      "theme": "light",
+      "slide": 1,
+      "kind": "hero",
+      "words": 5,
+      "phase": "reduced initial",
+      "defects": 0,
+      "typography": {
+        "failures": [],
+        "tokensMeasured": 93,
+        "pseudoTokens": 0,
+        "flowRuns": 33,
+        "textNodes": 43,
+        "candidateTokens": 0
+      },
+      "firstScreen": {
+        "applies": false,
+        "failures": []
+      }
+    }
+  ],
+  "failures": [
+    {
+      "name": "fatal",
+      "message": "ElementResolutionError: page.click timed out after 3000ms: Selector .scene-hero .replay-scene matched 1 elements, but none can receive input; <span id=\"slide-counter\"> intercepts pointer events\n    at #retryElementAction (file:////[eval1]:19158:27)\n    at async file:////[eval1]:19242:29\n    at async file:////[eval1]:16940:28"
+    }
+  ],
+  "coverAreas": [
+    {
+      "role": "student",
+      "width": 1366,
+      "height": 768,
+      "theme": "light",
+      "slide": 1,
+      "kind": "hero",
+      "words": 5,
+      "missing": false,
+      "viewport": {
+        "width": 1366,
+        "height": 768
+      },
+      "loaded": true,
+      "source": "/assets/gen/agent-studio.webp",
+      "natural": [
+        1200,
+        800
+      ],
+      "visible": true,
+      "opacity": 1,
+      "objectFit": "cover",
+      "fitSupported": true,
+      "objectPosition": "50% 50%",
+      "positionSupported": true,
+      "unsupportedClips": [],
+      "nonAxisTransforms": [],
+      "usable": {
+        "left": 21,
+        "top": 99,
+        "right": 1345,
+        "bottom": 695,
+        "width": 1324,
+        "height": 596
+      },
+      "contentBox": {
+        "left": 590.3125,
+        "top": 99,
+        "right": 1345,
+        "bottom": 695,
+        "width": 754.6875,
+        "height": 596
+      },
+      "object": {
+        "left": 520.8412665562914,
+        "top": 99,
+        "right": 1414.4712334437086,
+        "bottom": 695,
+        "width": 893.6299668874171,
+        "height": 596
+      },
+      "painted": {
+        "left": 590.3125,
+        "top": 99,
+        "right": 1345,
+        "bottom": 695,
+        "width": 754.6875,
+        "height": 596
+      },
+      "onScreen": {
+        "left": 590.3125,
+        "top": 99,
+        "right": 1345,
+        "bottom": 695,
+        "width": 754.6875,
+        "height": 596
+      },
+      "visibleArea": 449793.75,
+      "usableArea": 789104,
+      "areaFraction": 0.570005664652568,
+      "visibleFraction": 1
+    },
+    {
+      "role": "student",
+      "width": 1366,
+      "height": 768,
+      "theme": "light",
+      "slide": 2,
+      "kind": "chapter",
+      "words": 2,
+      "missing": false,
+      "viewport": {
+        "width": 1366,
+        "height": 768
+      },
+      "loaded": true,
+      "source": "/assets/gen/agent-studio.webp",
+      "natural": [
+        1200,
+        800
+      ],
+      "visible": true,
+      "opacity": 1,
+      "objectFit": "cover",
+      "fitSupported": true,
+      "objectPosition": "50% 50%",
+      "positionSupported": true,
+      "unsupportedClips": [],
+      "nonAxisTransforms": [],
+      "usable": {
+        "left": 21,
+        "top": 99,
+        "right": 1345,
+        "bottom": 695,
+        "width": 1324,
+        "height": 596
+      },
+      "contentBox": {
+        "left": 21,
+        "top": 99,
+        "right": 775.671875,
+        "bottom": 695,
+        "width": 754.671875,
+        "height": 596
+      },
+      "object": {
+        "left": -48.469795115894044,
+        "top": 99,
+        "right": 845.141670115894,
+        "bottom": 695,
+        "width": 893.6114652317881,
+        "height": 596
+      },
+      "painted": {
+        "left": 21,
+        "top": 99,
+        "right": 775.671875,
+        "bottom": 695,
+        "width": 754.671875,
+        "height": 596
+      },
+      "onScreen": {
+        "left": 21,
+        "top": 99,
+        "right": 775.671875,
+        "bottom": 695,
+        "width": 754.671875,
+        "height": 596
+      },
+      "visibleArea": 449784.4375,
+      "usableArea": 789104,
+      "areaFraction": 0.5699938632930514,
+      "visibleFraction": 1
+    },
+    {
+      "role": "student",
+      "width": 1366,
+      "height": 768,
+      "theme": "light",
+      "slide": 16,
+      "kind": "chapter",
+      "words": 3,
+      "missing": false,
+      "viewport": {
+        "width": 1366,
+        "height": 768
+      },
+      "loaded": true,
+      "source": "/assets/gen/agent-studio.webp",
+      "natural": [
+        1200,
+        800
+      ],
+      "visible": true,
+      "opacity": 1,
+      "objectFit": "cover",
+      "fitSupported": true,
+      "objectPosition": "50% 50%",
+      "positionSupported": true,
+      "unsupportedClips": [],
+      "nonAxisTransforms": [],
+      "usable": {
+        "left": 21,
+        "top": 99,
+        "right": 1345,
+        "bottom": 695,
+        "width": 1324,
+        "height": 596
+      },
+      "contentBox": {
+        "left": 21,
+        "top": 99,
+        "right": 775.671875,
+        "bottom": 695,
+        "width": 754.671875,
+        "height": 596
+      },
+      "object": {
+        "left": -48.469795115894044,
+        "top": 99,
+        "right": 845.141670115894,
+        "bottom": 695,
+        "width": 893.6114652317881,
+        "height": 596
+      },
+      "painted": {
+        "left": 21,
+        "top": 99,
+        "right": 775.671875,
+        "bottom": 695,
+        "width": 754.671875,
+        "height": 596
+      },
+      "onScreen": {
+        "left": 21,
+        "top": 99,
+        "right": 775.671875,
+        "bottom": 695,
+        "width": 754.671875,
+        "height": 596
+      },
+      "visibleArea": 449784.4375,
+      "usableArea": 789104,
+      "areaFraction": 0.5699938632930514,
+      "visibleFraction": 1
+    },
+    {
+      "role": "student",
+      "width": 1366,
+      "height": 768,
+      "theme": "light",
+      "slide": 22,
+      "kind": "chapter",
+      "words": 3,
+      "missing": false,
+      "viewport": {
+        "width": 1366,
+        "height": 768
+      },
+      "loaded": true,
+      "source": "/assets/gen/agent-studio.webp",
+      "natural": [
+        1200,
+        800
+      ],
+      "visible": true,
+      "opacity": 1,
+      "objectFit": "cover",
+      "fitSupported": true,
+      "objectPosition": "50% 50%",
+      "positionSupported": true,
+      "unsupportedClips": [],
+      "nonAxisTransforms": [],
+      "usable": {
+        "left": 21,
+        "top": 99,
+        "right": 1345,
+        "bottom": 695,
+        "width": 1324,
+        "height": 596
+      },
+      "contentBox": {
+        "left": 21,
+        "top": 99,
+        "right": 775.671875,
+        "bottom": 695,
+        "width": 754.671875,
+        "height": 596
+      },
+      "object": {
+        "left": -48.469795115894044,
+        "top": 99,
+        "right": 845.141670115894,
+        "bottom": 695,
+        "width": 893.6114652317881,
+        "height": 596
+      },
+      "painted": {
+        "left": 21,
+        "top": 99,
+        "right": 775.671875,
+        "bottom": 695,
+        "width": 754.671875,
+        "height": 596
+      },
+      "onScreen": {
+        "left": 21,
+        "top": 99,
+        "right": 775.671875,
+        "bottom": 695,
+        "width": 754.671875,
+        "height": 596
+      },
+      "visibleArea": 449784.4375,
+      "usableArea": 789104,
+      "areaFraction": 0.5699938632930514,
+      "visibleFraction": 1
+    },
+    {
+      "role": "student",
+      "width": 1366,
+      "height": 768,
+      "theme": "dark",
+      "slide": 1,
+      "kind": "hero",
+      "words": 5,
+      "missing": false,
+      "viewport": {
+        "width": 1366,
+        "height": 768
+      },
+      "loaded": true,
+      "source": "/assets/gen/agent-studio.webp",
+      "natural": [
+        1200,
+        800
+      ],
+      "visible": true,
+      "opacity": 1,
+      "objectFit": "cover",
+      "fitSupported": true,
+      "objectPosition": "50% 50%",
+      "positionSupported": true,
+      "unsupportedClips": [],
+      "nonAxisTransforms": [],
+      "usable": {
+        "left": 21,
+        "top": 99,
+        "right": 1345,
+        "bottom": 695,
+        "width": 1324,
+        "height": 596
+      },
+      "contentBox": {
+        "left": 590.3125,
+        "top": 99,
+        "right": 1345,
+        "bottom": 695,
+        "width": 754.6875,
+        "height": 596
+      },
+      "object": {
+        "left": 520.8412665562914,
+        "top": 99,
+        "right": 1414.4712334437086,
+        "bottom": 695,
+        "width": 893.6299668874171,
+        "height": 596
+      },
+      "painted": {
+        "left": 590.3125,
+        "top": 99,
+        "right": 1345,
+        "bottom": 695,
+        "width": 754.6875,
+        "height": 596
+      },
+      "onScreen": {
+        "left": 590.3125,
+        "top": 99,
+        "right": 1345,
+        "bottom": 695,
+        "width": 754.6875,
+        "height": 596
+      },
+      "visibleArea": 449793.75,
+      "usableArea": 789104,
+      "areaFraction": 0.570005664652568,
+      "visibleFraction": 1
+    },
+    {
+      "role": "student",
+      "width": 1366,
+      "height": 768,
+      "theme": "dark",
+      "slide": 2,
+      "kind": "chapter",
+      "words": 2,
+      "missing": false,
+      "viewport": {
+        "width": 1366,
+        "height": 768
+      },
+      "loaded": true,
+      "source": "/assets/gen/agent-studio.webp",
+      "natural": [
+        1200,
+        800
+      ],
+      "visible": true,
+      "opacity": 1,
+      "objectFit": "cover",
+      "fitSupported": true,
+      "objectPosition": "50% 50%",
+      "positionSupported": true,
+      "unsupportedClips": [],
+      "nonAxisTransforms": [],
+      "usable": {
+        "left": 21,
+        "top": 99,
+        "right": 1345,
+        "bottom": 695,
+        "width": 1324,
+        "height": 596
+      },
+      "contentBox": {
+        "left": 21,
+        "top": 99,
+        "right": 775.671875,
+        "bottom": 695,
+        "width": 754.671875,
+        "height": 596
+      },
+      "object": {
+        "left": -48.469795115894044,
+        "top": 99,
+        "right": 845.141670115894,
+        "bottom": 695,
+        "width": 893.6114652317881,
+        "height": 596
+      },
+      "painted": {
+        "left": 21,
+        "top": 99,
+        "right": 775.671875,
+        "bottom": 695,
+        "width": 754.671875,
+        "height": 596
+      },
+      "onScreen": {
+        "left": 21,
+        "top": 99,
+        "right": 775.671875,
+        "bottom": 695,
+        "width": 754.671875,
+        "height": 596
+      },
+      "visibleArea": 449784.4375,
+      "usableArea": 789104,
+      "areaFraction": 0.5699938632930514,
+      "visibleFraction": 1
+    },
+    {
+      "role": "student",
+      "width": 1366,
+      "height": 768,
+      "theme": "dark",
+      "slide": 16,
+      "kind": "chapter",
+      "words": 3,
+      "missing": false,
+      "viewport": {
+        "width": 1366,
+        "height": 768
+      },
+      "loaded": true,
+      "source": "/assets/gen/agent-studio.webp",
+      "natural": [
+        1200,
+        800
+      ],
+      "visible": true,
+      "opacity": 1,
+      "objectFit": "cover",
+      "fitSupported": true,
+      "objectPosition": "50% 50%",
+      "positionSupported": true,
+      "unsupportedClips": [],
+      "nonAxisTransforms": [],
+      "usable": {
+        "left": 21,
+        "top": 99,
+        "right": 1345,
+        "bottom": 695,
+        "width": 1324,
+        "height": 596
+      },
+      "contentBox": {
+        "left": 21,
+        "top": 99,
+        "right": 775.671875,
+        "bottom": 695,
+        "width": 754.671875,
+        "height": 596
+      },
+      "object": {
+        "left": -48.469795115894044,
+        "top": 99,
+        "right": 845.141670115894,
+        "bottom": 695,
+        "width": 893.6114652317881,
+        "height": 596
+      },
+      "painted": {
+        "left": 21,
+        "top": 99,
+        "right": 775.671875,
+        "bottom": 695,
+        "width": 754.671875,
+        "height": 596
+      },
+      "onScreen": {
+        "left": 21,
+        "top": 99,
+        "right": 775.671875,
+        "bottom": 695,
+        "width": 754.671875,
+        "height": 596
+      },
+      "visibleArea": 449784.4375,
+      "usableArea": 789104,
+      "areaFraction": 0.5699938632930514,
+      "visibleFraction": 1
+    },
+    {
+      "role": "student",
+      "width": 1366,
+      "height": 768,
+      "theme": "dark",
+      "slide": 22,
+      "kind": "chapter",
+      "words": 3,
+      "missing": false,
+      "viewport": {
+        "width": 1366,
+        "height": 768
+      },
+      "loaded": true,
+      "source": "/assets/gen/agent-studio.webp",
+      "natural": [
+        1200,
+        800
+      ],
+      "visible": true,
+      "opacity": 1,
+      "objectFit": "cover",
+      "fitSupported": true,
+      "objectPosition": "50% 50%",
+      "positionSupported": true,
+      "unsupportedClips": [],
+      "nonAxisTransforms": [],
+      "usable": {
+        "left": 21,
+        "top": 99,
+        "right": 1345,
+        "bottom": 695,
+        "width": 1324,
+        "height": 596
+      },
+      "contentBox": {
+        "left": 21,
+        "top": 99,
+        "right": 775.671875,
+        "bottom": 695,
+        "width": 754.671875,
+        "height": 596
+      },
+      "object": {
+        "left": -48.469795115894044,
+        "top": 99,
+        "right": 845.141670115894,
+        "bottom": 695,
+        "width": 893.6114652317881,
+        "height": 596
+      },
+      "painted": {
+        "left": 21,
+        "top": 99,
+        "right": 775.671875,
+        "bottom": 695,
+        "width": 754.671875,
+        "height": 596
+      },
+      "onScreen": {
+        "left": 21,
+        "top": 99,
+        "right": 775.671875,
+        "bottom": 695,
+        "width": 754.671875,
+        "height": 596
+      },
+      "visibleArea": 449784.4375,
+      "usableArea": 789104,
+      "areaFraction": 0.5699938632930514,
+      "visibleFraction": 1
+    },
+    {
+      "role": "presentation",
+      "width": 1920,
+      "height": 1080,
+      "theme": "light",
+      "slide": 1,
+      "kind": "hero",
+      "words": 5,
+      "missing": false,
+      "viewport": {
+        "width": 1920,
+        "height": 1080
+      },
+      "loaded": true,
+      "source": "/assets/gen/agent-studio.webp",
+      "natural": [
+        1200,
+        800
+      ],
+      "visible": true,
+      "opacity": 1,
+      "objectFit": "cover",
+      "fitSupported": true,
+      "objectPosition": "50% 50%",
+      "positionSupported": true,
+      "unsupportedClips": [],
+      "nonAxisTransforms": [],
+      "usable": {
+        "left": 29,
+        "top": 147.3910105757932,
+        "right": 1891,
+        "bottom": 996.7183644242068,
+        "width": 1862,
+        "height": 849.3273538484136
+      },
+      "contentBox": {
+        "left": 829.65625,
+        "top": 147.390625,
+        "right": 1891,
+        "bottom": 996.71875,
+        "width": 1061.34375,
+        "height": 849.328125
+      },
+      "object": {
+        "left": 723.3718264019792,
+        "top": 147.39062499999994,
+        "right": 1997.2844235980208,
+        "bottom": 996.71875,
+        "width": 1273.9125971960416,
+        "height": 849.328125
+      },
+      "painted": {
+        "left": 829.65625,
+        "top": 147.390625,
+        "right": 1891,
+        "bottom": 996.71875,
+        "width": 1061.34375,
+        "height": 849.328125
+      },
+      "onScreen": {
+        "left": 829.65625,
+        "top": 147.3910105757932,
+        "right": 1891,
+        "bottom": 996.7183644242068,
+        "width": 1061.34375,
+        "height": 849.3273538484136
+      },
+      "visibleArea": 901428.2787110523,
+      "usableArea": 1581447.5328657462,
+      "areaFraction": 0.5700020139634802,
+      "visibleFraction": 0.9999990920451547
+    }
+  ],
+  "coverLayouts": [
+    {
+      "role": "student",
+      "width": 1366,
+      "height": 768,
+      "theme": "light",
+      "slide": 1,
+      "kind": "hero",
+      "words": 5,
+      "phase": "reduced initial",
+      "failures": [],
+      "clipped": [],
+      "contrast": [],
+      "imageErrors": [],
+      "occluded": [],
+      "pseudoTextNodes": 0,
+      "textNodes": 28,
+      "title": "ChatGPT 앱의 Codex로 내 업무 에이전트 만들기",
+      "scrollable": false,
+      "practiceCards": 0,
+      "typography": {
+        "failures": [],
+        "tokensMeasured": 52,
+        "pseudoTokens": 0,
+        "flowRuns": 27,
+        "textNodes": 37,
+        "candidateTokens": 0
+      },
+      "firstScreen": {
+        "applies": true,
+        "practice": false,
+        "failures": [],
+        "scrollHeight": 596,
+        "clientHeight": 596,
+        "scrollTop": 0,
+        "view": {
+          "left": 21,
+          "top": 99,
+          "right": 1345,
+          "bottom": 695
+        }
+      }
+    },
+    {
+      "role": "student",
+      "width": 1366,
+      "height": 768,
+      "theme": "light",
+      "slide": 1,
+      "kind": "hero",
+      "words": 5,
+      "phase": "reduced replay",
+      "failures": [],
+      "clipped": [],
+      "contrast": [],
+      "imageErrors": [],
+      "occluded": [],
+      "pseudoTextNodes": 0,
+      "textNodes": 28,
+      "title": "ChatGPT 앱의 Codex로 내 업무 에이전트 만들기",
+      "scrollable": false,
+      "practiceCards": 0,
+      "typography": {
+        "failures": [],
+        "tokensMeasured": 52,
+        "pseudoTokens": 0,
+        "flowRuns": 27,
+        "textNodes": 37,
+        "candidateTokens": 0
+      },
+      "firstScreen": {
+        "applies": true,
+        "practice": false,
+        "failures": [],
+        "scrollHeight": 596,
+        "clientHeight": 596,
+        "scrollTop": 0,
+        "view": {
+          "left": 21,
+          "top": 99,
+          "right": 1345,
+          "bottom": 695
+        }
+      }
+    },
+    {
+      "role": "student",
+      "width": 1366,
+      "height": 768,
+      "theme": "light",
+      "slide": 2,
+      "kind": "chapter",
+      "words": 2,
+      "phase": "reduced initial",
+      "failures": [],
+      "clipped": [],
+      "contrast": [],
+      "imageErrors": [],
+      "occluded": [],
+      "pseudoTextNodes": 0,
+      "textNodes": 21,
+      "title": "1부. 에이전트란 무엇인가",
+      "scrollable": false,
+      "practiceCards": 0,
+      "typography": {
+        "failures": [],
+        "tokensMeasured": 34,
+        "pseudoTokens": 0,
+        "flowRuns": 23,
+        "textNodes": 28,
+        "candidateTokens": 0
+      },
+      "firstScreen": {
+        "applies": true,
+        "practice": false,
+        "failures": [],
+        "scrollHeight": 596,
+        "clientHeight": 596,
+        "scrollTop": 0,
+        "view": {
+          "left": 21,
+          "top": 99,
+          "right": 1345,
+          "bottom": 695
+        }
+      }
+    },
+    {
+      "role": "student",
+      "width": 1366,
+      "height": 768,
+      "theme": "light",
+      "slide": 2,
+      "kind": "chapter",
+      "words": 2,
+      "phase": "reduced replay",
+      "failures": [],
+      "clipped": [],
+      "contrast": [],
+      "imageErrors": [],
+      "occluded": [],
+      "pseudoTextNodes": 0,
+      "textNodes": 21,
+      "title": "1부. 에이전트란 무엇인가",
+      "scrollable": false,
+      "practiceCards": 0,
+      "typography": {
+        "failures": [],
+        "tokensMeasured": 34,
+        "pseudoTokens": 0,
+        "flowRuns": 23,
+        "textNodes": 28,
+        "candidateTokens": 0
+      },
+      "firstScreen": {
+        "applies": true,
+        "practice": false,
+        "failures": [],
+        "scrollHeight": 596,
+        "clientHeight": 596,
+        "scrollTop": 0,
+        "view": {
+          "left": 21,
+          "top": 99,
+          "right": 1345,
+          "bottom": 695
+        }
+      }
+    },
+    {
+      "role": "student",
+      "width": 1366,
+      "height": 768,
+      "theme": "light",
+      "slide": 16,
+      "kind": "chapter",
+      "words": 3,
+      "phase": "reduced initial",
+      "failures": [],
+      "clipped": [],
+      "contrast": [],
+      "imageErrors": [],
+      "occluded": [],
+      "pseudoTextNodes": 0,
+      "textNodes": 22,
+      "title": "2부. 일을 맡기는 기본기",
+      "scrollable": false,
+      "practiceCards": 0,
+      "typography": {
+        "failures": [],
+        "tokensMeasured": 36,
+        "pseudoTokens": 0,
+        "flowRuns": 23,
+        "textNodes": 30,
+        "candidateTokens": 0
+      },
+      "firstScreen": {
+        "applies": true,
+        "practice": false,
+        "failures": [],
+        "scrollHeight": 596,
+        "clientHeight": 596,
+        "scrollTop": 0,
+        "view": {
+          "left": 21,
+          "top": 99,
+          "right": 1345,
+          "bottom": 695
+        }
+      }
+    },
+    {
+      "role": "student",
+      "width": 1366,
+      "height": 768,
+      "theme": "light",
+      "slide": 16,
+      "kind": "chapter",
+      "words": 3,
+      "phase": "reduced replay",
+      "failures": [],
+      "clipped": [],
+      "contrast": [],
+      "imageErrors": [],
+      "occluded": [],
+      "pseudoTextNodes": 0,
+      "textNodes": 22,
+      "title": "2부. 일을 맡기는 기본기",
+      "scrollable": false,
+      "practiceCards": 0,
+      "typography": {
+        "failures": [],
+        "tokensMeasured": 36,
+        "pseudoTokens": 0,
+        "flowRuns": 23,
+        "textNodes": 30,
+        "candidateTokens": 0
+      },
+      "firstScreen": {
+        "applies": true,
+        "practice": false,
+        "failures": [],
+        "scrollHeight": 596,
+        "clientHeight": 596,
+        "scrollTop": 0,
+        "view": {
+          "left": 21,
+          "top": 99,
+          "right": 1345,
+          "bottom": 695
+        }
+      }
+    },
+    {
+      "role": "student",
+      "width": 1366,
+      "height": 768,
+      "theme": "light",
+      "slide": 22,
+      "kind": "chapter",
+      "words": 3,
+      "phase": "reduced initial",
+      "failures": [],
+      "clipped": [],
+      "contrast": [],
+      "imageErrors": [],
+      "occluded": [],
+      "pseudoTextNodes": 0,
+      "textNodes": 22,
+      "title": "3부. 직접 맡겨 보기",
+      "scrollable": false,
+      "practiceCards": 0,
+      "typography": {
+        "failures": [],
+        "tokensMeasured": 37,
+        "pseudoTokens": 0,
+        "flowRuns": 23,
+        "textNodes": 30,
+        "candidateTokens": 0
+      },
+      "firstScreen": {
+        "applies": true,
+        "practice": false,
+        "failures": [],
+        "scrollHeight": 596,
+        "clientHeight": 596,
+        "scrollTop": 0,
+        "view": {
+          "left": 21,
+          "top": 99,
+          "right": 1345,
+          "bottom": 695
+        }
+      }
+    },
+    {
+      "role": "student",
+      "width": 1366,
+      "height": 768,
+      "theme": "light",
+      "slide": 22,
+      "kind": "chapter",
+      "words": 3,
+      "phase": "reduced replay",
+      "failures": [],
+      "clipped": [],
+      "contrast": [],
+      "imageErrors": [],
+      "occluded": [],
+      "pseudoTextNodes": 0,
+      "textNodes": 22,
+      "title": "3부. 직접 맡겨 보기",
+      "scrollable": false,
+      "practiceCards": 0,
+      "typography": {
+        "failures": [],
+        "tokensMeasured": 37,
+        "pseudoTokens": 0,
+        "flowRuns": 23,
+        "textNodes": 30,
+        "candidateTokens": 0
+      },
+      "firstScreen": {
+        "applies": true,
+        "practice": false,
+        "failures": [],
+        "scrollHeight": 596,
+        "clientHeight": 596,
+        "scrollTop": 0,
+        "view": {
+          "left": 21,
+          "top": 99,
+          "right": 1345,
+          "bottom": 695
+        }
+      }
+    },
+    {
+      "role": "student",
+      "width": 1366,
+      "height": 768,
+      "theme": "dark",
+      "slide": 1,
+      "kind": "hero",
+      "words": 5,
+      "phase": "reduced initial",
+      "failures": [],
+      "clipped": [],
+      "contrast": [],
+      "imageErrors": [],
+      "occluded": [],
+      "pseudoTextNodes": 0,
+      "textNodes": 29,
+      "title": "ChatGPT 앱의 Codex로 내 업무 에이전트 만들기",
+      "scrollable": false,
+      "practiceCards": 0,
+      "typography": {
+        "failures": [],
+        "tokensMeasured": 54,
+        "pseudoTokens": 0,
+        "flowRuns": 29,
+        "textNodes": 38,
+        "candidateTokens": 0
+      },
+      "firstScreen": {
+        "applies": true,
+        "practice": false,
+        "failures": [],
+        "scrollHeight": 596,
+        "clientHeight": 596,
+        "scrollTop": 0,
+        "view": {
+          "left": 21,
+          "top": 99,
+          "right": 1345,
+          "bottom": 695
+        }
+      }
+    },
+    {
+      "role": "student",
+      "width": 1366,
+      "height": 768,
+      "theme": "dark",
+      "slide": 1,
+      "kind": "hero",
+      "words": 5,
+      "phase": "reduced replay",
+      "failures": [],
+      "clipped": [],
+      "contrast": [],
+      "imageErrors": [],
+      "occluded": [],
+      "pseudoTextNodes": 0,
+      "textNodes": 29,
+      "title": "ChatGPT 앱의 Codex로 내 업무 에이전트 만들기",
+      "scrollable": false,
+      "practiceCards": 0,
+      "typography": {
+        "failures": [],
+        "tokensMeasured": 54,
+        "pseudoTokens": 0,
+        "flowRuns": 29,
+        "textNodes": 38,
+        "candidateTokens": 0
+      },
+      "firstScreen": {
+        "applies": true,
+        "practice": false,
+        "failures": [],
+        "scrollHeight": 596,
+        "clientHeight": 596,
+        "scrollTop": 0,
+        "view": {
+          "left": 21,
+          "top": 99,
+          "right": 1345,
+          "bottom": 695
+        }
+      }
+    },
+    {
+      "role": "student",
+      "width": 1366,
+      "height": 768,
+      "theme": "dark",
+      "slide": 2,
+      "kind": "chapter",
+      "words": 2,
+      "phase": "reduced initial",
+      "failures": [],
+      "clipped": [],
+      "contrast": [],
+      "imageErrors": [],
+      "occluded": [],
+      "pseudoTextNodes": 0,
+      "textNodes": 21,
+      "title": "1부. 에이전트란 무엇인가",
+      "scrollable": false,
+      "practiceCards": 0,
+      "typography": {
+        "failures": [],
+        "tokensMeasured": 34,
+        "pseudoTokens": 0,
+        "flowRuns": 23,
+        "textNodes": 28,
+        "candidateTokens": 0
+      },
+      "firstScreen": {
+        "applies": true,
+        "practice": false,
+        "failures": [],
+        "scrollHeight": 596,
+        "clientHeight": 596,
+        "scrollTop": 0,
+        "view": {
+          "left": 21,
+          "top": 99,
+          "right": 1345,
+          "bottom": 695
+        }
+      }
+    },
+    {
+      "role": "student",
+      "width": 1366,
+      "height": 768,
+      "theme": "dark",
+      "slide": 2,
+      "kind": "chapter",
+      "words": 2,
+      "phase": "reduced replay",
+      "failures": [],
+      "clipped": [],
+      "contrast": [],
+      "imageErrors": [],
+      "occluded": [],
+      "pseudoTextNodes": 0,
+      "textNodes": 21,
+      "title": "1부. 에이전트란 무엇인가",
+      "scrollable": false,
+      "practiceCards": 0,
+      "typography": {
+        "failures": [],
+        "tokensMeasured": 34,
+        "pseudoTokens": 0,
+        "flowRuns": 23,
+        "textNodes": 28,
+        "candidateTokens": 0
+      },
+      "firstScreen": {
+        "applies": true,
+        "practice": false,
+        "failures": [],
+        "scrollHeight": 596,
+        "clientHeight": 596,
+        "scrollTop": 0,
+        "view": {
+          "left": 21,
+          "top": 99,
+          "right": 1345,
+          "bottom": 695
+        }
+      }
+    },
+    {
+      "role": "student",
+      "width": 1366,
+      "height": 768,
+      "theme": "dark",
+      "slide": 16,
+      "kind": "chapter",
+      "words": 3,
+      "phase": "reduced initial",
+      "failures": [],
+      "clipped": [],
+      "contrast": [],
+      "imageErrors": [],
+      "occluded": [],
+      "pseudoTextNodes": 0,
+      "textNodes": 22,
+      "title": "2부. 일을 맡기는 기본기",
+      "scrollable": false,
+      "practiceCards": 0,
+      "typography": {
+        "failures": [],
+        "tokensMeasured": 36,
+        "pseudoTokens": 0,
+        "flowRuns": 23,
+        "textNodes": 30,
+        "candidateTokens": 0
+      },
+      "firstScreen": {
+        "applies": true,
+        "practice": false,
+        "failures": [],
+        "scrollHeight": 596,
+        "clientHeight": 596,
+        "scrollTop": 0,
+        "view": {
+          "left": 21,
+          "top": 99,
+          "right": 1345,
+          "bottom": 695
+        }
+      }
+    },
+    {
+      "role": "student",
+      "width": 1366,
+      "height": 768,
+      "theme": "dark",
+      "slide": 16,
+      "kind": "chapter",
+      "words": 3,
+      "phase": "reduced replay",
+      "failures": [],
+      "clipped": [],
+      "contrast": [],
+      "imageErrors": [],
+      "occluded": [],
+      "pseudoTextNodes": 0,
+      "textNodes": 22,
+      "title": "2부. 일을 맡기는 기본기",
+      "scrollable": false,
+      "practiceCards": 0,
+      "typography": {
+        "failures": [],
+        "tokensMeasured": 36,
+        "pseudoTokens": 0,
+        "flowRuns": 23,
+        "textNodes": 30,
+        "candidateTokens": 0
+      },
+      "firstScreen": {
+        "applies": true,
+        "practice": false,
+        "failures": [],
+        "scrollHeight": 596,
+        "clientHeight": 596,
+        "scrollTop": 0,
+        "view": {
+          "left": 21,
+          "top": 99,
+          "right": 1345,
+          "bottom": 695
+        }
+      }
+    },
+    {
+      "role": "student",
+      "width": 1366,
+      "height": 768,
+      "theme": "dark",
+      "slide": 22,
+      "kind": "chapter",
+      "words": 3,
+      "phase": "reduced initial",
+      "failures": [],
+      "clipped": [],
+      "contrast": [],
+      "imageErrors": [],
+      "occluded": [],
+      "pseudoTextNodes": 0,
+      "textNodes": 22,
+      "title": "3부. 직접 맡겨 보기",
+      "scrollable": false,
+      "practiceCards": 0,
+      "typography": {
+        "failures": [],
+        "tokensMeasured": 37,
+        "pseudoTokens": 0,
+        "flowRuns": 23,
+        "textNodes": 30,
+        "candidateTokens": 0
+      },
+      "firstScreen": {
+        "applies": true,
+        "practice": false,
+        "failures": [],
+        "scrollHeight": 596,
+        "clientHeight": 596,
+        "scrollTop": 0,
+        "view": {
+          "left": 21,
+          "top": 99,
+          "right": 1345,
+          "bottom": 695
+        }
+      }
+    },
+    {
+      "role": "student",
+      "width": 1366,
+      "height": 768,
+      "theme": "dark",
+      "slide": 22,
+      "kind": "chapter",
+      "words": 3,
+      "phase": "reduced replay",
+      "failures": [],
+      "clipped": [],
+      "contrast": [],
+      "imageErrors": [],
+      "occluded": [],
+      "pseudoTextNodes": 0,
+      "textNodes": 22,
+      "title": "3부. 직접 맡겨 보기",
+      "scrollable": false,
+      "practiceCards": 0,
+      "typography": {
+        "failures": [],
+        "tokensMeasured": 37,
+        "pseudoTokens": 0,
+        "flowRuns": 23,
+        "textNodes": 30,
+        "candidateTokens": 0
+      },
+      "firstScreen": {
+        "applies": true,
+        "practice": false,
+        "failures": [],
+        "scrollHeight": 596,
+        "clientHeight": 596,
+        "scrollTop": 0,
+        "view": {
+          "left": 21,
+          "top": 99,
+          "right": 1345,
+          "bottom": 695
+        }
+      }
+    },
+    {
+      "role": "presentation",
+      "width": 1920,
+      "height": 1080,
+      "theme": "light",
+      "slide": 1,
+      "kind": "hero",
+      "words": 5,
+      "phase": "reduced initial",
+      "failures": [],
+      "clipped": [],
+      "contrast": [],
+      "imageErrors": [],
+      "occluded": [],
+      "pseudoTextNodes": 0,
+      "textNodes": 34,
+      "title": "ChatGPT 앱의 Codex로 내 업무 에이전트 만들기",
+      "scrollable": false,
+      "practiceCards": 0,
+      "typography": {
+        "failures": [],
+        "tokensMeasured": 93,
+        "pseudoTokens": 0,
+        "flowRuns": 33,
+        "textNodes": 43,
+        "candidateTokens": 0
+      },
+      "firstScreen": {
+        "applies": false,
+        "failures": []
+      }
+    }
+  ],
+  "coverReducedReplay": [
+    {
+      "role": "student",
+      "width": 1366,
+      "height": 768,
+      "theme": "light",
+      "slide": 1,
+      "kind": "hero",
+      "words": 5,
+      "before": {
+        "kind": "hero",
+        "missing": false,
+        "at": 1356.4000000059605,
+        "playing": "final",
+        "reduced": true,
+        "words": [
+          {
+            "index": 0,
+            "text": "내",
+            "opacity": 1,
+            "transform": "matrix(1, 0, 0, 1, 0, 0)",
+            "matrix": [
+              1,
+              0,
+              0,
+              0,
+              0,
+              1,
+              0,
+              0,
+              0,
+              0,
+              1,
+              0,
+              0,
+              0,
+              0,
+              1
+            ],
+            "identityError": 0,
+            "rendered": true,
+            "outside": false,
+            "rectangles": [
+              {
+                "left": 51,
+                "top": 264.296875,
+                "right": 98.90625,
+                "bottom": 333.296875
+              }
+            ]
+          },
+          {
+            "index": 1,
+            "text": "업무",
+            "opacity": 1,
+            "transform": "matrix(1, 0, 0, 1, 0, 0)",
+            "matrix": [
+              1,
+              0,
+              0,
+              0,
+              0,
+              1,
+              0,
+              0,
+              0,
+              0,
+              1,
+              0,
+              0,
+              0,
+              0,
+              1
+            ],
+            "identityError": 0,
+            "rendered": true,
+            "outside": false,
+            "rectangles": [
+              {
+                "left": 108.484375,
+                "top": 264.296875,
+                "right": 204.28125,
+                "bottom": 333.296875
+              }
+            ]
+          },
+          {
+            "index": 2,
+            "text": "에이전트",
+            "opacity": 1,
+            "transform": "matrix(1, 0, 0, 1, 0, 0)",
+            "matrix": [
+              1,
+              0,
+              0,
+              0,
+              0,
+              1,
+              0,
+              0,
+              0,
+              0,
+              1,
+              0,
+              0,
+              0,
+              0,
+              1
+            ],
+            "identityError": 0,
+            "rendered": true,
+            "outside": false,
+            "rectangles": [
+              {
+                "left": 51,
+                "top": 333.96875,
+                "right": 242.578125,
+                "bottom": 402.96875
+              },
+              {
+                "left": 51,
+                "top": 333.96875,
+                "right": 242.578125,
+                "bottom": 402.96875
+              }
+            ]
+          },
+          {
+            "index": 3,
+            "text": "를",
+            "opacity": 1,
+            "transform": "matrix(1, 0, 0, 1, 0, 0)",
+            "matrix": [
+              1,
+              0,
+              0,
+              0,
+              0,
+              1,
+              0,
+              0,
+              0,
+              0,
+              1,
+              0,
+              0,
+              0,
+              0,
+              1
+            ],
+            "identityError": 0,
+            "rendered": true,
+            "outside": false,
+            "rectangles": [
+              {
+                "left": 252.15625,
+                "top": 333.96875,
+                "right": 300.0625,
+                "bottom": 402.96875
+              }
+            ]
+          },
+          {
+            "index": 4,
+            "text": "만들어요.",
+            "opacity": 1,
+            "transform": "matrix(1, 0, 0, 1, 0, 0)",
+            "matrix": [
+              1,
+              0,
+              0,
+              0,
+              0,
+              1,
+              0,
+              0,
+              0,
+              0,
+              1,
+              0,
+              0,
+              0,
+              0,
+              1
+            ],
+            "identityError": 0,
+            "rendered": true,
+            "outside": false,
+            "rectangles": [
+              {
+                "left": 309.640625,
+                "top": 333.96875,
+                "right": 514.921875,
+                "bottom": 402.96875
+              }
+            ]
+          }
+        ],
+        "view": {
+          "left": 21,
+          "top": 99,
+          "right": 1345,
+          "bottom": 695
+        },
+        "scrollTop": 0
+      },
+      "after": {
+        "kind": "hero",
+        "missing": false,
+        "at": 2319.5,
+        "playing": "final",
+        "reduced": true,
+        "words": [
+          {
+            "index": 0,
+            "text": "내",
+            "opacity": 1,
+            "transform": "matrix(1, 0, 0, 1, 0, 0)",
+            "matrix": [
+              1,
+              0,
+              0,
+              0,
+              0,
+              1,
+              0,
+              0,
+              0,
+              0,
+              1,
+              0,
+              0,
+              0,
+              0,
+              1
+            ],
+            "identityError": 0,
+            "rendered": true,
+            "outside": false,
+            "rectangles": [
+              {
+                "left": 51,
+                "top": 264.296875,
+                "right": 98.90625,
+                "bottom": 333.296875
+              }
+            ]
+          },
+          {
+            "index": 1,
+            "text": "업무",
+            "opacity": 1,
+            "transform": "matrix(1, 0, 0, 1, 0, 0)",
+            "matrix": [
+              1,
+              0,
+              0,
+              0,
+              0,
+              1,
+              0,
+              0,
+              0,
+              0,
+              1,
+              0,
+              0,
+              0,
+              0,
+              1
+            ],
+            "identityError": 0,
+            "rendered": true,
+            "outside": false,
+            "rectangles": [
+              {
+                "left": 108.484375,
+                "top": 264.296875,
+                "right": 204.28125,
+                "bottom": 333.296875
+              }
+            ]
+          },
+          {
+            "index": 2,
+            "text": "에이전트",
+            "opacity": 1,
+            "transform": "matrix(1, 0, 0, 1, 0, 0)",
+            "matrix": [
+              1,
+              0,
+              0,
+              0,
+              0,
+              1,
+              0,
+              0,
+              0,
+              0,
+              1,
+              0,
+              0,
+              0,
+              0,
+              1
+            ],
+            "identityError": 0,
+            "rendered": true,
+            "outside": false,
+            "rectangles": [
+              {
+                "left": 51,
+                "top": 333.96875,
+                "right": 242.578125,
+                "bottom": 402.96875
+              },
+              {
+                "left": 51,
+                "top": 333.96875,
+                "right": 242.578125,
+                "bottom": 402.96875
+              }
+            ]
+          },
+          {
+            "index": 3,
+            "text": "를",
+            "opacity": 1,
+            "transform": "matrix(1, 0, 0, 1, 0, 0)",
+            "matrix": [
+              1,
+              0,
+              0,
+              0,
+              0,
+              1,
+              0,
+              0,
+              0,
+              0,
+              1,
+              0,
+              0,
+              0,
+              0,
+              1
+            ],
+            "identityError": 0,
+            "rendered": true,
+            "outside": false,
+            "rectangles": [
+              {
+                "left": 252.15625,
+                "top": 333.96875,
+                "right": 300.0625,
+                "bottom": 402.96875
+              }
+            ]
+          },
+          {
+            "index": 4,
+            "text": "만들어요.",
+            "opacity": 1,
+            "transform": "matrix(1, 0, 0, 1, 0, 0)",
+            "matrix": [
+              1,
+              0,
+              0,
+              0,
+              0,
+              1,
+              0,
+              0,
+              0,
+              0,
+              1,
+              0,
+              0,
+              0,
+              0,
+              1
+            ],
+            "identityError": 0,
+            "rendered": true,
+            "outside": false,
+            "rectangles": [
+              {
+                "left": 309.640625,
+                "top": 333.96875,
+                "right": 514.921875,
+                "bottom": 402.96875
+              }
+            ]
+          }
+        ],
+        "view": {
+          "left": 21,
+          "top": 99,
+          "right": 1345,
+          "bottom": 695
+        },
+        "scrollTop": 0
+      },
+      "unchanged": true
+    },
+    {
+      "role": "student",
+      "width": 1366,
+      "height": 768,
+      "theme": "light",
+      "slide": 2,
+      "kind": "chapter",
+      "words": 2,
+      "before": {
+        "kind": "chapter",
+        "missing": false,
+        "at": 2813.800000011921,
+        "playing": "final",
+        "reduced": true,
+        "words": [
+          {
+            "index": 0,
+            "text": "에이전트란",
+            "opacity": 1,
+            "transform": "matrix(1, 0, 0, 1, 0, 0)",
+            "matrix": [
+              1,
+              0,
+              0,
+              0,
+              0,
+              1,
+              0,
+              0,
+              0,
+              0,
+              1,
+              0,
+              0,
+              0,
+              0,
+              1
+            ],
+            "identityError": 0,
+            "rendered": true,
+            "outside": false,
+            "rectangles": [
+              {
+                "left": 807.671875,
+                "top": 467.578125,
+                "right": 1038.53125,
+                "bottom": 531.578125
+              }
+            ]
+          },
+          {
+            "index": 1,
+            "text": "무엇인가",
+            "opacity": 1,
+            "transform": "matrix(1, 0, 0, 1, 0, 0)",
+            "matrix": [
+              1,
+              0,
+              0,
+              0,
+              0,
+              1,
+              0,
+              0,
+              0,
+              0,
+              1,
+              0,
+              0,
+              0,
+              0,
+              1
+            ],
+            "identityError": 0,
+            "rendered": true,
+            "outside": false,
+            "rectangles": [
+              {
+                "left": 1048.640625,
+                "top": 467.578125,
+                "right": 1233.328125,
+                "bottom": 531.578125
+              }
+            ]
+          }
+        ],
+        "view": {
+          "left": 21,
+          "top": 99,
+          "right": 1345,
+          "bottom": 695
+        },
+        "scrollTop": 0
+      },
+      "after": {
+        "kind": "chapter",
+        "missing": false,
+        "at": 2868.5999999940395,
+        "playing": "final",
+        "reduced": true,
+        "words": [
+          {
+            "index": 0,
+            "text": "에이전트란",
+            "opacity": 1,
+            "transform": "matrix(1, 0, 0, 1, 0, 0)",
+            "matrix": [
+              1,
+              0,
+              0,
+              0,
+              0,
+              1,
+              0,
+              0,
+              0,
+              0,
+              1,
+              0,
+              0,
+              0,
+              0,
+              1
+            ],
+            "identityError": 0,
+            "rendered": true,
+            "outside": false,
+            "rectangles": [
+              {
+                "left": 807.671875,
+                "top": 467.578125,
+                "right": 1038.53125,
+                "bottom": 531.578125
+              }
+            ]
+          },
+          {
+            "index": 1,
+            "text": "무엇인가",
+            "opacity": 1,
+            "transform": "matrix(1, 0, 0, 1, 0, 0)",
+            "matrix": [
+              1,
+              0,
+              0,
+              0,
+              0,
+              1,
+              0,
+              0,
+              0,
+              0,
+              1,
+              0,
+              0,
+              0,
+              0,
+              1
+            ],
+            "identityError": 0,
+            "rendered": true,
+            "outside": false,
+            "rectangles": [
+              {
+                "left": 1048.640625,
+                "top": 467.578125,
+                "right": 1233.328125,
+                "bottom": 531.578125
+              }
+            ]
+          }
+        ],
+        "view": {
+          "left": 21,
+          "top": 99,
+          "right": 1345,
+          "bottom": 695
+        },
+        "scrollTop": 0
+      },
+      "unchanged": true
+    },
+    {
+      "role": "student",
+      "width": 1366,
+      "height": 768,
+      "theme": "light",
+      "slide": 16,
+      "kind": "chapter",
+      "words": 3,
+      "before": {
+        "kind": "chapter",
+        "missing": false,
+        "at": 3364.300000011921,
+        "playing": "final",
+        "reduced": true,
+        "words": [
+          {
+            "index": 0,
+            "text": "일을",
+            "opacity": 1,
+            "transform": "matrix(1, 0, 0, 1, 0, 0)",
+            "matrix": [
+              1,
+              0,
+              0,
+              0,
+              0,
+              1,
+              0,
+              0,
+              0,
+              0,
+              1,
+              0,
+              0,
+              0,
+              0,
+              1
+            ],
+            "identityError": 0,
+            "rendered": true,
+            "outside": false,
+            "rectangles": [
+              {
+                "left": 807.671875,
+                "top": 467.578125,
+                "right": 900.015625,
+                "bottom": 531.578125
+              }
+            ]
+          },
+          {
+            "index": 1,
+            "text": "맡기는",
+            "opacity": 1,
+            "transform": "matrix(1, 0, 0, 1, 0, 0)",
+            "matrix": [
+              1,
+              0,
+              0,
+              0,
+              0,
+              1,
+              0,
+              0,
+              0,
+              0,
+              1,
+              0,
+              0,
+              0,
+              0,
+              1
+            ],
+            "identityError": 0,
+            "rendered": true,
+            "outside": false,
+            "rectangles": [
+              {
+                "left": 910.125,
+                "top": 467.578125,
+                "right": 1048.640625,
+                "bottom": 531.578125
+              }
+            ]
+          },
+          {
+            "index": 2,
+            "text": "기본기",
+            "opacity": 1,
+            "transform": "matrix(1, 0, 0, 1, 0, 0)",
+            "matrix": [
+              1,
+              0,
+              0,
+              0,
+              0,
+              1,
+              0,
+              0,
+              0,
+              0,
+              1,
+              0,
+              0,
+              0,
+              0,
+              1
+            ],
+            "identityError": 0,
+            "rendered": true,
+            "outside": false,
+            "rectangles": [
+              {
+                "left": 1058.75,
+                "top": 467.578125,
+                "right": 1197.265625,
+                "bottom": 531.578125
+              }
+            ]
+          }
+        ],
+        "view": {
+          "left": 21,
+          "top": 99,
+          "right": 1345,
+          "bottom": 695
+        },
+        "scrollTop": 0
+      },
+      "after": {
+        "kind": "chapter",
+        "missing": false,
+        "at": 3417.800000011921,
+        "playing": "final",
+        "reduced": true,
+        "words": [
+          {
+            "index": 0,
+            "text": "일을",
+            "opacity": 1,
+            "transform": "matrix(1, 0, 0, 1, 0, 0)",
+            "matrix": [
+              1,
+              0,
+              0,
+              0,
+              0,
+              1,
+              0,
+              0,
+              0,
+              0,
+              1,
+              0,
+              0,
+              0,
+              0,
+              1
+            ],
+            "identityError": 0,
+            "rendered": true,
+            "outside": false,
+            "rectangles": [
+              {
+                "left": 807.671875,
+                "top": 467.578125,
+                "right": 900.015625,
+                "bottom": 531.578125
+              }
+            ]
+          },
+          {
+            "index": 1,
+            "text": "맡기는",
+            "opacity": 1,
+            "transform": "matrix(1, 0, 0, 1, 0, 0)",
+            "matrix": [
+              1,
+              0,
+              0,
+              0,
+              0,
+              1,
+              0,
+              0,
+              0,
+              0,
+              1,
+              0,
+              0,
+              0,
+              0,
+              1
+            ],
+            "identityError": 0,
+            "rendered": true,
+            "outside": false,
+            "rectangles": [
+              {
+                "left": 910.125,
+                "top": 467.578125,
+                "right": 1048.640625,
+                "bottom": 531.578125
+              }
+            ]
+          },
+          {
+            "index": 2,
+            "text": "기본기",
+            "opacity": 1,
+            "transform": "matrix(1, 0, 0, 1, 0, 0)",
+            "matrix": [
+              1,
+              0,
+              0,
+              0,
+              0,
+              1,
+              0,
+              0,
+              0,
+              0,
+              1,
+              0,
+              0,
+              0,
+              0,
+              1
+            ],
+            "identityError": 0,
+            "rendered": true,
+            "outside": false,
+            "rectangles": [
+              {
+                "left": 1058.75,
+                "top": 467.578125,
+                "right": 1197.265625,
+                "bottom": 531.578125
+              }
+            ]
+          }
+        ],
+        "view": {
+          "left": 21,
+          "top": 99,
+          "right": 1345,
+          "bottom": 695
+        },
+        "scrollTop": 0
+      },
+      "unchanged": true
+    },
+    {
+      "role": "student",
+      "width": 1366,
+      "height": 768,
+      "theme": "light",
+      "slide": 22,
+      "kind": "chapter",
+      "words": 3,
+      "before": {
+        "kind": "chapter",
+        "missing": false,
+        "at": 3913.199999988079,
+        "playing": "final",
+        "reduced": true,
+        "words": [
+          {
+            "index": 0,
+            "text": "직접",
+            "opacity": 1,
+            "transform": "matrix(1, 0, 0, 1, 0, 0)",
+            "matrix": [
+              1,
+              0,
+              0,
+              0,
+              0,
+              1,
+              0,
+              0,
+              0,
+              0,
+              1,
+              0,
+              0,
+              0,
+              0,
+              1
+            ],
+            "identityError": 0,
+            "rendered": true,
+            "outside": false,
+            "rectangles": [
+              {
+                "left": 807.671875,
+                "top": 467.578125,
+                "right": 900.015625,
+                "bottom": 531.578125
+              }
+            ]
+          },
+          {
+            "index": 1,
+            "text": "맡겨",
+            "opacity": 1,
+            "transform": "matrix(1, 0, 0, 1, 0, 0)",
+            "matrix": [
+              1,
+              0,
+              0,
+              0,
+              0,
+              1,
+              0,
+              0,
+              0,
+              0,
+              1,
+              0,
+              0,
+              0,
+              0,
+              1
+            ],
+            "identityError": 0,
+            "rendered": true,
+            "outside": false,
+            "rectangles": [
+              {
+                "left": 910.125,
+                "top": 467.578125,
+                "right": 1002.46875,
+                "bottom": 531.578125
+              }
+            ]
+          },
+          {
+            "index": 2,
+            "text": "보기",
+            "opacity": 1,
+            "transform": "matrix(1, 0, 0, 1, 0, 0)",
+            "matrix": [
+              1,
+              0,
+              0,
+              0,
+              0,
+              1,
+              0,
+              0,
+              0,
+              0,
+              1,
+              0,
+              0,
+              0,
+              0,
+              1
+            ],
+            "identityError": 0,
+            "rendered": true,
+            "outside": false,
+            "rectangles": [
+              {
+                "left": 1012.578125,
+                "top": 467.578125,
+                "right": 1104.921875,
+                "bottom": 531.578125
+              }
+            ]
+          }
+        ],
+        "view": {
+          "left": 21,
+          "top": 99,
+          "right": 1345,
+          "bottom": 695
+        },
+        "scrollTop": 0
+      },
+      "after": {
+        "kind": "chapter",
+        "missing": false,
+        "at": 3970.5,
+        "playing": "final",
+        "reduced": true,
+        "words": [
+          {
+            "index": 0,
+            "text": "직접",
+            "opacity": 1,
+            "transform": "matrix(1, 0, 0, 1, 0, 0)",
+            "matrix": [
+              1,
+              0,
+              0,
+              0,
+              0,
+              1,
+              0,
+              0,
+              0,
+              0,
+              1,
+              0,
+              0,
+              0,
+              0,
+              1
+            ],
+            "identityError": 0,
+            "rendered": true,
+            "outside": false,
+            "rectangles": [
+              {
+                "left": 807.671875,
+                "top": 467.578125,
+                "right": 900.015625,
+                "bottom": 531.578125
+              }
+            ]
+          },
+          {
+            "index": 1,
+            "text": "맡겨",
+            "opacity": 1,
+            "transform": "matrix(1, 0, 0, 1, 0, 0)",
+            "matrix": [
+              1,
+              0,
+              0,
+              0,
+              0,
+              1,
+              0,
+              0,
+              0,
+              0,
+              1,
+              0,
+              0,
+              0,
+              0,
+              1
+            ],
+            "identityError": 0,
+            "rendered": true,
+            "outside": false,
+            "rectangles": [
+              {
+                "left": 910.125,
+                "top": 467.578125,
+                "right": 1002.46875,
+                "bottom": 531.578125
+              }
+            ]
+          },
+          {
+            "index": 2,
+            "text": "보기",
+            "opacity": 1,
+            "transform": "matrix(1, 0, 0, 1, 0, 0)",
+            "matrix": [
+              1,
+              0,
+              0,
+              0,
+              0,
+              1,
+              0,
+              0,
+              0,
+              0,
+              1,
+              0,
+              0,
+              0,
+              0,
+              1
+            ],
+            "identityError": 0,
+            "rendered": true,
+            "outside": false,
+            "rectangles": [
+              {
+                "left": 1012.578125,
+                "top": 467.578125,
+                "right": 1104.921875,
+                "bottom": 531.578125
+              }
+            ]
+          }
+        ],
+        "view": {
+          "left": 21,
+          "top": 99,
+          "right": 1345,
+          "bottom": 695
+        },
+        "scrollTop": 0
+      },
+      "unchanged": true
+    },
+    {
+      "role": "student",
+      "width": 1366,
+      "height": 768,
+      "theme": "dark",
+      "slide": 1,
+      "kind": "hero",
+      "words": 5,
+      "before": {
+        "kind": "hero",
+        "missing": false,
+        "at": 4495.9000000059605,
+        "playing": "final",
+        "reduced": true,
+        "words": [
+          {
+            "index": 0,
+            "text": "내",
+            "opacity": 1,
+            "transform": "matrix(1, 0, 0, 1, 0, 0)",
+            "matrix": [
+              1,
+              0,
+              0,
+              0,
+              0,
+              1,
+              0,
+              0,
+              0,
+              0,
+              1,
+              0,
+              0,
+              0,
+              0,
+              1
+            ],
+            "identityError": 0,
+            "rendered": true,
+            "outside": false,
+            "rectangles": [
+              {
+                "left": 51,
+                "top": 264.296875,
+                "right": 98.90625,
+                "bottom": 333.296875
+              }
+            ]
+          },
+          {
+            "index": 1,
+            "text": "업무",
+            "opacity": 1,
+            "transform": "matrix(1, 0, 0, 1, 0, 0)",
+            "matrix": [
+              1,
+              0,
+              0,
+              0,
+              0,
+              1,
+              0,
+              0,
+              0,
+              0,
+              1,
+              0,
+              0,
+              0,
+              0,
+              1
+            ],
+            "identityError": 0,
+            "rendered": true,
+            "outside": false,
+            "rectangles": [
+              {
+                "left": 108.484375,
+                "top": 264.296875,
+                "right": 204.28125,
+                "bottom": 333.296875
+              }
+            ]
+          },
+          {
+            "index": 2,
+            "text": "에이전트",
+            "opacity": 1,
+            "transform": "matrix(1, 0, 0, 1, 0, 0)",
+            "matrix": [
+              1,
+              0,
+              0,
+              0,
+              0,
+              1,
+              0,
+              0,
+              0,
+              0,
+              1,
+              0,
+              0,
+              0,
+              0,
+              1
+            ],
+            "identityError": 0,
+            "rendered": true,
+            "outside": false,
+            "rectangles": [
+              {
+                "left": 51,
+                "top": 333.96875,
+                "right": 242.578125,
+                "bottom": 402.96875
+              },
+              {
+                "left": 51,
+                "top": 333.96875,
+                "right": 242.578125,
+                "bottom": 402.96875
+              }
+            ]
+          },
+          {
+            "index": 3,
+            "text": "를",
+            "opacity": 1,
+            "transform": "matrix(1, 0, 0, 1, 0, 0)",
+            "matrix": [
+              1,
+              0,
+              0,
+              0,
+              0,
+              1,
+              0,
+              0,
+              0,
+              0,
+              1,
+              0,
+              0,
+              0,
+              0,
+              1
+            ],
+            "identityError": 0,
+            "rendered": true,
+            "outside": false,
+            "rectangles": [
+              {
+                "left": 252.15625,
+                "top": 333.96875,
+                "right": 300.0625,
+                "bottom": 402.96875
+              }
+            ]
+          },
+          {
+            "index": 4,
+            "text": "만들어요.",
+            "opacity": 1,
+            "transform": "matrix(1, 0, 0, 1, 0, 0)",
+            "matrix": [
+              1,
+              0,
+              0,
+              0,
+              0,
+              1,
+              0,
+              0,
+              0,
+              0,
+              1,
+              0,
+              0,
+              0,
+              0,
+              1
+            ],
+            "identityError": 0,
+            "rendered": true,
+            "outside": false,
+            "rectangles": [
+              {
+                "left": 309.640625,
+                "top": 333.96875,
+                "right": 514.921875,
+                "bottom": 402.96875
+              }
+            ]
+          }
+        ],
+        "view": {
+          "left": 21,
+          "top": 99,
+          "right": 1345,
+          "bottom": 695
+        },
+        "scrollTop": 0
+      },
+      "after": {
+        "kind": "hero",
+        "missing": false,
+        "at": 4550.699999988079,
+        "playing": "final",
+        "reduced": true,
+        "words": [
+          {
+            "index": 0,
+            "text": "내",
+            "opacity": 1,
+            "transform": "matrix(1, 0, 0, 1, 0, 0)",
+            "matrix": [
+              1,
+              0,
+              0,
+              0,
+              0,
+              1,
+              0,
+              0,
+              0,
+              0,
+              1,
+              0,
+              0,
+              0,
+              0,
+              1
+            ],
+            "identityError": 0,
+            "rendered": true,
+            "outside": false,
+            "rectangles": [
+              {
+                "left": 51,
+                "top": 264.296875,
+                "right": 98.90625,
+                "bottom": 333.296875
+              }
+            ]
+          },
+          {
+            "index": 1,
+            "text": "업무",
+            "opacity": 1,
+            "transform": "matrix(1, 0, 0, 1, 0, 0)",
+            "matrix": [
+              1,
+              0,
+              0,
+              0,
+              0,
+              1,
+              0,
+              0,
+              0,
+              0,
+              1,
+              0,
+              0,
+              0,
+              0,
+              1
+            ],
+            "identityError": 0,
+            "rendered": true,
+            "outside": false,
+            "rectangles": [
+              {
+                "left": 108.484375,
+                "top": 264.296875,
+                "right": 204.28125,
+                "bottom": 333.296875
+              }
+            ]
+          },
+          {
+            "index": 2,
+            "text": "에이전트",
+            "opacity": 1,
+            "transform": "matrix(1, 0, 0, 1, 0, 0)",
+            "matrix": [
+              1,
+              0,
+              0,
+              0,
+              0,
+              1,
+              0,
+              0,
+              0,
+              0,
+              1,
+              0,
+              0,
+              0,
+              0,
+              1
+            ],
+            "identityError": 0,
+            "rendered": true,
+            "outside": false,
+            "rectangles": [
+              {
+                "left": 51,
+                "top": 333.96875,
+                "right": 242.578125,
+                "bottom": 402.96875
+              },
+              {
+                "left": 51,
+                "top": 333.96875,
+                "right": 242.578125,
+                "bottom": 402.96875
+              }
+            ]
+          },
+          {
+            "index": 3,
+            "text": "를",
+            "opacity": 1,
+            "transform": "matrix(1, 0, 0, 1, 0, 0)",
+            "matrix": [
+              1,
+              0,
+              0,
+              0,
+              0,
+              1,
+              0,
+              0,
+              0,
+              0,
+              1,
+              0,
+              0,
+              0,
+              0,
+              1
+            ],
+            "identityError": 0,
+            "rendered": true,
+            "outside": false,
+            "rectangles": [
+              {
+                "left": 252.15625,
+                "top": 333.96875,
+                "right": 300.0625,
+                "bottom": 402.96875
+              }
+            ]
+          },
+          {
+            "index": 4,
+            "text": "만들어요.",
+            "opacity": 1,
+            "transform": "matrix(1, 0, 0, 1, 0, 0)",
+            "matrix": [
+              1,
+              0,
+              0,
+              0,
+              0,
+              1,
+              0,
+              0,
+              0,
+              0,
+              1,
+              0,
+              0,
+              0,
+              0,
+              1
+            ],
+            "identityError": 0,
+            "rendered": true,
+            "outside": false,
+            "rectangles": [
+              {
+                "left": 309.640625,
+                "top": 333.96875,
+                "right": 514.921875,
+                "bottom": 402.96875
+              }
+            ]
+          }
+        ],
+        "view": {
+          "left": 21,
+          "top": 99,
+          "right": 1345,
+          "bottom": 695
+        },
+        "scrollTop": 0
+      },
+      "unchanged": true
+    },
+    {
+      "role": "student",
+      "width": 1366,
+      "height": 768,
+      "theme": "dark",
+      "slide": 2,
+      "kind": "chapter",
+      "words": 2,
+      "before": {
+        "kind": "chapter",
+        "missing": false,
+        "at": 5047.9000000059605,
+        "playing": "final",
+        "reduced": true,
+        "words": [
+          {
+            "index": 0,
+            "text": "에이전트란",
+            "opacity": 1,
+            "transform": "matrix(1, 0, 0, 1, 0, 0)",
+            "matrix": [
+              1,
+              0,
+              0,
+              0,
+              0,
+              1,
+              0,
+              0,
+              0,
+              0,
+              1,
+              0,
+              0,
+              0,
+              0,
+              1
+            ],
+            "identityError": 0,
+            "rendered": true,
+            "outside": false,
+            "rectangles": [
+              {
+                "left": 807.671875,
+                "top": 467.578125,
+                "right": 1038.53125,
+                "bottom": 531.578125
+              }
+            ]
+          },
+          {
+            "index": 1,
+            "text": "무엇인가",
+            "opacity": 1,
+            "transform": "matrix(1, 0, 0, 1, 0, 0)",
+            "matrix": [
+              1,
+              0,
+              0,
+              0,
+              0,
+              1,
+              0,
+              0,
+              0,
+              0,
+              1,
+              0,
+              0,
+              0,
+              0,
+              1
+            ],
+            "identityError": 0,
+            "rendered": true,
+            "outside": false,
+            "rectangles": [
+              {
+                "left": 1048.640625,
+                "top": 467.578125,
+                "right": 1233.328125,
+                "bottom": 531.578125
+              }
+            ]
+          }
+        ],
+        "view": {
+          "left": 21,
+          "top": 99,
+          "right": 1345,
+          "bottom": 695
+        },
+        "scrollTop": 0
+      },
+      "after": {
+        "kind": "chapter",
+        "missing": false,
+        "at": 6072.699999988079,
+        "playing": "final",
+        "reduced": true,
+        "words": [
+          {
+            "index": 0,
+            "text": "에이전트란",
+            "opacity": 1,
+            "transform": "matrix(1, 0, 0, 1, 0, 0)",
+            "matrix": [
+              1,
+              0,
+              0,
+              0,
+              0,
+              1,
+              0,
+              0,
+              0,
+              0,
+              1,
+              0,
+              0,
+              0,
+              0,
+              1
+            ],
+            "identityError": 0,
+            "rendered": true,
+            "outside": false,
+            "rectangles": [
+              {
+                "left": 807.671875,
+                "top": 467.578125,
+                "right": 1038.53125,
+                "bottom": 531.578125
+              }
+            ]
+          },
+          {
+            "index": 1,
+            "text": "무엇인가",
+            "opacity": 1,
+            "transform": "matrix(1, 0, 0, 1, 0, 0)",
+            "matrix": [
+              1,
+              0,
+              0,
+              0,
+              0,
+              1,
+              0,
+              0,
+              0,
+              0,
+              1,
+              0,
+              0,
+              0,
+              0,
+              1
+            ],
+            "identityError": 0,
+            "rendered": true,
+            "outside": false,
+            "rectangles": [
+              {
+                "left": 1048.640625,
+                "top": 467.578125,
+                "right": 1233.328125,
+                "bottom": 531.578125
+              }
+            ]
+          }
+        ],
+        "view": {
+          "left": 21,
+          "top": 99,
+          "right": 1345,
+          "bottom": 695
+        },
+        "scrollTop": 0
+      },
+      "unchanged": true
+    },
+    {
+      "role": "student",
+      "width": 1366,
+      "height": 768,
+      "theme": "dark",
+      "slide": 16,
+      "kind": "chapter",
+      "words": 3,
+      "before": {
+        "kind": "chapter",
+        "missing": false,
+        "at": 6574.5,
+        "playing": "final",
+        "reduced": true,
+        "words": [
+          {
+            "index": 0,
+            "text": "일을",
+            "opacity": 1,
+            "transform": "matrix(1, 0, 0, 1, 0, 0)",
+            "matrix": [
+              1,
+              0,
+              0,
+              0,
+              0,
+              1,
+              0,
+              0,
+              0,
+              0,
+              1,
+              0,
+              0,
+              0,
+              0,
+              1
+            ],
+            "identityError": 0,
+            "rendered": true,
+            "outside": false,
+            "rectangles": [
+              {
+                "left": 807.671875,
+                "top": 467.578125,
+                "right": 900.015625,
+                "bottom": 531.578125
+              }
+            ]
+          },
+          {
+            "index": 1,
+            "text": "맡기는",
+            "opacity": 1,
+            "transform": "matrix(1, 0, 0, 1, 0, 0)",
+            "matrix": [
+              1,
+              0,
+              0,
+              0,
+              0,
+              1,
+              0,
+              0,
+              0,
+              0,
+              1,
+              0,
+              0,
+              0,
+              0,
+              1
+            ],
+            "identityError": 0,
+            "rendered": true,
+            "outside": false,
+            "rectangles": [
+              {
+                "left": 910.125,
+                "top": 467.578125,
+                "right": 1048.640625,
+                "bottom": 531.578125
+              }
+            ]
+          },
+          {
+            "index": 2,
+            "text": "기본기",
+            "opacity": 1,
+            "transform": "matrix(1, 0, 0, 1, 0, 0)",
+            "matrix": [
+              1,
+              0,
+              0,
+              0,
+              0,
+              1,
+              0,
+              0,
+              0,
+              0,
+              1,
+              0,
+              0,
+              0,
+              0,
+              1
+            ],
+            "identityError": 0,
+            "rendered": true,
+            "outside": false,
+            "rectangles": [
+              {
+                "left": 1058.75,
+                "top": 467.578125,
+                "right": 1197.265625,
+                "bottom": 531.578125
+              }
+            ]
+          }
+        ],
+        "view": {
+          "left": 21,
+          "top": 99,
+          "right": 1345,
+          "bottom": 695
+        },
+        "scrollTop": 0
+      },
+      "after": {
+        "kind": "chapter",
+        "missing": false,
+        "at": 6619.0999999940395,
+        "playing": "final",
+        "reduced": true,
+        "words": [
+          {
+            "index": 0,
+            "text": "일을",
+            "opacity": 1,
+            "transform": "matrix(1, 0, 0, 1, 0, 0)",
+            "matrix": [
+              1,
+              0,
+              0,
+              0,
+              0,
+              1,
+              0,
+              0,
+              0,
+              0,
+              1,
+              0,
+              0,
+              0,
+              0,
+              1
+            ],
+            "identityError": 0,
+            "rendered": true,
+            "outside": false,
+            "rectangles": [
+              {
+                "left": 807.671875,
+                "top": 467.578125,
+                "right": 900.015625,
+                "bottom": 531.578125
+              }
+            ]
+          },
+          {
+            "index": 1,
+            "text": "맡기는",
+            "opacity": 1,
+            "transform": "matrix(1, 0, 0, 1, 0, 0)",
+            "matrix": [
+              1,
+              0,
+              0,
+              0,
+              0,
+              1,
+              0,
+              0,
+              0,
+              0,
+              1,
+              0,
+              0,
+              0,
+              0,
+              1
+            ],
+            "identityError": 0,
+            "rendered": true,
+            "outside": false,
+            "rectangles": [
+              {
+                "left": 910.125,
+                "top": 467.578125,
+                "right": 1048.640625,
+                "bottom": 531.578125
+              }
+            ]
+          },
+          {
+            "index": 2,
+            "text": "기본기",
+            "opacity": 1,
+            "transform": "matrix(1, 0, 0, 1, 0, 0)",
+            "matrix": [
+              1,
+              0,
+              0,
+              0,
+              0,
+              1,
+              0,
+              0,
+              0,
+              0,
+              1,
+              0,
+              0,
+              0,
+              0,
+              1
+            ],
+            "identityError": 0,
+            "rendered": true,
+            "outside": false,
+            "rectangles": [
+              {
+                "left": 1058.75,
+                "top": 467.578125,
+                "right": 1197.265625,
+                "bottom": 531.578125
+              }
+            ]
+          }
+        ],
+        "view": {
+          "left": 21,
+          "top": 99,
+          "right": 1345,
+          "bottom": 695
+        },
+        "scrollTop": 0
+      },
+      "unchanged": true
+    },
+    {
+      "role": "student",
+      "width": 1366,
+      "height": 768,
+      "theme": "dark",
+      "slide": 22,
+      "kind": "chapter",
+      "words": 3,
+      "before": {
+        "kind": "chapter",
+        "missing": false,
+        "at": 7109.699999988079,
+        "playing": "final",
+        "reduced": true,
+        "words": [
+          {
+            "index": 0,
+            "text": "직접",
+            "opacity": 1,
+            "transform": "matrix(1, 0, 0, 1, 0, 0)",
+            "matrix": [
+              1,
+              0,
+              0,
+              0,
+              0,
+              1,
+              0,
+              0,
+              0,
+              0,
+              1,
+              0,
+              0,
+              0,
+              0,
+              1
+            ],
+            "identityError": 0,
+            "rendered": true,
+            "outside": false,
+            "rectangles": [
+              {
+                "left": 807.671875,
+                "top": 467.578125,
+                "right": 900.015625,
+                "bottom": 531.578125
+              }
+            ]
+          },
+          {
+            "index": 1,
+            "text": "맡겨",
+            "opacity": 1,
+            "transform": "matrix(1, 0, 0, 1, 0, 0)",
+            "matrix": [
+              1,
+              0,
+              0,
+              0,
+              0,
+              1,
+              0,
+              0,
+              0,
+              0,
+              1,
+              0,
+              0,
+              0,
+              0,
+              1
+            ],
+            "identityError": 0,
+            "rendered": true,
+            "outside": false,
+            "rectangles": [
+              {
+                "left": 910.125,
+                "top": 467.578125,
+                "right": 1002.46875,
+                "bottom": 531.578125
+              }
+            ]
+          },
+          {
+            "index": 2,
+            "text": "보기",
+            "opacity": 1,
+            "transform": "matrix(1, 0, 0, 1, 0, 0)",
+            "matrix": [
+              1,
+              0,
+              0,
+              0,
+              0,
+              1,
+              0,
+              0,
+              0,
+              0,
+              1,
+              0,
+              0,
+              0,
+              0,
+              1
+            ],
+            "identityError": 0,
+            "rendered": true,
+            "outside": false,
+            "rectangles": [
+              {
+                "left": 1012.578125,
+                "top": 467.578125,
+                "right": 1104.921875,
+                "bottom": 531.578125
+              }
+            ]
+          }
+        ],
+        "view": {
+          "left": 21,
+          "top": 99,
+          "right": 1345,
+          "bottom": 695
+        },
+        "scrollTop": 0
+      },
+      "after": {
+        "kind": "chapter",
+        "missing": false,
+        "at": 7151.4000000059605,
+        "playing": "final",
+        "reduced": true,
+        "words": [
+          {
+            "index": 0,
+            "text": "직접",
+            "opacity": 1,
+            "transform": "matrix(1, 0, 0, 1, 0, 0)",
+            "matrix": [
+              1,
+              0,
+              0,
+              0,
+              0,
+              1,
+              0,
+              0,
+              0,
+              0,
+              1,
+              0,
+              0,
+              0,
+              0,
+              1
+            ],
+            "identityError": 0,
+            "rendered": true,
+            "outside": false,
+            "rectangles": [
+              {
+                "left": 807.671875,
+                "top": 467.578125,
+                "right": 900.015625,
+                "bottom": 531.578125
+              }
+            ]
+          },
+          {
+            "index": 1,
+            "text": "맡겨",
+            "opacity": 1,
+            "transform": "matrix(1, 0, 0, 1, 0, 0)",
+            "matrix": [
+              1,
+              0,
+              0,
+              0,
+              0,
+              1,
+              0,
+              0,
+              0,
+              0,
+              1,
+              0,
+              0,
+              0,
+              0,
+              1
+            ],
+            "identityError": 0,
+            "rendered": true,
+            "outside": false,
+            "rectangles": [
+              {
+                "left": 910.125,
+                "top": 467.578125,
+                "right": 1002.46875,
+                "bottom": 531.578125
+              }
+            ]
+          },
+          {
+            "index": 2,
+            "text": "보기",
+            "opacity": 1,
+            "transform": "matrix(1, 0, 0, 1, 0, 0)",
+            "matrix": [
+              1,
+              0,
+              0,
+              0,
+              0,
+              1,
+              0,
+              0,
+              0,
+              0,
+              1,
+              0,
+              0,
+              0,
+              0,
+              1
+            ],
+            "identityError": 0,
+            "rendered": true,
+            "outside": false,
+            "rectangles": [
+              {
+                "left": 1012.578125,
+                "top": 467.578125,
+                "right": 1104.921875,
+                "bottom": 531.578125
+              }
+            ]
+          }
+        ],
+        "view": {
+          "left": 21,
+          "top": 99,
+          "right": 1345,
+          "bottom": 695
+        },
+        "scrollTop": 0
+      },
+      "unchanged": true
+    }
+  ],
+  "coverNormalReplay": [],
+  "completed": "2026-10-31T18:31:16.692Z"
+}

@@ -1,0 +1,786 @@
+[
+  {
+    "id": "6OiE0jIY93c",
+    "requestedPercent": 0,
+    "observedSeconds": 0,
+    "observed": "pause-confirmed 0 seconds",
+    "file": "6OiE0jIY93c-0000.png",
+    "method": "cua native Chrome; seek, decode playback, pause and read actual time; zero reset for opening",
+    "sha256": "3bab23d36ff743b4057e65fa98f01afb3e26b247644bdaf93497e58d871b9915"
+  },
+  {
+    "id": "6OiE0jIY93c",
+    "requestedPercent": 10,
+    "observedSeconds": 15,
+    "observed": "pause-confirmed 15 seconds",
+    "file": "6OiE0jIY93c-0013.png",
+    "method": "cua native Chrome; seek, decode playback, pause and read actual time; zero reset for opening",
+    "sha256": "d570b57443534ae9139b208b63ce54065df129d27161114a617ba75b911d56ed"
+  },
+  {
+    "id": "6OiE0jIY93c",
+    "requestedPercent": 20,
+    "observedSeconds": 29,
+    "observed": "pause-confirmed 29 seconds",
+    "file": "6OiE0jIY93c-0027.png",
+    "method": "cua native Chrome; seek, decode playback, pause and read actual time; zero reset for opening",
+    "sha256": "e2399609452440243fa5cfb8b51e9d50861b81cbf6423bf26e1f83b2a873cfbe"
+  },
+  {
+    "id": "6OiE0jIY93c",
+    "requestedPercent": 30,
+    "observedSeconds": 43,
+    "observed": "pause-confirmed 43 seconds",
+    "file": "6OiE0jIY93c-0041.png",
+    "method": "cua native Chrome; seek, decode playback, pause and read actual time; zero reset for opening",
+    "sha256": "3ef233885eb3b3f20c58d771c366be5ee7bcdfb755ac5e0527244be19a5cf175"
+  },
+  {
+    "id": "6OiE0jIY93c",
+    "requestedPercent": 40,
+    "observedSeconds": 57,
+    "observed": "pause-confirmed 57 seconds",
+    "file": "6OiE0jIY93c-0055.png",
+    "method": "cua native Chrome; seek, decode playback, pause and read actual time; zero reset for opening",
+    "sha256": "031f000cfe83096c61e5e1b9957fe48c3b047a6f1f38733ab8406078787a6bb7"
+  },
+  {
+    "id": "6OiE0jIY93c",
+    "requestedPercent": 50,
+    "observedSeconds": 71,
+    "observed": "pause-confirmed 71 seconds",
+    "file": "6OiE0jIY93c-0069.png",
+    "method": "cua native Chrome; seek, decode playback, pause and read actual time; zero reset for opening",
+    "sha256": "495396779b07a4b5963b445342a77e313202c756f43550c0c68fd51814678eac"
+  },
+  {
+    "id": "6OiE0jIY93c",
+    "requestedPercent": 60,
+    "observedSeconds": 86,
+    "observed": "pause-confirmed 86 seconds",
+    "file": "6OiE0jIY93c-0083.png",
+    "method": "cua native Chrome; seek, decode playback, pause and read actual time; zero reset for opening",
+    "sha256": "8a06a28c7c2d6a14fc42b6c4748536e72c8d2df31e1880b021e980c463ac3094"
+  },
+  {
+    "id": "6OiE0jIY93c",
+    "requestedPercent": 70,
+    "observedSeconds": 99,
+    "observed": "pause-confirmed 99 seconds",
+    "file": "6OiE0jIY93c-0097.png",
+    "method": "cua native Chrome; seek, decode playback, pause and read actual time; zero reset for opening",
+    "sha256": "2a88699865862cef7c3bf01b7ca450ba71499cb6b8c1e4b2598f85e96129d160"
+  },
+  {
+    "id": "6OiE0jIY93c",
+    "requestedPercent": 80,
+    "observedSeconds": 113,
+    "observed": "pause-confirmed 113 seconds",
+    "file": "6OiE0jIY93c-0111.png",
+    "method": "cua native Chrome; seek, decode playback, pause and read actual time; zero reset for opening",
+    "sha256": "d9e66ac1f20d0f8f7ccd7098f323c723de92b34c45922334647adcef50354e27"
+  },
+  {
+    "id": "6OiE0jIY93c",
+    "requestedPercent": 90,
+    "observedSeconds": 127,
+    "observed": "pause-confirmed 127 seconds",
+    "file": "6OiE0jIY93c-0125.png",
+    "method": "cua native Chrome; seek, decode playback, pause and read actual time; zero reset for opening",
+    "sha256": "9e69c5eacd74ba5660ac6ed1798415d6195cd153550967302301ebdb3c292d17"
+  },
+  {
+    "id": "6OiE0jIY93c",
+    "observedSeconds": 135,
+    "file": "6OiE0jIY93c-end.png",
+    "observed": "\t\t\t\t\t\t\t\t\t\t\t\t45 슬라이더 탐색 슬라이더, Value: 135, Details: 2 분 15 초/2 분 19 초, Secondary Actions: Increment, Decrement",
+    "method": "cua final segment",
+    "sha256": "bd9bc99fbd0d796252378add51d1bfa9bab0e2842cdbb3517c3fb0aa4fa87667"
+  },
+  {
+    "id": "utODI3bPWw4",
+    "requestedPercent": 0,
+    "observedSeconds": 0,
+    "observed": "pause-confirmed 0 seconds",
+    "file": "utODI3bPWw4-0000.png",
+    "method": "cua native Chrome; seek, decode playback, pause and read actual time; zero reset for opening",
+    "sha256": "f0fb3ea2a09bebe1981854d3ab6ea7f241ee682d4fcb944a7086f22570727ca8"
+  },
+  {
+    "id": "utODI3bPWw4",
+    "requestedPercent": 10,
+    "observedSeconds": 33,
+    "observed": "pause-confirmed 33 seconds",
+    "file": "utODI3bPWw4-0030.png",
+    "method": "cua native Chrome; seek, decode playback, pause and read actual time; zero reset for opening",
+    "sha256": "195a5808ab4d9fbb04a3fced967817caf22601875d73a4893fc286f0276864a1"
+  },
+  {
+    "id": "utODI3bPWw4",
+    "requestedPercent": 20,
+    "observedSeconds": 63,
+    "observed": "pause-confirmed 63 seconds",
+    "file": "utODI3bPWw4-0061.png",
+    "method": "cua native Chrome; seek, decode playback, pause and read actual time; zero reset for opening",
+    "sha256": "70b678cdc986150375d9fea901d07eb12115944de89705521ff698bade44f24a"
+  },
+  {
+    "id": "utODI3bPWw4",
+    "requestedPercent": 30,
+    "observedSeconds": 93,
+    "observed": "pause-confirmed 93 seconds",
+    "file": "utODI3bPWw4-0092.png",
+    "method": "cua native Chrome; seek, decode playback, pause and read actual time; zero reset for opening",
+    "sha256": "b80b9eacb80f0d42de0a3b0734da12445d8a022ebc6aa480abb7b1ab474cf368"
+  },
+  {
+    "id": "utODI3bPWw4",
+    "requestedPercent": 40,
+    "observedSeconds": 125,
+    "observed": "pause-confirmed 125 seconds",
+    "file": "utODI3bPWw4-0122.png",
+    "method": "cua native Chrome; seek, decode playback, pause and read actual time; zero reset for opening",
+    "sha256": "1a978857e12c99779eb3dbce6bd6fa60769d9a5ff48075e8e87c60e2c2691a12"
+  },
+  {
+    "id": "utODI3bPWw4",
+    "requestedPercent": 50,
+    "observedSeconds": 155,
+    "observed": "pause-confirmed 155 seconds",
+    "file": "utODI3bPWw4-0153.png",
+    "method": "cua native Chrome; seek, decode playback, pause and read actual time; zero reset for opening",
+    "sha256": "9ac4669fc6d355803add497bad15171a643b40a6cdfa07c9b8794dbf29dee5b2"
+  },
+  {
+    "id": "utODI3bPWw4",
+    "requestedPercent": 60,
+    "observedSeconds": 185,
+    "observed": "pause-confirmed 185 seconds",
+    "file": "utODI3bPWw4-0184.png",
+    "method": "cua native Chrome; seek, decode playback, pause and read actual time; zero reset for opening",
+    "sha256": "d9885d2808164c8ffba8b31ea5b5023f54fa4afabf23ff6c4711111706f02ce1"
+  },
+  {
+    "id": "utODI3bPWw4",
+    "requestedPercent": 70,
+    "observedSeconds": 216,
+    "observed": "pause-confirmed 216 seconds",
+    "file": "utODI3bPWw4-0214.png",
+    "method": "cua native Chrome; seek, decode playback, pause and read actual time; zero reset for opening",
+    "sha256": "1e66ca6bf67e88a73b3f65a3d9a527383009a748cfbfe7fc98a4aff19c1f7491"
+  },
+  {
+    "id": "utODI3bPWw4",
+    "requestedPercent": 80,
+    "observedSeconds": 246,
+    "observed": "pause-confirmed 246 seconds",
+    "file": "utODI3bPWw4-0245.png",
+    "method": "cua native Chrome; seek, decode playback, pause and read actual time; zero reset for opening",
+    "sha256": "40b9ef2d0e84927547c2ed617f2a5356cbbe3930d75d50cc30ae233d5409e1a7"
+  },
+  {
+    "id": "utODI3bPWw4",
+    "requestedPercent": 90,
+    "observedSeconds": 277,
+    "observed": "pause-confirmed 277 seconds",
+    "file": "utODI3bPWw4-0276.png",
+    "method": "cua native Chrome; seek, decode playback, pause and read actual time; zero reset for opening",
+    "sha256": "abcb7c3c1b57983a6cb7a60da53018e903a31b02bf571516e8d2ed6a0a937707"
+  },
+  {
+    "id": "utODI3bPWw4",
+    "observedSeconds": 301,
+    "file": "utODI3bPWw4-end.png",
+    "observed": "\t\t\t\t\t\t\t\t\t\t\t\t45 슬라이더 탐색 슬라이더, Value: 301, Details: Record and replay — skills from a screen recording 5 분 1 초/5 분 6 초, Secondary Actions: Increment, Decrement",
+    "method": "cua final segment",
+    "sha256": "a61cc27da539f0aac7cad4a478198dd48365fff43c13521f809b7cccb6e5e5d5"
+  },
+  {
+    "id": "xHnlzAPD9QI",
+    "requestedPercent": 0,
+    "observedSeconds": 0,
+    "observed": "pause-confirmed 0 seconds",
+    "file": "xHnlzAPD9QI-0000.png",
+    "method": "cua native Chrome; seek, decode playback, pause and read actual time; zero reset for opening",
+    "sha256": "73aef4660df02ae1f1b763e7bdc9e70d137fa2d9ae47286a143baad5e102c9e0"
+  },
+  {
+    "id": "xHnlzAPD9QI",
+    "requestedPercent": 10,
+    "observedSeconds": 29,
+    "observed": "pause-confirmed 29 seconds",
+    "file": "xHnlzAPD9QI-0027.png",
+    "method": "cua native Chrome; seek, decode playback, pause and read actual time; zero reset for opening",
+    "sha256": "c5bdaf0e15164e976fdf215e9658b6039b33b4d9a25cfa492699f895bac0f70e"
+  },
+  {
+    "id": "xHnlzAPD9QI",
+    "requestedPercent": 20,
+    "observedSeconds": 57,
+    "observed": "pause-confirmed 57 seconds",
+    "file": "xHnlzAPD9QI-0055.png",
+    "method": "cua native Chrome; seek, decode playback, pause and read actual time; zero reset for opening",
+    "sha256": "3d5eb5ed8d973999ef56766a205c3ed4f8b9f4f905b7c0f5f1614a811ae616e4"
+  },
+  {
+    "id": "xHnlzAPD9QI",
+    "requestedPercent": 30,
+    "observedSeconds": 84,
+    "observed": "pause-confirmed 84 seconds",
+    "file": "xHnlzAPD9QI-0082.png",
+    "method": "cua native Chrome; seek, decode playback, pause and read actual time; zero reset for opening",
+    "sha256": "0b2674f5096d21aa32075a3a97902817fb2769c1a8423c1fa999e950012f2b5a"
+  },
+  {
+    "id": "xHnlzAPD9QI",
+    "requestedPercent": 40,
+    "observedSeconds": 112,
+    "observed": "pause-confirmed 112 seconds",
+    "file": "xHnlzAPD9QI-0110.png",
+    "method": "cua native Chrome; seek, decode playback, pause and read actual time; zero reset for opening",
+    "sha256": "26cabf1d42c386d0fcf451128fd625a8c9e719a9a1b713cdc8ef03d72a24a908"
+  },
+  {
+    "id": "xHnlzAPD9QI",
+    "requestedPercent": 50,
+    "observedSeconds": 139,
+    "observed": "pause-confirmed 139 seconds",
+    "file": "xHnlzAPD9QI-0137.png",
+    "method": "cua native Chrome; seek, decode playback, pause and read actual time; zero reset for opening",
+    "sha256": "62d393d8cb1f1f8fb387f17b644c914726bd63a6bfb82c99cf11994f41ff22d5"
+  },
+  {
+    "id": "xHnlzAPD9QI",
+    "requestedPercent": 60,
+    "observedSeconds": 167,
+    "observed": "pause-confirmed 167 seconds",
+    "file": "xHnlzAPD9QI-0165.png",
+    "method": "cua native Chrome; seek, decode playback, pause and read actual time; zero reset for opening",
+    "sha256": "a2787ac3fc39a99a394d3acc3f403ece63a76cbdd220dfbdb5d1af4610506836"
+  },
+  {
+    "id": "xHnlzAPD9QI",
+    "requestedPercent": 70,
+    "observedSeconds": 194,
+    "observed": "pause-confirmed 194 seconds",
+    "file": "xHnlzAPD9QI-0192.png",
+    "method": "cua native Chrome; seek, decode playback, pause and read actual time; zero reset for opening",
+    "sha256": "7b61be667544457897800d6739ed75e3b69dae4f877a4adaa6c3a6d26fef2d84"
+  },
+  {
+    "id": "xHnlzAPD9QI",
+    "requestedPercent": 80,
+    "observedSeconds": 222,
+    "observed": "pause-confirmed 222 seconds",
+    "file": "xHnlzAPD9QI-0220.png",
+    "method": "cua native Chrome; seek, decode playback, pause and read actual time; zero reset for opening",
+    "sha256": "c4e228db6c9ba3112ce0a7bb6b71d7b93f3d755df3ff41f9136be93870b3e425"
+  },
+  {
+    "id": "xHnlzAPD9QI",
+    "requestedPercent": 90,
+    "observedSeconds": 250,
+    "observed": "pause-confirmed 250 seconds",
+    "file": "xHnlzAPD9QI-0247.png",
+    "method": "cua native Chrome; seek, decode playback, pause and read actual time; zero reset for opening",
+    "sha256": "51d2c1fc21c7c49c508b218db0e388167dadefb824204eb3217f11d43dcc682f"
+  },
+  {
+    "id": "xHnlzAPD9QI",
+    "observedSeconds": 272,
+    "file": "xHnlzAPD9QI-end.png",
+    "observed": "\t\t\t\t\t\t\t\t\t\t\t\t45 슬라이더 탐색 슬라이더, Value: 272, Details: Auto-fixing CI and conflicts 4 분 32 초/4 분 35 초, Secondary Actions: Increment, Decrement",
+    "method": "cua final segment",
+    "sha256": "e3f49712d97b7697987de2be75568596f090cf8851d259e812cc7f71f8f04434"
+  },
+  {
+    "id": "Q3L-5KXX2SE",
+    "requestedPercent": 0,
+    "observedSeconds": 0,
+    "observed": "pause-confirmed 0 seconds",
+    "file": "Q3L-5KXX2SE-0000.png",
+    "method": "cua native Chrome; seek, decode playback, pause and read actual time; zero reset for opening",
+    "sha256": "42607806a2d1cfa5b0c72d0c4f9ddafd773e9eb6200dd9fac7b0cadc473f7d27"
+  },
+  {
+    "id": "Q3L-5KXX2SE",
+    "requestedPercent": 10,
+    "observedSeconds": 37,
+    "observed": "pause-confirmed 37 seconds",
+    "file": "Q3L-5KXX2SE-0035.png",
+    "method": "cua native Chrome; seek, decode playback, pause and read actual time; zero reset for opening",
+    "sha256": "521f197179a162e893a3b81a97bb3f4984f68e78b379942569637c2e66d269bd"
+  },
+  {
+    "id": "Q3L-5KXX2SE",
+    "requestedPercent": 20,
+    "observedSeconds": 72,
+    "observed": "pause-confirmed 72 seconds",
+    "file": "Q3L-5KXX2SE-0070.png",
+    "method": "cua native Chrome; seek, decode playback, pause and read actual time; zero reset for opening",
+    "sha256": "5f3fe318c2fea2f8827dd2c276571fa00f3f3a4e5f78bfa7779a690073347afc"
+  },
+  {
+    "id": "Q3L-5KXX2SE",
+    "requestedPercent": 30,
+    "observedSeconds": 107,
+    "observed": "pause-confirmed 107 seconds",
+    "file": "Q3L-5KXX2SE-0105.png",
+    "method": "cua native Chrome; seek, decode playback, pause and read actual time; zero reset for opening",
+    "sha256": "f144078ee98dae4578acc027b7b30ad3a18ae92b7312cdc11813b32e25d5105d"
+  },
+  {
+    "id": "Q3L-5KXX2SE",
+    "requestedPercent": 40,
+    "observedSeconds": 142,
+    "observed": "pause-confirmed 142 seconds",
+    "file": "Q3L-5KXX2SE-0140.png",
+    "method": "cua native Chrome; seek, decode playback, pause and read actual time; zero reset for opening",
+    "sha256": "39a790ad0597b8947d184caadfc76e8959fef13a424eca4a9b7f05e493d005f8"
+  },
+  {
+    "id": "Q3L-5KXX2SE",
+    "requestedPercent": 50,
+    "observedSeconds": 177,
+    "observed": "pause-confirmed 177 seconds",
+    "file": "Q3L-5KXX2SE-0175.png",
+    "method": "cua native Chrome; seek, decode playback, pause and read actual time; zero reset for opening",
+    "sha256": "495065a5b06278e5e2d592580504ad0338c8691448caec7816d7dc834b4fb60c"
+  },
+  {
+    "id": "Q3L-5KXX2SE",
+    "requestedPercent": 60,
+    "observedSeconds": 212,
+    "observed": "pause-confirmed 212 seconds",
+    "file": "Q3L-5KXX2SE-0210.png",
+    "method": "cua native Chrome; seek, decode playback, pause and read actual time; zero reset for opening",
+    "sha256": "59fb626fe4babff8eb71ac1b6b4f9873e0f0111d74a483fff617199b9168cf35"
+  },
+  {
+    "id": "Q3L-5KXX2SE",
+    "requestedPercent": 70,
+    "observedSeconds": 247,
+    "observed": "pause-confirmed 247 seconds",
+    "file": "Q3L-5KXX2SE-0245.png",
+    "method": "cua native Chrome; seek, decode playback, pause and read actual time; zero reset for opening",
+    "sha256": "53de500b2484cd67d6b1adf785059986ad34aa95c6dd90ed34edd47c692953be"
+  },
+  {
+    "id": "Q3L-5KXX2SE",
+    "requestedPercent": 80,
+    "observedSeconds": 282,
+    "observed": "pause-confirmed 282 seconds",
+    "file": "Q3L-5KXX2SE-0280.png",
+    "method": "cua native Chrome; seek, decode playback, pause and read actual time; zero reset for opening",
+    "sha256": "7fc5e8a32b2dae390dcad60fad9796adea32ef15c8855a0919f2c0e0e03c9527"
+  },
+  {
+    "id": "Q3L-5KXX2SE",
+    "requestedPercent": 90,
+    "observedSeconds": 317,
+    "observed": "pause-confirmed 317 seconds",
+    "file": "Q3L-5KXX2SE-0315.png",
+    "method": "cua native Chrome; seek, decode playback, pause and read actual time; zero reset for opening",
+    "sha256": "9c5865f0c7501ba65594d3e8526554dae53f20ac9f8f80a594aa4269f66dd031"
+  },
+  {
+    "id": "Q3L-5KXX2SE",
+    "observedSeconds": 345,
+    "file": "Q3L-5KXX2SE-end.png",
+    "observed": "\t\t\t\t\t\t\t\t\t\t\t\t45 슬라이더 탐색 슬라이더, Value: 345, Details: Getting started with Codex 5 분 45 초/5 분 50 초, Secondary Actions: Increment, Decrement",
+    "method": "cua final segment",
+    "sha256": "21f544367fd71dcf511d0cce0051b5f1b32448354ef6994fcb4248fbba531719"
+  },
+  {
+    "id": "NlNuoH5PPl4",
+    "requestedPercent": 0,
+    "observedSeconds": 0,
+    "observed": "pause-confirmed 0 seconds",
+    "file": "NlNuoH5PPl4-0000.png",
+    "method": "cua native Chrome; seek, decode playback, pause and read actual time; zero reset for opening",
+    "sha256": "06ded2e6d7df9a630046bdd1e3158bd2ec08df74dc9d4d937f71334c77b6e014"
+  },
+  {
+    "id": "NlNuoH5PPl4",
+    "requestedPercent": 10,
+    "observedSeconds": 30,
+    "observed": "pause-confirmed 30 seconds",
+    "file": "NlNuoH5PPl4-0028.png",
+    "method": "cua native Chrome; seek, decode playback, pause and read actual time; zero reset for opening",
+    "sha256": "6f32bdc0f3c9e0c62e04c8062182980ff520d92ae123de65d19267b5367ac994"
+  },
+  {
+    "id": "NlNuoH5PPl4",
+    "requestedPercent": 20,
+    "observedSeconds": 58,
+    "observed": "pause-confirmed 58 seconds",
+    "file": "NlNuoH5PPl4-0056.png",
+    "method": "cua native Chrome; seek, decode playback, pause and read actual time; zero reset for opening",
+    "sha256": "6d294072cb56133affa15b26ed533cd9f871e4f6db5cf054b3b478f678882195"
+  },
+  {
+    "id": "NlNuoH5PPl4",
+    "requestedPercent": 30,
+    "observedSeconds": 87,
+    "observed": "pause-confirmed 87 seconds",
+    "file": "NlNuoH5PPl4-0085.png",
+    "method": "cua native Chrome; seek, decode playback, pause and read actual time; zero reset for opening",
+    "sha256": "cabe4eb44942e2d7127203f14e7bf2ab11f633f13956eeca7504d99f0a91d912"
+  },
+  {
+    "id": "NlNuoH5PPl4",
+    "requestedPercent": 40,
+    "observedSeconds": 115,
+    "observed": "pause-confirmed 115 seconds",
+    "file": "NlNuoH5PPl4-0113.png",
+    "method": "cua native Chrome; seek, decode playback, pause and read actual time; zero reset for opening",
+    "sha256": "41705e507b9eb9759957ed2139a53fa25946b0f59c6de374e930ea9653d77bcc"
+  },
+  {
+    "id": "NlNuoH5PPl4",
+    "requestedPercent": 50,
+    "observedSeconds": 144,
+    "observed": "pause-confirmed 144 seconds",
+    "file": "NlNuoH5PPl4-0142.png",
+    "method": "cua native Chrome; seek, decode playback, pause and read actual time; zero reset for opening",
+    "sha256": "a09e4b5af141ea8fecddd2a42bc162761667037b6efc01eac82fe182d4cce338"
+  },
+  {
+    "id": "NlNuoH5PPl4",
+    "requestedPercent": 60,
+    "observedSeconds": 173,
+    "observed": "pause-confirmed 173 seconds",
+    "file": "NlNuoH5PPl4-0170.png",
+    "method": "cua native Chrome; seek, decode playback, pause and read actual time; zero reset for opening",
+    "sha256": "2d8183f972eb55c1227320c8b78ebe0b3e447ec464927c3e8899813a08953be7"
+  },
+  {
+    "id": "NlNuoH5PPl4",
+    "requestedPercent": 70,
+    "observedSeconds": 200,
+    "observed": "pause-confirmed 200 seconds",
+    "file": "NlNuoH5PPl4-0199.png",
+    "method": "cua native Chrome; seek, decode playback, pause and read actual time; zero reset for opening",
+    "sha256": "bd553b9564e59ea676a4cf1d3e491be74ba3ec9d9b283999269e296c230cd5b7"
+  },
+  {
+    "id": "NlNuoH5PPl4",
+    "requestedPercent": 80,
+    "observedSeconds": 229,
+    "observed": "pause-confirmed 229 seconds",
+    "file": "NlNuoH5PPl4-0227.png",
+    "method": "cua native Chrome; seek, decode playback, pause and read actual time; zero reset for opening",
+    "sha256": "2caa58154ccd12f45873a0570ec7cf44995975f12dc685a5f4b748fd4d109da7"
+  },
+  {
+    "id": "NlNuoH5PPl4",
+    "requestedPercent": 90,
+    "observedSeconds": 257,
+    "observed": "pause-confirmed 257 seconds",
+    "file": "NlNuoH5PPl4-0255.png",
+    "method": "cua native Chrome; seek, decode playback, pause and read actual time; zero reset for opening",
+    "sha256": "77f10e36c919db5a1c8338e89a99b16c180cdfff39bcc7dceb10d7f3e63ceeba"
+  },
+  {
+    "id": "NlNuoH5PPl4",
+    "observedSeconds": 280,
+    "file": "NlNuoH5PPl4-end.png",
+    "observed": "\t\t\t\t\t\t\t\t\t\t\t\t46 슬라이더 탐색 슬라이더, Value: 280, Details: Maintaining the guidelines 4 분 40 초/4 분 44 초, Secondary Actions: Increment, Decrement",
+    "method": "cua final segment",
+    "sha256": "d9de4f757777edd2846b44971248818f3066d306af7a0bbe1a528c16f8f952b8"
+  },
+  {
+    "id": "VJMPZwhtu3A",
+    "requestedPercent": 0,
+    "observedSeconds": 0,
+    "observed": "playback-confirmed 0 seconds",
+    "file": "VJMPZwhtu3A-0000.png",
+    "method": "cua native Chrome; seek, confirm decoded playback advances 2s, pause; zero reset for opening",
+    "sha256": "0b422af6a1525c63e94c79e0e724db90c3722f8d9da63f07fa4ae234e49b3913"
+  },
+  {
+    "id": "VJMPZwhtu3A",
+    "requestedPercent": 10,
+    "observedSeconds": 110,
+    "observed": "playback-confirmed 110 seconds",
+    "file": "VJMPZwhtu3A-0108.png",
+    "method": "cua native Chrome; seek, confirm decoded playback advances 2s, pause; zero reset for opening",
+    "sha256": "80bd3bf5916823a8cdd3cd71231fb4ad5a3e9512d23c3ec1ff06124bb78163bd"
+  },
+  {
+    "id": "VJMPZwhtu3A",
+    "requestedPercent": 20,
+    "observedSeconds": 218,
+    "observed": "playback-confirmed 218 seconds",
+    "file": "VJMPZwhtu3A-0216.png",
+    "method": "cua native Chrome; seek, confirm decoded playback advances 2s, pause; zero reset for opening",
+    "sha256": "2dbf1dc2a3ba2f2d7bbd147fc0c288036ff162eb7c374d8eb5bc720d1a74001d"
+  },
+  {
+    "id": "VJMPZwhtu3A",
+    "requestedPercent": 30,
+    "observedSeconds": 326,
+    "observed": "playback-confirmed 326 seconds",
+    "file": "VJMPZwhtu3A-0324.png",
+    "method": "cua native Chrome; seek, confirm decoded playback advances 2s, pause; zero reset for opening",
+    "sha256": "ee191c1be13323aa1592ccdcedb04f4449f4ad88b1f99e530ca24411825263cd"
+  },
+  {
+    "id": "VJMPZwhtu3A",
+    "requestedPercent": 40,
+    "observedSeconds": 435,
+    "observed": "playback-confirmed 435 seconds",
+    "file": "VJMPZwhtu3A-0433.png",
+    "method": "cua native Chrome; seek, confirm decoded playback advances 2s, pause; zero reset for opening",
+    "sha256": "e74a284ec01926003f712d2546ae75e113b83558c45eada28d622ef3a1416624"
+  },
+  {
+    "id": "VJMPZwhtu3A",
+    "requestedPercent": 50,
+    "observedSeconds": 543,
+    "observed": "playback-confirmed 543 seconds",
+    "file": "VJMPZwhtu3A-0541.png",
+    "method": "cua native Chrome; seek, confirm decoded playback advances 2s, pause; zero reset for opening",
+    "sha256": "272e9ead038663059646450936aa03c322fd349411c00decc80dfdee83021c35"
+  },
+  {
+    "id": "VJMPZwhtu3A",
+    "requestedPercent": 60,
+    "observedSeconds": 651,
+    "observed": "playback-confirmed 651 seconds",
+    "file": "VJMPZwhtu3A-0649.png",
+    "method": "cua native Chrome; seek, confirm decoded playback advances 2s, pause; zero reset for opening",
+    "sha256": "64c1803d7077da6c6ab689ee6403020d00b8a7cb441de7dfaa3c05214d1fbde6"
+  },
+  {
+    "id": "VJMPZwhtu3A",
+    "requestedPercent": 70,
+    "observedSeconds": 760,
+    "observed": "playback-confirmed 760 seconds",
+    "file": "VJMPZwhtu3A-0758.png",
+    "method": "cua native Chrome; seek, confirm decoded playback advances 2s, pause; zero reset for opening",
+    "sha256": "ec18cccef3ab5afd3b008993bbcd48c804c6be936e2bcaaa4808a8bdd4cca7e8"
+  },
+  {
+    "id": "VJMPZwhtu3A",
+    "requestedPercent": 80,
+    "observedSeconds": 868,
+    "observed": "playback-confirmed 868 seconds",
+    "file": "VJMPZwhtu3A-0866.png",
+    "method": "cua native Chrome; seek, confirm decoded playback advances 2s, pause; zero reset for opening",
+    "sha256": "550b0733a6d2639d797b218bed6a7517429282be3a10ff72f4cd62e36cb924b8"
+  },
+  {
+    "id": "VJMPZwhtu3A",
+    "requestedPercent": 90,
+    "observedSeconds": 976,
+    "observed": "playback-confirmed 976 seconds",
+    "file": "VJMPZwhtu3A-0974.png",
+    "method": "cua native Chrome; seek, confirm decoded playback advances 2s, pause; zero reset for opening",
+    "sha256": "706ffafc29f9f5f4e2d744f6b00b2e9397b69c2e786fd72a79e57ba7451a73b1"
+  },
+  {
+    "id": "VJMPZwhtu3A",
+    "observedSeconds": 1079,
+    "file": "VJMPZwhtu3A-end.png",
+    "observed": "\t\t\t\t\t\t\t\t\t\t\t\t55 슬라이더 탐색 슬라이더, Value: 1079, Details: 17 분 59 초/18 분 3 초, Secondary Actions: Increment, Decrement",
+    "method": "cua final segment",
+    "sha256": "caf8bd51128f65dfb02f12680c27d3ac9e56869ac84a03fc016ab9a262e4dd85"
+  },
+  {
+    "id": "ZLj3RWheCdI",
+    "requestedPercent": 0,
+    "observedSeconds": 0,
+    "observed": "playback-confirmed 0 seconds",
+    "file": "ZLj3RWheCdI-0000.png",
+    "method": "cua native Chrome; seek, confirm decoded playback advances 2s, pause; zero reset for opening",
+    "sha256": "281dbe9a109d6459013005dc84d5a017c25ed3f44d3cdb91803b57a1faa071b4"
+  },
+  {
+    "id": "ZLj3RWheCdI",
+    "requestedPercent": 10,
+    "observedSeconds": 101,
+    "observed": "playback-confirmed 101 seconds",
+    "file": "ZLj3RWheCdI-0099.png",
+    "method": "cua native Chrome; seek, confirm decoded playback advances 2s, pause; zero reset for opening",
+    "sha256": "808b8fbefa58eceaccaf2302d525a4f1887244241a5a433c4ecb0e1be545008b"
+  },
+  {
+    "id": "ZLj3RWheCdI",
+    "requestedPercent": 20,
+    "observedSeconds": 201,
+    "observed": "playback-confirmed 201 seconds",
+    "file": "ZLj3RWheCdI-0199.png",
+    "method": "cua native Chrome; seek, confirm decoded playback advances 2s, pause; zero reset for opening",
+    "sha256": "6fbea23cb109fe640866efd2cffccacce8da3ae2d2a1ca9462395c1d9ce31135"
+  },
+  {
+    "id": "ZLj3RWheCdI",
+    "requestedPercent": 30,
+    "observedSeconds": 300,
+    "observed": "playback-confirmed 300 seconds",
+    "file": "ZLj3RWheCdI-0298.png",
+    "method": "cua native Chrome; seek, confirm decoded playback advances 2s, pause; zero reset for opening",
+    "sha256": "ab55607d662c197d5ea8ec6c9e63fafd5356ec3a88c9c8a145fa6beb19020c42"
+  },
+  {
+    "id": "ZLj3RWheCdI",
+    "requestedPercent": 40,
+    "observedSeconds": 400,
+    "observed": "playback-confirmed 400 seconds",
+    "file": "ZLj3RWheCdI-0398.png",
+    "method": "cua native Chrome; seek, confirm decoded playback advances 2s, pause; zero reset for opening",
+    "sha256": "e0d0398cf33e9ac2446a33b1bd325086acb9b92ae85b57f77db91047aa378907"
+  },
+  {
+    "id": "ZLj3RWheCdI",
+    "requestedPercent": 50,
+    "observedSeconds": 499,
+    "observed": "playback-confirmed 499 seconds",
+    "file": "ZLj3RWheCdI-0497.png",
+    "method": "cua native Chrome; seek, confirm decoded playback advances 2s, pause; zero reset for opening",
+    "sha256": "e0589c1e8baf76b2f49fdaacd320533e8d811adf861176012d5098ae6f3f8ac6"
+  },
+  {
+    "id": "ZLj3RWheCdI",
+    "requestedPercent": 60,
+    "observedSeconds": 599,
+    "observed": "playback-confirmed 599 seconds",
+    "file": "ZLj3RWheCdI-0597.png",
+    "method": "cua native Chrome; seek, confirm decoded playback advances 2s, pause; zero reset for opening",
+    "sha256": "a3e8ba43804d9b5ca3278207fa95e5bb8e7030fc24d134dbc8bf27b7ac047f45"
+  },
+  {
+    "id": "ZLj3RWheCdI",
+    "requestedPercent": 70,
+    "observedSeconds": 698,
+    "observed": "playback-confirmed 698 seconds",
+    "file": "ZLj3RWheCdI-0697.png",
+    "method": "cua native Chrome; seek, confirm decoded playback advances 2s, pause; zero reset for opening",
+    "sha256": "3332ae58420c371a0bef24bfc87a6e79400f2949669b8c8142b5538c601e3fcb"
+  },
+  {
+    "id": "ZLj3RWheCdI",
+    "requestedPercent": 80,
+    "observedSeconds": 798,
+    "observed": "playback-confirmed 798 seconds",
+    "file": "ZLj3RWheCdI-0796.png",
+    "method": "cua native Chrome; seek, confirm decoded playback advances 2s, pause; zero reset for opening",
+    "sha256": "cb44e942d979807ba550c03589acddbf95586d56be0beece679be2929d3679ad"
+  },
+  {
+    "id": "ZLj3RWheCdI",
+    "requestedPercent": 90,
+    "observedSeconds": 897,
+    "observed": "playback-confirmed 897 seconds",
+    "file": "ZLj3RWheCdI-0896.png",
+    "method": "cua native Chrome; seek, confirm decoded playback advances 2s, pause; zero reset for opening",
+    "sha256": "c5c3a54d7a7a2f3e7a4595b12528e17c92290b3688fafdc6224bd823925a7a2e"
+  },
+  {
+    "id": "ZLj3RWheCdI",
+    "observedSeconds": 991,
+    "file": "ZLj3RWheCdI-end.png",
+    "observed": "\t\t\t\t\t\t\t\t\t\t\t\t55 슬라이더 탐색 슬라이더, Value: 991, Details: 자동화 운영 조건과 다음 강의 예고 16 분 31 초/16 분 35 초, Secondary Actions: Increment, Decrement",
+    "method": "cua final segment",
+    "sha256": "30e01fd75a6f796f0eab9f2eb3f57c7b4ab9ae4a15e497de59946892bfa685ea"
+  },
+  {
+    "id": "L2V5VbzX-kc",
+    "requestedPercent": 0,
+    "observedSeconds": 0,
+    "observed": "playback-confirmed 0 seconds",
+    "file": "L2V5VbzX-kc-0000.png",
+    "method": "cua native Chrome; seek, confirm decoded playback advances 2s, pause; zero reset for opening",
+    "sha256": "927ab7898b512fad93720b84a8416ba095d83f534e3f3bdba057c31677a3b90d"
+  },
+  {
+    "id": "L2V5VbzX-kc",
+    "requestedPercent": 10,
+    "observedSeconds": 113,
+    "observed": "playback-confirmed 113 seconds",
+    "file": "L2V5VbzX-kc-0111.png",
+    "method": "cua native Chrome; seek, confirm decoded playback advances 2s, pause; zero reset for opening",
+    "sha256": "593dc9e64ef840d5dd0c898bf94b3a7947a2272565b9d35ce758ec0f6f48fc21"
+  },
+  {
+    "id": "L2V5VbzX-kc",
+    "requestedPercent": 20,
+    "observedSeconds": 224,
+    "observed": "playback-confirmed 224 seconds",
+    "file": "L2V5VbzX-kc-0222.png",
+    "method": "cua native Chrome; seek, confirm decoded playback advances 2s, pause; zero reset for opening",
+    "sha256": "87f7ef45d8b441a034e898e5869db4f8bf40a3ff6c5cdd21e3639b6b6698113b"
+  },
+  {
+    "id": "L2V5VbzX-kc",
+    "requestedPercent": 30,
+    "observedSeconds": 335,
+    "observed": "playback-confirmed 335 seconds",
+    "file": "L2V5VbzX-kc-0333.png",
+    "method": "cua native Chrome; seek, confirm decoded playback advances 2s, pause; zero reset for opening",
+    "sha256": "1fd0960d18853e22b4082b95d07a4fb794804847faea48e19c3ddb46f6be86f3"
+  },
+  {
+    "id": "L2V5VbzX-kc",
+    "requestedPercent": 40,
+    "observedSeconds": 446,
+    "observed": "playback-confirmed 446 seconds",
+    "file": "L2V5VbzX-kc-0444.png",
+    "method": "cua native Chrome; seek, confirm decoded playback advances 2s, pause; zero reset for opening",
+    "sha256": "e0b68cf6bd7cc635a63673c1b4c9d481614aa137f4d68db18b39a4fcffb2b01c"
+  },
+  {
+    "id": "L2V5VbzX-kc",
+    "requestedPercent": 50,
+    "observedSeconds": 557,
+    "observed": "playback-confirmed 557 seconds",
+    "file": "L2V5VbzX-kc-0555.png",
+    "method": "cua native Chrome; seek, confirm decoded playback advances 2s, pause; zero reset for opening",
+    "sha256": "df6272da2459bc84ff54d3fa9a495ef34ec37a4c3dd18626b75fb1c8adfa678e"
+  },
+  {
+    "id": "L2V5VbzX-kc",
+    "requestedPercent": 60,
+    "observedSeconds": 668,
+    "observed": "playback-confirmed 668 seconds",
+    "file": "L2V5VbzX-kc-0666.png",
+    "method": "cua native Chrome; seek, confirm decoded playback advances 2s, pause; zero reset for opening",
+    "sha256": "3bba493380455045e8c653fa8facbbcdbe5a7b7c7d30bd8755a1e278749cc86d"
+  },
+  {
+    "id": "L2V5VbzX-kc",
+    "requestedPercent": 70,
+    "observedSeconds": 779,
+    "observed": "playback-confirmed 779 seconds",
+    "file": "L2V5VbzX-kc-0777.png",
+    "method": "cua native Chrome; seek, confirm decoded playback advances 2s, pause; zero reset for opening",
+    "sha256": "d69be8f0e71e2a42f6a0151fa46ca6571c4683f9fc7ead488bdb15db30595ffd"
+  },
+  {
+    "id": "L2V5VbzX-kc",
+    "requestedPercent": 80,
+    "observedSeconds": 890,
+    "observed": "playback-confirmed 890 seconds",
+    "file": "L2V5VbzX-kc-0888.png",
+    "method": "cua native Chrome; seek, confirm decoded playback advances 2s, pause; zero reset for opening",
+    "sha256": "a5ba8f082df7c17cbff1810fd322f8eb444a333a9330dd467d20e4a040027f1b"
+  },
+  {
+    "id": "L2V5VbzX-kc",
+    "requestedPercent": 90,
+    "observedSeconds": 1001,
+    "observed": "playback-confirmed 1001 seconds",
+    "file": "L2V5VbzX-kc-0999.png",
+    "method": "cua native Chrome; seek, confirm decoded playback advances 2s, pause; zero reset for opening",
+    "sha256": "d489c2153077d2816f8d8c6b14e6dfd10c7f7ea5577f0581d56d848f2c691ba2"
+  },
+  {
+    "id": "L2V5VbzX-kc",
+    "observedSeconds": 1104,
+    "file": "L2V5VbzX-kc-end.png",
+    "observed": "\t\t\t\t\t\t\t\t\t\t\t\t46 슬라이더 탐색 슬라이더, Value: 1104, Details: 다음 영상 예고와 댓글 요청 18 분 24 초/18 분 30 초, Secondary Actions: Increment, Decrement",
+    "method": "cua final segment",
+    "sha256": "72a9811bfe6c4796e293acbf501808c2727a1a347d45f818def7f7b3e676fb74"
+  }
+]

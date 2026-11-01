@@ -1,0 +1,50 @@
+{
+  "query_id": "Q05",
+  "query": "ChatGPT 프로젝트 기능 교사",
+  "searched_at": "2026-10-28T14:42:48.311366+00:00",
+  "method": "yt-dlp ytsearch5 flat-playlist",
+  "returncode": 0,
+  "error": "",
+  "results": [
+    {
+      "id": "zoBq-W46Fz8",
+      "title": "(Sept. '26 Update) ChatGPT Work: Open a New World in 12 Minutes | Automate Your Meeting Minutes, ...",
+      "channel": "이동훈의 루트AI",
+      "duration": 735,
+      "view_count": 107858,
+      "url": "https://www.youtube.com/watch?v=zoBq-W46Fz8"
+    },
+    {
+      "id": "uoGCZIsVda8",
+      "title": "(Free Resources Included) Master ChatGPT in 15 Minutes (2026 Version)",
+      "channel": "신영선의 AI탐구",
+      "duration": 901,
+      "view_count": 92102,
+      "url": "https://www.youtube.com/watch?v=uoGCZIsVda8"
+    },
+    {
+      "id": "9yLZKa5m270",
+      "title": "[이런뉴스] “부탁해요, 챗GPT” 공손함이 가져온 뜻밖의 결과는? / KBS 2025.04.22.",
+      "channel": "KBS News",
+      "duration": 111,
+      "view_count": 2002625,
+      "url": "https://www.youtube.com/watch?v=9yLZKa5m270"
+    },
+    {
+      "id": "02esZkttfzE",
+      "title": "99% of People Don't Know About ChatGPT Work: 100% Automation Through Screen Recording",
+      "channel": "빌더 조쉬 Builder Josh",
+      "duration": 2187,
+      "view_count": 119390,
+      "url": "https://www.youtube.com/watch?v=02esZkttfzE"
+    },
+    {
+      "id": "ESOsyhL3Hps",
+      "title": "Why I went back to ChatGPT after only using Claude (Tried GPT-4o Astra myself)",
+      "channel": "유튜브신쌤",
+      "duration": 384,
+      "view_count": 128390,
+      "url": "https://www.youtube.com/watch?v=ESOsyhL3Hps"
+    }
+  ]
+}

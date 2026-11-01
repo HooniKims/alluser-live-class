@@ -1,0 +1,50 @@
+{
+  "query_id": "Q11",
+  "query": "ChatGPT projects teachers lesson planning 2025",
+  "searched_at": "2026-10-28T14:42:51.249701+00:00",
+  "method": "yt-dlp ytsearch5 flat-playlist",
+  "returncode": 0,
+  "error": "",
+  "results": [
+    {
+      "id": "cLUMay1wDgM",
+      "title": "ChatGPT for Teachers: 7 Time-Saving Hacks You Need to Know",
+      "channel": "Teach Your Class Off",
+      "duration": 621,
+      "view_count": 33277,
+      "url": "https://www.youtube.com/watch?v=cLUMay1wDgM"
+    },
+    {
+      "id": "4YfxcR3yAiY",
+      "title": "ChatGPT in Schools: Mandatory Courses from 2025!",
+      "channel": "Philippe Waterloos",
+      "duration": 1064,
+      "view_count": 10,
+      "url": "https://www.youtube.com/watch?v=4YfxcR3yAiY"
+    },
+    {
+      "id": "N5l95UKtUXY",
+      "title": "Empathy-Driven 2025 Curriculum: A Teacher’s Guide to ChatGPT & AI Tools",
+      "channel": "DEEP Professional",
+      "duration": 743,
+      "view_count": 925,
+      "url": "https://www.youtube.com/watch?v=N5l95UKtUXY"
+    },
+    {
+      "id": "KP2CT2VqhIE",
+      "title": "How I Use ChatGPT To Make Homeschool Lesson Plans Fast!",
+      "channel": "Sheree Lanette",
+      "duration": 374,
+      "view_count": 1803,
+      "url": "https://www.youtube.com/watch?v=KP2CT2VqhIE"
+    },
+    {
+      "id": "1Db5tdPjpFo",
+      "title": "ChatGPT Unit Plans? HUGE Mistake Teachers Make (and How to Fix)",
+      "channel": "Mike's Home ESL",
+      "duration": 73,
+      "view_count": 1764,
+      "url": "https://www.youtube.com/watch?v=1Db5tdPjpFo"
+    }
+  ]
+}

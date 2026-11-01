@@ -1,0 +1,55 @@
+{
+  "query_id": "Q09",
+  "query": "Codex AGENTS.md tutorial",
+  "searched_at": "2026-10-31T15:19:57.029667+00:00",
+  "method": "yt-dlp ytsearch5 flat-playlist",
+  "returncode": 0,
+  "error": "",
+  "results": [
+    {
+      "id": "NlNuoH5PPl4",
+      "title": "OpenAI Codex Tutorial #6 - Using the AGENTS.md file",
+      "channel": "Net Ninja",
+      "duration": 285,
+      "view_count": 67938,
+      "url": "https://www.youtube.com/watch?v=NlNuoH5PPl4",
+      "description": "In this Codex tutorial series, you'll learn how to use the Codex Cloud platform to spin up remote tasks, the Codex CLI to work ..."
+    },
+    {
+      "id": "hCL0sWxWJKw",
+      "title": "CLAUDE.md, AGENTS.md and SKILL.md Explained for Beginners",
+      "channel": "AI School 101",
+      "duration": 246,
+      "view_count": 6478,
+      "url": "https://www.youtube.com/watch?v=hCL0sWxWJKw",
+      "description": "Prompt AI 4x faster with Lipo. Learn more here: https://uselipo.com Lipo is a voice typing/dictation app that supports speech ..."
+    },
+    {
+      "id": "TC7dK0gwgg0",
+      "title": "AGENTS.md Explained: One File to Rule All Agents",
+      "channel": "proflead",
+      "duration": 190,
+      "view_count": 33893,
+      "url": "https://www.youtube.com/watch?v=TC7dK0gwgg0",
+      "description": "Learn how to replace multiple agent rules files with one simple AGENTS.md. In this video, you'll see: Are you tired of managing ..."
+    },
+    {
+      "id": "7XzjQa8z0uc",
+      "title": "How to Use OpenAI Codex (Step-by-Step Tutorial)",
+      "channel": "Kevin Stratvert",
+      "duration": 1031,
+      "view_count": 169685,
+      "url": "https://www.youtube.com/watch?v=7XzjQa8z0uc",
+      "description": "Learn how to use OpenAI Codex step by step. In this beginner-friendly tutorial, I'll show you how to use Codex to turn an idea into ..."
+    },
+    {
+      "id": "6w88NVf2_lY",
+      "title": "How I Write My AGENTS.md Files  - Best Practices",
+      "channel": "NeuralNine",
+      "duration": 886,
+      "view_count": 58831,
+      "url": "https://www.youtube.com/watch?v=6w88NVf2_lY",
+      "description": "Today we take a look at AGENTS.md files. These are vendor-agnostic context files for various coding agents and tools like Cursor, ..."
+    }
+  ]
+}

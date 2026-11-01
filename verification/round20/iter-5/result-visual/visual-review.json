@@ -1,0 +1,60 @@
+{
+  "reviewedAt": "2026-10-31T22:03:42.164562+00:00",
+  "reviewedBy": "Codex root",
+  "imageHashProvenance": "SHA values attest to files at review time, not an independently captured baseline.",
+  "images": [
+    {
+      "file": "result-visual/result-1366x768-student-light-24-frame.jpg",
+      "sha256": "b5033f069b458bc48ca47f886e149e176d457f492ed8bf2005999b69a157f102",
+      "bytes": 85305
+    },
+    {
+      "file": "result-visual/result-1366x768-student-light-24-workspace.jpg",
+      "sha256": "fca486e52a436b02e63fc5ab0a386a325ba0619a8e01cbc4204a83b78cdba8fa",
+      "bytes": 22915
+    },
+    {
+      "file": "result-visual/result-1366x768-student-light-32-frame.jpg",
+      "sha256": "e40c9a672998571c64764cc0d0f6ac36b9d35f9c968ec273f0b241e8740099e0",
+      "bytes": 95976
+    },
+    {
+      "file": "result-visual/result-1366x768-student-light-32-workspace.jpg",
+      "sha256": "349fbfe854bb5340fd59469b0294194429965bcb531ad445b239275a59269ed2",
+      "bytes": 29408
+    },
+    {
+      "file": "result-visual/result-760x860-student-light-24-frame.jpg",
+      "sha256": "0cf295ee52533a7f09c93fe248ab5df09b20f1eefe44788ab60f582dba2f87d3",
+      "bytes": 67645
+    },
+    {
+      "file": "result-visual/result-760x860-student-light-24-workspace.jpg",
+      "sha256": "6c37a8bf907aed109ef0afef1ce969a2d51d74de741c45e6e8a69d46c6e98ccc",
+      "bytes": 17684
+    },
+    {
+      "file": "result-visual/result-760x860-student-light-32-frame.jpg",
+      "sha256": "b93b9a1ef832e79e43945421587df135ccdfdae442e7b28e461a7a9f7eea4d36",
+      "bytes": 75489
+    },
+    {
+      "file": "result-visual/result-760x860-student-light-32-workspace.jpg",
+      "sha256": "d6ecf2d41fe9e9aea56608b0528f0d290ce8e10da3d5597190b789345b06e483",
+      "bytes": 22421
+    }
+  ],
+  "observations": [
+    "Fresh 760x860 slides24/32 frames and workspace details show all three complete filenames within their own cards; paths wrap after slash boundaries, not inside filenames.",
+    "Fresh1366 images preserve legible complete26px filenames. The existing slide32 workspace vertical scroll of23px reaches additional explanation and does not cut filenames.",
+    "760 result workspace maxX/maxY both0 in slides24/32; outsideCardPx0 for all twelve measured cards.",
+    "The760 whole-frame screenshots are intentionally scrolled to the result workspace. The title position in those images is not the default first-screen state.",
+    "All new-file badges are present in original pixels and workspace closeups. Supplementary badge pixel observations are saved separately and are not used as a universal OCR test."
+  ],
+  "failures": [],
+  "independentReview": {
+    "reviewer": "Codex strict_review",
+    "scope": "All eight fresh JPEGs opened separately: four frames and four workspaces. An independent child also checked both 760px frames.",
+    "result": "All filenames and badges are whole. Typography10/10, images14/15 and motion9/10 recommended. No 80-point cap finding within the visual scope."
+  }
+}

@@ -1,0 +1,4 @@
+[ego-browser:notice] Ego Lite update is available (current 0.6.1.13). Finish the current browser task, then ask the user before running `ego-browser upgrade`; re-read the ego-browser Skill afterward.
+first-screen 2 0
+wow 65 0
+{ checks: 66, failures: 0 }

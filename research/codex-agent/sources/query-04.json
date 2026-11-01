@@ -1,0 +1,55 @@
+{
+  "query_id": "Q04",
+  "query": "Codex skills 만들기",
+  "searched_at": "2026-10-31T15:19:55.561042+00:00",
+  "method": "yt-dlp ytsearch5 flat-playlist",
+  "returncode": 0,
+  "error": "",
+  "results": [
+    {
+      "id": "wG5Uot1cMv0",
+      "title": "고품질 코덱스 초보자 가이드 (2026)",
+      "channel": "그린코끼리 AI",
+      "duration": 1310,
+      "view_count": 70305,
+      "url": "https://www.youtube.com/watch?v=wG5Uot1cMv0",
+      "description": "코덱스 바로가기: https://chatgpt.com/ko-KR/codex/ 그린코끼리포럼 바로가기: https://greenkokki.com/forum 00:30 코덱스 데스크톱 ..."
+    },
+    {
+      "id": "zeNQqd5Q5Lo",
+      "title": "Claude Code, Codex Skill Management Strategy Beginner's Guide",
+      "channel": "편집자P",
+      "duration": 1700,
+      "view_count": 7027,
+      "url": "https://www.youtube.com/watch?v=zeNQqd5Q5Lo",
+      "description": "Even if you create a skill well, without a management strategy, copies will eventually just multiply, and it will stop working ..."
+    },
+    {
+      "id": "zmpXdQmLeYA",
+      "title": "Master Codex in 1 Hour | Vibe Coding for Absolute Beginners",
+      "channel": "코드깎는노인",
+      "duration": 4130,
+      "view_count": 10181,
+      "url": "https://www.youtube.com/watch?v=zmpXdQmLeYA",
+      "description": "Have you installed Codex but been stuck on a black screen? If you use it every day but aren't sure if you're using it ..."
+    },
+    {
+      "id": "ZDfNfEGo7Fc",
+      "title": "Testing the Rumor That Codex Is the Best: The Full Process from Setup to Real-World App Developme...",
+      "channel": "빌더 조쉬 Builder Josh",
+      "duration": 3871,
+      "view_count": 49318,
+      "url": "https://www.youtube.com/watch?v=ZDfNfEGo7Fc",
+      "description": "✨ If you're curious, try Codex yourself: https://openai.com/ko-KR/codex/\n\n(26.05.13 Live Edit)\n\n🤖 VIVE Coding Review Using ..."
+    },
+    {
+      "id": "wScdyoQjj8E",
+      "title": "Codex Masterclass 1-Hour Edit | From Harness Design to Service Deployment",
+      "channel": "개발동생",
+      "duration": 3103,
+      "view_count": 44902,
+      "url": "https://www.youtube.com/watch?v=wScdyoQjj8E",
+      "description": "This is a 1-hour edited version of the Codex Master Class Live.\n\nWatch the full live video again\n\nhttps://youtube.com/live ..."
+    }
+  ]
+}

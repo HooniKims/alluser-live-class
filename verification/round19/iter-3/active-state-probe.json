@@ -1,0 +1,2301 @@
+{
+  "started": "2026-10-31T17:18:45.092Z",
+  "checks": [
+    {
+      "name": "native color positive control passes",
+      "ok": true,
+      "fixture": "EGO_COLOR_RGB_PASS"
+    },
+    {
+      "name": "native color positive control passes",
+      "ok": true,
+      "fixture": "EGO_COLOR_SRGB_PASS"
+    },
+    {
+      "name": "native color positive control passes",
+      "ok": true,
+      "fixture": "EGO_COLOR_MIX_PASS"
+    },
+    {
+      "name": "native normalized sRGB detects low contrast",
+      "ok": true,
+      "contrast": {
+        "text": "EGO_COLOR_SRGB_FAIL",
+        "ratio": 1.61,
+        "opacity": 1,
+        "disabled": false,
+        "color": "color(srgb 0.8 0.8 0.8)",
+        "background": [
+          255,
+          255,
+          255,
+          1
+        ],
+        "gradient": false
+      }
+    },
+    {
+      "name": "native alpha color composites over white",
+      "ok": true,
+      "contrast": {
+        "text": "EGO_COLOR_ALPHA_FAIL",
+        "ratio": 4,
+        "opacity": 1,
+        "disabled": false,
+        "color": "color(srgb 0 0 0 / 0.5)",
+        "background": [
+          255,
+          255,
+          255,
+          1
+        ],
+        "gradient": false
+      }
+    },
+    {
+      "name": "native CSS color serialization is exercised",
+      "ok": true,
+      "computed": [
+        {
+          "text": "EGO_COLOR_RGB_PASS",
+          "color": "rgb(0, 0, 0)",
+          "backgroundColor": "rgb(255, 255, 255)"
+        },
+        {
+          "text": "EGO_COLOR_SRGB_PASS",
+          "color": "color(srgb 0 0 0)",
+          "backgroundColor": "color(srgb 1 1 1)"
+        },
+        {
+          "text": "EGO_COLOR_SRGB_FAIL",
+          "color": "color(srgb 0.8 0.8 0.8)",
+          "backgroundColor": "rgb(255, 255, 255)"
+        },
+        {
+          "text": "EGO_COLOR_MIX_PASS",
+          "color": "rgb(120, 91, 48)",
+          "backgroundColor": "color(srgb 0.904706 0.884235 0.853882)"
+        },
+        {
+          "text": "EGO_COLOR_ALPHA_FAIL",
+          "color": "color(srgb 0 0 0 / 0.5)",
+          "backgroundColor": "rgb(255, 255, 255)"
+        }
+      ]
+    },
+    {
+      "name": "participant sees submitted help request",
+      "ok": true
+    },
+    {
+      "name": "host receives one help request and highlighted count",
+      "ok": true
+    },
+    {
+      "name": "expanded help request shows reason and slide",
+      "ok": true,
+      "open": true,
+      "count": 1,
+      "text": "가상 활성 상태 교사 · 1장 · 실행방금 전확인함"
+    },
+    {
+      "name": "submitted state is active during layout audit",
+      "ok": true,
+      "kind": "help",
+      "role": "host",
+      "width": 1366,
+      "theme": "light",
+      "slide": 1,
+      "visible": true,
+      "open": true,
+      "count": 1,
+      "hasRequests": true,
+      "statVisible": true,
+      "reason": true
+    },
+    {
+      "name": "active help or timer layout",
+      "ok": true,
+      "kind": "help",
+      "role": "host",
+      "width": 1366,
+      "theme": "light",
+      "slide": 1,
+      "defects": 0,
+      "textNodes": 63
+    },
+    {
+      "name": "active help or timer scroll content reachable",
+      "ok": true,
+      "kind": "help",
+      "role": "host",
+      "width": 1366,
+      "theme": "light",
+      "slide": 1,
+      "scrolls": [
+        {
+          "element": "host-sidebar",
+          "axis": "y",
+          "overflow": "auto",
+          "max": 410,
+          "end": 410,
+          "start": 0,
+          "reachable": true
+        }
+      ]
+    },
+    {
+      "name": "submitted state is active during layout audit",
+      "ok": true,
+      "kind": "help",
+      "role": "student",
+      "width": 1366,
+      "theme": "light",
+      "slide": 1,
+      "visible": true,
+      "pressed": "true"
+    },
+    {
+      "name": "active help or timer layout",
+      "ok": true,
+      "kind": "help",
+      "role": "student",
+      "width": 1366,
+      "theme": "light",
+      "slide": 1,
+      "defects": 0,
+      "textNodes": 28
+    },
+    {
+      "name": "active help or timer scroll content reachable",
+      "ok": true,
+      "kind": "help",
+      "role": "student",
+      "width": 1366,
+      "theme": "light",
+      "slide": 1,
+      "scrolls": []
+    },
+    {
+      "name": "submitted state is active during layout audit",
+      "ok": true,
+      "kind": "help",
+      "role": "host",
+      "width": 1366,
+      "theme": "dark",
+      "slide": 1,
+      "visible": true,
+      "open": true,
+      "count": 1,
+      "hasRequests": true,
+      "statVisible": true,
+      "reason": true
+    },
+    {
+      "name": "active help or timer layout",
+      "ok": true,
+      "kind": "help",
+      "role": "host",
+      "width": 1366,
+      "theme": "dark",
+      "slide": 1,
+      "defects": 0,
+      "textNodes": 63
+    },
+    {
+      "name": "active help or timer scroll content reachable",
+      "ok": true,
+      "kind": "help",
+      "role": "host",
+      "width": 1366,
+      "theme": "dark",
+      "slide": 1,
+      "scrolls": [
+        {
+          "element": "host-sidebar",
+          "axis": "y",
+          "overflow": "auto",
+          "max": 410,
+          "end": 410,
+          "start": 0,
+          "reachable": true
+        }
+      ]
+    },
+    {
+      "name": "submitted state is active during layout audit",
+      "ok": true,
+      "kind": "help",
+      "role": "student",
+      "width": 1366,
+      "theme": "dark",
+      "slide": 1,
+      "visible": true,
+      "pressed": "true"
+    },
+    {
+      "name": "active help or timer layout",
+      "ok": true,
+      "kind": "help",
+      "role": "student",
+      "width": 1366,
+      "theme": "dark",
+      "slide": 1,
+      "defects": 0,
+      "textNodes": 28
+    },
+    {
+      "name": "active help or timer scroll content reachable",
+      "ok": true,
+      "kind": "help",
+      "role": "student",
+      "width": 1366,
+      "theme": "dark",
+      "slide": 1,
+      "scrolls": []
+    },
+    {
+      "name": "submitted state is active during layout audit",
+      "ok": true,
+      "kind": "help",
+      "role": "host",
+      "width": 390,
+      "theme": "light",
+      "slide": 1,
+      "visible": true,
+      "open": true,
+      "count": 1,
+      "hasRequests": true,
+      "statVisible": true,
+      "reason": true
+    },
+    {
+      "name": "active help or timer layout",
+      "ok": true,
+      "kind": "help",
+      "role": "host",
+      "width": 390,
+      "theme": "light",
+      "slide": 1,
+      "defects": 0,
+      "textNodes": 65
+    },
+    {
+      "name": "active help or timer scroll content reachable",
+      "ok": true,
+      "kind": "help",
+      "role": "host",
+      "width": 390,
+      "theme": "light",
+      "slide": 1,
+      "scrolls": [
+        {
+          "element": "slide-scroll",
+          "axis": "y",
+          "overflow": "auto",
+          "max": 328,
+          "end": 328,
+          "start": 0,
+          "reachable": true
+        },
+        {
+          "element": "host-notes",
+          "axis": "y",
+          "overflow": "auto",
+          "max": 30,
+          "end": 30,
+          "start": 0,
+          "reachable": true
+        },
+        {
+          "element": "host-sidebar",
+          "axis": "y",
+          "overflow": "auto",
+          "max": 296,
+          "end": 296,
+          "start": 0,
+          "reachable": true
+        }
+      ]
+    },
+    {
+      "name": "submitted state is active during layout audit",
+      "ok": true,
+      "kind": "help",
+      "role": "student",
+      "width": 390,
+      "theme": "light",
+      "slide": 1,
+      "visible": true,
+      "pressed": "true"
+    },
+    {
+      "name": "active help or timer layout",
+      "ok": true,
+      "kind": "help",
+      "role": "student",
+      "width": 390,
+      "theme": "light",
+      "slide": 1,
+      "defects": 0,
+      "textNodes": 27
+    },
+    {
+      "name": "active help or timer scroll content reachable",
+      "ok": true,
+      "kind": "help",
+      "role": "student",
+      "width": 390,
+      "theme": "light",
+      "slide": 1,
+      "scrolls": [
+        {
+          "element": "slide-scroll",
+          "axis": "y",
+          "overflow": "auto",
+          "max": 234,
+          "end": 234,
+          "start": 0,
+          "reachable": true
+        }
+      ]
+    },
+    {
+      "name": "submitted state is active during layout audit",
+      "ok": true,
+      "kind": "help",
+      "role": "host",
+      "width": 390,
+      "theme": "dark",
+      "slide": 1,
+      "visible": true,
+      "open": true,
+      "count": 1,
+      "hasRequests": true,
+      "statVisible": true,
+      "reason": true
+    },
+    {
+      "name": "active help or timer layout",
+      "ok": true,
+      "kind": "help",
+      "role": "host",
+      "width": 390,
+      "theme": "dark",
+      "slide": 1,
+      "defects": 0,
+      "textNodes": 65
+    },
+    {
+      "name": "active help or timer scroll content reachable",
+      "ok": true,
+      "kind": "help",
+      "role": "host",
+      "width": 390,
+      "theme": "dark",
+      "slide": 1,
+      "scrolls": [
+        {
+          "element": "slide-scroll",
+          "axis": "y",
+          "overflow": "auto",
+          "max": 328,
+          "end": 328,
+          "start": 0,
+          "reachable": true
+        },
+        {
+          "element": "host-notes",
+          "axis": "y",
+          "overflow": "auto",
+          "max": 30,
+          "end": 30,
+          "start": 0,
+          "reachable": true
+        },
+        {
+          "element": "host-sidebar",
+          "axis": "y",
+          "overflow": "auto",
+          "max": 296,
+          "end": 296,
+          "start": 0,
+          "reachable": true
+        }
+      ]
+    },
+    {
+      "name": "submitted state is active during layout audit",
+      "ok": true,
+      "kind": "help",
+      "role": "student",
+      "width": 390,
+      "theme": "dark",
+      "slide": 1,
+      "visible": true,
+      "pressed": "true"
+    },
+    {
+      "name": "active help or timer layout",
+      "ok": true,
+      "kind": "help",
+      "role": "student",
+      "width": 390,
+      "theme": "dark",
+      "slide": 1,
+      "defects": 0,
+      "textNodes": 27
+    },
+    {
+      "name": "active help or timer scroll content reachable",
+      "ok": true,
+      "kind": "help",
+      "role": "student",
+      "width": 390,
+      "theme": "dark",
+      "slide": 1,
+      "scrolls": [
+        {
+          "element": "slide-scroll",
+          "axis": "y",
+          "overflow": "auto",
+          "max": 234,
+          "end": 234,
+          "start": 0,
+          "reachable": true
+        }
+      ]
+    },
+    {
+      "name": "host resolution clears help alert and count",
+      "ok": true
+    },
+    {
+      "name": "host resolution reaches participant",
+      "ok": true
+    },
+    {
+      "name": "one-minute UI timer becomes urgent on p3",
+      "ok": true
+    },
+    {
+      "name": "one-minute UI timer becomes urgent on p1",
+      "ok": true
+    },
+    {
+      "name": "timer decrements a real numeric second",
+      "ok": true
+    },
+    {
+      "name": "host and participant countdowns stay synchronized",
+      "ok": true,
+      "before": "01:00",
+      "host": "00:59",
+      "student": "00:59"
+    },
+    {
+      "name": "submitted state is active during layout audit",
+      "ok": true,
+      "kind": "timer",
+      "role": "host",
+      "width": 1366,
+      "theme": "light",
+      "slide": 1,
+      "visible": true,
+      "urgent": true,
+      "finished": false,
+      "text": "00:59"
+    },
+    {
+      "name": "active help or timer layout",
+      "ok": false,
+      "kind": "timer",
+      "role": "host",
+      "width": 1366,
+      "theme": "light",
+      "slide": 1,
+      "defects": 1,
+      "textNodes": 58
+    },
+    {
+      "name": "active help or timer scroll content reachable",
+      "ok": true,
+      "kind": "timer",
+      "role": "host",
+      "width": 1366,
+      "theme": "light",
+      "slide": 1,
+      "scrolls": [
+        {
+          "element": "host-sidebar",
+          "axis": "y",
+          "overflow": "auto",
+          "max": 371,
+          "end": 371,
+          "start": 0,
+          "reachable": true
+        }
+      ]
+    },
+    {
+      "name": "submitted state is active during layout audit",
+      "ok": true,
+      "kind": "timer",
+      "role": "student",
+      "width": 1366,
+      "theme": "light",
+      "slide": 1,
+      "visible": true,
+      "urgent": true,
+      "finished": false,
+      "text": "00:59"
+    },
+    {
+      "name": "active help or timer layout",
+      "ok": false,
+      "kind": "timer",
+      "role": "student",
+      "width": 1366,
+      "theme": "light",
+      "slide": 1,
+      "defects": 1,
+      "textNodes": 28
+    },
+    {
+      "name": "active help or timer scroll content reachable",
+      "ok": true,
+      "kind": "timer",
+      "role": "student",
+      "width": 1366,
+      "theme": "light",
+      "slide": 1,
+      "scrolls": []
+    },
+    {
+      "name": "submitted state is active during layout audit",
+      "ok": true,
+      "kind": "timer",
+      "role": "host",
+      "width": 1366,
+      "theme": "dark",
+      "slide": 1,
+      "visible": true,
+      "urgent": true,
+      "finished": false,
+      "text": "00:59"
+    },
+    {
+      "name": "active help or timer layout",
+      "ok": true,
+      "kind": "timer",
+      "role": "host",
+      "width": 1366,
+      "theme": "dark",
+      "slide": 1,
+      "defects": 0,
+      "textNodes": 58
+    },
+    {
+      "name": "active help or timer scroll content reachable",
+      "ok": true,
+      "kind": "timer",
+      "role": "host",
+      "width": 1366,
+      "theme": "dark",
+      "slide": 1,
+      "scrolls": [
+        {
+          "element": "host-sidebar",
+          "axis": "y",
+          "overflow": "auto",
+          "max": 371,
+          "end": 371,
+          "start": 0,
+          "reachable": true
+        }
+      ]
+    },
+    {
+      "name": "submitted state is active during layout audit",
+      "ok": true,
+      "kind": "timer",
+      "role": "student",
+      "width": 1366,
+      "theme": "dark",
+      "slide": 1,
+      "visible": true,
+      "urgent": true,
+      "finished": false,
+      "text": "00:59"
+    },
+    {
+      "name": "active help or timer layout",
+      "ok": true,
+      "kind": "timer",
+      "role": "student",
+      "width": 1366,
+      "theme": "dark",
+      "slide": 1,
+      "defects": 0,
+      "textNodes": 28
+    },
+    {
+      "name": "active help or timer scroll content reachable",
+      "ok": true,
+      "kind": "timer",
+      "role": "student",
+      "width": 1366,
+      "theme": "dark",
+      "slide": 1,
+      "scrolls": []
+    },
+    {
+      "name": "submitted state is active during layout audit",
+      "ok": true,
+      "kind": "timer",
+      "role": "host",
+      "width": 390,
+      "theme": "light",
+      "slide": 1,
+      "visible": true,
+      "urgent": true,
+      "finished": false,
+      "text": "00:58"
+    },
+    {
+      "name": "active help or timer layout",
+      "ok": false,
+      "kind": "timer",
+      "role": "host",
+      "width": 390,
+      "theme": "light",
+      "slide": 1,
+      "defects": 1,
+      "textNodes": 60
+    },
+    {
+      "name": "active help or timer scroll content reachable",
+      "ok": true,
+      "kind": "timer",
+      "role": "host",
+      "width": 390,
+      "theme": "light",
+      "slide": 1,
+      "scrolls": [
+        {
+          "element": "slide-scroll",
+          "axis": "y",
+          "overflow": "auto",
+          "max": 273,
+          "end": 273,
+          "start": 0,
+          "reachable": true
+        },
+        {
+          "element": "host-notes",
+          "axis": "y",
+          "overflow": "auto",
+          "max": 30,
+          "end": 30,
+          "start": 0,
+          "reachable": true
+        },
+        {
+          "element": "host-sidebar",
+          "axis": "y",
+          "overflow": "auto",
+          "max": 258,
+          "end": 258,
+          "start": 0,
+          "reachable": true
+        }
+      ]
+    },
+    {
+      "name": "submitted state is active during layout audit",
+      "ok": true,
+      "kind": "timer",
+      "role": "student",
+      "width": 390,
+      "theme": "light",
+      "slide": 1,
+      "visible": true,
+      "urgent": true,
+      "finished": false,
+      "text": "00:57"
+    },
+    {
+      "name": "active help or timer layout",
+      "ok": true,
+      "kind": "timer",
+      "role": "student",
+      "width": 390,
+      "theme": "light",
+      "slide": 1,
+      "defects": 0,
+      "textNodes": 26
+    },
+    {
+      "name": "active help or timer scroll content reachable",
+      "ok": true,
+      "kind": "timer",
+      "role": "student",
+      "width": 390,
+      "theme": "light",
+      "slide": 1,
+      "scrolls": [
+        {
+          "element": "slide-scroll",
+          "axis": "y",
+          "overflow": "auto",
+          "max": 199,
+          "end": 199,
+          "start": 0,
+          "reachable": true
+        }
+      ]
+    },
+    {
+      "name": "submitted state is active during layout audit",
+      "ok": true,
+      "kind": "timer",
+      "role": "host",
+      "width": 390,
+      "theme": "dark",
+      "slide": 1,
+      "visible": true,
+      "urgent": true,
+      "finished": false,
+      "text": "00:55"
+    },
+    {
+      "name": "active help or timer layout",
+      "ok": true,
+      "kind": "timer",
+      "role": "host",
+      "width": 390,
+      "theme": "dark",
+      "slide": 1,
+      "defects": 0,
+      "textNodes": 60
+    },
+    {
+      "name": "active help or timer scroll content reachable",
+      "ok": true,
+      "kind": "timer",
+      "role": "host",
+      "width": 390,
+      "theme": "dark",
+      "slide": 1,
+      "scrolls": [
+        {
+          "element": "slide-scroll",
+          "axis": "y",
+          "overflow": "auto",
+          "max": 273,
+          "end": 273,
+          "start": 0,
+          "reachable": true
+        },
+        {
+          "element": "host-notes",
+          "axis": "y",
+          "overflow": "auto",
+          "max": 30,
+          "end": 30,
+          "start": 0,
+          "reachable": true
+        },
+        {
+          "element": "host-sidebar",
+          "axis": "y",
+          "overflow": "auto",
+          "max": 258,
+          "end": 258,
+          "start": 0,
+          "reachable": true
+        }
+      ]
+    },
+    {
+      "name": "submitted state is active during layout audit",
+      "ok": true,
+      "kind": "timer",
+      "role": "student",
+      "width": 390,
+      "theme": "dark",
+      "slide": 1,
+      "visible": true,
+      "urgent": true,
+      "finished": false,
+      "text": "00:54"
+    },
+    {
+      "name": "active help or timer layout",
+      "ok": true,
+      "kind": "timer",
+      "role": "student",
+      "width": 390,
+      "theme": "dark",
+      "slide": 1,
+      "defects": 0,
+      "textNodes": 26
+    },
+    {
+      "name": "active help or timer scroll content reachable",
+      "ok": true,
+      "kind": "timer",
+      "role": "student",
+      "width": 390,
+      "theme": "dark",
+      "slide": 1,
+      "scrolls": [
+        {
+          "element": "slide-scroll",
+          "axis": "y",
+          "overflow": "auto",
+          "max": 199,
+          "end": 199,
+          "start": 0,
+          "reachable": true
+        }
+      ]
+    },
+    {
+      "name": "host UI stops the countdown",
+      "ok": true
+    },
+    {
+      "name": "stopped countdown disappears for participant",
+      "ok": true
+    },
+    {
+      "name": "active-state test restores closed panels and stopped timer",
+      "ok": true,
+      "host": true,
+      "student": true
+    }
+  ],
+  "failures": [
+    {
+      "name": "active help or timer layout",
+      "kind": "timer",
+      "role": "host",
+      "width": 1366,
+      "theme": "light",
+      "slide": 1,
+      "defects": 1,
+      "textNodes": 58
+    },
+    {
+      "name": "active help or timer layout",
+      "kind": "timer",
+      "role": "student",
+      "width": 1366,
+      "theme": "light",
+      "slide": 1,
+      "defects": 1,
+      "textNodes": 28
+    },
+    {
+      "name": "active help or timer layout",
+      "kind": "timer",
+      "role": "host",
+      "width": 390,
+      "theme": "light",
+      "slide": 1,
+      "defects": 1,
+      "textNodes": 60
+    }
+  ],
+  "activeLayouts": [
+    {
+      "kind": "help",
+      "role": "host",
+      "width": 1366,
+      "theme": "light",
+      "slide": 1,
+      "state": {
+        "visible": true,
+        "open": true,
+        "count": 1,
+        "hasRequests": true,
+        "statVisible": true,
+        "reason": true
+      },
+      "stability": {
+        "fonts": "loaded",
+        "pendingImages": [],
+        "geometry": {
+          "samples": 3,
+          "matches": 2,
+          "dockReady": true,
+          "demoReady": true,
+          "animationsReady": true,
+          "activeFiniteAnimations": [],
+          "demos": [],
+          "dockHeight": 0,
+          "cssDock": null,
+          "elapsed": 68.09999999403954
+        },
+        "renderedDemoFrame": false,
+        "renderedFrames": 0
+      },
+      "styleSamples": [
+        {
+          "selector": ".help-alert",
+          "text": "도움 요청 1건 · 펼쳐서 확인해요가상 활성 상태 교사 · 1장 · 실행방금 전확인함",
+          "color": "rgb(38, 39, 36)",
+          "backgroundColor": "color(srgb 0.904706 0.884235 0.853882)",
+          "fontSize": "16px"
+        },
+        {
+          "selector": ".help-alert summary",
+          "text": "도움 요청 1건 · 펼쳐서 확인해요",
+          "color": "rgb(120, 91, 48)",
+          "backgroundColor": "rgba(0, 0, 0, 0)",
+          "fontSize": "16px"
+        },
+        {
+          "selector": "#help-stat",
+          "text": "🙋 도움1",
+          "color": "rgb(38, 39, 36)",
+          "backgroundColor": "color(srgb 0.894118 0.871373 0.837647)",
+          "fontSize": "18px"
+        },
+        {
+          "selector": ".timer-display",
+          "text": "실습 타이머대기",
+          "color": "rgb(38, 39, 36)",
+          "backgroundColor": "rgba(0, 0, 0, 0)",
+          "fontSize": "18px"
+        },
+        {
+          "selector": ".timer-display small",
+          "text": "실습 타이머",
+          "color": "rgb(104, 107, 99)",
+          "backgroundColor": "rgba(0, 0, 0, 0)",
+          "fontSize": "14px"
+        },
+        {
+          "selector": ".timer-display b",
+          "text": "대기",
+          "color": "rgb(38, 39, 36)",
+          "backgroundColor": "rgba(0, 0, 0, 0)",
+          "fontSize": "22px"
+        }
+      ],
+      "failures": [],
+      "clipped": [],
+      "contrast": [],
+      "imageErrors": [],
+      "occluded": [],
+      "pseudoTextNodes": 0,
+      "textNodes": 63,
+      "title": "ChatGPT 앱의 Codex로 내 업무 에이전트 만들기",
+      "scrollable": false,
+      "practiceCards": 0,
+      "scrolls": [
+        {
+          "element": "host-sidebar",
+          "axis": "y",
+          "overflow": "auto",
+          "max": 410,
+          "end": 410,
+          "start": 0,
+          "reachable": true
+        }
+      ]
+    },
+    {
+      "kind": "help",
+      "role": "student",
+      "width": 1366,
+      "theme": "light",
+      "slide": 1,
+      "state": {
+        "visible": true,
+        "pressed": "true"
+      },
+      "stability": {
+        "fonts": "loaded",
+        "pendingImages": [],
+        "geometry": {
+          "samples": 3,
+          "matches": 2,
+          "dockReady": true,
+          "demoReady": true,
+          "animationsReady": true,
+          "activeFiniteAnimations": [],
+          "demos": [],
+          "dockHeight": 128.078125,
+          "cssDock": 128.078125,
+          "elapsed": 69.40000000596046
+        },
+        "renderedDemoFrame": false,
+        "renderedFrames": 0
+      },
+      "styleSamples": [],
+      "failures": [],
+      "clipped": [],
+      "contrast": [],
+      "imageErrors": [],
+      "occluded": [],
+      "pseudoTextNodes": 0,
+      "textNodes": 28,
+      "title": "ChatGPT 앱의 Codex로 내 업무 에이전트 만들기",
+      "scrollable": false,
+      "practiceCards": 0,
+      "scrolls": []
+    },
+    {
+      "kind": "help",
+      "role": "host",
+      "width": 1366,
+      "theme": "dark",
+      "slide": 1,
+      "state": {
+        "visible": true,
+        "open": true,
+        "count": 1,
+        "hasRequests": true,
+        "statVisible": true,
+        "reason": true
+      },
+      "stability": {
+        "fonts": "loaded",
+        "pendingImages": [],
+        "geometry": {
+          "samples": 3,
+          "matches": 2,
+          "dockReady": true,
+          "demoReady": true,
+          "animationsReady": true,
+          "activeFiniteAnimations": [],
+          "demos": [],
+          "dockHeight": 0,
+          "cssDock": null,
+          "elapsed": 69.59999999403954
+        },
+        "renderedDemoFrame": false,
+        "renderedFrames": 0
+      },
+      "styleSamples": [
+        {
+          "selector": ".help-alert",
+          "text": "도움 요청 1건 · 펼쳐서 확인해요가상 활성 상태 교사 · 1장 · 실행방금 전확인함",
+          "color": "rgb(237, 240, 232)",
+          "backgroundColor": "color(srgb 0.285961 0.265255 0.211843)",
+          "fontSize": "16px"
+        },
+        {
+          "selector": ".help-alert summary",
+          "text": "도움 요청 1건 · 펼쳐서 확인해요",
+          "color": "rgb(232, 189, 127)",
+          "backgroundColor": "rgba(0, 0, 0, 0)",
+          "fontSize": "16px"
+        },
+        {
+          "selector": "#help-stat",
+          "text": "🙋 도움1",
+          "color": "rgb(237, 240, 232)",
+          "backgroundColor": "color(srgb 0.301176 0.276863 0.218824)",
+          "fontSize": "18px"
+        },
+        {
+          "selector": ".timer-display",
+          "text": "실습 타이머대기",
+          "color": "rgb(237, 240, 232)",
+          "backgroundColor": "rgba(0, 0, 0, 0)",
+          "fontSize": "18px"
+        },
+        {
+          "selector": ".timer-display small",
+          "text": "실습 타이머",
+          "color": "rgb(168, 175, 163)",
+          "backgroundColor": "rgba(0, 0, 0, 0)",
+          "fontSize": "14px"
+        },
+        {
+          "selector": ".timer-display b",
+          "text": "대기",
+          "color": "rgb(237, 240, 232)",
+          "backgroundColor": "rgba(0, 0, 0, 0)",
+          "fontSize": "22px"
+        }
+      ],
+      "failures": [],
+      "clipped": [],
+      "contrast": [],
+      "imageErrors": [],
+      "occluded": [],
+      "pseudoTextNodes": 0,
+      "textNodes": 63,
+      "title": "ChatGPT 앱의 Codex로 내 업무 에이전트 만들기",
+      "scrollable": false,
+      "practiceCards": 0,
+      "scrolls": [
+        {
+          "element": "host-sidebar",
+          "axis": "y",
+          "overflow": "auto",
+          "max": 410,
+          "end": 410,
+          "start": 0,
+          "reachable": true
+        }
+      ]
+    },
+    {
+      "kind": "help",
+      "role": "student",
+      "width": 1366,
+      "theme": "dark",
+      "slide": 1,
+      "state": {
+        "visible": true,
+        "pressed": "true"
+      },
+      "stability": {
+        "fonts": "loaded",
+        "pendingImages": [],
+        "geometry": {
+          "samples": 3,
+          "matches": 2,
+          "dockReady": true,
+          "demoReady": true,
+          "animationsReady": true,
+          "activeFiniteAnimations": [],
+          "demos": [],
+          "dockHeight": 128.078125,
+          "cssDock": 128.078125,
+          "elapsed": 68.59999999403954
+        },
+        "renderedDemoFrame": false,
+        "renderedFrames": 0
+      },
+      "styleSamples": [],
+      "failures": [],
+      "clipped": [],
+      "contrast": [],
+      "imageErrors": [],
+      "occluded": [],
+      "pseudoTextNodes": 0,
+      "textNodes": 28,
+      "title": "ChatGPT 앱의 Codex로 내 업무 에이전트 만들기",
+      "scrollable": false,
+      "practiceCards": 0,
+      "scrolls": []
+    },
+    {
+      "kind": "help",
+      "role": "host",
+      "width": 390,
+      "theme": "light",
+      "slide": 1,
+      "state": {
+        "visible": true,
+        "open": true,
+        "count": 1,
+        "hasRequests": true,
+        "statVisible": true,
+        "reason": true
+      },
+      "stability": {
+        "fonts": "loaded",
+        "pendingImages": [],
+        "geometry": {
+          "samples": 3,
+          "matches": 2,
+          "dockReady": true,
+          "demoReady": true,
+          "animationsReady": true,
+          "activeFiniteAnimations": [],
+          "demos": [],
+          "dockHeight": 0,
+          "cssDock": null,
+          "elapsed": 67
+        },
+        "renderedDemoFrame": false,
+        "renderedFrames": 0
+      },
+      "styleSamples": [
+        {
+          "selector": ".help-alert",
+          "text": "도움 요청 1건 · 펼쳐서 확인해요가상 활성 상태 교사 · 1장 · 실행방금 전확인함",
+          "color": "rgb(38, 39, 36)",
+          "backgroundColor": "color(srgb 0.904706 0.884235 0.853882)",
+          "fontSize": "16px"
+        },
+        {
+          "selector": ".help-alert summary",
+          "text": "도움 요청 1건 · 펼쳐서 확인해요",
+          "color": "rgb(120, 91, 48)",
+          "backgroundColor": "rgba(0, 0, 0, 0)",
+          "fontSize": "16px"
+        },
+        {
+          "selector": "#help-stat",
+          "text": "🙋 도움1",
+          "color": "rgb(38, 39, 36)",
+          "backgroundColor": "color(srgb 0.894118 0.871373 0.837647)",
+          "fontSize": "16px"
+        },
+        {
+          "selector": ".timer-display",
+          "text": "실습 타이머대기",
+          "color": "rgb(38, 39, 36)",
+          "backgroundColor": "rgba(0, 0, 0, 0)",
+          "fontSize": "16px"
+        },
+        {
+          "selector": ".timer-display small",
+          "text": "실습 타이머",
+          "color": "rgb(104, 107, 99)",
+          "backgroundColor": "rgba(0, 0, 0, 0)",
+          "fontSize": "14px"
+        },
+        {
+          "selector": ".timer-display b",
+          "text": "대기",
+          "color": "rgb(38, 39, 36)",
+          "backgroundColor": "rgba(0, 0, 0, 0)",
+          "fontSize": "22px"
+        }
+      ],
+      "failures": [],
+      "clipped": [],
+      "contrast": [],
+      "imageErrors": [],
+      "occluded": [],
+      "pseudoTextNodes": 0,
+      "textNodes": 65,
+      "title": "ChatGPT 앱의 Codex로 내 업무 에이전트 만들기",
+      "scrollable": true,
+      "practiceCards": 0,
+      "scrolls": [
+        {
+          "element": "slide-scroll",
+          "axis": "y",
+          "overflow": "auto",
+          "max": 328,
+          "end": 328,
+          "start": 0,
+          "reachable": true
+        },
+        {
+          "element": "host-notes",
+          "axis": "y",
+          "overflow": "auto",
+          "max": 30,
+          "end": 30,
+          "start": 0,
+          "reachable": true
+        },
+        {
+          "element": "host-sidebar",
+          "axis": "y",
+          "overflow": "auto",
+          "max": 296,
+          "end": 296,
+          "start": 0,
+          "reachable": true
+        }
+      ]
+    },
+    {
+      "kind": "help",
+      "role": "student",
+      "width": 390,
+      "theme": "light",
+      "slide": 1,
+      "state": {
+        "visible": true,
+        "pressed": "true"
+      },
+      "stability": {
+        "fonts": "loaded",
+        "pendingImages": [],
+        "geometry": {
+          "samples": 3,
+          "matches": 2,
+          "dockReady": true,
+          "demoReady": true,
+          "animationsReady": true,
+          "activeFiniteAnimations": [],
+          "demos": [],
+          "dockHeight": 164.078125,
+          "cssDock": 164.078125,
+          "elapsed": 69.5
+        },
+        "renderedDemoFrame": false,
+        "renderedFrames": 0
+      },
+      "styleSamples": [],
+      "failures": [],
+      "clipped": [],
+      "contrast": [],
+      "imageErrors": [],
+      "occluded": [],
+      "pseudoTextNodes": 0,
+      "textNodes": 27,
+      "title": "ChatGPT 앱의 Codex로 내 업무 에이전트 만들기",
+      "scrollable": true,
+      "practiceCards": 0,
+      "scrolls": [
+        {
+          "element": "slide-scroll",
+          "axis": "y",
+          "overflow": "auto",
+          "max": 234,
+          "end": 234,
+          "start": 0,
+          "reachable": true
+        }
+      ]
+    },
+    {
+      "kind": "help",
+      "role": "host",
+      "width": 390,
+      "theme": "dark",
+      "slide": 1,
+      "state": {
+        "visible": true,
+        "open": true,
+        "count": 1,
+        "hasRequests": true,
+        "statVisible": true,
+        "reason": true
+      },
+      "stability": {
+        "fonts": "loaded",
+        "pendingImages": [],
+        "geometry": {
+          "samples": 3,
+          "matches": 2,
+          "dockReady": true,
+          "demoReady": true,
+          "animationsReady": true,
+          "activeFiniteAnimations": [],
+          "demos": [],
+          "dockHeight": 0,
+          "cssDock": null,
+          "elapsed": 69.5
+        },
+        "renderedDemoFrame": false,
+        "renderedFrames": 0
+      },
+      "styleSamples": [
+        {
+          "selector": ".help-alert",
+          "text": "도움 요청 1건 · 펼쳐서 확인해요가상 활성 상태 교사 · 1장 · 실행방금 전확인함",
+          "color": "rgb(237, 240, 232)",
+          "backgroundColor": "color(srgb 0.285961 0.265255 0.211843)",
+          "fontSize": "16px"
+        },
+        {
+          "selector": ".help-alert summary",
+          "text": "도움 요청 1건 · 펼쳐서 확인해요",
+          "color": "rgb(232, 189, 127)",
+          "backgroundColor": "rgba(0, 0, 0, 0)",
+          "fontSize": "16px"
+        },
+        {
+          "selector": "#help-stat",
+          "text": "🙋 도움1",
+          "color": "rgb(237, 240, 232)",
+          "backgroundColor": "color(srgb 0.301176 0.276863 0.218824)",
+          "fontSize": "16px"
+        },
+        {
+          "selector": ".timer-display",
+          "text": "실습 타이머대기",
+          "color": "rgb(237, 240, 232)",
+          "backgroundColor": "rgba(0, 0, 0, 0)",
+          "fontSize": "16px"
+        },
+        {
+          "selector": ".timer-display small",
+          "text": "실습 타이머",
+          "color": "rgb(168, 175, 163)",
+          "backgroundColor": "rgba(0, 0, 0, 0)",
+          "fontSize": "14px"
+        },
+        {
+          "selector": ".timer-display b",
+          "text": "대기",
+          "color": "rgb(237, 240, 232)",
+          "backgroundColor": "rgba(0, 0, 0, 0)",
+          "fontSize": "22px"
+        }
+      ],
+      "failures": [],
+      "clipped": [],
+      "contrast": [],
+      "imageErrors": [],
+      "occluded": [],
+      "pseudoTextNodes": 0,
+      "textNodes": 65,
+      "title": "ChatGPT 앱의 Codex로 내 업무 에이전트 만들기",
+      "scrollable": true,
+      "practiceCards": 0,
+      "scrolls": [
+        {
+          "element": "slide-scroll",
+          "axis": "y",
+          "overflow": "auto",
+          "max": 328,
+          "end": 328,
+          "start": 0,
+          "reachable": true
+        },
+        {
+          "element": "host-notes",
+          "axis": "y",
+          "overflow": "auto",
+          "max": 30,
+          "end": 30,
+          "start": 0,
+          "reachable": true
+        },
+        {
+          "element": "host-sidebar",
+          "axis": "y",
+          "overflow": "auto",
+          "max": 296,
+          "end": 296,
+          "start": 0,
+          "reachable": true
+        }
+      ]
+    },
+    {
+      "kind": "help",
+      "role": "student",
+      "width": 390,
+      "theme": "dark",
+      "slide": 1,
+      "state": {
+        "visible": true,
+        "pressed": "true"
+      },
+      "stability": {
+        "fonts": "loaded",
+        "pendingImages": [],
+        "geometry": {
+          "samples": 3,
+          "matches": 2,
+          "dockReady": true,
+          "demoReady": true,
+          "animationsReady": true,
+          "activeFiniteAnimations": [],
+          "demos": [],
+          "dockHeight": 164.078125,
+          "cssDock": 164.078125,
+          "elapsed": 68.90000000596046
+        },
+        "renderedDemoFrame": false,
+        "renderedFrames": 0
+      },
+      "styleSamples": [],
+      "failures": [],
+      "clipped": [],
+      "contrast": [],
+      "imageErrors": [],
+      "occluded": [],
+      "pseudoTextNodes": 0,
+      "textNodes": 27,
+      "title": "ChatGPT 앱의 Codex로 내 업무 에이전트 만들기",
+      "scrollable": true,
+      "practiceCards": 0,
+      "scrolls": [
+        {
+          "element": "slide-scroll",
+          "axis": "y",
+          "overflow": "auto",
+          "max": 234,
+          "end": 234,
+          "start": 0,
+          "reachable": true
+        }
+      ]
+    },
+    {
+      "kind": "timer",
+      "role": "host",
+      "width": 1366,
+      "theme": "light",
+      "slide": 1,
+      "state": {
+        "visible": true,
+        "urgent": true,
+        "finished": false,
+        "text": "00:59"
+      },
+      "stability": {
+        "fonts": "loaded",
+        "pendingImages": [],
+        "geometry": {
+          "samples": 3,
+          "matches": 2,
+          "dockReady": true,
+          "demoReady": true,
+          "animationsReady": true,
+          "activeFiniteAnimations": [],
+          "demos": [],
+          "dockHeight": 0,
+          "cssDock": null,
+          "elapsed": 68.80000001192093
+        },
+        "renderedDemoFrame": false,
+        "renderedFrames": 0
+      },
+      "styleSamples": [
+        {
+          "selector": "#help-stat",
+          "text": "🙋 도움0",
+          "color": "rgb(38, 39, 36)",
+          "backgroundColor": "rgb(239, 239, 236)",
+          "fontSize": "18px"
+        },
+        {
+          "selector": ".timer-display",
+          "text": "실습 타이머00:59",
+          "color": "rgb(120, 91, 48)",
+          "backgroundColor": "color(srgb 0.920588 0.903529 0.878235)",
+          "fontSize": "18px"
+        },
+        {
+          "selector": ".timer-display small",
+          "text": "실습 타이머",
+          "color": "rgb(104, 107, 99)",
+          "backgroundColor": "rgba(0, 0, 0, 0)",
+          "fontSize": "14px"
+        },
+        {
+          "selector": ".timer-display b",
+          "text": "00:59",
+          "color": "rgb(120, 91, 48)",
+          "backgroundColor": "rgba(0, 0, 0, 0)",
+          "fontSize": "22px"
+        }
+      ],
+      "failures": [],
+      "clipped": [],
+      "contrast": [
+        {
+          "text": "실습 타이머",
+          "ratio": 4.37,
+          "opacity": 1,
+          "disabled": false,
+          "color": "rgb(104, 107, 99)",
+          "background": [
+            235,
+            230,
+            224,
+            1
+          ],
+          "gradient": false
+        }
+      ],
+      "imageErrors": [],
+      "occluded": [],
+      "pseudoTextNodes": 0,
+      "textNodes": 58,
+      "title": "ChatGPT 앱의 Codex로 내 업무 에이전트 만들기",
+      "scrollable": false,
+      "practiceCards": 0,
+      "scrolls": [
+        {
+          "element": "host-sidebar",
+          "axis": "y",
+          "overflow": "auto",
+          "max": 371,
+          "end": 371,
+          "start": 0,
+          "reachable": true
+        }
+      ]
+    },
+    {
+      "kind": "timer",
+      "role": "student",
+      "width": 1366,
+      "theme": "light",
+      "slide": 1,
+      "state": {
+        "visible": true,
+        "urgent": true,
+        "finished": false,
+        "text": "00:59"
+      },
+      "stability": {
+        "fonts": "loaded",
+        "pendingImages": [],
+        "geometry": {
+          "samples": 3,
+          "matches": 2,
+          "dockReady": true,
+          "demoReady": true,
+          "animationsReady": true,
+          "activeFiniteAnimations": [],
+          "demos": [],
+          "dockHeight": 91.6875,
+          "cssDock": 91.6875,
+          "elapsed": 66.39999997615814
+        },
+        "renderedDemoFrame": false,
+        "renderedFrames": 0
+      },
+      "styleSamples": [
+        {
+          "selector": ".timer-display",
+          "text": "실습 타이머00:59",
+          "color": "rgb(120, 91, 48)",
+          "backgroundColor": "color(srgb 0.920588 0.903529 0.878235)",
+          "fontSize": "18px"
+        },
+        {
+          "selector": ".timer-display small",
+          "text": "실습 타이머",
+          "color": "rgb(104, 107, 99)",
+          "backgroundColor": "rgba(0, 0, 0, 0)",
+          "fontSize": "14px"
+        },
+        {
+          "selector": ".timer-display b",
+          "text": "00:59",
+          "color": "rgb(120, 91, 48)",
+          "backgroundColor": "rgba(0, 0, 0, 0)",
+          "fontSize": "22px"
+        }
+      ],
+      "failures": [],
+      "clipped": [],
+      "contrast": [
+        {
+          "text": "실습 타이머",
+          "ratio": 4.37,
+          "opacity": 1,
+          "disabled": false,
+          "color": "rgb(104, 107, 99)",
+          "background": [
+            235,
+            230,
+            224,
+            1
+          ],
+          "gradient": false
+        }
+      ],
+      "imageErrors": [],
+      "occluded": [],
+      "pseudoTextNodes": 0,
+      "textNodes": 28,
+      "title": "ChatGPT 앱의 Codex로 내 업무 에이전트 만들기",
+      "scrollable": false,
+      "practiceCards": 0,
+      "scrolls": []
+    },
+    {
+      "kind": "timer",
+      "role": "host",
+      "width": 1366,
+      "theme": "dark",
+      "slide": 1,
+      "state": {
+        "visible": true,
+        "urgent": true,
+        "finished": false,
+        "text": "00:59"
+      },
+      "stability": {
+        "fonts": "loaded",
+        "pendingImages": [],
+        "geometry": {
+          "samples": 3,
+          "matches": 2,
+          "dockReady": true,
+          "demoReady": true,
+          "animationsReady": true,
+          "activeFiniteAnimations": [],
+          "demos": [],
+          "dockHeight": 0,
+          "cssDock": null,
+          "elapsed": 68.90000000596046
+        },
+        "renderedDemoFrame": false,
+        "renderedFrames": 0
+      },
+      "styleSamples": [
+        {
+          "selector": "#help-stat",
+          "text": "🙋 도움0",
+          "color": "rgb(237, 240, 232)",
+          "backgroundColor": "rgb(48, 52, 47)",
+          "fontSize": "18px"
+        },
+        {
+          "selector": ".timer-display",
+          "text": "실습 타이머00:59",
+          "color": "rgb(232, 189, 127)",
+          "backgroundColor": "color(srgb 0.263137 0.247843 0.201373)",
+          "fontSize": "18px"
+        },
+        {
+          "selector": ".timer-display small",
+          "text": "실습 타이머",
+          "color": "rgb(168, 175, 163)",
+          "backgroundColor": "rgba(0, 0, 0, 0)",
+          "fontSize": "14px"
+        },
+        {
+          "selector": ".timer-display b",
+          "text": "00:59",
+          "color": "rgb(232, 189, 127)",
+          "backgroundColor": "rgba(0, 0, 0, 0)",
+          "fontSize": "22px"
+        }
+      ],
+      "failures": [],
+      "clipped": [],
+      "contrast": [],
+      "imageErrors": [],
+      "occluded": [],
+      "pseudoTextNodes": 0,
+      "textNodes": 58,
+      "title": "ChatGPT 앱의 Codex로 내 업무 에이전트 만들기",
+      "scrollable": false,
+      "practiceCards": 0,
+      "scrolls": [
+        {
+          "element": "host-sidebar",
+          "axis": "y",
+          "overflow": "auto",
+          "max": 371,
+          "end": 371,
+          "start": 0,
+          "reachable": true
+        }
+      ]
+    },
+    {
+      "kind": "timer",
+      "role": "student",
+      "width": 1366,
+      "theme": "dark",
+      "slide": 1,
+      "state": {
+        "visible": true,
+        "urgent": true,
+        "finished": false,
+        "text": "00:59"
+      },
+      "stability": {
+        "fonts": "loaded",
+        "pendingImages": [],
+        "geometry": {
+          "samples": 3,
+          "matches": 2,
+          "dockReady": true,
+          "demoReady": true,
+          "animationsReady": true,
+          "activeFiniteAnimations": [],
+          "demos": [],
+          "dockHeight": 91.6875,
+          "cssDock": 91.6875,
+          "elapsed": 68.7000000178814
+        },
+        "renderedDemoFrame": false,
+        "renderedFrames": 0
+      },
+      "styleSamples": [
+        {
+          "selector": ".timer-display",
+          "text": "실습 타이머00:59",
+          "color": "rgb(232, 189, 127)",
+          "backgroundColor": "color(srgb 0.263137 0.247843 0.201373)",
+          "fontSize": "18px"
+        },
+        {
+          "selector": ".timer-display small",
+          "text": "실습 타이머",
+          "color": "rgb(168, 175, 163)",
+          "backgroundColor": "rgba(0, 0, 0, 0)",
+          "fontSize": "14px"
+        },
+        {
+          "selector": ".timer-display b",
+          "text": "00:59",
+          "color": "rgb(232, 189, 127)",
+          "backgroundColor": "rgba(0, 0, 0, 0)",
+          "fontSize": "22px"
+        }
+      ],
+      "failures": [],
+      "clipped": [],
+      "contrast": [],
+      "imageErrors": [],
+      "occluded": [],
+      "pseudoTextNodes": 0,
+      "textNodes": 28,
+      "title": "ChatGPT 앱의 Codex로 내 업무 에이전트 만들기",
+      "scrollable": false,
+      "practiceCards": 0,
+      "scrolls": []
+    },
+    {
+      "kind": "timer",
+      "role": "host",
+      "width": 390,
+      "theme": "light",
+      "slide": 1,
+      "state": {
+        "visible": true,
+        "urgent": true,
+        "finished": false,
+        "text": "00:58"
+      },
+      "stability": {
+        "fonts": "loaded",
+        "pendingImages": [],
+        "geometry": {
+          "samples": 3,
+          "matches": 2,
+          "dockReady": true,
+          "demoReady": true,
+          "animationsReady": true,
+          "activeFiniteAnimations": [],
+          "demos": [],
+          "dockHeight": 0,
+          "cssDock": null,
+          "elapsed": 69.40000000596046
+        },
+        "renderedDemoFrame": false,
+        "renderedFrames": 0
+      },
+      "styleSamples": [
+        {
+          "selector": "#help-stat",
+          "text": "🙋 도움0",
+          "color": "rgb(38, 39, 36)",
+          "backgroundColor": "rgb(239, 239, 236)",
+          "fontSize": "16px"
+        },
+        {
+          "selector": ".timer-display",
+          "text": "실습 타이머00:58",
+          "color": "rgb(120, 91, 48)",
+          "backgroundColor": "color(srgb 0.920588 0.903529 0.878235)",
+          "fontSize": "16px"
+        },
+        {
+          "selector": ".timer-display small",
+          "text": "실습 타이머",
+          "color": "rgb(104, 107, 99)",
+          "backgroundColor": "rgba(0, 0, 0, 0)",
+          "fontSize": "14px"
+        },
+        {
+          "selector": ".timer-display b",
+          "text": "00:58",
+          "color": "rgb(120, 91, 48)",
+          "backgroundColor": "rgba(0, 0, 0, 0)",
+          "fontSize": "22px"
+        }
+      ],
+      "failures": [],
+      "clipped": [],
+      "contrast": [
+        {
+          "text": "실습 타이머",
+          "ratio": 4.37,
+          "opacity": 1,
+          "disabled": false,
+          "color": "rgb(104, 107, 99)",
+          "background": [
+            235,
+            230,
+            224,
+            1
+          ],
+          "gradient": false
+        }
+      ],
+      "imageErrors": [],
+      "occluded": [],
+      "pseudoTextNodes": 0,
+      "textNodes": 60,
+      "title": "ChatGPT 앱의 Codex로 내 업무 에이전트 만들기",
+      "scrollable": true,
+      "practiceCards": 0,
+      "scrolls": [
+        {
+          "element": "slide-scroll",
+          "axis": "y",
+          "overflow": "auto",
+          "max": 273,
+          "end": 273,
+          "start": 0,
+          "reachable": true
+        },
+        {
+          "element": "host-notes",
+          "axis": "y",
+          "overflow": "auto",
+          "max": 30,
+          "end": 30,
+          "start": 0,
+          "reachable": true
+        },
+        {
+          "element": "host-sidebar",
+          "axis": "y",
+          "overflow": "auto",
+          "max": 258,
+          "end": 258,
+          "start": 0,
+          "reachable": true
+        }
+      ]
+    },
+    {
+      "kind": "timer",
+      "role": "student",
+      "width": 390,
+      "theme": "light",
+      "slide": 1,
+      "state": {
+        "visible": true,
+        "urgent": true,
+        "finished": false,
+        "text": "00:57"
+      },
+      "stability": {
+        "fonts": "loaded",
+        "pendingImages": [],
+        "geometry": {
+          "samples": 3,
+          "matches": 2,
+          "dockReady": true,
+          "demoReady": true,
+          "animationsReady": true,
+          "activeFiniteAnimations": [],
+          "demos": [],
+          "dockHeight": 128.6875,
+          "cssDock": 128.6875,
+          "elapsed": 69.30000001192093
+        },
+        "renderedDemoFrame": false,
+        "renderedFrames": 0
+      },
+      "styleSamples": [
+        {
+          "selector": ".timer-display",
+          "text": "실습 타이머00:57",
+          "color": "rgb(120, 91, 48)",
+          "backgroundColor": "color(srgb 0.920588 0.903529 0.878235)",
+          "fontSize": "16px"
+        },
+        {
+          "selector": ".timer-display b",
+          "text": "00:57",
+          "color": "rgb(120, 91, 48)",
+          "backgroundColor": "rgba(0, 0, 0, 0)",
+          "fontSize": "18px"
+        }
+      ],
+      "failures": [],
+      "clipped": [],
+      "contrast": [],
+      "imageErrors": [],
+      "occluded": [],
+      "pseudoTextNodes": 0,
+      "textNodes": 26,
+      "title": "ChatGPT 앱의 Codex로 내 업무 에이전트 만들기",
+      "scrollable": true,
+      "practiceCards": 0,
+      "scrolls": [
+        {
+          "element": "slide-scroll",
+          "axis": "y",
+          "overflow": "auto",
+          "max": 199,
+          "end": 199,
+          "start": 0,
+          "reachable": true
+        }
+      ]
+    },
+    {
+      "kind": "timer",
+      "role": "host",
+      "width": 390,
+      "theme": "dark",
+      "slide": 1,
+      "state": {
+        "visible": true,
+        "urgent": true,
+        "finished": false,
+        "text": "00:55"
+      },
+      "stability": {
+        "fonts": "loaded",
+        "pendingImages": [],
+        "geometry": {
+          "samples": 3,
+          "matches": 2,
+          "dockReady": true,
+          "demoReady": true,
+          "animationsReady": true,
+          "activeFiniteAnimations": [],
+          "demos": [],
+          "dockHeight": 0,
+          "cssDock": null,
+          "elapsed": 67.5
+        },
+        "renderedDemoFrame": false,
+        "renderedFrames": 0
+      },
+      "styleSamples": [
+        {
+          "selector": "#help-stat",
+          "text": "🙋 도움0",
+          "color": "rgb(237, 240, 232)",
+          "backgroundColor": "rgb(48, 52, 47)",
+          "fontSize": "16px"
+        },
+        {
+          "selector": ".timer-display",
+          "text": "실습 타이머00:55",
+          "color": "rgb(232, 189, 127)",
+          "backgroundColor": "color(srgb 0.263137 0.247843 0.201373)",
+          "fontSize": "16px"
+        },
+        {
+          "selector": ".timer-display small",
+          "text": "실습 타이머",
+          "color": "rgb(168, 175, 163)",
+          "backgroundColor": "rgba(0, 0, 0, 0)",
+          "fontSize": "14px"
+        },
+        {
+          "selector": ".timer-display b",
+          "text": "00:55",
+          "color": "rgb(232, 189, 127)",
+          "backgroundColor": "rgba(0, 0, 0, 0)",
+          "fontSize": "22px"
+        }
+      ],
+      "failures": [],
+      "clipped": [],
+      "contrast": [],
+      "imageErrors": [],
+      "occluded": [],
+      "pseudoTextNodes": 0,
+      "textNodes": 60,
+      "title": "ChatGPT 앱의 Codex로 내 업무 에이전트 만들기",
+      "scrollable": true,
+      "practiceCards": 0,
+      "scrolls": [
+        {
+          "element": "slide-scroll",
+          "axis": "y",
+          "overflow": "auto",
+          "max": 273,
+          "end": 273,
+          "start": 0,
+          "reachable": true
+        },
+        {
+          "element": "host-notes",
+          "axis": "y",
+          "overflow": "auto",
+          "max": 30,
+          "end": 30,
+          "start": 0,
+          "reachable": true
+        },
+        {
+          "element": "host-sidebar",
+          "axis": "y",
+          "overflow": "auto",
+          "max": 258,
+          "end": 258,
+          "start": 0,
+          "reachable": true
+        }
+      ]
+    },
+    {
+      "kind": "timer",
+      "role": "student",
+      "width": 390,
+      "theme": "dark",
+      "slide": 1,
+      "state": {
+        "visible": true,
+        "urgent": true,
+        "finished": false,
+        "text": "00:54"
+      },
+      "stability": {
+        "fonts": "loaded",
+        "pendingImages": [],
+        "geometry": {
+          "samples": 3,
+          "matches": 2,
+          "dockReady": true,
+          "demoReady": true,
+          "animationsReady": true,
+          "activeFiniteAnimations": [],
+          "demos": [],
+          "dockHeight": 128.6875,
+          "cssDock": 128.6875,
+          "elapsed": 69.7000000178814
+        },
+        "renderedDemoFrame": false,
+        "renderedFrames": 0
+      },
+      "styleSamples": [
+        {
+          "selector": ".timer-display",
+          "text": "실습 타이머00:54",
+          "color": "rgb(232, 189, 127)",
+          "backgroundColor": "color(srgb 0.263137 0.247843 0.201373)",
+          "fontSize": "16px"
+        },
+        {
+          "selector": ".timer-display b",
+          "text": "00:54",
+          "color": "rgb(232, 189, 127)",
+          "backgroundColor": "rgba(0, 0, 0, 0)",
+          "fontSize": "18px"
+        }
+      ],
+      "failures": [],
+      "clipped": [],
+      "contrast": [],
+      "imageErrors": [],
+      "occluded": [],
+      "pseudoTextNodes": 0,
+      "textNodes": 26,
+      "title": "ChatGPT 앱의 Codex로 내 업무 에이전트 만들기",
+      "scrollable": true,
+      "practiceCards": 0,
+      "scrolls": [
+        {
+          "element": "slide-scroll",
+          "axis": "y",
+          "overflow": "auto",
+          "max": 199,
+          "end": 199,
+          "start": 0,
+          "reachable": true
+        }
+      ]
+    }
+  ],
+  "code": "T72NQ9",
+  "colorControls": {
+    "computed": [
+      {
+        "text": "EGO_COLOR_RGB_PASS",
+        "color": "rgb(0, 0, 0)",
+        "backgroundColor": "rgb(255, 255, 255)"
+      },
+      {
+        "text": "EGO_COLOR_SRGB_PASS",
+        "color": "color(srgb 0 0 0)",
+        "backgroundColor": "color(srgb 1 1 1)"
+      },
+      {
+        "text": "EGO_COLOR_SRGB_FAIL",
+        "color": "color(srgb 0.8 0.8 0.8)",
+        "backgroundColor": "rgb(255, 255, 255)"
+      },
+      {
+        "text": "EGO_COLOR_MIX_PASS",
+        "color": "rgb(120, 91, 48)",
+        "backgroundColor": "color(srgb 0.904706 0.884235 0.853882)"
+      },
+      {
+        "text": "EGO_COLOR_ALPHA_FAIL",
+        "color": "color(srgb 0 0 0 / 0.5)",
+        "backgroundColor": "rgb(255, 255, 255)"
+      }
+    ],
+    "contrasts": [
+      {
+        "text": "EGO_COLOR_SRGB_FAIL",
+        "ratio": 1.61,
+        "opacity": 1,
+        "disabled": false,
+        "color": "color(srgb 0.8 0.8 0.8)",
+        "background": [
+          255,
+          255,
+          255,
+          1
+        ],
+        "gradient": false
+      },
+      {
+        "text": "EGO_COLOR_ALPHA_FAIL",
+        "ratio": 4,
+        "opacity": 1,
+        "disabled": false,
+        "color": "color(srgb 0 0 0 / 0.5)",
+        "background": [
+          255,
+          255,
+          255,
+          1
+        ],
+        "gradient": false
+      }
+    ]
+  },
+  "completed": "2026-10-31T17:19:07.254Z",
+  "problemCapture": {
+    "file": "problem-urgent-light.jpg",
+    "width": 1366,
+    "height": 900,
+    "theme": "light",
+    "role": "host",
+    "measurement": {
+      "timer": "실습 타이머01:00",
+      "background": "color(srgb 0.920588 0.903529 0.878235)",
+      "color": "rgb(104, 107, 99)",
+      "fontSize": "14px",
+      "rect": {
+        "x": 1140,
+        "y": 456.40625,
+        "width": 64.6875,
+        "height": 19.59375,
+        "top": 456.40625,
+        "right": 1204.6875,
+        "bottom": 476,
+        "left": 1140
+      }
+    },
+    "contrast": [
+      {
+        "text": "실습 타이머",
+        "ratio": 4.37,
+        "opacity": 1,
+        "disabled": false,
+        "color": "rgb(104, 107, 99)",
+        "background": [
+          235,
+          230,
+          224,
+          1
+        ],
+        "gradient": false
+      }
+    ],
+    "timerStopped": true
+  }
+}
