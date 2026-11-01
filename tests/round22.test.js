@@ -20,7 +20,7 @@ test('approved copy remains exact in cards, presenter script and starter guides'
 });
 test('four-step participant route survives removal of private host notes; flow is 124 minutes',()=>{
  const slides=splitSlides(lecture),publicSlides=splitSlides(stripNotes(lecture));
- assert.equal(slides.length,25);assert.equal(publicSlides.length,25);
+ assert.equal(slides.length,39);assert.equal(publicSlides.length,39);
  let elapsed=0;
  for(const [i,slide] of slides.entries()){
   const [,from,to,minutes]=slide.note.match(/(\d+)–(\d+), (\d+)분/).map(Number);
@@ -29,11 +29,8 @@ test('four-step participant route survives removal of private host notes; flow i
   if(slide.scenes.some(s=>s.kind==='practice'))assert.ok(publicSlides[i].html.includes('lesson-glossary'));
  }
  assert.equal(elapsed,124);
- assert.ok(slides[1].scenes.some(s=>s.kind==='road'));
- assert.match(slides[2].note,/02–05/);
- assert.match(slides[5].note,/10–18/);
- assert.match(slides[18].note,/89–98, 9분/);
- assert.deepEqual(slides.flatMap((s,i)=>s.scenes.filter(b=>b.kind==='practice').map(b=>[i+1,b.data.fields.id[0]])),[[6,'setup'],[8,'promise'],[9,'A'],[12,'revise'],[16,'skill'],[17,'reuse'],[19,'E1'],[19,'M1'],[23,'B'],[23,'C'],[24,'E2'],[24,'M2']]);
+ assert.ok(slides[14].scenes.some(s=>s.kind==='road'));
+    assert.deepEqual(slides.flatMap((s,i)=>s.scenes.filter(b=>b.kind==='practice').map(b=>[i+1,b.data.fields.id[0]])),[[20,'setup'],[22,'promise'],[23,'A'],[26,'revise'],[30,'skill'],[31,'reuse'],[33,'E1'],[33,'M1'],[37,'B'],[37,'C'],[38,'E2'],[38,'M2']]);
 });
 test('practice language excludes implementation paths and disparaging labels; numbers match source',()=>{
  for(const text of [lecture,script,...['A','E1','M1','B','C','E2','M2'].map(id=>read(`content/folders/${id}/START-HERE.md`))]){

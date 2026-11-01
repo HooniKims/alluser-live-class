@@ -23,23 +23,23 @@ test('all supported blocks render safely with stable reveal IDs',()=>{
   const ids=[...slide.html.matchAll(/data-step="(\d+)"/g)].map(m=>Number(m[1]));
   assert.deepEqual(ids,Array.from({length:slide.steps},(_,i)=>i+1));
 });
-test('authored 25-slide lecture: 124 minutes, complete block coverage, notes and site tokens',()=>{
+test('authored 39-slide lecture: 124 minutes, complete block coverage, notes and site tokens',()=>{
   const text=readFileSync(new URL('../content/lecture.md',import.meta.url),'utf8');
   const slides=splitSlides(text,{origin:'https://agent.alluser.kr'});
-  assert.equal(slides.length,25);
+  assert.equal(slides.length,39);
   assert.ok(slides.every(s=>s.note.match(/\d+–\d+, \d+분/)));
   assert.equal(slides.reduce((a,s)=>a+Number(s.note.match(/, (\d+)분/)[1]),0),124);
-  assert.ok(slides[7].html.includes('AGENTS.md'));
-  assert.ok(slides[8].html.includes('/downloads/A.zip'));
-  assert.ok(slides[15].html.includes('SKILL.md'));
-  assert.ok(slides[18].html.includes('data-track="elementary"'));
-  assert.ok(slides[18].html.includes('data-track="secondary"'));
+  assert.ok(slides[21].html.includes('AGENTS.md'));
+  assert.ok(slides[22].html.includes('/downloads/A.zip'));
+  assert.ok(slides[29].html.includes('SKILL.md'));
+  assert.ok(slides[32].html.includes('data-track="elementary"'));
+  assert.ok(slides[32].html.includes('data-track="secondary"'));
   assert.ok(!text.includes('Codex는 오늘 안 써요'));
-  assert.ok(slides[10].html.includes('날짜가 원문과 같나요?'));
+  assert.ok(slides[24].html.includes('날짜가 원문과 같나요?'));
   assert.ok(slides.every(s=>s.html.includes('lesson-route')));
   assert.ok(splitSlides(stripNotes(text)).every(s=>s.html.includes('lesson-route')));
   assert.ok(slides.every(s=>!s.html.includes('{{site:')));
-  assert.equal(splitSlides(stripNotes(text )).length,25);
+  assert.equal(splitSlides(stripNotes(text )).length,39);
   assert.ok(splitSlides(stripNotes(text)).every(s=>s.note===''));
 });
 test('origin substitution is absolute, only substitutes known token syntax, rejects unsafe origin',()=>{
