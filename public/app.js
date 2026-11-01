@@ -10,6 +10,7 @@ let modalController=null, modalOpener=null;
 let renderedIndex=-1, lastPointer=0, lastPong=Date.now(), sceneController=null, clockInterval, serverOffset=0;
 let lastSharedDemoView='';
 const reduceMotion=matchMedia('(prefers-reduced-motion: reduce)');
+const newId=()=>{if(globalThis.crypto?.randomUUID)try{return crypto.randomUUID();}catch{}const b=new Uint8Array(16);if(globalThis.crypto?.getRandomValues)crypto.getRandomValues(b);else for(let i=0;i<16;i++)b[i]=Math.random()*256|0;b[6]=b[6]&15|64;b[8]=b[8]&63|128;const h=[...b].map(x=>x.toString(16).padStart(2,'0')).join('');return `${h.slice(0,8)}-${h.slice(8,12)}-${h.slice(12,16)}-${h.slice(16,20)}-${h.slice(20)}`;};
 const codePattern=/^[A-HJ-NP-Z2-9]{6}$/;
 const stored = {
   get(key) { try{return JSON.parse(sessionStorage.getItem(key));}catch{return null;} },
@@ -39,7 +40,7 @@ function joinScreen(prefill='') {
     try {
       if(!codePattern.test(value) || !name || [...name].length>20) throw new Error('수업 코드와 이름을 확인해 주세요.');
       await api(`/api/rooms/${value}`);
-      stored.set(`participant:${value}`,{name,id:stored.get(`participant:${value}`)?.id || crypto.randomUUID()});
+      stored.set(`participant:${value}`,{name,id:stored.get(`participant:${value}`)?.id || newId()});
       location.assign(`/c/${value}`);
     }catch(error){formError(error.message);button.disabled=false;}
   });
