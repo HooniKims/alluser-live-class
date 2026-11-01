@@ -30,15 +30,14 @@ export async function runPracticeCopies({student,move,viewport,media,foreground,
  let savedTrack=null,savedViews=[];
  try{
   for(const config of [
-   {slide:21,index:20,id:'setup',count:1,track:null},
-   {slide:33,index:32,id:'E1',count:3,track:'elementary'},
-   {slide:33,index:32,id:'M1',count:3,track:'secondary'}
+   {slide:19,index:18,id:'E1',count:2,track:'elementary'},
+   {slide:19,index:18,id:'M1',count:2,track:'secondary'}
   ]){
-   // Move once for slide 33; moving again could hide an incorrect local state
+   // Move once for slide 19; moving again could hide an incorrect local state
    // reset and would prevent restoring the choice present when we first enter.
    if(config.id!=='M1')await move(config.index);
    await foreground(student);await stable(student);
-   if(config.slide===33&&savedTrack===null){
+   if(config.slide===19&&savedTrack===null){
     const saved=await student.evaluate(()=>({
      track:document.querySelector('[data-track-choice][aria-pressed="true"]')?.dataset.trackChoice||null,
      views:[...document.querySelectorAll('.practice-card[data-track]')].filter(el=>el.dataset.track).map(el=>({id:el.dataset.practiceId,track:el.dataset.track,view:Number(el.dataset.view)}))

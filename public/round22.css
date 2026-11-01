@@ -1,0 +1,178 @@
+/* The same teaching studio, with a four-step route and a pocket glossary. */
+#slide .lesson-route { flex:none; margin:0 0 10px; padding:8px 12px; border:1px solid var(--line); border-radius:10px; background:var(--soft); }
+#slide .lesson-route ol {display:flex;flex-wrap:wrap;gap:8px 24px;list-style:none;margin:0;padding:0;}
+#slide .lesson-route li {display:flex;align-items:center;gap:6px;font-size:13px;color:var(--muted);}
+#slide .lesson-route li span {display:grid;place-items:center;width:21px;height:21px;border:1px solid var(--line);border-radius:50%;font-size:12px;}
+#slide .lesson-route [aria-current] {color:var(--teal-text);font-weight:800;}
+#slide .lesson-route [aria-current] span {background:var(--teal-text);color:var(--surface);border-color:var(--teal-text);}
+#slide .lesson-route p {font-size:15px;font-weight:650;line-height:1.4;margin:5px 0 0;}
+#slide .lesson-glossary {flex:none;margin:0 0 8px;background:var(--surface);border:1px solid var(--line);border-radius:10px;}
+#slide .lesson-glossary summary {font-size:14px;padding:8px 12px;cursor:pointer;color:var(--teal-text);font-weight:700;}
+#slide .lesson-glossary dl {margin:0;padding:8px 14px 14px;display:grid;grid-template-columns:1fr 1fr;gap:12px 24px;}
+#slide .lesson-glossary dl>div {min-width:0;}
+#slide .lesson-glossary dt {font-size:15px;font-weight:750;}
+#slide .lesson-glossary dt small {font-size:12px;margin-left:5px;color:var(--muted);}
+#slide .lesson-glossary dd {margin:4px 0 0;font-size:14px;line-height:1.5;word-break:keep-all;}
+#slide .lesson-scene {width:100%;min-width:0;min-height:0;}
+#slide .four-road {display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:18px;align-items:stretch;}
+#slide .four-road article {border-top:4px solid var(--teal-text);padding:22px 18px;background:var(--soft);border-radius:4px 4px 18px 18px;}
+#slide .road-number {font-size:56px;line-height:1;color:var(--coral-text);font-weight:800;}
+#slide .four-road h2 {font-size:28px;margin:24px 0 16px;line-height:1.35;}
+#slide .four-road p {font-size:21px;margin:0;}
+#slide .desk-map {display:grid;grid-template-columns:minmax(0,.9fr) minmax(0,1.1fr);gap:24px;align-items:center;}
+#slide .desk-map figure {margin:0;}
+#slide .desk-map img {width:100%;height:290px;object-fit:cover;border-radius:18px;}
+#slide .desk-map figcaption {font-size:17px;font-weight:700;text-align:center;margin-top:10px;}
+#slide .desk-labels {display:grid;gap:12px;}
+#slide .desk-labels article {display:flex;align-items:baseline;gap:12px;}
+#slide .desk-labels article>span {font-size:17px;color:var(--coral-text);font-weight:800;}
+#slide .desk-labels h2 {font-size:21px;margin:0 0 4px;}
+#slide .desk-labels h2 small {font-size:14px;color:var(--muted);margin-left:6px;}
+#slide .desk-labels p {font-size:17px;line-height:1.45;margin:0;}
+#slide .aha-board {text-align:center;padding:12px 0;}
+#slide .aha-seal {display:inline-flex;gap:12px;align-items:center;border-radius:50px;padding:12px 24px;color:var(--teal-text);background:var(--soft);font-size:23px;font-weight:800;}
+#slide .aha-board h2 {font-size:42px;margin:22px 0 8px;}
+#slide .aha-board>p {margin:10px 0;}
+#slide .aha-files {display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:16px;margin:24px 0;}
+#slide .aha-files article {border:1px solid var(--line);border-top:4px solid var(--coral);border-radius:12px;padding:24px 16px;font-size:21px;text-align:left;line-height:1.6;}
+#slide .aha-files article>span {display:block;color:var(--teal-text);font-size:32px;}
+#slide .lesson-caption {font-size:15px;line-height:1.5;color:var(--muted);margin:12px 0 0;}
+#slide .verify-three {display:grid;gap:22px;list-style:none;margin:0;padding:18px 0;}
+#slide .verify-three li {font-size:38px;font-weight:800;padding:20px 24px;background:var(--soft);border-radius:14px;line-height:1.4;}
+#slide .completion-board {display:grid;grid-template-columns:1fr 1fr;gap:36px;align-items:center;}
+#slide .completion-emblem {text-align:center;}
+#slide .completion-emblem img {width:100%;max-width:330px;height:230px;object-fit:cover;border-radius:24px;}
+#slide .completion-emblem strong {display:block;font-size:25px;margin-top:14px;color:var(--teal-text);}
+#slide .completion-board[data-complete=true] .completion-emblem strong {border:2px solid var(--teal-text);padding:12px;border-radius:40px;}
+#slide .completion-board fieldset {border:0;padding:0;margin:0;min-width:0;}
+#slide .completion-board legend {font-size:24px;font-weight:750;margin-bottom:16px;}
+#slide .completion-board label {display:flex;gap:14px;align-items:center;margin:14px 0;padding:10px;border-bottom:1px solid var(--line);cursor:pointer;}
+#slide .completion-board input {width:24px;height:24px;flex:none;accent-color:var(--teal-text);}
+#slide .completion-board b {font-size:22px;display:block;}
+#slide .completion-board small {display:block;font-size:16px;margin-top:5px;line-height:1.4;}
+#slide:has(.lesson-route)>h1 {font-size:40px;margin-bottom:12px;}
+#slide.hero-slide .lesson-route {display:none;}
+/* Setup has no copy payload: its first panel is the actual folder action. */
+#slide .practice-card[data-practice-id=setup] .practice-prep {display:block;}
+#slide .practice-card[data-practice-id=setup] .practice-steps {margin-top:10px;}
+@media(min-width:1000px) {
+ #slide:not([data-slide-kind=practice]) > .slide-block:has(> .lesson-scene) {flex:1;display:flex;align-items:safe center;min-height:0;margin:0;}
+ #slide .scene-reuse {max-height:360px;}
+ #slide .scene-secretary .secretary-poster img {max-height:320px;}
+ #slide .scene-secretary .secretary-cards article {padding:9px 12px;}
+ #slide .scene-secretary .secretary-cards article b {font-size:20px;}
+}
+@media(max-width:800px) {
+ #slide .four-road {grid-template-columns:1fr 1fr;gap:12px;}
+ #slide .road-number {font-size:36px;}
+ #slide .four-road article {padding:18px 14px;}
+ #slide .four-road h2 {font-size:23px;margin:16px 0 10px;}
+ #slide .four-road p {font-size:18px;}
+ #slide .desk-map {grid-template-columns:1fr;gap:20px;}
+ #slide .desk-map img {height:190px;}
+ #slide .aha-files {grid-template-columns:1fr;gap:12px;}
+ #slide .aha-files article {padding:14px 18px;}
+ #slide .aha-files article>span {display:inline;margin-right:12px;font-size:23px;}
+ #slide .completion-board {grid-template-columns:1fr;gap:20px;}
+ #slide .completion-emblem img {height:160px;}
+}
+@media(max-width:600px) {
+ #slide:has(.lesson-route)>h1 {font-size:29px;padding-right:0;}
+ #slide .lesson-route ol {gap:8px 12px;display:grid;grid-template-columns:1fr 1fr;}
+ #slide .lesson-route p {font-size:14px;}
+ #slide .lesson-glossary dl {grid-template-columns:1fr;}
+ #slide .four-road {grid-template-columns:1fr;}
+ #slide .four-road article {display:grid;grid-template-columns:48px 1fr;gap:8px 12px;}
+ #slide .road-number {grid-row:1/3;font-size:32px;}
+ #slide .four-road h2 {margin:0;font-size:22px;}
+ #slide .four-road p {font-size:17px;}
+ #slide .verify-three {gap:14px;padding:0;}
+ #slide .verify-three li {font-size:27px;padding:18px;}
+ #slide .aha-board h2 {font-size:30px;}
+ #slide .aha-seal {font-size:20px;}
+ #slide .lesson-scene {padding:10px 0;}
+}
+#slide .task-criteria {display:flex;flex-wrap:wrap;gap:10px;margin:0 0 15px;}
+#slide .task-criteria span {font-size:16px;font-weight:700;padding:9px 13px;border-radius:24px;background:var(--soft);color:var(--teal-text);}
+#slide .scene-taskpick .work-sheet {padding:16px 20px;}
+#slide .scene-taskpick .sheet-row {padding:9px 0;}
+#slide .scene-taskpick .sheet-intro {font-size:17px;}
+#slide .final-inventory {display:flex;flex-wrap:wrap;gap:12px;align-items:center;margin:14px 0 0;font-size:15px;}
+#slide .final-inventory label {display:flex;gap:5px;align-items:center;}
+#slide .final-inventory input {width:18px;height:18px;accent-color:var(--teal-text);}
+#slide .efficiency-intro {font-size:22px;line-height:1.5;margin:0 0 20px;}
+#slide .time-columns {display:grid;grid-template-columns:1fr 1fr;gap:24px;}
+#slide .time-columns fieldset {min-width:0;border:1px solid var(--line);border-radius:16px;padding:18px;background:var(--soft);}
+#slide .time-columns legend {font-size:24px;font-weight:800;padding:0 8px;}
+#slide .time-columns label {display:flex;align-items:center;gap:10px;margin:12px 0;font-size:18px;}
+#slide .time-columns label>span:first-child {flex:1;}
+#slide .time-columns input {width:100px;min-width:0;padding:10px;font:inherit;color:var(--ink);background:var(--surface);border:1px solid var(--line);border-radius:8px;}
+#slide .efficiency-result {display:block;font-size:22px;font-weight:750;color:var(--teal-text);padding:18px 0 0;}
+#slide .practice-time-record {margin-top:20px;border:1px solid var(--line);border-radius:12px;background:var(--surface);padding:12px;}
+#slide .practice-time-record summary {font-size:15px;font-weight:700;cursor:pointer;}
+#slide .practice-time-record form {margin-top:18px;}
+#slide .payoff-stage .reuse-calculation {gap:22px;}
+#slide .payoff-stage .reuse-before strong,#slide .payoff-stage .reuse-after strong {font-size:26px;line-height:1.5;letter-spacing:-.02em;}
+#slide .payoff-stage .reuse-skill strong {font-size:25px;}
+#slide .payoff-stage .reuse-input {min-height:0;}
+#slide .payoff-stage .reuse-input b {font-size:20px;}
+#slide .payoff-stage .reuse-input p {font-size:16px;}
+@media(min-width:1000px) {
+ #slide .desk-map {grid-template-columns:minmax(0,.65fr) minmax(0,1.35fr);}
+ #slide .desk-labels {grid-template-columns:1fr 1fr;gap:20px;}
+ #slide .desk-labels p {font-size:16px;}
+ #slide .desk-labels h2 {font-size:21px;}
+}
+@media(max-width:600px) {
+ #slide .time-columns {grid-template-columns:1fr;gap:18px;}
+ #slide .time-columns legend {font-size:22px;}
+ #slide .time-columns label {font-size:17px;}
+ #slide .scene-taskpick .work-sheet {padding:14px;}
+ #slide .efficiency-intro {font-size:19px;}
+ #slide .efficiency-result {font-size:19px;}
+ #slide .payoff-stage .reuse-before strong,#slide .payoff-stage .reuse-after strong {font-size:22px;}
+}
+/* The route consumes real space: size content to the remainder instead of
+   allowing a fixed-height scene to grow behind it. Keep demo gating intact. */
+@media(min-width:901px) {
+ #slide:has(.lesson-route) .meme-stage {min-height:0;}
+ #slide:has(.lesson-route) .motion-scene {min-height:0;}
+ #slide:has(.lesson-route) .meme-frame {height:100%;}
+ #slide .scene-taskpick .work-sheet {padding:12px 18px;}
+ #slide .scene-taskpick .sheet-fields {gap:6px;}
+ #slide .scene-taskpick .sheet-row {padding:3px 0;}
+ #slide .scene-taskpick .sheet-answer input {font-size:20px;min-height:36px;}
+ #slide .scene-taskpick .sheet-label {font-size:22px;}
+ #slide .scene-taskpick .sheet-intro {margin:8px 0;}
+ #slide .scene-taskpick .work-sheet>header h2 {font-size:25px;}
+ #slide .task-criteria {margin-bottom:10px;gap:8px;}
+ #slide .task-criteria span {padding:6px 12px;font-size:15px;}
+ #slide .final-inventory {margin-top:10px;}
+ #slide .completion-board label {margin:9px 0;padding:7px;}
+ #slide .completion-board legend {margin-bottom:10px;}
+ #slide .completion-emblem img {height:205px;}
+ #slide .efficiency-intro {margin-bottom:12px;font-size:21px;}
+ #slide .time-columns fieldset {padding:12px 18px;}
+ #slide .time-columns label {margin:9px 0;}
+ #slide .efficiency-result {padding-top:12px;font-size:21px;}
+ #slide[data-demo-view="demo"] .demo-viewport {height:max(250px,calc(100cqh - 330px));min-height:250px;}
+}
+#slide .procedure-drawer {display:flex;gap:8px;flex-wrap:wrap;margin-top:8px;}
+#slide .procedure-drawer span {background:var(--soft);border:1px solid var(--line);border-radius:4px;padding:5px 10px;font-size:14px;}
+#slide[data-slide="19"] .brief-copies {grid-template-columns:repeat(2,minmax(0,1fr));}
+#slide .final-inventory label {margin:0;}
+#slide .final-inventory input {min-height:18px;padding:0;}
+#slide .completion-board input {min-height:24px;padding:0;}
+@media(min-width:901px){#slide .scene-skill .new-chat {padding:9px 12px;}#slide .scene-skill .manual-stack {height:170px;}}
+/* Keep the two long explanation screens inside the desktop slide frame. */
+@media(min-width:901px) {
+ #slide .scene-skill .manual-stack {height:140px;}
+ #slide .scene-taskpick .sheet-row {margin:0;padding:2px 0;}
+}
+@media(min-width:901px) {
+ #slide .scene-taskpick .sheet-answer input {padding:6px 0;}
+ #slide .scene-taskpick .sheet-fields {gap:4px;}
+}
+@media(min-width:901px) {
+ #slide[data-slide="25"] .scene-taskpick .work-sheet {padding-top:4px;padding-bottom:4px;}
+}

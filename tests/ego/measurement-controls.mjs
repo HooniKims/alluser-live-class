@@ -1,7 +1,7 @@
 // Negative controls use real elements and restore every changed property.
 export async function runMeasurementControls({host,move,control,viewport,media,foreground,stable,check,report,layoutAudit,openDemo}){
- const records=[];await foreground(host);await viewport(host,1366);await media(host,'light','no-preference');await move(23);await openDemo(host);await stable(host,{entry:true});
- await control({type:'demo',id:'practice1',position:8.7,playing:false,speed:1});await host.waitForFunction(()=>document.querySelector('.demo-player')?.dataset.position==='8.700');await stable(host);
+ const records=[];await foreground(host);await viewport(host,1366);await media(host,'light','no-preference');await move(2);await openDemo(host);await stable(host,{entry:true});
+ await control({type:'demo',id:'practice3b',position:32.3,playing:false,speed:1});await host.waitForFunction(()=>document.querySelector('.demo-player')?.dataset.position==='32.300');await stable(host);
  const normal=await host.evaluate(layoutAudit),pseudo=await host.evaluate(layoutAudit,{negativePseudoClip:true});
  check('negative control detects pseudo text behind outer viewport',normal.pseudoTextNodes>0&&pseudo.clipped.some(x=>x.element==='demo-typed::before'),{normalPseudo:normal.pseudoTextNodes,clipped:pseudo.clipped.filter(x=>x.element==='demo-typed::before')});
  records.push({kind:'pseudo outer viewport clipping',normal,pseudo});await stable(host);

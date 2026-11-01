@@ -11,24 +11,24 @@ import argparse, collections, datetime, hashlib, io, json, math, re, subprocess,
 from pathlib import Path
 from PIL import Image
 
-SHARED_SURFACES = [[24, 'no-preference', 'no-preference', 'initial', 'host'], [24, 'no-preference', 'no-preference', 'initial', 'student'], [24, 'no-preference', 'no-preference', 'host only open', 'host'], [24, 'no-preference', 'no-preference', 'host only open', 'student'], [24, 'no-preference', 'no-preference', 'student reload while open', 'host'], [24, 'no-preference', 'no-preference', 'student reload while open', 'student'], [24, 'no-preference', 'no-preference', 'same-index follow restores shared view', 'student'], [24, 'no-preference', 'no-preference', 'student local wow', 'student'], [24, 'no-preference', 'no-preference', 'local view after unrelated broadcasts', 'student'], [24, 'no-preference', 'no-preference', 'host revision resets following local view', 'host'], [24, 'no-preference', 'no-preference', 'host revision resets following local view', 'student'], [24, 'no-preference', 'no-preference', 'new host revision overrides following local preview', 'host'], [24, 'no-preference', 'no-preference', 'new host revision overrides following local preview', 'student'], [24, 'no-preference', 'no-preference', 'host back while student detached', 'host'], [24, 'no-preference', 'no-preference', 'host reopen while student detached', 'host'], [24, 'no-preference', 'no-preference', 'same-index follow after new host revision', 'student'], [24, 'no-preference', 'no-preference', 'back with student privately paused', 'host'], [24, 'no-preference', 'no-preference', 'back with student privately paused', 'student'], [24, 'no-preference', 'no-preference', 'reopen with student privately paused', 'host'], [24, 'no-preference', 'no-preference', 'reopen with student privately paused', 'student'], [24, 'no-preference', 'no-preference', 'private pause survives shared revision', 'student'], [24, 'no-preference', 'no-preference', 'host back closes both surfaces', 'host'], [24, 'no-preference', 'no-preference', 'host back closes both surfaces', 'student'], [32, 'no-preference', 'no-preference', 'initial', 'host'], [32, 'no-preference', 'no-preference', 'initial', 'student'], [32, 'no-preference', 'no-preference', 'host only open', 'host'], [32, 'no-preference', 'no-preference', 'host only open', 'student'], [32, 'no-preference', 'no-preference', 'student reload while open', 'host'], [32, 'no-preference', 'no-preference', 'student reload while open', 'student'], [32, 'no-preference', 'no-preference', 'same-index follow restores shared view', 'student'], [32, 'no-preference', 'no-preference', 'student local wow', 'student'], [32, 'no-preference', 'no-preference', 'local view after unrelated broadcasts', 'student'], [32, 'no-preference', 'no-preference', 'host revision resets following local view', 'host'], [32, 'no-preference', 'no-preference', 'host revision resets following local view', 'student'], [32, 'no-preference', 'no-preference', 'new host revision overrides following local preview', 'host'], [32, 'no-preference', 'no-preference', 'new host revision overrides following local preview', 'student'], [32, 'no-preference', 'no-preference', 'host back while student detached', 'host'], [32, 'no-preference', 'no-preference', 'host reopen while student detached', 'host'], [32, 'no-preference', 'no-preference', 'same-index follow after new host revision', 'student'], [32, 'no-preference', 'no-preference', 'back with student privately paused', 'host'], [32, 'no-preference', 'no-preference', 'back with student privately paused', 'student'], [32, 'no-preference', 'no-preference', 'reopen with student privately paused', 'host'], [32, 'no-preference', 'no-preference', 'reopen with student privately paused', 'student'], [32, 'no-preference', 'no-preference', 'private pause survives shared revision', 'student'], [32, 'no-preference', 'no-preference', 'host back closes both surfaces', 'host'], [32, 'no-preference', 'no-preference', 'host back closes both surfaces', 'student'], [24, 'reduce', 'no-preference', 'mixed initial', 'host'], [24, 'reduce', 'no-preference', 'mixed initial', 'student'], [24, 'reduce', 'no-preference', 'mixed host-only open', 'host'], [24, 'reduce', 'no-preference', 'mixed host-only open', 'student'], [24, 'reduce', 'no-preference', 'mixed host back', 'host'], [24, 'reduce', 'no-preference', 'mixed host back', 'student'], [24, 'no-preference', 'reduce', 'mixed initial', 'host'], [24, 'no-preference', 'reduce', 'mixed initial', 'student'], [24, 'no-preference', 'reduce', 'mixed host-only open', 'host'], [24, 'no-preference', 'reduce', 'mixed host-only open', 'student'], [24, 'no-preference', 'reduce', 'mixed host back', 'host'], [24, 'no-preference', 'reduce', 'mixed host back', 'student'], [32, 'reduce', 'no-preference', 'mixed initial', 'host'], [32, 'reduce', 'no-preference', 'mixed initial', 'student'], [32, 'reduce', 'no-preference', 'mixed host-only open', 'host'], [32, 'reduce', 'no-preference', 'mixed host-only open', 'student'], [32, 'reduce', 'no-preference', 'mixed host back', 'host'], [32, 'reduce', 'no-preference', 'mixed host back', 'student'], [32, 'no-preference', 'reduce', 'mixed initial', 'host'], [32, 'no-preference', 'reduce', 'mixed initial', 'student'], [32, 'no-preference', 'reduce', 'mixed host-only open', 'host'], [32, 'no-preference', 'reduce', 'mixed host-only open', 'student'], [32, 'no-preference', 'reduce', 'mixed host back', 'host'], [32, 'no-preference', 'reduce', 'mixed host back', 'student']]
-SHARED_MOTION = [[24, 'no-preference', 'no-preference', None, 'host'], [24, 'no-preference', 'no-preference', None, 'student'], [24, 'no-preference', 'no-preference', 'demo follow resumes remote playback', 'student'], [32, 'no-preference', 'no-preference', None, 'host'], [32, 'no-preference', 'no-preference', None, 'student'], [32, 'no-preference', 'no-preference', 'demo follow resumes remote playback', 'student'], [24, 'reduce', 'no-preference', None, 'host'], [24, 'reduce', 'no-preference', None, 'student'], [24, 'no-preference', 'reduce', None, 'host'], [24, 'no-preference', 'reduce', None, 'student'], [32, 'reduce', 'no-preference', None, 'host'], [32, 'reduce', 'no-preference', None, 'student'], [32, 'no-preference', 'reduce', None, 'host'], [32, 'no-preference', 'reduce', None, 'student']]
+SHARED_SURFACES = [[3, 'no-preference', 'no-preference', 'initial', 'host'], [3, 'no-preference', 'no-preference', 'initial', 'student'], [3, 'no-preference', 'no-preference', 'host only open', 'host'], [3, 'no-preference', 'no-preference', 'host only open', 'student'], [3, 'no-preference', 'no-preference', 'student reload while open', 'host'], [3, 'no-preference', 'no-preference', 'student reload while open', 'student'], [3, 'no-preference', 'no-preference', 'same-index follow restores shared view', 'student'], [3, 'no-preference', 'no-preference', 'student local wow', 'student'], [3, 'no-preference', 'no-preference', 'local view after unrelated broadcasts', 'student'], [3, 'no-preference', 'no-preference', 'host revision resets following local view', 'host'], [3, 'no-preference', 'no-preference', 'host revision resets following local view', 'student'], [3, 'no-preference', 'no-preference', 'new host revision overrides following local preview', 'host'], [3, 'no-preference', 'no-preference', 'new host revision overrides following local preview', 'student'], [3, 'no-preference', 'no-preference', 'host back while student detached', 'host'], [3, 'no-preference', 'no-preference', 'host reopen while student detached', 'host'], [3, 'no-preference', 'no-preference', 'same-index follow after new host revision', 'student'], [3, 'no-preference', 'no-preference', 'back with student privately paused', 'host'], [3, 'no-preference', 'no-preference', 'back with student privately paused', 'student'], [3, 'no-preference', 'no-preference', 'reopen with student privately paused', 'host'], [3, 'no-preference', 'no-preference', 'reopen with student privately paused', 'student'], [3, 'no-preference', 'no-preference', 'private pause survives shared revision', 'student'], [3, 'no-preference', 'no-preference', 'host back closes both surfaces', 'host'], [3, 'no-preference', 'no-preference', 'host back closes both surfaces', 'student'], [3, 'reduce', 'no-preference', 'mixed initial', 'host'], [3, 'reduce', 'no-preference', 'mixed initial', 'student'], [3, 'reduce', 'no-preference', 'mixed host-only open', 'host'], [3, 'reduce', 'no-preference', 'mixed host-only open', 'student'], [3, 'reduce', 'no-preference', 'mixed host back', 'host'], [3, 'reduce', 'no-preference', 'mixed host back', 'student'], [3, 'no-preference', 'reduce', 'mixed initial', 'host'], [3, 'no-preference', 'reduce', 'mixed initial', 'student'], [3, 'no-preference', 'reduce', 'mixed host-only open', 'host'], [3, 'no-preference', 'reduce', 'mixed host-only open', 'student'], [3, 'no-preference', 'reduce', 'mixed host back', 'host'], [3, 'no-preference', 'reduce', 'mixed host back', 'student']]
+SHARED_MOTION = [[3, 'no-preference', 'no-preference', None, 'host'], [3, 'no-preference', 'no-preference', None, 'student'], [3, 'no-preference', 'no-preference', 'demo follow resumes remote playback', 'student'], [3, 'reduce', 'no-preference', None, 'host'], [3, 'reduce', 'no-preference', None, 'student'], [3, 'no-preference', 'reduce', None, 'host'], [3, 'no-preference', 'reduce', None, 'student']]
 CONFIGS={(w,h,role,theme) for w,h in [(1366,768),(760,860),(390,844)] for role in ['host','student','presentation'] for theme in ['light','dark']} | {(1920,1080,'presentation',theme) for theme in ['light','dark']}
-COUNTS={'layouts':740,'practiceLayouts':1300,'cursors':640,'midpoints':60,'interactions':63,'modalLayouts':4,'shellLayouts':4,'activeLayouts':16,'scrolls':160,'firstScreens':90,'practiceCopies':7,'memeLayouts':480,'wowCaptures':21,'wowLayouts':7,'coverAreas':16,'coverLayouts':36,'coverReducedReplay':16,'coverNormalReplay':4,'sharedDemoViews':70,'sharedDemoMotion':14,'sharedDemoMessages':3}
+COUNTS={'layouts': 500, 'practiceLayouts': 1900, 'cursors': 400, 'midpoints': 20, 'interactions': 63, 'modalLayouts': 4, 'shellLayouts': 4, 'activeLayouts': 16, 'scrolls': 220, 'firstScreens': 72, 'practiceCopies': 4, 'memeLayouts': 180, 'wowCaptures': 9, 'wowLayouts': 3, 'coverAreas': 4, 'coverLayouts': 9, 'coverReducedReplay': 4, 'coverNormalReplay': 1, 'sharedDemoViews': 35, 'sharedDemoMotion': 7, 'sharedDemoMessages': 2}
 SUMMARY={'layouts':'layoutCases','practiceLayouts':'practicePanelCases','cursors':'cursorCases','midpoints':'midpointCases','interactions':'interactionCases','modalLayouts':'modalCases','shellLayouts':'shellCases','activeLayouts':'activeStateCases','scrolls':'scrollCases','firstScreens':'firstScreenCases','practiceCopies':'practiceCopyCases','memeLayouts':'memeStateCases','wowCaptures':'wowCaptureCases','wowLayouts':'wowLayoutCases','coverAreas':'coverImageAreaCases','coverLayouts':'coverLayoutCases','coverReducedReplay':'coverReducedReplayCases','coverNormalReplay':'coverNormalReplayCases','sharedDemoViews':'sharedDemoSurfaceCases','sharedDemoMotion':'sharedDemoMotionCases','sharedDemoMessages':'sharedDemoMessageSegments'}
-MEMES={6:'compare',12:'autonomy',14:'sort',19:'watch',20:'rules',26:'findings',29:'skill',31:'revision'}
-WOW={1:'hero',5:'secretary',9:'anatomy',24:'assembly',32:'reuse',36:'journey',37:'finale'}
-PRACTICE={(21,'setup'):3,(25,'A'):3,(25,'B'):3,(27,'revise'):2,(30,'skill'):3,(30,'skill-survey'):3,(33,'E1'):4,(33,'M1'):4}
-STATIC_KEYS={'fourteen_copy_prompts_byte_identical','thirty_seven_titles_unchanged','one_hundred_twenty_four_minutes_unchanged','eight_new_meme_images','generated_images_are_webp_under_300kb','backup_branch','main_unchanged'}
+MEMES={7:'watch',13:'revision',15:'skill'}
+WOW={1:'hero',4:'secretary',3:'reuse'}
+PRACTICE={(6,'setup'):3,(8,'promise'):3,(9,'A'):3,(12,'revise'):3,(16,'skill'):3,(17,'reuse'):3,(19,'E1'):3,(19,'M1'):3,(23,'B'):3,(23,'C'):3,(24,'E2'):3,(24,'M2'):3}
+STATIC_KEYS={'immutable_teacher_briefs', 'exact_glossary_from_task', 'every_slide_answers_why_or_how', 'demo_within_five_first_practice_at_ten', 'approved_prompts_exact', 'no_disparaging_or_retired_metaphors', 'main_unchanged', 'backup_branch', 'generated_images_are_webp_under_300kb', 'one_hundred_twenty_four_contiguous_minutes', 'twenty_five_authored_titles'}
 REQUIRED_ASSERTIONS={
- 'viewport matches required matrix':20,'cursor tip and click ripple':640,'scroll coverage for configuration':20,
- 'brief copy sends the complete matching original prompt':7,'required contact sheet covers all 37 slides':2,
- 'wow screenshot lies in its real animation phase':21,'wow screenshot text stays inside its frame before and after capture':21,
- 'seven wow scenes retain three phase JPEGs each':1,'wow geometry detects faded text outside a scrollable viewport':1,
- 'primary participant meme paints forty percent of the whole viewport':32,
- 'cover generated image paints at least half the usable slide viewport':16,
- 'cover generated image paints at least half the whole required viewport':16,
- 'participant UI sends no shared demoView commands':1,'shared view respects each page motion policy':14,
+ 'viewport matches required matrix':20,'cursor tip and click ripple':400,'scroll coverage for configuration':20,
+ 'brief copy sends the complete matching original prompt':4,'required contact sheet covers all 25 slides':2,
+ 'wow screenshot lies in its real animation phase':9,'wow screenshot text stays inside its frame before and after capture':9,
+ 'three wow scenes retain three phase JPEGs each':1,'wow geometry detects faded text outside a scrollable viewport':1,
+ 'primary participant meme paints forty percent of the whole viewport':12,
+ 'cover generated image paints at least half the usable slide viewport':4,
+ 'cover generated image paints at least half the whole required viewport':4,
+ 'participant UI sends no shared demoView commands':1,'shared view respects each page motion policy':7,
  'class end reaches participant':1,'no browser runtime errors':2,
  'native visibility closed details body is not painted':1,
  'native visibility closed summary remains measured and broken token fails':1,
@@ -49,7 +49,7 @@ def safe_relative(name):
  return not p.is_absolute() and '..' not in p.parts and not any(part.startswith('.') or re.search(r'(^|[._-])(secrets?|credentials?|passwords?|token)([._-]|$)',part,re.I) for part in p.parts)
 SUPPLEMENT_SOURCES={'verification/round20/normal-supplement.mjs','verification/round20/transcript-open-checks.mjs','verification/round20/active-help-probe.mjs','verification/round20/source-audit.py'}
 SETTINGS={'package.json','package-lock.json','tsconfig.json','wrangler.jsonc'}
-EXTRA_VALIDATION_SOURCES={'scripts/build-folders.py'}
+EXTRA_VALIDATION_SOURCES={'scripts/build-folders.py','verification/round20/final-audit.py','verification/round22/style-audit.py','verification/round22/baseline.json','tests/fixtures/transport-lecture.md'}
 def source_allowed(name):
  return isinstance(name,str) and (name=='public/.assetsignore' or safe_relative(name)) and (name.startswith(('public/','content/','src/','tests/')) or name in SETTINGS|SUPPLEMENT_SOURCES|EXTRA_VALIDATION_SOURCES)
 def timestamp(value):
@@ -70,7 +70,7 @@ def main():
  ap.add_argument('--typecheck-exit-code',type=int,help='Exit code witnessed from the completed command; not inferred from an empty diagnostics log.')
  ap.add_argument('--output',type=Path);args=ap.parse_args()
  directory=args.iteration_dir.resolve();root=(args.root or directory.parents[2]).resolve()
- result={'audit':'round20-final','checks':[],'counts':{},'limitations':['JPEG quantization verifies quality 80 encoding, not aesthetic quality.','Only declared UI states and sampled animation frames are covered.','Typecheck completion is an explicit exit-code attestation because the log lacks an exit marker.'],'generated_sha256':{},'evidence_sha256':{},'asset_hash_provenance':'Generated asset hashes are compared only with this iteration static-audit.json. Missing pre-full image hashes fail evidence coverage; live hashes are still reported without inventing a historical baseline.'}
+ result={'audit':'round22-full-final','checks':[],'counts':{},'limitations':['JPEG quantization verifies quality 80 encoding, not aesthetic quality.','Only declared UI states and sampled animation frames are covered.','Typecheck completion is an explicit exit-code attestation because the log lacks an exit marker.'],'generated_sha256':{},'evidence_sha256':{},'asset_hash_provenance':'Generated asset hashes are compared only with this iteration static-audit.json. Missing pre-full image hashes fail evidence coverage; live hashes are still reported without inventing a historical baseline.'}
  def check(name,ok,**detail):result['checks'].append({'name':name,'ok':ok is True,**detail})
  def load(path,label):
   try:
@@ -83,7 +83,7 @@ def main():
  statuses=sorted(directory.glob('run-*.status.json'))
  execution=load(statuses[-1],'run_status') if statuses else {}
  check('latest_runner_status_exists',bool(statuses))
- check('latest_runner_identifies_selected_reports',execution.get('round')==20 and execution.get('iteration')==m.get('iteration') and execution.get('space')==m.get('space')==u.get('space')==4 and execution.get('full',{}).get('file')==str((args.manifest or directory/'manifest.json').resolve()) and execution.get('supplement',{}).get('file')==str((args.supplement or directory/'normal-supplement.json').resolve()))
+ check('latest_runner_identifies_selected_reports',execution.get('round')==20 and execution.get('iteration')==m.get('iteration') and execution.get('space')==m.get('space')==u.get('space')==11 and execution.get('full',{}).get('file')==str((args.manifest or directory/'manifest.json').resolve()) and execution.get('supplement',{}).get('file')==str((args.supplement or directory/'normal-supplement.json').resolve()))
  check('latest_runner_completed_both_stages_successfully',execution.get('ok') is True and execution.get('full',{}).get('status')=='passed' and execution.get('full',{}).get('scopeCompleted') is True and execution.get('supplement',{}).get('status')=='passed' and execution.get('supplement',{}).get('reportCurrent') is True)
  execution_times=[timestamp(value) for value in [execution.get('invokedAt'),m.get('started'),m.get('completed'),execution.get('supplement',{}).get('started'),u.get('started'),u.get('completed'),execution.get('completed')]]
  check('latest_runner_timestamps_enclose_current_full_and_supplement',all(value is not None for value in execution_times) and all(a<=b for a,b in zip(execution_times,execution_times[1:])))
@@ -100,15 +100,16 @@ def main():
  check('native_visibility_controls_complete',m.get('nativeVisibilityControls',{}).get('checks')==8 and m.get('summary',{}).get('nativeVisibilityControlChecks')==8)
  check('color_controls_complete',m.get('colorControls',{}).get('checks')==6 and len(m.get('colorControls',{}).get('computed',[]))==5 and m.get('summary',{}).get('colorControlChecks')==6 and m.get('summary',{}).get('colorFixtureCases')==5)
  # Compare complete case identities, not just aggregate lengths.
- expected={(c,slide) for c in CONFIGS for slide in range(1,38)}
+ expected={(c,slide) for c in CONFIGS for slide in range(1,26)}
  actual=[(config(r),r.get('slide')) for r in m.get('layouts',[])]
- check('all_twenty_configs_have_exactly_37_slides',set(actual)==expected and len(actual)==len(set(actual)),configurations=len({x[0] for x in actual}))
+ check('all_twenty_configs_have_exactly_25_slides',set(actual)==expected and len(actual)==len(set(actual)),configurations=len({x[0] for x in actual}))
  states={(slide,card,view,-1,False) for slide,card in PRACTICE for view in ['지시문','순서·자료','확인','도움']}
+ states.discard((6,'setup','지시문',-1,False))
  states|={(slide,card,'순서·자료',-1,True) for slide,card in PRACTICE}
  states|={(slide,card,'도움',help_index,False) for (slide,card),n in PRACTICE.items() for help_index in range(n)}
  actual=[(config(r),(r.get('slide'),r.get('card'),r.get('view'),r.get('helpIndex',-1),bool(r.get('expandedFolders',False)))) for r in m.get('practiceLayouts',[])]
  check('all_practice_states_in_all_twenty_configs',set(actual)=={(c,state) for c in CONFIGS for state in states} and len(actual)==len(set(actual)),states_per_config=len(states))
- points={('practice1','folder',8.7),('practice1','folder',11.5),('practice1','send',30.7),('practice3b','folder',9.7),('practice3b','folder',12.5),('practice3b','skill',17.7),('practice3b','skill',20.5),('practice3b','type',32.3)}
+ points={('practice3b','folder',9.7),('practice3b','folder',12.5),('practice3b','skill',17.7),('practice3b','skill',20.5),('practice3b','type',32.3)}
  actual=[]
  for r in m.get('cursors',[]):
   try:actual.append((config(r,True),r.get('width') in {1379,773,403,1933},r.get('id'),r.get('stage'),round(float(r.get('position')),3),r.get('speed')))
@@ -117,14 +118,14 @@ def main():
  check('cursor_case_identities_complete',set(actual)==expected and len(actual)==len(set(actual)))
  check('all_cursors_visible_aligned_and_pulsing',all(r.get('visible') is True and finite(r.get('outsidePx')) and r['outsidePx']<.6 and finite(r.get('pulseOffset')) and r['pulseOffset']<.1 and finite(r.get('pulse')) and r['pulse']>0 for r in m.get('cursors',[])))
  for key,identity,expected_ids in [
-  ('midpoints',lambda r:(r.get('slide'),r.get('id'),r.get('stage')),{(24,'practice1','instruction'),(24,'practice1','log'),(32,'practice3b','log')}),
-  ('scrolls',lambda r:(r.get('slide'),r.get('card')),set(PRACTICE)),
+  ('midpoints',lambda r:(r.get('slide'),r.get('id'),r.get('stage')),{(3,'practice3b','log')}),
+  ('scrolls',lambda r:(r.get('slide'),r.get('card')),set(PRACTICE)-{(6,'setup')}),
   ('memeLayouts',lambda r:(r.get('slide'),r.get('id'),r.get('phase')),{(slide,kind,phase) for slide,kind in MEMES.items() for phase in ['initial','concept','replay']})]:
   values=[(config(r),identity(r)) for r in m.get(key,[])];check('matrix_coverage:'+key,set(values)=={(c,i) for c in CONFIGS for i in expected_ids} and len(values)==len(set(values)))
- concepts=[r for r in m.get('interactions',[]) if r.get('slide') in [9,13,15]];values=[(config(r),r.get('slide')) for r in concepts]
- check('all_concept_interactions_in_twenty_configs',set(values)=={(c,slide) for c in CONFIGS for slide in [9,13,15]} and len(values)==len(set(values)))
- check('first_screen_coverage',collections.Counter(r.get('theme') for r in m.get('firstScreens',[]))=={'light':45,'dark':45} and all(r.get('applies') is True and abs(r.get('scrollTop',999))<=1 and r.get('failures')==[] and (r.get('practice') or r.get('scrollHeight',999)>0 and r['scrollHeight']<=r['clientHeight']+1) for r in m.get('firstScreens',[])))
- check('practice_copy_payloads_exact',all(r.get('exactMatch') is True and r.get('writeCalls')==1 and r.get('copiedSha256')==[r.get('expectedSha256')] for r in m.get('practiceCopies',[])) and {(r.get('slide'),r.get('id'),r.get('promptIndex')) for r in m.get('practiceCopies',[])}=={(21,'setup',0),*((33,id,i) for id in ['E1','M1'] for i in range(3))})
+ concepts=[r for r in m.get('interactions',[]) if r.get('slide') in [8,18]];values=[(config(r),r.get('slide'),r.get('state')) for r in concepts]
+ check('all_concept_interactions_in_twenty_configs',set(values)=={(c,slide,state) for c in CONFIGS for slide,state in [(8,'glossary expanded'),(18,'earned completion'),(18,'incomplete reuse')]} and len(values)==len(set(values)))
+ check('first_screen_coverage',collections.Counter(r.get('theme') for r in m.get('firstScreens',[]))=={'light':36,'dark':36} and all(r.get('applies') is True and abs(r.get('scrollTop',999))<=1 and r.get('failures')==[] and (r.get('practice') or r.get('scrollHeight',999)>0 and r['scrollHeight']<=r['clientHeight']+1) for r in m.get('firstScreens',[])))
+ check('practice_copy_payloads_exact',all(r.get('exactMatch') is True and r.get('writeCalls')==1 and r.get('copiedSha256')==[r.get('expectedSha256')] for r in m.get('practiceCopies',[])) and {(r.get('slide'),r.get('id'),r.get('promptIndex')) for r in m.get('practiceCopies',[])}=={(19,id,i) for id in ['E1','M1'] for i in range(2)})
  # Negative-control artifacts intentionally contain defects; do not sweep them
  # as if they were product failures. Only ordinary measured states are checked.
  defects=0;gradient_cases=0
@@ -140,12 +141,12 @@ def main():
  check('intentional_scrolls_are_reachable',all(item.get('reachable') is True for row in m.get('scrolls',[]) for item in row.get('scrolls',[])))
  cover_configs={(1366,768,'student',t) for t in ['light','dark']}|{(1920,1080,'presentation',t) for t in ['light','dark']}
  for key in ['coverAreas','coverReducedReplay']:
-  values=[(config(r),r.get('slide')) for r in m.get(key,[])];check('cover_coverage:'+key,set(values)=={(c,slide) for c in cover_configs for slide in [1,2,16,22]} and len(values)==len(set(values)))
+  values=[(config(r),r.get('slide')) for r in m.get(key,[])];check('cover_coverage:'+key,set(values)=={(c,slide) for c in cover_configs for slide in [1]} and len(values)==len(set(values)))
  check('whole_viewport_cover_area',all(finite(r.get('viewportAreaFraction')) and r['viewportAreaFraction']>=.5 and r.get('areaFraction',0)>=.5 for r in m.get('coverAreas',[])))
  primary=[r for r in m.get('memeLayouts',[]) if r.get('role')=='student' and r.get('width')==1366 and r.get('height')==768 and r.get('phase') in ['initial','replay']]
- check('whole_viewport_primary_meme_area',len(primary)==32 and all(r.get('state',{}).get('viewportAreaFraction',0)>=.4 and r['state'].get('areaFraction',0)>=.4 for r in primary))
- check('cover_module_checks_complete',m.get('coverSummary',{}).get('checksAdded')==121)
- check('shared_module_checks_complete',m.get('sharedDemoSummary',{}).get('checksAdded')==171)
+ check('whole_viewport_primary_meme_area',len(primary)==12 and all(r.get('state',{}).get('viewportAreaFraction',0)>=.4 and r['state'].get('areaFraction',0)>=.4 for r in primary))
+ check('cover_module_checks_complete',m.get('coverSummary',{}).get('checksAdded')==34)
+ check('shared_module_checks_complete',m.get('sharedDemoSummary',{}).get('checksAdded')==86)
  student_labels={r.get('page') for r in m.get('sharedDemoViews',[]) if r.get('page')!='p1'}
  def shared_key(r,motion=False):
   role=r.get('role') or ('host' if r.get('page')=='p1' else 'student')
@@ -162,20 +163,20 @@ def main():
  supplemental_checks=u.get('checks',[])
  check('all_supplement_assertions_true',bool(supplemental_checks) and all(row.get('ok') is True for row in supplemental_checks),assertions=len(supplemental_checks),false_or_missing=sum(row.get('ok') is not True for row in supplemental_checks))
  check('zero_supplement_failures',u.get('failures')==[] and u.get('summary',{}).get('failures')==0 and u.get('summary',{}).get('checks')==len(supplemental_checks),failures=len(u.get('failures',[])))
- supplemental_counts={'normalLayouts':(74,'normalFinalCases'),'normalPracticeLayouts':(16,'normalPracticeCases'),'keyboardMemes':(32,'keyboardCases'),'transcripts':(40,'transcriptCases'),'downloads':(7,'downloadCases'),'mobileCaptionDiagnostics':(4,'mobileCaptionCases')}
+ supplemental_counts={'normalLayouts':(50,'normalFinalCases'),'normalPracticeLayouts':(22,'normalPracticeCases'),'keyboardMemes':(12,'keyboardCases'),'transcripts':(20,'transcriptCases'),'downloads':(7,'downloadCases'),'mobileCaptionDiagnostics':(3,'mobileCaptionCases')}
  for key,(expected_count,summary_key) in supplemental_counts.items():
   actual_count=len(u.get(key,[]));check('supplement_case_count:'+key,actual_count==expected_count and u.get('summary',{}).get(summary_key)==actual_count,expected=expected_count,actual=actual_count)
  normal_configs={(1366,768,'student',theme) for theme in ['light','dark']}
  actual=[(config(row),row.get('slide')) for row in u.get('normalLayouts',[])]
- check('supplement_normal_final_covers_all_slides_in_both_themes',set(actual)=={(c,slide) for c in normal_configs for slide in range(1,38)} and len(actual)==len(set(actual)))
+ check('supplement_normal_final_covers_all_slides_in_both_themes',set(actual)=={(c,slide) for c in normal_configs for slide in range(1,26)} and len(actual)==len(set(actual)))
  actual=[(config(row),row.get('slide'),row.get('card')) for row in u.get('normalPracticeLayouts',[])]
- check('supplement_normal_practice_covers_all_eight_cards_in_both_themes',set(actual)=={(c,slide,card) for c in normal_configs for slide,card in PRACTICE} and len(actual)==len(set(actual)) and all(row.get('panelIndex')==0 and row.get('phase')=='normal-practice-instruction' for row in u.get('normalPracticeLayouts',[])))
+ check('supplement_normal_practice_covers_all_eleven_instruction_cards_in_both_themes',set(actual)=={(c,slide,card) for c in normal_configs for slide,card in PRACTICE if card!='setup'} and len(actual)==len(set(actual)) and all(row.get('panelIndex')==0 and row.get('phase')=='normal-practice-instruction' for row in u.get('normalPracticeLayouts',[])))
  normals=u.get('normalLayouts',[])+u.get('normalPracticeLayouts',[])
  check('supplement_normal_final_uses_actual_motion_viewport_and_finished_frames',bool(normals) and all(row.get('motion')=='no-preference' and row.get('state',{}).get('motion')=='no-preference' and row.get('state',{}).get('actualViewport')=={'width':1366,'height':768} and row.get('state',{}).get('theme')==row.get('theme') and row.get('final',{}).get('frames',0)>0 and row.get('final',{}).get('finiteAnimations')==0 and all(scene.get('playing')!='playing' for scene in row.get('state',{}).get('sceneStates',[])) for row in normals))
  check('supplement_all_normal_layout_typography_and_first_screen_audits_pass',bool(normals) and all(measured_audit(row) and row.get('firstScreen',{}).get('applies') is True for row in normals))
  keyboards=u.get('keyboardMemes',[])
  keyboard_ids=[(config(row),row.get('motion'),row.get('slide'),row.get('id')) for row in keyboards]
- check('supplement_keyboard_covers_eight_memes_both_themes_and_motion_policies',set(keyboard_ids)=={(c,motion,slide,id) for c in normal_configs for motion in ['no-preference','reduce'] for slide,id in MEMES.items()} and len(keyboard_ids)==len(set(keyboard_ids)))
+ check('supplement_keyboard_covers_three_memes_both_themes_and_motion_policies',set(keyboard_ids)=={(c,motion,slide,id) for c in normal_configs for motion in ['no-preference','reduce'] for slide,id in MEMES.items()} and len(keyboard_ids)==len(set(keyboard_ids)))
  keyboard_ok=True;keyboard_inspects=[];trusted_clicks=0
  for row in keyboards:
   actions=row.get('actions',[]);inspects=row.get('inspects',[]);keyboard_inspects.extend(inspects)
@@ -183,10 +184,10 @@ def main():
   for index,action in enumerate(actions):
    clicks=[event for event in action.get('events',[]) if event.get('type')=='click'];downs=[event for event in action.get('events',[]) if event.get('type')=='keydown'];trusted_clicks+=sum(event.get('trusted') is True and event.get('detail')==0 for event in clicks)
    keyboard_ok &= len(clicks)==1 and clicks[0].get('trusted') is True and clicks[0].get('detail')==0 and clicks[0].get('action')==action.get('action') and len(downs)==1 and downs[0].get('trusted') is True and downs[0].get('action')==action.get('action') and downs[0].get('repeat') is False and downs[0].get('key') in (['Enter'] if index==0 else [' ','Space','Spacebar']) and action.get('before',{}).get('focused') is True and action.get('before',{}).get('documentFocused') is True and action.get('before',{}).get('ready') is True and action.get('after',{}).get('focused') is True and action.get('after',{}).get('documentFocused') is True and action.get('after',{}).get('ready') is True
- check('supplement_keyboard_uses_exactly_64_trusted_keys_and_clicks_with_focus',keyboard_ok and trusted_clicks==64,observed_trusted_keyboard_clicks=trusted_clicks)
- check('supplement_keyboard_all_96_rendered_states_pass',len(keyboard_inspects)==96 and all(measured_audit(row) for row in keyboard_inspects))
+ check('supplement_keyboard_uses_exactly_24_trusted_keys_and_clicks_with_focus',keyboard_ok and trusted_clicks==24,observed_trusted_keyboard_clicks=trusted_clicks)
+ check('supplement_keyboard_all_36_rendered_states_pass',len(keyboard_inspects)==36 and all(measured_audit(row) for row in keyboard_inspects))
  transcripts=u.get('transcripts',[]);transcript_ids=[(config(row),row.get('slide'),row.get('id')) for row in transcripts]
- check('supplement_transcripts_cover_both_demos_in_all_twenty_configs',set(transcript_ids)=={(c,slide,id) for c in CONFIGS for slide,id in [(24,'practice1'),(32,'practice3b')]} and len(transcript_ids)==len(set(transcript_ids)))
+ check('supplement_transcripts_cover_authored_demo_in_all_twenty_configs',set(transcript_ids)=={(c,slide,id) for c in CONFIGS for slide,id in [(3,'practice3b')]} and len(transcript_ids)==len(set(transcript_ids)))
  transcript_ok=True;content_blocks=0
  for row in transcripts:
   opened=row.get('open',{});expected=opened.get('expected',{});actual=opened.get('actual',{});content=actual.get('items',[])+actual.get('prompts',[]);coverage=row.get('contentTypography',[]);content_blocks+=len(coverage)
@@ -196,7 +197,7 @@ def main():
    closed=row.get(key,{});bodies=closed.get('actual',{}).get('items',[])+closed.get('actual',{}).get('prompts',[])
    transcript_ok &= closed.get('open') is False and closed.get('summaryVisible') is True and len(bodies)==len(content) and all(x.get('nativeVisible') is False for x in bodies)
   wheel=row.get('wheel',{});transcript_ok &= finite(wheel.get('max')) and (wheel.get('after',0)>1 if wheel.get('max',0)>2 else wheel.get('needed') is False)
- check('supplement_300_transcript_blocks_are_actually_expanded_measured_and_reachable',transcript_ok and content_blocks==300 and u.get('transcriptSummary',{}).get('mode')=='full' and u.get('transcriptSummary',{}).get('contentBlocks')==300,content_blocks=content_blocks)
+ check('supplement_140_transcript_blocks_are_actually_expanded_measured_and_reachable',transcript_ok and content_blocks==140 and u.get('transcriptSummary',{}).get('mode')=='full' and u.get('transcriptSummary',{}).get('contentBlocks')==140,content_blocks=content_blocks)
  # These evidence fields become mandatory only in fresh iteration 4+ runs.
  # Earlier reports are not retrofilled or reclassified by the added gates.
  directory_iteration=int(directory.name.split('-')[-1]) if re.fullmatch(r'iter-\d+',directory.name) else 0
@@ -208,10 +209,10 @@ def main():
     ids=re.findall(r'^id:\s*(.+?)\s*$',block,re.M);outputs=re.findall(r'^outputs:\s*(.+?)\s*$',block,re.M)
     if len(ids)==len(outputs)==1:authored_outputs[ids[0]]=[name.strip() for name in outputs[0].split('|')]
   except (OSError,ValueError):pass
-  check('iteration4_authored_result_names_are_available',set(authored_outputs)=={'practice1','practice3b'} and all(len(names)==3 for names in authored_outputs.values()))
+  check('iteration4_authored_result_names_are_available',set(authored_outputs)=={'practice3b'} and all(len(names)==3 for names in authored_outputs.values()))
   result_rows=[row for row in transcripts if isinstance(row.get('resultFilenames'),dict)]
   result_ids=[(config(row),row.get('slide'),row.get('id')) for row in result_rows]
-  check('iteration4_result_filename_states_cover_all_twenty_configs',len(result_rows)==40 and len(result_ids)==len(set(result_ids)) and set(result_ids)=={(c,slide,id) for c in CONFIGS for slide,id in [(24,'practice1'),(32,'practice3b')]})
+  check('iteration4_result_filename_states_cover_all_twenty_configs',len(result_rows)==20 and len(result_ids)==len(set(result_ids)) and set(result_ids)=={(c,slide,id) for c in CONFIGS for slide,id in [(3,'practice3b')]})
   card_count=0;fragment_count=0;cards_ok=True
   for row in result_rows:
    evidence=row['resultFilenames'];cards=evidence.get('cards',[]);expected=authored_outputs.get(row.get('id'),[])
@@ -235,10 +236,10 @@ def main():
       maxima[label]=max(maxima[label],*recorded)
     for label,field in [('content','maxContentOutsidePx'),('border','maxBorderOutsidePx')]:
      cards_ok &= finite(card.get(field)) and 0<=card[field]<=1.5 and abs(card[field]-maxima[label])<=.02
-  check('iteration4_all_120_result_filenames_match_source_and_fit_own_cards',cards_ok and card_count==120 and fragment_count>=120,cards=card_count,fragments=fragment_count)
-  check('iteration4_result_containment_assertions_were_executed',sum(row.get('name')=='reduced final result filenames remain inside their own cards' and row.get('ok') is True for row in supplemental_checks)==40)
+  check('iteration4_all_60_result_filenames_match_source_and_fit_own_cards',cards_ok and card_count==60 and fragment_count>=60,cards=card_count,fragments=fragment_count)
+  check('iteration4_result_containment_assertions_were_executed',sum(row.get('name')=='reduced final result filenames remain inside their own cards' and row.get('ok') is True for row in supplemental_checks)==20)
   actions=m.get('memeActions',[]);action_ids=[(config(row),row.get('slide'),row.get('id'),row.get('action')) for row in actions]
-  check('iteration4_all_320_meme_action_identities_are_unique',len(actions)==320 and len(action_ids)==len(set(action_ids)) and set(action_ids)=={(c,slide,id,action) for c in CONFIGS for slide,id in MEMES.items() for action in ['reveal','replay']})
+  check('iteration4_all_120_meme_action_identities_are_unique',len(actions)==120 and len(action_ids)==len(set(action_ids)) and set(action_ids)=={(c,slide,id,action) for c in CONFIGS for slide,id in MEMES.items() for action in ['reveal','replay']})
   action_ok=True
   for row in actions:
    ready=row.get('ready',{});button=ready.get('button',{});port=ready.get('port',{});hits=ready.get('hits',[])
@@ -254,10 +255,10 @@ def main():
    if overlap is not None:clear &= finite(overlap.get('width')) and finite(overlap.get('height')) and (overlap['width']<=1 or overlap['height']<=1)
    elif cue.get('visible') is True:clear=False
    occluded+=not clear
-  check('iteration4_all_first_screen_meme_captions_have_zero_occlusion',len(caption_rows)==324 and occluded==0,states=len(caption_rows),occluded_or_unmeasured=occluded)
+  check('iteration4_all_first_screen_meme_captions_have_zero_occlusion',len(caption_rows)==123 and occluded==0,states=len(caption_rows),occluded_or_unmeasured=occluded)
   result['iteration4_evidence_scope'].update(result_states=len(result_rows),result_cards=card_count,result_fragments=fragment_count,meme_actions=len(actions),caption_states=len(caption_rows),occluded_or_unmeasured=occluded)
  mobiles=u.get('mobileCaptionDiagnostics',[]);mobile_ids=[(row.get('slide'),row.get('id')) for row in mobiles]
- check('supplement_mobile_initial_captions_all_four_scenes',set(mobile_ids)=={(6,'compare'),(12,'autonomy'),(19,'watch'),(29,'skill')} and len(mobile_ids)==len(set(mobile_ids)) and all(config(row)==(390,844,'host','light') and row.get('motion')=='reduce' and row.get('phase')=='initial' and row.get('actual',{}).get('width')==390 and row.get('actual',{}).get('height')==844 and row.get('actual',{}).get('theme')=='light' and row.get('actual',{}).get('motion')=='reduce' and row.get('actual',{}).get('presenting') is False and abs(row.get('actual',{}).get('scrollTop',999))<=1 and row.get('state',{}).get('missing') is False and row.get('state',{}).get('state')=='meme' and row.get('state',{}).get('captionVisible') is True and row.get('state',{}).get('captionFullyVisible') is True for row in mobiles))
+ check('supplement_mobile_initial_captions_all_three_scenes',set(mobile_ids)==set(MEMES.items()) and len(mobile_ids)==len(set(mobile_ids)) and all(config(row)==(390,844,'host','light') and row.get('motion')=='reduce' and row.get('phase')=='initial' and row.get('actual',{}).get('width')==390 and row.get('actual',{}).get('height')==844 and row.get('actual',{}).get('theme')=='light' and row.get('actual',{}).get('motion')=='reduce' and row.get('actual',{}).get('presenting') is False and abs(row.get('actual',{}).get('scrollTop',999))<=1 and row.get('state',{}).get('missing') is False and row.get('state',{}).get('state')=='meme' and row.get('state',{}).get('captionVisible') is True and row.get('state',{}).get('captionFullyVisible') is True for row in mobiles))
  downloads=u.get('downloads',[]);download_ids=[row.get('id') for row in downloads];zip_ok=True
  for row in downloads:
   id=row.get('id');allowed_id=id in {'A','B','C','E1','E2','M1','M2'}
@@ -273,9 +274,9 @@ def main():
  # Finished artifacts: exact contact sheets, 21 genuine phase JPEGs and only
  # explicitly named problem images. Temporary contact sources are forbidden.
  contacts=m.get('contacts',[]);expected_contacts={'contact-participant-1366x768.jpg':('student',1366,768),'contact-presentation-1920x1080.jpg':('presentation',1920,1080)}
- check('two_complete_contact_sheets',len(contacts)==2 and {c.get('file') for c in contacts}==set(expected_contacts) and all(c.get('slides')==37 and c.get('theme')=='light' and (c.get('role'),c.get('width'),c.get('height'))==expected_contacts.get(c.get('file')) for c in contacts))
+ check('two_complete_contact_sheets',len(contacts)==2 and {c.get('file') for c in contacts}==set(expected_contacts) and all(c.get('slides')==25 and c.get('theme')=='light' and (c.get('role'),c.get('width'),c.get('height'))==expected_contacts.get(c.get('file')) for c in contacts))
  phase_keys=[(r.get('slide'),r.get('id'),r.get('phase')) for r in m.get('wowCaptures',[])];expected_phases={(slide,id,phase) for slide,id in WOW.items() for phase in ['start','mid','end']}
- check('all_twenty_one_wow_phases',set(phase_keys)==expected_phases and len(phase_keys)==len(set(phase_keys)))
+ check('all_nine_wow_phases',set(phase_keys)==expected_phases and len(phase_keys)==len(set(phase_keys)))
  phase_ok=True
  for r in m.get('wowCaptures',[]):
   limits={'start':(0,.18),'mid':(.35,.65),'end':(.99,1)}.get(r.get('phase'));before=r.get('before',{});after=r.get('after',{})
@@ -362,7 +363,7 @@ def main():
    if not safe_relative(name):raise ValueError('unsafe artifact name')
    with Image.open(path) as im:
     im.load();valid=im.format=='JPEG' and im.quantization==tables and im.width>0 and im.height>0
-    if name in expected_contacts:valid &= im.size==(1920,1952)
+    if name in expected_contacts:valid &= im.size==(1920,1220)
     elif name in wow_files:valid &= im.size==(1366,768)
     image_ok &= valid;image_metadata.append({'file':name,'format':im.format,'width':im.width,'height':im.height,'quality80':im.quantization==tables,'bytes':path.stat().st_size});result['evidence_sha256'][name]=sha(path.read_bytes())
   except Exception:image_ok=False
@@ -372,7 +373,7 @@ def main():
  # baseline to stand in for evidence captured before this selected run.
  check('all_required_static_checks_true',set(s.get('checks',{}))>=STATIC_KEYS and all(value is True for value in s.get('checks',{}).values()))
  capture,started=timestamp(s.get('capturedAt')),timestamp(m.get('started'))
- check('static_snapshot_identifies_this_iteration',s.get('round')==20 and s.get('scope')=='iter' and s.get('iteration')==m.get('iteration'))
+ check('static_snapshot_identifies_this_iteration',s.get('round')==22 and s.get('scope')=='iter' and s.get('iteration')==m.get('iteration'))
  check('static_hash_capture_precedes_full_run',capture is not None and started is not None and capture<=started)
  declared=s.get('product_sha256',{});validation=s.get('validation_sha256',{})
  generated={str(p.relative_to(root)) for p in (root/'public/assets/gen').rglob('*') if p.is_file()}
@@ -401,11 +402,11 @@ def main():
  check('current_generated_images_match_static_metadata',asset_ok and assets==s.get('assets'),images=len(assets))
  check('eight_generated_meme_images_present',len([a for a in assets if Path(a['file']).name.startswith('meme-')])==8)
  try:
-  current=(root/'content/lecture.md').read_text();baseline=subprocess.check_output(['git','show','2860c84:content/lecture.md'],cwd=root,text=True,stderr=subprocess.DEVNULL)
-  prompts=lambda text:re.findall(r'^```prompt\n(.*?)\n```',text,re.M|re.S)
-  before,after=prompts(baseline),prompts(current);prompt_digest=sha('\n\0\n'.join(after).encode())
-  check('fourteen_prompt_payloads_preserved_exactly',len(after)==14 and before==after and prompt_digest==s.get('prompt_sha256'),prompts=len(after),sha256=prompt_digest)
- except Exception:check('fourteen_prompt_payloads_preserved_exactly',False)
+  current=(root/'content/lecture.md').read_text();contract=json.loads((root/'content/round22-contract.json').read_text())
+  after=re.findall(r'^```prompt\n(.*?)\n```',current,re.M|re.S);prompt_digest=sha('\n\0\n'.join(after).encode())
+  expected=[contract['prompts'][key] for key in ['promise','work','fix','skill','reuse','promise','E1','promise','M1','B','C','E2','M2']]
+  check('thirteen_prompt_payloads_match_approved_contract',len(after)==13 and expected==after and prompt_digest==s.get('prompt_sha256'),prompts=len(after),sha256=prompt_digest)
+ except Exception:check('thirteen_prompt_payloads_match_approved_contract',False)
  try:branch=subprocess.check_output(['git','branch','--show-current'],cwd=root,text=True,stderr=subprocess.DEVNULL).strip();check('still_on_backup_branch',branch=='backup')
  except Exception:check('still_on_backup_branch',False)
  try:
@@ -417,8 +418,8 @@ def main():
  try:
   text=(args.unit_log or directory/'unit.log').read_text();text=re.sub(r'\x1b\[[0-9;]*m','',text)
   totals={key:int(value) for key,value in re.findall(r'^\s*(?:ℹ|#)?\s*(tests|pass|fail|cancelled|skipped|todo)\s+(\d+)\s*$',text,re.M)}
-  check('unit_log_has_complete_sixteen_test_success',totals=={'tests':16,'pass':16,'fail':0,'cancelled':0,'skipped':0,'todo':0} and bool(re.search(r'duration_ms\s+\d',text)),totals=totals)
- except Exception:check('unit_log_has_complete_sixteen_test_success',False)
+  check('unit_log_has_complete_twenty_test_success',totals=={'tests':20,'pass':20,'fail':0,'cancelled':0,'skipped':0,'todo':0} and bool(re.search(r'duration_ms\s+\d',text)),totals=totals)
+ except Exception:check('unit_log_has_complete_twenty_test_success',False)
  try:
   text=(args.typecheck_log or directory/'typecheck.log').read_text();diagnostics=bool(re.search(r'\berror\s+TS\d+|\bTS\d+:|npm\s+(?:ERR!|error)|Command failed|ELIFECYCLE|SyntaxError|Error:',text,re.I))
   check('typecheck_log_invokes_tsc_without_diagnostics',bool(re.search(r'\btsc\s+--noEmit\b',text)) and not diagnostics)

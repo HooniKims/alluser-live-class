@@ -23,42 +23,19 @@ export async function runInteractions({host,student,move,control,viewport,media,
    for(const page of [host,student]){await viewport(page,width,height);await media(page,theme,'reduce');}
    const page=role==='student'?student:host,context={...config};
    await foreground(page);await presentation(role==='presentation');
-   await move(8);await stable(page);
-   if(await page.evaluate(()=>document.querySelector('.anatomy-toggle').getAttribute('aria-expanded')!=='true'))await page.click('.anatomy-toggle');
-   await page.waitForFunction(()=>document.querySelector('.anatomy-device')?.dataset.expanded==='true');
-   const last=await page.evaluate(()=>document.querySelectorAll('.anatomy-part').length-1);
-   await page.click(`.anatomy-part[data-part="${last}"]`);
-   await page.waitForFunction(last=>document.querySelector(`.anatomy-part[data-part="${last}"]`)?.getAttribute('aria-pressed')==='true',last);
-   await stable(page);
-   const anatomy=await page.evaluate(()=>{
-    const parts=[...document.querySelectorAll('.anatomy-part')],selected=parts.filter(p=>p.getAttribute('aria-pressed')==='true');
-    return {parts:parts.length,visibleLabels:parts.filter(p=>p.querySelector('.part-label').checkVisibility({checkOpacity:true,checkVisibilityCSS:true})).length,selected: selected.map(p=>Number(p.dataset.part)),detail:document.querySelector('.anatomy-detail').textContent,
-     expected:[...parts.at(-1).querySelector('.part-label').children].map(p=>p.textContent).join(' · ')};
-   });
-   check('anatomy selects expanded part',anatomy.parts>1&&anatomy.visibleLabels===anatomy.parts&&anatomy.selected.length===1&&anatomy.selected[0]===last&&anatomy.detail===anatomy.expected,{...context,...anatomy});
-   await inspect(page,{...context,slide:9},'anatomy expanded and selected');
-   await page.click('.anatomy-toggle');
-   await page.waitForFunction(()=>document.querySelector('.anatomy-device')?.dataset.expanded==='false');
-   await stable(page);
-   const collapsed=await page.evaluate(()=>({expanded:document.querySelector('.anatomy-toggle').getAttribute('aria-expanded'),visibleLabels:[...document.querySelectorAll('.part-label')].filter(p=>Number(getComputedStyle(p).opacity)>.01&&getComputedStyle(p).visibility!=='hidden').length}));
-   check('anatomy collapses after selection',collapsed.expanded==='false'&&collapsed.visibleLabels===0,{...context,...collapsed});
-
-   await move(12);await stable(page);
-   const cards=await page.evaluate(()=>document.querySelectorAll('.flip-card').length);
-   for(let i=0;i<cards;i++)await page.click(`.flip-card >> nth=${i}`);
-   const backs=await page.evaluate(()=>[...document.querySelectorAll('.flip-card')].map(card=>({pressed:card.getAttribute('aria-pressed'),frontHidden:card.querySelector('.flip-front').hidden,backHidden:card.querySelector('.flip-back').hidden,text:card.querySelector('.flip-back').textContent.trim()})));
-   check('flip cards reveal every back',cards>0&&backs.every(card=>card.pressed==='true'&&card.frontHidden&&!card.backHidden&&card.text.length>0),{...context,cards,backs});
-   await inspect(page,{...context,slide:13},'all flip backs');
-   // Replay is also the documented reset for a flipped scene.
-   await page.click('.scene-flip .replay-scene');
-   check('flip replay restores front faces',await page.evaluate(()=>[...document.querySelectorAll('.flip-card')].every(card=>card.getAttribute('aria-pressed')==='false'&&!card.querySelector('.flip-front').hidden&&card.querySelector('.flip-back').hidden)),context);
-
-   await move(14);await stable(page);
-   const cases=await page.evaluate(()=>document.querySelectorAll('details.usecase').length);
-   for(let i=0;i<cases;i++)await page.click(`details.usecase > summary >> nth=${i}`);
-   const expanded=await page.evaluate(()=>[...document.querySelectorAll('details.usecase')].map(item=>({open:item.open,sections:item.querySelectorAll('section').length,copy:[...item.querySelectorAll('section p')].map(p=>p.textContent.trim())})));
-   check('usecases expose all responsibilities',cases>0&&expanded.every(item=>item.open&&item.sections===2&&item.copy.every(Boolean)),{...context,cases,expanded});
-   await inspect(page,{...context,slide:15},'all usecases expanded');
+   await move(7);await stable(page);
+   await page.click('.lesson-glossary summary');
+   check('glossary opens all eleven exact metaphors',await page.evaluate(()=>document.querySelector('.lesson-glossary').open&&document.querySelectorAll('.lesson-glossary dt').length===11),context);
+   await inspect(page,{...context,slide:8},'glossary expanded');
+   await page.click('.lesson-glossary summary');
+   check('glossary folds without losing the practice',await page.evaluate(()=>!document.querySelector('.lesson-glossary').open&&!!document.querySelector('.practice-card')),context);
+   await move(17);await stable(page);
+   for(let i=0;i<4;i++)if(!await page.evaluate(i=>document.querySelector(`[data-achievement="${i}"]`).checked,i))await page.click(`[data-achievement="${i}"]`);
+   check('completion badge requires all four checked artifacts',await page.evaluate(()=>document.querySelector('.completion-board').dataset.complete==='true'),context);
+   await inspect(page,{...context,slide:18},'earned completion');
+   await page.click('[data-achievement="3"]');
+   check('completion badge withdraws when reuse is unchecked',await page.evaluate(()=>document.querySelector('.completion-board').dataset.complete==='false'),context);
+   await inspect(page,{...context,slide:18},'incomplete reuse');
    await presentation(false);
  }
 
@@ -68,7 +45,7 @@ export async function runInteractions({host,student,move,control,viewport,media,
  for(const page of [host,student]){await viewport(page,1366);await media(page,'light','no-preference');}
  const renderFrame=page=>page.cdp('Page.captureScreenshot',{format:'jpeg',quality:80,fromSurface:true});
  const sceneFinal=async()=>{const deadline=Date.now()+12000;while(true){await foreground(host);await renderFrame(host);if(await host.evaluate(()=>document.querySelector('.scene-secretary')?.dataset.playing==='final'))return;if(Date.now()>=deadline)throw Error('GSAP did not finish after actual rendered frames');}};
- await move(4);await foreground(host);await sceneFinal();
+ await move(3);await foreground(host);await sceneFinal();
  await host.click('.scene-secretary .replay-scene');
  const replayStart=await host.evaluate(()=>({playing:document.querySelector('.scene-secretary').dataset.playing,opacities:[...document.querySelectorAll('.secretary-cards article')].map(p=>Number(getComputedStyle(p).opacity))}));
  check('GSAP replay resets rendered scene',replayStart.playing==='playing'&&replayStart.opacities.length>0&&replayStart.opacities.some(n=>n<.8),replayStart);
@@ -76,13 +53,13 @@ export async function runInteractions({host,student,move,control,viewport,media,
  const replayEnd=await host.evaluate(()=>({playing:document.querySelector('.scene-secretary').dataset.playing,opacities:[...document.querySelectorAll('.secretary-cards article')].map(p=>Number(getComputedStyle(p).opacity))}));
  check('GSAP replay reaches visible final scene',replayEnd.playing==='final'&&replayEnd.opacities.length>0&&replayEnd.opacities.every(n=>n>=.99),replayEnd);
  report.interactions.push({kind:'GSAP replay',start:replayStart,end:replayEnd});
- await inspect(host,{width:1366,theme:'light',role:'host',slide:5},'normal replay final');
+ await inspect(host,{width:1366,theme:'light',role:'host',slide:4},'normal replay final');
 
  // Actual play and speed buttons, with elapsed wall time as the rate oracle.
  // The participant may render less often in the background; test its actual
  // progress in front, then require exact shared position when both are paused.
- await move(23);await openDemo(host);await waitForSharedDemoSurface({foreground,check},student,'demo',{index:23,phase:'existing live playback follows host open'});await foreground(host);await stable(host,{entry:true});
- await control({type:'demo',id:'practice1',position:1,playing:false,speed:1});
+ await move(2);await openDemo(host);await waitForSharedDemoSurface({foreground,check},student,'demo',{index:2,phase:'existing live playback follows host open'});await foreground(host);await stable(host,{entry:true});
+ await control({type:'demo',id:'practice3b',position:1,playing:false,speed:1});
  await Promise.all([host,student].map(page=>page.waitForFunction(()=>document.querySelector('.demo-player')?.dataset.position==='1.000'&&document.querySelector('.demo-player').dataset.playing==='false')));
  await host.click('[data-demo-action="play"]');
  await host.waitForFunction(()=>document.querySelector('.demo-player')?.dataset.playing==='true');
@@ -111,7 +88,7 @@ export async function runInteractions({host,student,move,control,viewport,media,
  await Promise.all([host,student].map(page=>page.waitForFunction(()=>document.querySelector('.demo-player')?.dataset.playing==='false')));
  const paused=await Promise.all([host,student].map(observeRate));
  check('pause synchronizes exact participant position',Math.abs(paused[0].end.position-paused[1].end.position)<=.05&&paused.every(p=>p.start.playing==='false'&&p.end.playing==='false'&&p.start.position===p.end.position),{host:paused[0],student:paused[1]});
- report.interactions.push({kind:'live playback',slide:24,width:1366,theme:'light',normal,fast,following,paused});
+ report.interactions.push({kind:'live playback',slide:3,width:1366,theme:'light',normal,fast,following,paused});
  await runShellInteractions({host,student,move,viewport,media,foreground,stable,check,report,layoutAudit,typographyAudit});
 }
 

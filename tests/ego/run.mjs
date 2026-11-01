@@ -4,12 +4,19 @@ import {fileURLToPath,pathToFileURL} from 'node:url';
 import {spawnSync} from 'node:child_process';
 const root=resolve(dirname(fileURLToPath(import.meta.url)),'../..');
 const args=process.argv.slice(2),option=(name,fallback)=>args.includes(name)?args[args.indexOf(name)+1]:fallback;
-const iteration=Number(option('--iter','1')),space=Number(option('--space','4'));
+const iteration=Number(option('--iter','1')),space=Number(option('--space','11'));
 if(!Number.isInteger(iteration)||iteration<1||!Number.isInteger(space)||space<1)throw Error('Use --iter N --space ID');
 // The portable supplement deliberately reuses the goal's existing p1/p2 pages.
 // Refuse a mismatched space before starting either stage or touching a browser.
 // Any existing TaskSpace id works; create one named live-class-ui and pass its id.
 const dir=resolve(root,`verification/round20/iter-${iteration}`);mkdirSync(dir,{recursive:true});
+// NEXT-TASK-22: Codex runs changed slides only; Claude opts into the full matrix.
+if(!args.includes('--full')){
+ const source=`const {run}=await import(${JSON.stringify(pathToFileURL(resolve(root,'tests/ego/lite.mjs')).href)});await run(${JSON.stringify({root,dir,space,iteration})});`;
+ const lite=spawnSync('ego-browser',['nodejs'],{input:source,stdio:['pipe','inherit','inherit']});
+ if(lite.error)throw lite.error;process.exit(lite.status??1);
+}
+
 // One Ego process owns both sequential stages. Keep both original reports and
 // write a separate per-invocation orchestration record; never finish TaskSpace.
 const entry=resolve(dir,`run-${new Date().toISOString().replaceAll(':','-')}.mjs`);

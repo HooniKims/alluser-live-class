@@ -6,7 +6,7 @@
 // The temporary capture listeners observe trusted native events and are removed
 // in finally; no application handler is replaced.
 
-const memes = [[6,'compare'],[12,'autonomy'],[14,'sort'],[19,'watch'],[20,'rules'],[26,'findings'],[29,'skill'],[31,'revision']];
+const memes = [[7,'watch'],[13,'revision'],[15,'skill']];
 const configurations = ['light','dark'].flatMap(theme => ['no-preference','reduce'].map(motion => ({role:'student',width:1366,height:768,theme,motion})));
 
 // Self-contained browser callback. Text/geometry is read from the actual target,
@@ -72,7 +72,7 @@ function removeKeyboardProbe() {
  *   check(name,ok,detail), report, save(), inspect(page,record), shot? }
  * inspect owns layout/typography/first-screen checks and problem screenshots.
  * This fragment adds report.keyboardMemes and report.keyboardMemeSummary.
- * Configurations: 8 memes x 2 themes x 2 motion policies = 32 UI journeys.
+ * Configurations: 3 memes x 2 themes x 2 motion policies = 12 UI journeys.
  * Each journey: initial inspection -> native Tab -> Enter -> concept inspection
  * -> Space on the product-focused replay button -> replay inspection.
  */
@@ -164,18 +164,18 @@ async function runKeyboardMemes(ctx) {
   }
  }
  const records=report.keyboardMemes.slice(initialCount);
- report.keyboardMemeSummary={expectedJourneys:32,recordedJourneys:records.length,completedJourneys:records.filter(row=>row.completed).length,
+ report.keyboardMemeSummary={expectedJourneys:12,recordedJourneys:records.length,completedJourneys:records.filter(row=>row.completed).length,
   inspections:records.reduce((count,row)=>count+row.inspects.length,0),attemptedNativeKeys:records.reduce((count,row)=>count+row.actions.length,0),
   observedTrustedKeyboardClicks:records.reduce((count,row)=>count+row.actions.reduce((n,action)=>n+action.events.filter(event=>event.type==='click'&&event.trusted&&event.detail===0).length,0),0),
   configurations,slides:memes.map(([slide,id])=>({slide,id})),keyboardOnly:true};
- check('keyboard meme supplement covers eight scenes in both themes and motion policies',records.length===32&&records.every(row=>row.completed)&&new Set(records.map(row=>`${row.slide}:${row.theme}:${row.motion}`)).size===32,report.keyboardMemeSummary);
+ check('keyboard meme supplement covers three scenes in both themes and motion policies',records.length===12&&records.every(row=>row.completed)&&new Set(records.map(row=>`${row.slide}:${row.theme}:${row.motion}`)).size===12,report.keyboardMemeSummary);
  if(save)await save();return report.keyboardMemeSummary;
 }
 
 
 // Runner entry: use globalThis.__round20Iteration (default 2). Run via ego-browser
 // only AFTER that formal iteration finishes; this entry creates a fresh class.
-// Reuses TaskSpace 4 p1/p2. Does not alter the current suite or product files.
+// Reuses TaskSpace 11 p1/p2. Does not alter the current suite or product files.
 // The resulting supplemental JSON is distinct from the original full manifest.
 import {readFile,writeFile,mkdir,rm} from 'node:fs/promises';
 import {join,resolve,dirname} from 'node:path';
@@ -200,7 +200,7 @@ const fullClassClosed=full.checks?.some(item=>item.name==='class end reaches par
 // The full suite writes completed/summary even after a fatal collector error.
 // Such a failure can bypass its class-end UI; never navigate those pages away
 // to create a fresh class. Ordinary failed assertions remain eligible here.
-if(full.round!==20||full.iteration!==iteration||!Number.isInteger(full.space)||!full.completed||!full.summary||fatalFull||!fullClassClosed)throw Error(`Refusing to access the browser for formal iter-${iteration}: require its completed TaskSpace 4 manifest, no fatal collector error, and verified class closure. Assertion failures alone do not block this supplement.`);
+if(full.round!==20||full.iteration!==iteration||!Number.isInteger(full.space)||!full.completed||!full.summary||fatalFull||!fullClassClosed)throw Error(`Refusing to access the browser for formal iter-${iteration}: require its completed TaskSpace 11 manifest, no fatal collector error, and verified class closure. Assertion failures alone do not block this supplement.`);
 const staticAudit=JSON.parse(await readFile(join(dir,'static-audit.json'),'utf8'));
 const digest=bytes=>createHash('sha256').update(bytes).digest('hex');
 const hashes=async()=>Object.fromEntries(await Promise.all(Object.keys(staticAudit.product_sha256).map(async file=>[file,digest(await readFile(join(root,file)))])));
@@ -264,7 +264,7 @@ const shot=async(page,file,detail={})=>{const frame=await page.cdp('Page.capture
 
 // Observe normal timelines; never seek/finish or change product state to pass.
 // A transient CDP frame allows Ego to deliver paints/GSAP callbacks. Only actual
-// problem images are retained, so a normal 74-slide pass creates no screenshot pile.
+// problem images are retained, so a normal 50-state pass creates no screenshot pile.
 const waitFinal=async page=>{
  await foreground(page);
  const visibleIntros=await page.evaluate(()=>[...document.querySelectorAll('.intro-player')].filter(el=>el.checkVisibility({checkOpacity:true,checkVisibilityCSS:true})).map(el=>({data:JSON.parse(el.dataset.intro),position:Number(el.dataset.position)||0})));
@@ -327,15 +327,15 @@ try{
  check('supplement creates a fresh class after full completion',/^[A-HJ-NP-Z2-9]{6}$/.test(roomCode),{role:'host'});
  await foreground(student);await student.goto(base+'/');await student.fill('#class-code',roomCode);await student.fill('#student-name','가상 보충 검증 교사');await student.click('#join-form button');await student.waitForFunction(()=>document.querySelector('#connection')?.textContent==='연결됨');await host.waitForFunction(()=>Number(document.querySelector('#online-count')?.textContent)>=1);
  check('supplement reuses TaskSpace4 p1 and p2 for the new class',host.label==='p1'&&student.label==='p2',{space:full.space,host:host.label,student:student.label});
- const total=await host.evaluate(()=>Number(document.querySelector('#slide-counter').textContent.split('/')[1]));check('supplement observes 37 slides',total===37,{total});
- if(total!==37)throw Error('Unexpected lecture count; refusing an incomplete normal-state sweep');
+ const total=await host.evaluate(()=>Number(document.querySelector('#slide-counter').textContent.split('/')[1]));check('supplement observes 25 slides',total===25,{total});
+ if(total!==25)throw Error('Unexpected lecture count; refusing an incomplete normal-state sweep');
  // Preserve the actual small-screen caption failure before any later fixes.
  // No caption size, viewport, image geometry or scroll position is modified to
  // make this diagnostic pass. Retain JPEG80 only for a failed measured state.
  try{
   for(const page of [host,student]){await viewport(page,390,844);await media(page,'light','reduce');}
   if(await host.evaluate(()=>document.body.classList.contains('presenting')))await host.click('#presentation');
-  for(const [slide,id] of [[6,'compare'],[12,'autonomy'],[19,'watch'],[29,'skill']]){
+  for(const [slide,id] of [[7,'watch'],[13,'revision'],[15,'skill']]){
    await move(slide-1);await foreground(host);const final=await waitFinal(host);
    const paint=await host.evaluate(measureMemePaint,id);
    const actual=await host.evaluate(()=>({width:innerWidth,height:innerHeight,motion:matchMedia('(prefers-reduced-motion:reduce)').matches?'reduce':'no-preference',theme:matchMedia('(prefers-color-scheme:dark)').matches?'dark':'light',presenting:document.body.classList.contains('presenting'),scrollTop:document.querySelector('.slide-scroll')?.scrollTop,slide:document.querySelector('#slide-counter')?.textContent}));
@@ -354,7 +354,7 @@ try{
  }
  for(const theme of ['light','dark']){
   for(const page of [host,student]){await viewport(page,1366,768);await media(page,theme,'no-preference');}
-  for(let index=0;index<37;index++){
+  for(let index=0;index<25;index++){
    await move(index);await foreground(student);
    const record={slide:index+1,role:'student',width:1366,height:768,theme,motion:'no-preference',phase:'normal-final'};
    report.normalLayouts.push(await inspect(student,record));
@@ -372,11 +372,11 @@ try{
   }
  }
  const normalKeys=new Set(report.normalLayouts.map(x=>`${x.theme}:${x.slide}`));
- check('normal final sweep covers every slide in both themes',report.normalLayouts.length===74&&normalKeys.size===74,{cases:report.normalLayouts.length,unique:normalKeys.size});
+ check('normal final sweep covers every slide in both themes',report.normalLayouts.length===50&&normalKeys.size===50,{cases:report.normalLayouts.length,unique:normalKeys.size});
  // runKeyboardMemes is the embedded prepared helper above.
  await runKeyboardMemes({host,student,move,viewport,media,foreground,stable,waitFinal,inspect,check,report,save,shot,measureMemePaint});
  const transcriptResult=await runTranscriptChecks({host,student,move,control,viewport,media,foreground,stable,check,report,shot,save,openDemo,scrollAudit,layoutAudit,typographyAudit,configurations:transcriptConfigurations});
- check('transcript supplement covers the complete twenty-configuration matrix',transcriptResult.mode==='full'&&transcriptResult.configurations===20&&transcriptResult.cases===40&&transcriptResult.contentBlocks===300,transcriptResult);
+ check('transcript supplement covers the complete twenty-configuration matrix',transcriptResult.mode==='full'&&transcriptResult.configurations===20&&transcriptResult.cases===20&&transcriptResult.contentBlocks===140,transcriptResult);
  for(const id of ['A','B','C','E1','E2','M1','M2']){
   const temporary=join(dir,`supplement-download-${id}.zip`);
   try{

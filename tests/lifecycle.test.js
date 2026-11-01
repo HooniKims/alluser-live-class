@@ -4,6 +4,9 @@ import {mkdtemp,rm} from 'node:fs/promises';
 import {tmpdir} from 'node:os';
 import {join} from 'node:path';
 import {build} from 'esbuild';
+import {readFileSync} from 'node:fs';
+const transportFixture=readFileSync(new URL('./fixtures/transport-lecture.md',import.meta.url),'utf8');
+const fixturePlugin={name:'transport-fixture',setup(build){build.onLoad({filter:/content\/lecture\.md$/},()=>({contents:transportFixture,loader:'text'}));}};
 import {Miniflare,convertV4MiniflareOptions} from 'miniflare';
 
 async function until(check,label) {
@@ -27,7 +30,7 @@ test('real workerd: Hibernation attachment, runtime restart, 24-hour alarm regis
         return super.fetch(request);
       }
     }
-  `,resolveDir:process.cwd()},bundle:true,write:false,format:'esm',platform:'browser',external:['cloudflare:workers'],loader:{'.md':'text'}});
+  `,resolveDir:process.cwd()},bundle:true,write:false,format:'esm',platform:'browser',external:['cloudflare:workers'],loader:{'.md':'text'},plugins:[fixturePlugin]});
   const options=convertV4MiniflareOptions({name:'lifecycle',modules:true,script:bundled.outputFiles[0].text,compatibilityDate:'2026-10-24',durableObjects:{CLASSROOMS:{className:'Classroom',useSQLite:true}},resourcePersistencePath:directory,bindings:{HOST_PASSWORD:'lifecycle-test-password'},serviceBindings:{ASSETS:()=>new Response('test')}});
   let mf=new Miniflare(options);
   const origin='http://localhost';

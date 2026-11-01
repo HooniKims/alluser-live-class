@@ -4,16 +4,19 @@ import {mkdtemp,rm} from 'node:fs/promises';
 import {tmpdir} from 'node:os';
 import {join} from 'node:path';
 import {build} from 'esbuild';
+import {readFileSync} from 'node:fs';
+const transportFixture=readFileSync(new URL('./fixtures/transport-lecture.md',import.meta.url),'utf8');
+const fixturePlugin={name:'transport-fixture',setup(build){build.onLoad({filter:/content\/lecture\.md$/},()=>({contents:transportFixture,loader:'text'}));}};
 import {Miniflare,convertV4MiniflareOptions} from 'miniflare';
 import {demoLength} from '../public/block-data.js';
 import {splitSlides} from '../public/markdown.js';
 import {readFile} from 'node:fs/promises';
-const slides=splitSlides(await readFile('./content/lecture.md','utf8'));
+const slides=splitSlides(transportFixture);
 async function until(check,label){const end=Date.now()+7000;while(Date.now()<end){if(await check())return;await new Promise(resolve=>setTimeout(resolve,15));}throw Error(label);}
 const wait=ms=>new Promise(resolve=>setTimeout(resolve,ms));
 test('shared demo surface: atomic playback, authorization, stale commands, hibernation and reconnect', {timeout:30000},async()=>{
  const directory=await mkdtemp(join(tmpdir(),'round20-demo-view-'));
- const bundle=await build({stdin:{contents:`import worker,{Classroom as Base} from './src/index.ts';export default worker;export class Classroom extends Base{async fetch(request){if(new URL(request.url).pathname==='/test-inspect')return Response.json(await this.ctx.storage.get('room'));return super.fetch(request);}}`,resolveDir:process.cwd()},bundle:true,write:false,format:'esm',platform:'browser',external:['cloudflare:workers'],loader:{'.md':'text'}});
+ const bundle=await build({stdin:{contents:`import worker,{Classroom as Base} from './src/index.ts';export default worker;export class Classroom extends Base{async fetch(request){if(new URL(request.url).pathname==='/test-inspect')return Response.json(await this.ctx.storage.get('room'));return super.fetch(request);}}`,resolveDir:process.cwd()},bundle:true,write:false,format:'esm',platform:'browser',external:['cloudflare:workers'],loader:{'.md':'text'},plugins:[fixturePlugin]});
  const options=convertV4MiniflareOptions({name:'demo-view',modules:true,script:bundle.outputFiles[0].text,compatibilityDate:'2026-10-24',durableObjects:{CLASSROOMS:{className:'Classroom',useSQLite:true}},resourcePersistencePath:directory,bindings:{HOST_PASSWORD:'demo-view-test-password'},serviceBindings:{ASSETS:()=>new Response('test')}});
  let mf=new Miniflare(options);const origin='http://localhost';
  const fetch=(path,init={})=>mf.dispatchFetch(origin+path,init);

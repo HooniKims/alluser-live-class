@@ -1,4 +1,6 @@
 // Small, deliberately limited Markdown renderer. Raw HTML is always text.
+import { efficiencyHTML } from './round22-markup.js';
+import { glossary } from './round22-data.js';
 import { sceneHTML, folderCard } from './scenes.js';
 import { sceneKinds, parseBlock, value } from './block-data.js';
 export function escapeHTML(value) {
@@ -54,9 +56,9 @@ export function promptHTML(text) {return `<section class="prompt-card"><div clas
 const HELP = {
   '폴더':['업무 폴더가 안 보이나요?','ZIP을 먼저 풀고 Codex에서 업무 폴더를 열어요. 파일 첨부만으로는 지침·스킬의 로컬 저장을 확인할 수 없어요.','현재 작업 폴더 경로와 inputs에 있는 파일 이름을 알려 줘. 이 폴더에 AGENTS.md와 outputs 파일을 만들 수 있는지 확인해 줘.'],
   '자료':['자료를 읽지 못하나요?','업무 폴더 안 inputs와 START-HERE.md를 확인해요. 실제 학생 자료로 바꾸지 않아요.','inputs 안 자료를 읽고 파일 이름과 버전부터 알려 줘. 읽을 수 없다면 추측하지 말고 알려 줘.'],
-  '실행':['추가 질문이나 권한 요청이 왔나요?','이번 자료 읽기·파일 생성에 필요한 권한인지 확인해요. 불필요한 전송·연결은 승인하지 않아요.','자료에 없는 정보는 임의로 정하지 말고 [확인 필요]로 남긴 채 가능한 부분을 진행해 줘. 외부 전송·공개는 하지 마.'],
+  '실행':['추가 질문이나 권한 요청이 왔나요?','이번 자료 읽기·파일 생성에 필요한 권한인지 확인해요. 불필요한 전송·연결은 승인하지 않아요.','자료에 없는 정보는 임의로 정하지 말고 [확인 필요]로 적은 채 가능한 부분을 진행해 줘. 외부 전송·공개는 하지 마.'],
   '파일':['파일이 열리지 않나요?','파일이 있다는 답변만으로 완료하지 말고 직접 열어 봐요.','다운로드하거나 열 수 있는 파일이 실제로 있는지 확인해 줘. 만들 수 없다면 그 사실과 현재 제공 가능한 결과를 구분해 줘.'],
-  '스킬':['스킬이 목록에 없나요?','SKILL.md가 저장된 경로와 이름을 확인해요. 새 대화에서 이름으로 요청하고, 안 보이면 파일 경로로 읽게 해요. 자동 발견과는 구분해요.','이 업무 폴더의 .agents/skills 아래에 저장한 SKILL.md 경로와 내용을 확인해 줘. 해당 파일을 읽고 새 입력에 적용해 줘. 실제로 읽은 경로도 알려 줘.']
+  '스킬':['업무 절차서가 안 보이나요?','저장한 업무 절차서 파일을 직접 확인해요. 새 대화에서 읽게 한 뒤 적용했는지 봐요.','이 업무 폴더에 저장한 회의록 업무 절차서를 찾아 읽어 줘. 없으면 없다고 알려 줘.']
 };
 export function sampleCard(id, options={}) {
   if(!/^S\d+$/.test(id) || id==='S9') return '';
@@ -77,7 +79,7 @@ function practiceHTML(body, options) {
   const original=brief.length?`<details class="practice-original-prompts"><summary>복사되는 지시문 전문 보기</summary>${prompts}</details>`:'';
   function eLabel(text){return escapeHTML(text);}
   const help=(fields.help || '').split(',').map(s=>s.trim()).filter(s=>HELP[s]).map(s=>{const [title,action,prompt]=HELP[s];return `<div class="help-card"><h4>${title}</h4><p>${action}</p>${promptHTML(prompt)}</div>`;}).join('');
-  return `<section class="practice-card" data-track="${track}" data-practice-id="${escapeHTML(fields.id || '')}" data-completion="${escapeHTML(list('checks').join(' · '))}" data-brief="${brief.length>0}" data-practice-title="${escapeHTML(fields.title || '실습')}"><div class="practice-top"><span class="eyebrow">지금 할 일</span><h2>${escapeHTML(fields.title || '실습')}</h2>${prompts&&!brief.length?'<button type="button" class="quick-copy">지시문 복사</button><button type="button" class="jump-copy">복사 카드로 이동 ↓</button>':''}${options.demos?.[fields.demo]?`<button type="button" class="open-demo" data-demo-id="${escapeHTML(fields.demo)}">시연 다시 보기</button>`:''}<ol class="practice-steps">${list('steps').map((s,i)=>`<li><span class="step-number">${i+1}</span><span class="step-text">${inline(s)}</span></li>`).join('')}</ol></div><div class="practice-materials"><h3>자료</h3><div class="sample-grid">${(fields.samples || '').split(',').map(s=>sampleCard(s.trim(),options)).join('')}${(fields.folders || '').split(',').map(s=>folderCard(s.trim())).join('')}${fields.site==='museum'?'<a class="site-card" href="/museum/" target="_blank" rel="noopener noreferrer">가상 과학관 누리집 열기 ↗</a>':''}</div></div>${conditions}${original}${prompts?`<div class="practice-copy">${brief.length?summary:`<h3>복사 카드</h3>${prompts}`}</div>`:''}<div class="practice-bottom"><section><h3>기대 결과</h3><div class="output-chips">${list('outputs').map(s=>`<span>${flowText(s)}</span>`).join('')}</div></section>${list('watch').length?`<fieldset class="practice-watch"><legend>관찰할 거리 <small>이 탭에만 저장돼요</small></legend>${list('watch').map((s,i)=>`<label><input type="checkbox" data-watch="${i}"><span>${inline(s)}</span></label>`).join('')}</fieldset>`:''}<fieldset class="practice-checks"><legend>완료 기준 <small>이 탭에만 저장돼요</small></legend>${list('checks').map((s,i)=>`<label><input type="checkbox" data-check="${i}"><span>${inline(s)}</span></label>`).join('')}</fieldset></div><details class="practice-help"><summary>막혔을 때 · 대응 문장 복사</summary>${help}<p class="practice-follow-tip">실행 중이면 이전 장에서 마치고 ‘따라가기’로 돌아와요.</p></details></section>`;
+  return `<section class="practice-card" data-track="${track}" data-practice-id="${escapeHTML(fields.id || '')}" data-completion="${escapeHTML(list('checks').join(' · '))}" data-brief="${brief.length>0}" data-practice-title="${escapeHTML(fields.title || '실습')}"><div class="practice-top"><h2>${escapeHTML(fields.title || '실습')}</h2>${prompts&&!brief.length?'<button type="button" class="quick-copy">지시문 복사</button><button type="button" class="jump-copy">복사 카드로 이동 ↓</button>':''}${options.demos?.[fields.demo]?`<button type="button" class="open-demo" data-demo-id="${escapeHTML(fields.demo)}">시연 다시 보기</button>`:''}<ol class="practice-steps">${list('steps').map((s,i)=>`<li><span class="step-number">${i+1}</span><span class="step-text">${inline(s)}</span></li>`).join('')}</ol></div><div class="practice-materials"><h3>자료</h3><div class="sample-grid">${(fields.samples || '').split(',').map(s=>sampleCard(s.trim(),options)).join('')}${(fields.folders || '').split(',').map(s=>folderCard(s.trim())).join('')}${fields.site==='museum'?'<a class="site-card" href="/museum/" target="_blank" rel="noopener noreferrer">가상 과학관 누리집 열기 ↗</a>':''}</div></div>${conditions}${original}${prompts?`<div class="practice-copy">${brief.length?summary:`<h3>복사 카드</h3>${prompts}`}</div>`:''}<div class="practice-bottom"><section><h3>기대 결과</h3><div class="output-chips">${list('outputs').map(s=>`<span>${flowText(s)}</span>`).join('')}</div></section>${list('watch').length?`<fieldset class="practice-watch"><legend>관찰할 거리 <small>이 탭에만 저장돼요</small></legend>${list('watch').map((s,i)=>`<label><input type="checkbox" data-watch="${i}"><span>${inline(s)}</span></label>`).join('')}</fieldset>`:''}<fieldset class="practice-checks"><legend>완료 기준 <small>이 탭에만 저장돼요</small></legend>${list('checks').map((s,i)=>`<label><input type="checkbox" data-check="${i}"><span>${inline(s)}</span></label>`).join('')}</fieldset></div><details class="practice-help"><summary>막혔을 때 · 대응 문장 복사</summary>${help}<p class="practice-follow-tip">실행 중이면 이전 장에서 마치고 ‘따라가기’로 돌아와요.</p></details></section>`;
 }
 
 export function splitSlides(markdown, options={}) {
@@ -143,6 +145,7 @@ export function renderSlide(markdown, options={}) {
       const kind = line.slice(3), body = []; i++;
       while (i < lines.length && lines[i] !== ':::') body.push(lines[i++]);
       i++;
+      if(kind==='route') continue;
       if(kind==='practice') blocks.push(block(practiceHTML(body.join('\n'),options)));
       else if(kind==='rules' || kind==='findings') {let html=sceneHTML(kind,body.join('\n'),options);html=html.replace(/<(section|article) class="(rule-card|finding-card)">/g,(_,tag,cls)=>`<${tag} class="${cls}" data-element="e${++step}" data-step="${step}">`);if(kind==='findings') html=html.replace('<p class="scene-caption">',`<p class="scene-caption" data-element="e${++step}" data-step="${step}">`);blocks.push(`<div class="slide-block">${html}</div>`);}
       else if(kind!=='flip') blocks.push(block(sceneHTML(kind,body.join('\n'),options)));
@@ -172,5 +175,14 @@ export function renderSlide(markdown, options={}) {
     while (i<lines.length && !special(lines[i])) paragraph.push(lines[i++]);
     blocks.push(block(`<p>${inline(paragraph.join(' '))}</p>`));
   }
+  const routeMatch=markdown.match(/^:::route\nstage: ([1-4])\nnow: (.+)\n:::/m);
+  const stage=Number(routeMatch?.[1]);
+  if(stage){
+    const now=routeMatch?.[2] || '';
+    const route=`<aside class="lesson-route" data-scene="route" aria-label="오늘의 네 단계"><ol>${['책상 내드리기','안내서 드리기','일 시키기','절차서로 저장'].map((label,i)=>`<li ${i+1===stage?'aria-current="step"':''}><span>${i+1}</span>${label}</li>`).join('')}</ol><p>${inline(now)}</p></aside>`;
+    blocks.splice(1,0,route);
+    if(markdown.includes(':::practice'))blocks.splice(2,0,`<details class="lesson-glossary"><summary>책상 위 단어장 · 필요할 때 펼쳐요</summary><dl>${glossary.map(([name,original,metaphor])=>`<div><dt>${inline(name)}<small>(${inline(original)})</small></dt><dd>${inline(metaphor)}</dd></div>`).join('')}</dl></details>`);
+  }
+  if(/id: (A|reuse|skill)\n/.test(markdown))blocks.push(`<details class="practice-time-record"><summary>처음 / 다시 쓴 시간 기록 · 이 탭에만 남아요</summary>${efficiencyHTML()}</details>`);
   return {title, html:blocks.join('\n'), steps:step, note, scenes:[...markdown.matchAll(/^:::(\w+)\n([\s\S]*?)^:::\s*$/gm)].map(m=>({kind:m[1],data:parseBlock(m[2])}))};
 }

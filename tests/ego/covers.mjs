@@ -1,4 +1,4 @@
-const covers=[{slide:1,kind:'hero',words:5},{slide:2,kind:'chapter',words:2},{slide:16,kind:'chapter',words:3},{slide:22,kind:'chapter',words:3}];
+const covers=[{slide:1,kind:'hero',words:6}];
 const configurations=[{role:'student',width:1366,height:768},{role:'presentation',width:1920,height:1080}].flatMap(size=>['light','dark'].map(theme=>({...size,theme})));
 
 // Actual replaced-image pixels, after object-fit and ancestor clipping. The

@@ -116,7 +116,7 @@ export async function runSharedDemoView(context){
   // Existing sockets become observable on their next real UI send. A pair of
   // check-ins returns the fictitious participant's original answer unchanged.
   await checkin({phase:'attach observer'});await checkin({phase:'restore initial check-in'});
-  for(const [index,id] of [[23,'practice1'],[31,'practice3b']]){
+  for(const [index,id] of [[2,'practice3b']]){
    const detail={slide:index+1,index,id,hostMotion:'no-preference',studentMotion:'no-preference'};
    for(const page of [host,student])await media(page,'light','no-preference');
    await following();await move(index-1);await move(index);await both('wow',{...detail,phase:'initial'});
@@ -166,7 +166,7 @@ export async function runSharedDemoView(context){
    if(context.save)await context.save();
   }
   // Opening is a server action even when the host requests reduced motion.
-  for(const [index,id] of [[23,'practice1'],[31,'practice3b']])for(const [hostMotion,studentMotion] of [['reduce','no-preference'],['no-preference','reduce']]){
+  for(const [index,id] of [[2,'practice3b']])for(const [hostMotion,studentMotion] of [['reduce','no-preference'],['no-preference','reduce']]){
    const detail={slide:index+1,index,id,hostMotion,studentMotion};
    await following();await media(host,'light',hostMotion);await media(student,'light',studentMotion);await move(index-1);await move(index);await both('wow',{...detail,phase:'mixed initial'});
    await open({...detail,phase:'mixed host-only open'});await policy(host,{...detail,role:'host'});await policy(student,{...detail,role:'student'});await back({...detail,phase:'mixed host back'});

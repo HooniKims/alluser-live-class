@@ -1,0 +1,1555 @@
+{
+  "round": 22,
+  "scope": "25 rendered slides, host notes, script MD/HTML, all 9 download source folders, current samples; historical archives excluded",
+  "editableForbiddenMatches": 0,
+  "findings": [],
+  "forbiddenHeadings": [],
+  "kickerSlides": [],
+  "approvedLiteralPatternMatches": 122,
+  "approvedLiteralOccurrences": 299,
+  "exceptions": [
+    {
+      "file": "화면 03장",
+      "kind": "approved literal",
+      "occurrences": 1,
+      "patternMatches": 0
+    },
+    {
+      "file": "화면 05장",
+      "kind": "approved literal",
+      "occurrences": 1,
+      "patternMatches": 0
+    },
+    {
+      "file": "화면 05장",
+      "kind": "approved literal",
+      "occurrences": 1,
+      "patternMatches": 0
+    },
+    {
+      "file": "화면 05장",
+      "kind": "approved literal",
+      "occurrences": 1,
+      "patternMatches": 2
+    },
+    {
+      "file": "화면 05장",
+      "kind": "approved literal",
+      "occurrences": 1,
+      "patternMatches": 0
+    },
+    {
+      "file": "화면 06장",
+      "kind": "approved literal",
+      "occurrences": 1,
+      "patternMatches": 1
+    },
+    {
+      "file": "화면 06장",
+      "kind": "approved literal",
+      "occurrences": 1,
+      "patternMatches": 0
+    },
+    {
+      "file": "화면 06장",
+      "kind": "approved literal",
+      "occurrences": 1,
+      "patternMatches": 0
+    },
+    {
+      "file": "화면 06장",
+      "kind": "approved literal",
+      "occurrences": 1,
+      "patternMatches": 0
+    },
+    {
+      "file": "화면 06장",
+      "kind": "approved literal",
+      "occurrences": 1,
+      "patternMatches": 2
+    },
+    {
+      "file": "화면 06장",
+      "kind": "approved literal",
+      "occurrences": 1,
+      "patternMatches": 0
+    },
+    {
+      "file": "화면 06장",
+      "kind": "approved literal",
+      "occurrences": 1,
+      "patternMatches": 0
+    },
+    {
+      "file": "화면 06장",
+      "kind": "approved literal",
+      "occurrences": 1,
+      "patternMatches": 0
+    },
+    {
+      "file": "화면 06장",
+      "kind": "approved literal",
+      "occurrences": 1,
+      "patternMatches": 0
+    },
+    {
+      "file": "화면 06장",
+      "kind": "approved literal",
+      "occurrences": 1,
+      "patternMatches": 0
+    },
+    {
+      "file": "화면 06장",
+      "kind": "approved literal",
+      "occurrences": 1,
+      "patternMatches": 0
+    },
+    {
+      "file": "화면 08장",
+      "kind": "approved literal",
+      "occurrences": 1,
+      "patternMatches": 2
+    },
+    {
+      "file": "화면 08장",
+      "kind": "approved literal",
+      "occurrences": 1,
+      "patternMatches": 1
+    },
+    {
+      "file": "화면 08장",
+      "kind": "approved literal",
+      "occurrences": 1,
+      "patternMatches": 0
+    },
+    {
+      "file": "화면 08장",
+      "kind": "approved literal",
+      "occurrences": 1,
+      "patternMatches": 0
+    },
+    {
+      "file": "화면 08장",
+      "kind": "approved literal",
+      "occurrences": 1,
+      "patternMatches": 0
+    },
+    {
+      "file": "화면 08장",
+      "kind": "approved literal",
+      "occurrences": 1,
+      "patternMatches": 2
+    },
+    {
+      "file": "화면 08장",
+      "kind": "approved literal",
+      "occurrences": 1,
+      "patternMatches": 0
+    },
+    {
+      "file": "화면 08장",
+      "kind": "approved literal",
+      "occurrences": 1,
+      "patternMatches": 0
+    },
+    {
+      "file": "화면 08장",
+      "kind": "approved literal",
+      "occurrences": 1,
+      "patternMatches": 0
+    },
+    {
+      "file": "화면 08장",
+      "kind": "approved literal",
+      "occurrences": 1,
+      "patternMatches": 0
+    },
+    {
+      "file": "화면 08장",
+      "kind": "approved literal",
+      "occurrences": 1,
+      "patternMatches": 0
+    },
+    {
+      "file": "화면 08장",
+      "kind": "approved literal",
+      "occurrences": 1,
+      "patternMatches": 0
+    },
+    {
+      "file": "화면 09장",
+      "kind": "approved literal",
+      "occurrences": 1,
+      "patternMatches": 0
+    },
+    {
+      "file": "화면 09장",
+      "kind": "approved literal",
+      "occurrences": 1,
+      "patternMatches": 1
+    },
+    {
+      "file": "화면 09장",
+      "kind": "approved literal",
+      "occurrences": 1,
+      "patternMatches": 0
+    },
+    {
+      "file": "화면 09장",
+      "kind": "approved literal",
+      "occurrences": 1,
+      "patternMatches": 0
+    },
+    {
+      "file": "화면 09장",
+      "kind": "approved literal",
+      "occurrences": 1,
+      "patternMatches": 0
+    },
+    {
+      "file": "화면 09장",
+      "kind": "approved literal",
+      "occurrences": 1,
+      "patternMatches": 2
+    },
+    {
+      "file": "화면 09장",
+      "kind": "approved literal",
+      "occurrences": 1,
+      "patternMatches": 0
+    },
+    {
+      "file": "화면 09장",
+      "kind": "approved literal",
+      "occurrences": 1,
+      "patternMatches": 0
+    },
+    {
+      "file": "화면 09장",
+      "kind": "approved literal",
+      "occurrences": 1,
+      "patternMatches": 0
+    },
+    {
+      "file": "화면 09장",
+      "kind": "approved literal",
+      "occurrences": 1,
+      "patternMatches": 0
+    },
+    {
+      "file": "화면 09장",
+      "kind": "approved literal",
+      "occurrences": 1,
+      "patternMatches": 0
+    },
+    {
+      "file": "화면 09장",
+      "kind": "approved literal",
+      "occurrences": 1,
+      "patternMatches": 0
+    },
+    {
+      "file": "화면 12장",
+      "kind": "approved literal",
+      "occurrences": 1,
+      "patternMatches": 0
+    },
+    {
+      "file": "화면 12장",
+      "kind": "approved literal",
+      "occurrences": 1,
+      "patternMatches": 1
+    },
+    {
+      "file": "화면 12장",
+      "kind": "approved literal",
+      "occurrences": 1,
+      "patternMatches": 0
+    },
+    {
+      "file": "화면 12장",
+      "kind": "approved literal",
+      "occurrences": 1,
+      "patternMatches": 0
+    },
+    {
+      "file": "화면 12장",
+      "kind": "approved literal",
+      "occurrences": 1,
+      "patternMatches": 0
+    },
+    {
+      "file": "화면 12장",
+      "kind": "approved literal",
+      "occurrences": 1,
+      "patternMatches": 2
+    },
+    {
+      "file": "화면 12장",
+      "kind": "approved literal",
+      "occurrences": 1,
+      "patternMatches": 0
+    },
+    {
+      "file": "화면 12장",
+      "kind": "approved literal",
+      "occurrences": 1,
+      "patternMatches": 0
+    },
+    {
+      "file": "화면 12장",
+      "kind": "approved literal",
+      "occurrences": 1,
+      "patternMatches": 0
+    },
+    {
+      "file": "화면 12장",
+      "kind": "approved literal",
+      "occurrences": 1,
+      "patternMatches": 0
+    },
+    {
+      "file": "화면 12장",
+      "kind": "approved literal",
+      "occurrences": 1,
+      "patternMatches": 0
+    },
+    {
+      "file": "화면 12장",
+      "kind": "approved literal",
+      "occurrences": 1,
+      "patternMatches": 0
+    },
+    {
+      "file": "화면 16장",
+      "kind": "approved literal",
+      "occurrences": 1,
+      "patternMatches": 0
+    },
+    {
+      "file": "화면 16장",
+      "kind": "approved literal",
+      "occurrences": 1,
+      "patternMatches": 1
+    },
+    {
+      "file": "화면 16장",
+      "kind": "approved literal",
+      "occurrences": 1,
+      "patternMatches": 0
+    },
+    {
+      "file": "화면 16장",
+      "kind": "approved literal",
+      "occurrences": 1,
+      "patternMatches": 0
+    },
+    {
+      "file": "화면 16장",
+      "kind": "approved literal",
+      "occurrences": 1,
+      "patternMatches": 0
+    },
+    {
+      "file": "화면 16장",
+      "kind": "approved literal",
+      "occurrences": 1,
+      "patternMatches": 2
+    },
+    {
+      "file": "화면 16장",
+      "kind": "approved literal",
+      "occurrences": 1,
+      "patternMatches": 0
+    },
+    {
+      "file": "화면 16장",
+      "kind": "approved literal",
+      "occurrences": 1,
+      "patternMatches": 0
+    },
+    {
+      "file": "화면 16장",
+      "kind": "approved literal",
+      "occurrences": 1,
+      "patternMatches": 0
+    },
+    {
+      "file": "화면 16장",
+      "kind": "approved literal",
+      "occurrences": 1,
+      "patternMatches": 0
+    },
+    {
+      "file": "화면 16장",
+      "kind": "approved literal",
+      "occurrences": 1,
+      "patternMatches": 0
+    },
+    {
+      "file": "화면 16장",
+      "kind": "approved literal",
+      "occurrences": 1,
+      "patternMatches": 0
+    },
+    {
+      "file": "화면 17장",
+      "kind": "approved literal",
+      "occurrences": 1,
+      "patternMatches": 0
+    },
+    {
+      "file": "화면 17장",
+      "kind": "approved literal",
+      "occurrences": 1,
+      "patternMatches": 1
+    },
+    {
+      "file": "화면 17장",
+      "kind": "approved literal",
+      "occurrences": 1,
+      "patternMatches": 0
+    },
+    {
+      "file": "화면 17장",
+      "kind": "approved literal",
+      "occurrences": 1,
+      "patternMatches": 0
+    },
+    {
+      "file": "화면 17장",
+      "kind": "approved literal",
+      "occurrences": 1,
+      "patternMatches": 0
+    },
+    {
+      "file": "화면 17장",
+      "kind": "approved literal",
+      "occurrences": 1,
+      "patternMatches": 2
+    },
+    {
+      "file": "화면 17장",
+      "kind": "approved literal",
+      "occurrences": 1,
+      "patternMatches": 0
+    },
+    {
+      "file": "화면 17장",
+      "kind": "approved literal",
+      "occurrences": 1,
+      "patternMatches": 0
+    },
+    {
+      "file": "화면 17장",
+      "kind": "approved literal",
+      "occurrences": 1,
+      "patternMatches": 0
+    },
+    {
+      "file": "화면 17장",
+      "kind": "approved literal",
+      "occurrences": 1,
+      "patternMatches": 0
+    },
+    {
+      "file": "화면 17장",
+      "kind": "approved literal",
+      "occurrences": 1,
+      "patternMatches": 0
+    },
+    {
+      "file": "화면 17장",
+      "kind": "approved literal",
+      "occurrences": 1,
+      "patternMatches": 0
+    },
+    {
+      "file": "화면 19장",
+      "kind": "approved literal",
+      "occurrences": 2,
+      "patternMatches": 4
+    },
+    {
+      "file": "화면 19장",
+      "kind": "approved literal",
+      "occurrences": 1,
+      "patternMatches": 1
+    },
+    {
+      "file": "화면 19장",
+      "kind": "approved literal",
+      "occurrences": 1,
+      "patternMatches": 1
+    },
+    {
+      "file": "화면 19장",
+      "kind": "approved literal",
+      "occurrences": 1,
+      "patternMatches": 1
+    },
+    {
+      "file": "화면 19장",
+      "kind": "approved literal",
+      "occurrences": 1,
+      "patternMatches": 0
+    },
+    {
+      "file": "화면 19장",
+      "kind": "approved literal",
+      "occurrences": 1,
+      "patternMatches": 0
+    },
+    {
+      "file": "화면 19장",
+      "kind": "approved literal",
+      "occurrences": 1,
+      "patternMatches": 0
+    },
+    {
+      "file": "화면 19장",
+      "kind": "approved literal",
+      "occurrences": 1,
+      "patternMatches": 2
+    },
+    {
+      "file": "화면 19장",
+      "kind": "approved literal",
+      "occurrences": 1,
+      "patternMatches": 0
+    },
+    {
+      "file": "화면 19장",
+      "kind": "approved literal",
+      "occurrences": 1,
+      "patternMatches": 0
+    },
+    {
+      "file": "화면 19장",
+      "kind": "approved literal",
+      "occurrences": 1,
+      "patternMatches": 0
+    },
+    {
+      "file": "화면 19장",
+      "kind": "approved literal",
+      "occurrences": 1,
+      "patternMatches": 0
+    },
+    {
+      "file": "화면 19장",
+      "kind": "approved literal",
+      "occurrences": 1,
+      "patternMatches": 0
+    },
+    {
+      "file": "화면 19장",
+      "kind": "approved literal",
+      "occurrences": 1,
+      "patternMatches": 0
+    },
+    {
+      "file": "화면 23장",
+      "kind": "approved literal",
+      "occurrences": 1,
+      "patternMatches": 1
+    },
+    {
+      "file": "화면 23장",
+      "kind": "approved literal",
+      "occurrences": 1,
+      "patternMatches": 0
+    },
+    {
+      "file": "화면 23장",
+      "kind": "approved literal",
+      "occurrences": 1,
+      "patternMatches": 0
+    },
+    {
+      "file": "화면 23장",
+      "kind": "approved literal",
+      "occurrences": 1,
+      "patternMatches": 0
+    },
+    {
+      "file": "화면 23장",
+      "kind": "approved literal",
+      "occurrences": 1,
+      "patternMatches": 2
+    },
+    {
+      "file": "화면 23장",
+      "kind": "approved literal",
+      "occurrences": 1,
+      "patternMatches": 0
+    },
+    {
+      "file": "화면 23장",
+      "kind": "approved literal",
+      "occurrences": 1,
+      "patternMatches": 0
+    },
+    {
+      "file": "화면 23장",
+      "kind": "approved literal",
+      "occurrences": 1,
+      "patternMatches": 0
+    },
+    {
+      "file": "화면 23장",
+      "kind": "approved literal",
+      "occurrences": 1,
+      "patternMatches": 0
+    },
+    {
+      "file": "화면 23장",
+      "kind": "approved literal",
+      "occurrences": 1,
+      "patternMatches": 0
+    },
+    {
+      "file": "화면 23장",
+      "kind": "approved literal",
+      "occurrences": 1,
+      "patternMatches": 0
+    },
+    {
+      "file": "화면 24장",
+      "kind": "approved literal",
+      "occurrences": 1,
+      "patternMatches": 1
+    },
+    {
+      "file": "화면 24장",
+      "kind": "approved literal",
+      "occurrences": 1,
+      "patternMatches": 0
+    },
+    {
+      "file": "화면 24장",
+      "kind": "approved literal",
+      "occurrences": 1,
+      "patternMatches": 0
+    },
+    {
+      "file": "화면 24장",
+      "kind": "approved literal",
+      "occurrences": 1,
+      "patternMatches": 0
+    },
+    {
+      "file": "화면 24장",
+      "kind": "approved literal",
+      "occurrences": 1,
+      "patternMatches": 2
+    },
+    {
+      "file": "화면 24장",
+      "kind": "approved literal",
+      "occurrences": 1,
+      "patternMatches": 0
+    },
+    {
+      "file": "화면 24장",
+      "kind": "approved literal",
+      "occurrences": 1,
+      "patternMatches": 0
+    },
+    {
+      "file": "화면 24장",
+      "kind": "approved literal",
+      "occurrences": 1,
+      "patternMatches": 0
+    },
+    {
+      "file": "화면 24장",
+      "kind": "approved literal",
+      "occurrences": 1,
+      "patternMatches": 0
+    },
+    {
+      "file": "화면 24장",
+      "kind": "approved literal",
+      "occurrences": 1,
+      "patternMatches": 0
+    },
+    {
+      "file": "화면 24장",
+      "kind": "approved literal",
+      "occurrences": 1,
+      "patternMatches": 0
+    },
+    {
+      "file": "content/lecture.md",
+      "kind": "approved literal",
+      "occurrences": 5,
+      "patternMatches": 10
+    },
+    {
+      "file": "content/lecture.md",
+      "kind": "approved literal",
+      "occurrences": 2,
+      "patternMatches": 0
+    },
+    {
+      "file": "content/lecture.md",
+      "kind": "approved literal",
+      "occurrences": 2,
+      "patternMatches": 0
+    },
+    {
+      "file": "content/lecture.md",
+      "kind": "approved literal",
+      "occurrences": 2,
+      "patternMatches": 0
+    },
+    {
+      "file": "content/lecture.md",
+      "kind": "approved literal",
+      "occurrences": 4,
+      "patternMatches": 0
+    },
+    {
+      "file": "content/lecture.md",
+      "kind": "approved literal",
+      "occurrences": 2,
+      "patternMatches": 2
+    },
+    {
+      "file": "content/lecture.md",
+      "kind": "approved literal",
+      "occurrences": 2,
+      "patternMatches": 2
+    },
+    {
+      "file": "content/lecture.md",
+      "kind": "approved literal",
+      "occurrences": 1,
+      "patternMatches": 1
+    },
+    {
+      "file": "content/lecture.md",
+      "kind": "approved literal",
+      "occurrences": 1,
+      "patternMatches": 0
+    },
+    {
+      "file": "content/lecture.md",
+      "kind": "approved literal",
+      "occurrences": 1,
+      "patternMatches": 0
+    },
+    {
+      "file": "content/lecture.md",
+      "kind": "approved literal",
+      "occurrences": 1,
+      "patternMatches": 0
+    },
+    {
+      "file": "content/lecture.md",
+      "kind": "approved literal",
+      "occurrences": 2,
+      "patternMatches": 4
+    },
+    {
+      "file": "content/lecture.md",
+      "kind": "approved literal",
+      "occurrences": 2,
+      "patternMatches": 0
+    },
+    {
+      "file": "content/lecture.md",
+      "kind": "approved literal",
+      "occurrences": 1,
+      "patternMatches": 0
+    },
+    {
+      "file": "content/lecture.md",
+      "kind": "approved literal",
+      "occurrences": 1,
+      "patternMatches": 0
+    },
+    {
+      "file": "content/lecture.md",
+      "kind": "approved literal",
+      "occurrences": 1,
+      "patternMatches": 0
+    },
+    {
+      "file": "content/script.md",
+      "kind": "approved literal",
+      "occurrences": 2,
+      "patternMatches": 4
+    },
+    {
+      "file": "content/script.md",
+      "kind": "approved literal",
+      "occurrences": 1,
+      "patternMatches": 0
+    },
+    {
+      "file": "content/script.md",
+      "kind": "approved literal",
+      "occurrences": 1,
+      "patternMatches": 0
+    },
+    {
+      "file": "content/script.md",
+      "kind": "approved literal",
+      "occurrences": 1,
+      "patternMatches": 0
+    },
+    {
+      "file": "content/script.md",
+      "kind": "approved literal",
+      "occurrences": 2,
+      "patternMatches": 0
+    },
+    {
+      "file": "content/script.md",
+      "kind": "approved literal",
+      "occurrences": 1,
+      "patternMatches": 1
+    },
+    {
+      "file": "content/script.md",
+      "kind": "approved literal",
+      "occurrences": 1,
+      "patternMatches": 1
+    },
+    {
+      "file": "content/script.md",
+      "kind": "approved literal",
+      "occurrences": 2,
+      "patternMatches": 2
+    },
+    {
+      "file": "content/script.md",
+      "kind": "approved literal",
+      "occurrences": 2,
+      "patternMatches": 0
+    },
+    {
+      "file": "content/script.md",
+      "kind": "approved literal",
+      "occurrences": 2,
+      "patternMatches": 0
+    },
+    {
+      "file": "content/script.md",
+      "kind": "approved literal",
+      "occurrences": 2,
+      "patternMatches": 0
+    },
+    {
+      "file": "content/script.md",
+      "kind": "approved literal",
+      "occurrences": 3,
+      "patternMatches": 6
+    },
+    {
+      "file": "content/script.md",
+      "kind": "approved literal",
+      "occurrences": 3,
+      "patternMatches": 0
+    },
+    {
+      "file": "content/script.md",
+      "kind": "approved literal",
+      "occurrences": 2,
+      "patternMatches": 0
+    },
+    {
+      "file": "content/script.md",
+      "kind": "approved literal",
+      "occurrences": 2,
+      "patternMatches": 0
+    },
+    {
+      "file": "content/script.md",
+      "kind": "approved literal",
+      "occurrences": 2,
+      "patternMatches": 0
+    },
+    {
+      "file": "content/script.md",
+      "kind": "approved literal",
+      "occurrences": 1,
+      "patternMatches": 0
+    },
+    {
+      "file": "content/script.md",
+      "kind": "approved literal",
+      "occurrences": 2,
+      "patternMatches": 0
+    },
+    {
+      "file": "content/script.html",
+      "kind": "approved literal",
+      "occurrences": 2,
+      "patternMatches": 4
+    },
+    {
+      "file": "content/script.html",
+      "kind": "approved literal",
+      "occurrences": 1,
+      "patternMatches": 0
+    },
+    {
+      "file": "content/script.html",
+      "kind": "approved literal",
+      "occurrences": 1,
+      "patternMatches": 0
+    },
+    {
+      "file": "content/script.html",
+      "kind": "approved literal",
+      "occurrences": 1,
+      "patternMatches": 0
+    },
+    {
+      "file": "content/script.html",
+      "kind": "approved literal",
+      "occurrences": 2,
+      "patternMatches": 0
+    },
+    {
+      "file": "content/script.html",
+      "kind": "approved literal",
+      "occurrences": 1,
+      "patternMatches": 1
+    },
+    {
+      "file": "content/script.html",
+      "kind": "approved literal",
+      "occurrences": 1,
+      "patternMatches": 1
+    },
+    {
+      "file": "content/script.html",
+      "kind": "approved literal",
+      "occurrences": 2,
+      "patternMatches": 2
+    },
+    {
+      "file": "content/script.html",
+      "kind": "approved literal",
+      "occurrences": 2,
+      "patternMatches": 0
+    },
+    {
+      "file": "content/script.html",
+      "kind": "approved literal",
+      "occurrences": 2,
+      "patternMatches": 0
+    },
+    {
+      "file": "content/script.html",
+      "kind": "approved literal",
+      "occurrences": 2,
+      "patternMatches": 0
+    },
+    {
+      "file": "content/script.html",
+      "kind": "approved literal",
+      "occurrences": 3,
+      "patternMatches": 6
+    },
+    {
+      "file": "content/script.html",
+      "kind": "approved literal",
+      "occurrences": 3,
+      "patternMatches": 0
+    },
+    {
+      "file": "content/script.html",
+      "kind": "approved literal",
+      "occurrences": 2,
+      "patternMatches": 0
+    },
+    {
+      "file": "content/script.html",
+      "kind": "approved literal",
+      "occurrences": 2,
+      "patternMatches": 0
+    },
+    {
+      "file": "content/script.html",
+      "kind": "approved literal",
+      "occurrences": 2,
+      "patternMatches": 0
+    },
+    {
+      "file": "content/script.html",
+      "kind": "approved literal",
+      "occurrences": 1,
+      "patternMatches": 0
+    },
+    {
+      "file": "content/script.html",
+      "kind": "approved literal",
+      "occurrences": 2,
+      "patternMatches": 0
+    },
+    {
+      "file": "content/folders/M1/START-HERE.md",
+      "kind": "approved literal",
+      "occurrences": 1,
+      "patternMatches": 2
+    },
+    {
+      "file": "content/folders/M1/START-HERE.md",
+      "kind": "approved literal",
+      "occurrences": 1,
+      "patternMatches": 1
+    },
+    {
+      "file": "content/folders/M1/START-HERE.md",
+      "kind": "approved literal",
+      "occurrences": 1,
+      "patternMatches": 1
+    },
+    {
+      "file": "content/folders/M1/START-HERE.md",
+      "kind": "approved literal",
+      "occurrences": 1,
+      "patternMatches": 0
+    },
+    {
+      "file": "content/folders/M1/START-HERE.md",
+      "kind": "approved literal",
+      "occurrences": 1,
+      "patternMatches": 0
+    },
+    {
+      "file": "content/folders/M1/START-HERE.md",
+      "kind": "approved literal",
+      "occurrences": 1,
+      "patternMatches": 0
+    },
+    {
+      "file": "content/folders/M1/START-HERE.md",
+      "kind": "approved literal",
+      "occurrences": 1,
+      "patternMatches": 2
+    },
+    {
+      "file": "content/folders/M1/START-HERE.md",
+      "kind": "approved literal",
+      "occurrences": 1,
+      "patternMatches": 0
+    },
+    {
+      "file": "content/folders/M1/START-HERE.md",
+      "kind": "approved literal",
+      "occurrences": 1,
+      "patternMatches": 0
+    },
+    {
+      "file": "content/folders/M1/START-HERE.md",
+      "kind": "approved literal",
+      "occurrences": 1,
+      "patternMatches": 0
+    },
+    {
+      "file": "content/folders/M1/START-HERE.md",
+      "kind": "approved literal",
+      "occurrences": 1,
+      "patternMatches": 0
+    },
+    {
+      "file": "content/folders/M1/START-HERE.md",
+      "kind": "approved literal",
+      "occurrences": 1,
+      "patternMatches": 0
+    },
+    {
+      "file": "content/folders/M1/START-HERE.md",
+      "kind": "approved literal",
+      "occurrences": 1,
+      "patternMatches": 0
+    },
+    {
+      "file": "content/folders/E2/START-HERE.md",
+      "kind": "approved literal",
+      "occurrences": 1,
+      "patternMatches": 2
+    },
+    {
+      "file": "content/folders/E2/START-HERE.md",
+      "kind": "approved literal",
+      "occurrences": 1,
+      "patternMatches": 1
+    },
+    {
+      "file": "content/folders/E2/START-HERE.md",
+      "kind": "approved literal",
+      "occurrences": 1,
+      "patternMatches": 0
+    },
+    {
+      "file": "content/folders/E2/START-HERE.md",
+      "kind": "approved literal",
+      "occurrences": 1,
+      "patternMatches": 0
+    },
+    {
+      "file": "content/folders/E2/START-HERE.md",
+      "kind": "approved literal",
+      "occurrences": 1,
+      "patternMatches": 0
+    },
+    {
+      "file": "content/folders/E2/START-HERE.md",
+      "kind": "approved literal",
+      "occurrences": 1,
+      "patternMatches": 2
+    },
+    {
+      "file": "content/folders/E2/START-HERE.md",
+      "kind": "approved literal",
+      "occurrences": 1,
+      "patternMatches": 0
+    },
+    {
+      "file": "content/folders/E2/START-HERE.md",
+      "kind": "approved literal",
+      "occurrences": 1,
+      "patternMatches": 0
+    },
+    {
+      "file": "content/folders/E2/START-HERE.md",
+      "kind": "approved literal",
+      "occurrences": 1,
+      "patternMatches": 0
+    },
+    {
+      "file": "content/folders/E2/START-HERE.md",
+      "kind": "approved literal",
+      "occurrences": 1,
+      "patternMatches": 0
+    },
+    {
+      "file": "content/folders/E2/START-HERE.md",
+      "kind": "approved literal",
+      "occurrences": 1,
+      "patternMatches": 0
+    },
+    {
+      "file": "content/folders/E2/START-HERE.md",
+      "kind": "approved literal",
+      "occurrences": 1,
+      "patternMatches": 0
+    },
+    {
+      "file": "content/folders/A/START-HERE.md",
+      "kind": "approved literal",
+      "occurrences": 1,
+      "patternMatches": 2
+    },
+    {
+      "file": "content/folders/A/START-HERE.md",
+      "kind": "approved literal",
+      "occurrences": 1,
+      "patternMatches": 0
+    },
+    {
+      "file": "content/folders/A/START-HERE.md",
+      "kind": "approved literal",
+      "occurrences": 1,
+      "patternMatches": 0
+    },
+    {
+      "file": "content/folders/A/START-HERE.md",
+      "kind": "approved literal",
+      "occurrences": 1,
+      "patternMatches": 0
+    },
+    {
+      "file": "content/folders/A/START-HERE.md",
+      "kind": "approved literal",
+      "occurrences": 1,
+      "patternMatches": 0
+    },
+    {
+      "file": "content/folders/A/START-HERE.md",
+      "kind": "approved literal",
+      "occurrences": 1,
+      "patternMatches": 1
+    },
+    {
+      "file": "content/folders/A/START-HERE.md",
+      "kind": "approved literal",
+      "occurrences": 1,
+      "patternMatches": 0
+    },
+    {
+      "file": "content/folders/A/START-HERE.md",
+      "kind": "approved literal",
+      "occurrences": 1,
+      "patternMatches": 0
+    },
+    {
+      "file": "content/folders/A/START-HERE.md",
+      "kind": "approved literal",
+      "occurrences": 1,
+      "patternMatches": 0
+    },
+    {
+      "file": "content/folders/A/START-HERE.md",
+      "kind": "approved literal",
+      "occurrences": 1,
+      "patternMatches": 2
+    },
+    {
+      "file": "content/folders/A/START-HERE.md",
+      "kind": "approved literal",
+      "occurrences": 1,
+      "patternMatches": 0
+    },
+    {
+      "file": "content/folders/A/START-HERE.md",
+      "kind": "approved literal",
+      "occurrences": 1,
+      "patternMatches": 0
+    },
+    {
+      "file": "content/folders/A/START-HERE.md",
+      "kind": "approved literal",
+      "occurrences": 1,
+      "patternMatches": 0
+    },
+    {
+      "file": "content/folders/A/START-HERE.md",
+      "kind": "approved literal",
+      "occurrences": 1,
+      "patternMatches": 0
+    },
+    {
+      "file": "content/folders/A/START-HERE.md",
+      "kind": "approved literal",
+      "occurrences": 1,
+      "patternMatches": 0
+    },
+    {
+      "file": "content/folders/A/START-HERE.md",
+      "kind": "approved literal",
+      "occurrences": 1,
+      "patternMatches": 0
+    },
+    {
+      "file": "content/folders/M2/START-HERE.md",
+      "kind": "approved literal",
+      "occurrences": 1,
+      "patternMatches": 2
+    },
+    {
+      "file": "content/folders/M2/START-HERE.md",
+      "kind": "approved literal",
+      "occurrences": 1,
+      "patternMatches": 1
+    },
+    {
+      "file": "content/folders/M2/START-HERE.md",
+      "kind": "approved literal",
+      "occurrences": 1,
+      "patternMatches": 0
+    },
+    {
+      "file": "content/folders/M2/START-HERE.md",
+      "kind": "approved literal",
+      "occurrences": 1,
+      "patternMatches": 0
+    },
+    {
+      "file": "content/folders/M2/START-HERE.md",
+      "kind": "approved literal",
+      "occurrences": 1,
+      "patternMatches": 0
+    },
+    {
+      "file": "content/folders/M2/START-HERE.md",
+      "kind": "approved literal",
+      "occurrences": 1,
+      "patternMatches": 2
+    },
+    {
+      "file": "content/folders/M2/START-HERE.md",
+      "kind": "approved literal",
+      "occurrences": 1,
+      "patternMatches": 0
+    },
+    {
+      "file": "content/folders/M2/START-HERE.md",
+      "kind": "approved literal",
+      "occurrences": 1,
+      "patternMatches": 0
+    },
+    {
+      "file": "content/folders/M2/START-HERE.md",
+      "kind": "approved literal",
+      "occurrences": 1,
+      "patternMatches": 0
+    },
+    {
+      "file": "content/folders/M2/START-HERE.md",
+      "kind": "approved literal",
+      "occurrences": 1,
+      "patternMatches": 0
+    },
+    {
+      "file": "content/folders/M2/START-HERE.md",
+      "kind": "approved literal",
+      "occurrences": 1,
+      "patternMatches": 0
+    },
+    {
+      "file": "content/folders/M2/START-HERE.md",
+      "kind": "approved literal",
+      "occurrences": 1,
+      "patternMatches": 0
+    },
+    {
+      "file": "content/folders/E1/START-HERE.md",
+      "kind": "approved literal",
+      "occurrences": 1,
+      "patternMatches": 2
+    },
+    {
+      "file": "content/folders/E1/START-HERE.md",
+      "kind": "approved literal",
+      "occurrences": 1,
+      "patternMatches": 1
+    },
+    {
+      "file": "content/folders/E1/START-HERE.md",
+      "kind": "approved literal",
+      "occurrences": 1,
+      "patternMatches": 1
+    },
+    {
+      "file": "content/folders/E1/START-HERE.md",
+      "kind": "approved literal",
+      "occurrences": 1,
+      "patternMatches": 0
+    },
+    {
+      "file": "content/folders/E1/START-HERE.md",
+      "kind": "approved literal",
+      "occurrences": 1,
+      "patternMatches": 0
+    },
+    {
+      "file": "content/folders/E1/START-HERE.md",
+      "kind": "approved literal",
+      "occurrences": 1,
+      "patternMatches": 0
+    },
+    {
+      "file": "content/folders/E1/START-HERE.md",
+      "kind": "approved literal",
+      "occurrences": 1,
+      "patternMatches": 2
+    },
+    {
+      "file": "content/folders/E1/START-HERE.md",
+      "kind": "approved literal",
+      "occurrences": 1,
+      "patternMatches": 0
+    },
+    {
+      "file": "content/folders/E1/START-HERE.md",
+      "kind": "approved literal",
+      "occurrences": 1,
+      "patternMatches": 0
+    },
+    {
+      "file": "content/folders/E1/START-HERE.md",
+      "kind": "approved literal",
+      "occurrences": 1,
+      "patternMatches": 0
+    },
+    {
+      "file": "content/folders/E1/START-HERE.md",
+      "kind": "approved literal",
+      "occurrences": 1,
+      "patternMatches": 0
+    },
+    {
+      "file": "content/folders/E1/START-HERE.md",
+      "kind": "approved literal",
+      "occurrences": 1,
+      "patternMatches": 0
+    },
+    {
+      "file": "content/folders/E1/START-HERE.md",
+      "kind": "approved literal",
+      "occurrences": 1,
+      "patternMatches": 0
+    },
+    {
+      "file": "content/folders/C/START-HERE.md",
+      "kind": "approved literal",
+      "occurrences": 1,
+      "patternMatches": 2
+    },
+    {
+      "file": "content/folders/C/START-HERE.md",
+      "kind": "approved literal",
+      "occurrences": 1,
+      "patternMatches": 1
+    },
+    {
+      "file": "content/folders/C/START-HERE.md",
+      "kind": "approved literal",
+      "occurrences": 1,
+      "patternMatches": 0
+    },
+    {
+      "file": "content/folders/C/START-HERE.md",
+      "kind": "approved literal",
+      "occurrences": 1,
+      "patternMatches": 0
+    },
+    {
+      "file": "content/folders/C/START-HERE.md",
+      "kind": "approved literal",
+      "occurrences": 1,
+      "patternMatches": 0
+    },
+    {
+      "file": "content/folders/C/START-HERE.md",
+      "kind": "approved literal",
+      "occurrences": 1,
+      "patternMatches": 2
+    },
+    {
+      "file": "content/folders/C/START-HERE.md",
+      "kind": "approved literal",
+      "occurrences": 1,
+      "patternMatches": 0
+    },
+    {
+      "file": "content/folders/C/START-HERE.md",
+      "kind": "approved literal",
+      "occurrences": 1,
+      "patternMatches": 0
+    },
+    {
+      "file": "content/folders/C/START-HERE.md",
+      "kind": "approved literal",
+      "occurrences": 1,
+      "patternMatches": 0
+    },
+    {
+      "file": "content/folders/C/START-HERE.md",
+      "kind": "approved literal",
+      "occurrences": 1,
+      "patternMatches": 0
+    },
+    {
+      "file": "content/folders/C/START-HERE.md",
+      "kind": "approved literal",
+      "occurrences": 1,
+      "patternMatches": 0
+    },
+    {
+      "file": "content/folders/C/START-HERE.md",
+      "kind": "approved literal",
+      "occurrences": 1,
+      "patternMatches": 0
+    },
+    {
+      "file": "content/folders/B/START-HERE.md",
+      "kind": "approved literal",
+      "occurrences": 1,
+      "patternMatches": 2
+    },
+    {
+      "file": "content/folders/B/START-HERE.md",
+      "kind": "approved literal",
+      "occurrences": 1,
+      "patternMatches": 1
+    },
+    {
+      "file": "content/folders/B/START-HERE.md",
+      "kind": "approved literal",
+      "occurrences": 1,
+      "patternMatches": 0
+    },
+    {
+      "file": "content/folders/B/START-HERE.md",
+      "kind": "approved literal",
+      "occurrences": 1,
+      "patternMatches": 0
+    },
+    {
+      "file": "content/folders/B/START-HERE.md",
+      "kind": "approved literal",
+      "occurrences": 1,
+      "patternMatches": 0
+    },
+    {
+      "file": "content/folders/B/START-HERE.md",
+      "kind": "approved literal",
+      "occurrences": 1,
+      "patternMatches": 2
+    },
+    {
+      "file": "content/folders/B/START-HERE.md",
+      "kind": "approved literal",
+      "occurrences": 1,
+      "patternMatches": 0
+    },
+    {
+      "file": "content/folders/B/START-HERE.md",
+      "kind": "approved literal",
+      "occurrences": 1,
+      "patternMatches": 0
+    },
+    {
+      "file": "content/folders/B/START-HERE.md",
+      "kind": "approved literal",
+      "occurrences": 1,
+      "patternMatches": 0
+    },
+    {
+      "file": "content/folders/B/START-HERE.md",
+      "kind": "approved literal",
+      "occurrences": 1,
+      "patternMatches": 0
+    },
+    {
+      "file": "content/folders/B/START-HERE.md",
+      "kind": "approved literal",
+      "occurrences": 1,
+      "patternMatches": 0
+    },
+    {
+      "file": "content/folders/B/START-HERE.md",
+      "kind": "approved literal",
+      "occurrences": 1,
+      "patternMatches": 0
+    },
+    {
+      "file": "content/folders/E1/inputs/teacher-brief.md",
+      "kind": "unchanged source brief",
+      "occurrences": 1,
+      "patternMatches": 0
+    },
+    {
+      "file": "content/folders/M1/inputs/brief.md",
+      "kind": "unchanged source brief",
+      "occurrences": 1,
+      "patternMatches": 1
+    }
+  ],
+  "manualReviewRequired": [
+    "decorative three-part lists",
+    "unhelpful metaphor",
+    "excess bold",
+    "conclusion and concrete artifact first"
+  ],
+  "ok": true
+}

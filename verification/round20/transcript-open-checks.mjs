@@ -168,7 +168,7 @@ export async function runTranscriptChecks(context){
    for(const p of [host,student]){await viewport(p,width,height);await media(p,theme,'reduce');}
    await foreground(host);const presenting=await host.evaluate(()=>document.body.classList.contains('presenting'));
    if(presenting!==(role==='presentation'))await host.click('#presentation');
-   for(const [index,id] of [[23,'practice1'],[31,'practice3b']]){
+   for(const [index,id] of [[2,'practice3b']]){
     const detail={...config,slide:index+1,id},record={...detail,mode:'reduce'};report.transcripts.push(record);
     await move(index);await openDemo(host);record.handoff=await waitSharedSurface(page,index,detail);await foreground(page);await stable(page);
     const initial=await page.evaluate(transcriptSnapshot);
@@ -223,8 +223,8 @@ export async function runTranscriptChecks(context){
   await foreground(host);if(await host.evaluate(()=>document.body.classList.contains('presenting'))!==originalPresentation)await host.click('#presentation');
  }
  const added=report.transcripts.slice(firstRecord);
- report.transcriptSummary={mode:fullMatrix?'full':'targeted',configurations:configs.length,cases:added.length,expectedCases:configs.length*2,contentBlocks:added.reduce((n,r)=>n+(r.contentTypography?.length||0),0),rangeFragments:added.reduce((n,r)=>n+(r.reachability?.fragments||0),0),checksAdded:(report.checks?.length||0)-startChecks};
- check('transcript matrix covers both authored demos for every requested configuration',added.length===configs.length*2&&configs.every(c=>[24,32].every(slide=>added.some(r=>r.slide===slide&&r.role===c.role&&r.width===c.width&&r.height===c.height&&r.theme===c.theme))),report.transcriptSummary);
+ report.transcriptSummary={mode:fullMatrix?'full':'targeted',configurations:configs.length,cases:added.length,expectedCases:configs.length,contentBlocks:added.reduce((n,r)=>n+(r.contentTypography?.length||0),0),rangeFragments:added.reduce((n,r)=>n+(r.reachability?.fragments||0),0),checksAdded:(report.checks?.length||0)-startChecks};
+ check('transcript matrix covers the authored demo for every requested configuration',added.length===configs.length&&configs.every(c=>[3].every(slide=>added.some(r=>r.slide===slide&&r.role===c.role&&r.width===c.width&&r.height===c.height&&r.theme===c.theme))),report.transcriptSummary);
  report.transcriptSummary.checksAdded=(report.checks?.length||0)-startChecks;
  if(context.save)await context.save();return report.transcriptSummary;
 }

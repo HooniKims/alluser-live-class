@@ -12,7 +12,7 @@ export function firstScreenAudit({slide,role,width,height}={}){
  const plain=r=>({left:r.left,top:r.top,right:r.right,bottom:r.bottom,width:r.width,height:r.height});
  const textRects=el=>{const range=document.createRange();range.selectNodeContents(el);return [...range.getClientRects()].filter(r=>r.width>.5&&r.height>.5);};
  if(Math.abs(viewport.scrollTop)>1)failures.push({kind:'initial-scroll-position',scrollTop:viewport.scrollTop});
- const practice=[21,25,27,30,33].includes(slide),metrics={scrollHeight:viewport.scrollHeight,clientHeight:viewport.clientHeight,scrollTop:viewport.scrollTop,view};
+ const practice=!!root.querySelector('.practice-card'),metrics={scrollHeight:viewport.scrollHeight,clientHeight:viewport.clientHeight,scrollTop:viewport.scrollTop,view};
  if(!practice){
   if(viewport.scrollHeight>viewport.clientHeight+1)failures.push({kind:'explanation-needs-scroll',...metrics});
   return {applies:true,practice:false,failures,...metrics};
@@ -20,7 +20,7 @@ export function firstScreenAudit({slide,role,width,height}={}){
  const card=[...root.querySelectorAll('.practice-card')].find(visible);
  if(!card)return {applies:true,practice:true,failures:[...failures,{kind:'missing-visible-practice-card'}],...metrics};
  const summary=card.querySelector('.practice-summary[data-practice-brief]');let instructionRects=[],buttons=[],goal=null;
- if([21,33].includes(slide)){
+ if(summary){
   const items=summary?[...summary.querySelectorAll('.brief-list li')]:[];
   if(!visible(summary)||items.length<3||items.length>5)failures.push({kind:'short-instructions-missing',items:items.length});
   const goalElement=summary?.querySelector('.practice-goal'),goalRects=goalElement?textRects(goalElement):[];
@@ -31,7 +31,10 @@ export function firstScreenAudit({slide,role,width,height}={}){
   instructionRects=items.flatMap(textRects);
   if(!instructionRects.length||instructionRects.some(r=>!inside(r)))failures.push({kind:'short-instructions-outside-first-screen',rects:instructionRects.map(plain)});
   buttons=summary?[...summary.querySelectorAll('.brief-copy[data-prompt-index]')]:[];
-  const expected=slide===21?1:3;if(buttons.length!==expected)failures.push({kind:'missing-stage-copy-buttons',expected,actual:buttons.length});
+  const expected=2;if(buttons.length!==expected)failures.push({kind:'missing-stage-copy-buttons',expected,actual:buttons.length});
+ }else if(card.dataset.practiceId==='setup'){
+  const steps=card.querySelector('.practice-steps'),folder=card.querySelector('.folder-card summary');
+  if(!visible(steps)||!visible(folder)||!inside(folder.getBoundingClientRect()))failures.push({kind:'setup-folder-action-outside-first-screen'});
  }else{
   const prompt=[...card.querySelectorAll('.practice-copy .prompt-card')].find(visible),code=prompt?.querySelector('pre code,pre');
   const rects=code?textRects(code):[];instructionRects=rects.slice(0,1);
@@ -63,10 +66,10 @@ export async function runFirstScreenControls({student,move,viewport,media,foregr
  let overflow;
  try{overflow={...await student.evaluate(firstScreenAudit,{slide:1,role:'student',width:1366,height:768}),fixture:overflowFixture};check('first-screen negative control rejects scrollable explanation',overflowFixture.height>=3999&&overflow.scrollHeight>overflow.clientHeight+1&&overflow.failures.some(x=>x.kind==='explanation-needs-scroll'),{fixture:overflowFixture,scrollHeight:overflow.scrollHeight,clientHeight:overflow.clientHeight});}
  finally{await student.evaluate(()=>document.querySelector('#ego-first-screen-control')?.remove());}
- await move(20);await stable(student);
+ await move(18);await stable(student);
  const saved=await student.evaluate(()=>[...document.querySelectorAll('.practice-card .brief-copy')].map((el,index)=>{const before={index,value:el.style.getPropertyValue('transform'),priority:el.style.getPropertyPriority('transform')};el.style.setProperty('transform','translateY(2000px)','important');return before;}));
  let buttons;
- try{buttons=await student.evaluate(firstScreenAudit,{slide:21,role:'student',width:1366,height:768});check('first-screen negative control rejects displaced copy buttons',saved.length>0&&buttons.failures.some(x=>x.kind==='copy-button-outside-first-screen-or-covered'));}
+ try{buttons=await student.evaluate(firstScreenAudit,{slide:19,role:'student',width:1366,height:768});check('first-screen negative control rejects displaced copy buttons',saved.length>0&&buttons.failures.some(x=>x.kind==='copy-button-outside-first-screen-or-covered'));}
  finally{await student.evaluate(saved=>{const elements=[...document.querySelectorAll('.practice-card .brief-copy')];for(const before of saved){if(before.value)elements[before.index].style.setProperty('transform',before.value,before.priority);else elements[before.index].style.removeProperty('transform');}},saved);await stable(student);}
  report.firstScreenControls={overflow,buttons};
 }

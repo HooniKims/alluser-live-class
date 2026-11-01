@@ -1,6 +1,6 @@
 import {wowFrameGeometry} from './wow-geometry.mjs';
-const memes=[[6,'compare'],[12,'autonomy'],[14,'sort'],[19,'watch'],[20,'rules'],[26,'findings'],[29,'skill'],[31,'revision']];
-const wowScenes=[[1,'hero'],[5,'secretary'],[9,'anatomy'],[24,'assembly'],[32,'reuse'],[36,'journey'],[37,'finale']];
+const memes=[[7,'watch'],[13,'revision'],[15,'skill']];
+const wowScenes=[[1,'hero'],[4,'secretary'],[3,'reuse']];
 const defaultConfigurations=[...[ [1366,768],[760,860],[390,844] ].flatMap(([width,height])=>['light','dark'].flatMap(theme=>['host','student','presentation'].map(role=>({width,height,theme,role})))),...['light','dark'].map(theme=>({width:1920,height:1080,theme,role:'presentation'}))];
 const defectCount=a=>a.failures.length+a.clipped.length+a.imageErrors.length+(a.occluded?.length||0)+a.contrast.filter(x=>!x.gradient).length;
 const failureCount=a=>Array.isArray(a)?a.length:Array.isArray(a?.failures)?a.failures.length:1;
@@ -213,7 +213,7 @@ export async function runWowCaptures(context){
    }
    const record={...config,slide,id,phase:'wow final'};
    report.wowLayouts.push({...record,attempts,...await auditVisualState(context,page,record,step)});
-   if([24,32].includes(slide)){
+   if([3].includes(slide)){
     await step(()=>page.click('.wow-open-demo'));
     await step(()=>page.waitForFunction(()=>document.querySelector('.demo-player')?.checkVisibility({checkOpacity:true,checkVisibilityCSS:true}),undefined,{timeout:Math.max(1,deadline-Date.now())}));
     check('wow scene opens the legacy demo with a real button',true,{slide,id});
@@ -232,7 +232,7 @@ export async function runWowCaptures(context){
  const geometryControl=await page.evaluate(wowFrameGeometry,{id:'finale',negativeControl:true});
  report.wowGeometryControl=geometryControl;
  check('wow geometry detects faded text outside a scrollable viewport',geometryControl.geometry?.failures.some(item=>item.kind==='wow-text-outside-first-screen'&&item.element==='ego-wow-geometry-control'&&item.opacity>0&&item.opacity<1),geometryControl);
- check('seven wow scenes retain three phase JPEGs each',report.wowCaptures.length===21&&new Set(report.wowCaptures.map(frame=>frame.file)).size===21,{frames:report.wowCaptures.length,files:report.wowCaptures.map(frame=>frame.file)});
+ check('three retained wow scenes retain three phase JPEGs each',report.wowCaptures.length===9&&new Set(report.wowCaptures.map(frame=>frame.file)).size===9,{frames:report.wowCaptures.length,files:report.wowCaptures.map(frame=>frame.file)});
 }
 
 export async function runVisualScenes(context){await runMemeStates(context);await runWowCaptures(context);}

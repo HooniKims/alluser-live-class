@@ -27,6 +27,7 @@ export const folders = {
       "next-meeting.txt",
       "outputs/README.txt",
       "reference/AGENTS-example.txt",
+      "reference/RESULT-example.md",
       "reference/SKILL-example.txt",
       "timing.csv"
     ]
@@ -65,6 +66,7 @@ export const folders = {
       "next-brief.txt",
       "outputs/README.txt",
       "reference/AGENTS-example.txt",
+      "reference/RESULT-example.md",
       "reference/SKILL-example.txt",
       "timing.csv"
     ]
@@ -91,6 +93,7 @@ export const folders = {
       "next-brief.txt",
       "outputs/README.txt",
       "reference/AGENTS-example.txt",
+      "reference/RESULT-example.md",
       "reference/SKILL-example.txt",
       "timing.csv"
     ]

@@ -115,7 +115,7 @@ export async function run({root,dir,space,iteration}){
   await host.click('#next');await student.waitForFunction(()=>document.querySelector('#slide-counter')?.textContent.startsWith('02 /'));check('UI navigation synchronizes',true);
   await student.click('#check-done');await host.waitForFunction(()=>Number(document.querySelector('#done-count')?.textContent)===1);check('UI check-in synchronizes',true);
   await student.reload();await student.waitForFunction(()=>document.querySelector('#connection')?.textContent==='연결됨');check('participant reconnect preserves class and check-in',await student.evaluate(()=>document.querySelector('#check-done').getAttribute('aria-pressed')==='true'));
-  const total=await host.evaluate(()=>Number(document.querySelector('#slide-counter').textContent.split('/')[1]));check('lecture has 37 slides',total===37,{total});
+  const total=await host.evaluate(()=>Number(document.querySelector('#slide-counter').textContent.split('/')[1]));check('lecture has 25 slides',total===25,{total});
   // Required viewport heights are part of the matrix. Preserve all 18 prior
   // role/theme combinations and add both full-HD presentation themes.
   for(const config of configurations){
@@ -164,7 +164,7 @@ export async function run({root,dir,space,iteration}){
   const negative=await host.evaluate(layoutAudit);check('negative control detects clipped text',negative.clipped.some(x=>x.text.includes('NEGATIVE CONTROL')));await host.evaluate(()=>document.querySelector('#ego-clipping-control').remove());
   // Personal track state: choose, enter a note, switch, reload, then inspect
   // actual outgoing socket payloads. No memo text is written to the manifest.
-  await foreground(student);await viewport(student,1366);await move(32);await stable(student);console.log(await student.snapshot());
+  await foreground(student);await viewport(student,1366);await move(18);await stable(student);console.log(await student.snapshot());
   const memo='EGO_PRIVATE_NOTE_'+iteration;
   await student.evaluate(()=>{window.__egoOutbound=[];window.__egoHttp=[];const original=window.fetch;window.fetch=function(url,options){window.__egoHttp.push(String(url)+' '+String(options?.body||''));return original.apply(this,arguments);};});
   await student.click('[data-track-choice="elementary"]');
@@ -179,8 +179,7 @@ export async function run({root,dir,space,iteration}){
   check('reload restores selected track and memo',await student.evaluate(value=>document.querySelector('[data-track-choice="elementary"]').getAttribute('aria-pressed')==='true'&&document.querySelector('[data-track-memo="E1"]').value===value,memo));
   // The real download control must dispatch a browser download, not just expose
   // a URL whose bytes can be fetched by an automated client.
-  await move(24);await stable(student);
-  await student.click('.practice-tabs button >> nth=0');
+  await move(8);await stable(student);
   await student.click('[data-practice-id="A"] .practice-sections button >> nth=1');
   console.log(await student.snapshot());
   if(!await student.evaluate(()=>document.querySelector('[data-practice-id="A"] .folder-card').open))await student.click('[data-practice-id="A"] .folder-card summary');
@@ -205,7 +204,7 @@ export async function run({root,dir,space,iteration}){
    const {width,height,theme,role}=config;
    for(const p of [host,student]){await viewport(p,width,height);await media(p,theme,'no-preference');}
    const page=role==='student'?student:host;await foreground(page);if(role==='presentation')await host.click('#presentation');
-   for(const [index,id] of [[23,'practice1'],[31,'practice3b']]){
+   for(const [index,id] of [[2,'practice3b']]){
     await move(index);await openDemo(page);await stable(page,{entry:true});
     const points=await page.evaluate(async()=>{const {demoDurations}=await import('/block-data.js'),data=JSON.parse(document.querySelector('.demo-player').dataset.demo),durations=demoDurations(data),mode3=data.fields.id[0]==='practice3b',stages=mode3?['open','folder','skill','type','log','result']:['open','folder','instruction','type','send','log','result'];let start=0;return stages.flatMap((stage,i)=>{const values=['folder','skill'].includes(stage)?[2.7,5.5]:stage==='send'?[2.7]:mode3&&stage==='type'?[7.3]:[];const points=values.filter(t=>t<durations[i]).map(t=>({stage,position:start+t}));start+=durations[i];return points;});});
     for(const speed of [1,2])for(const point of points){
@@ -234,10 +233,10 @@ export async function run({root,dir,space,iteration}){
   await runMeasurementControls(context);await save();
   await runInteractions(context);await save();
   // Exercise actual replay, speed and next/previous controls.
-  await foreground(host);await viewport(host,1366);await media(host,'light','no-preference');await move(24);await host.click('.open-demo');await host.waitForSelector('.demo-modal .demo-player',{state:'visible'});await host.click('.demo-modal [data-demo-action="speed"]');check('replay speed control',await host.evaluate(()=>document.querySelector('.demo-modal [data-demo-action="speed"]').textContent==='2×'));
+  await foreground(host);await viewport(host,1366);await media(host,'light','no-preference');await move(16);await host.click('.open-demo');await host.waitForSelector('.demo-modal .demo-player',{state:'visible'});await host.click('.demo-modal [data-demo-action="speed"]');check('replay speed control',await host.evaluate(()=>document.querySelector('.demo-modal [data-demo-action="speed"]').textContent==='2×'));
   await host.click('.demo-modal [data-demo-action="next"]');check('replay next shot',await host.evaluate(()=>Number(document.querySelector('.demo-modal .demo-player').dataset.shot)>0));await host.click('.demo-modal [data-demo-action="previous"]');check('replay previous shot',await host.evaluate(()=>document.querySelector('.demo-modal .demo-player').dataset.shot==='0'));await host.keyboard.press('Escape');
-  await foreground(host);await move(4);await media(host,'dark','reduce');await stable(host);check('reduced motion shows final scene',await host.evaluate(()=>document.querySelector('.scene-secretary')?.dataset.playing==='final'));
-  await move(23);await openDemo(host);await stable(host);check('reduced motion shows complete demo',await host.evaluate(()=>{const p=document.querySelector('.demo-player');return p.dataset.playing==='false'&&Number(p.dataset.position)===Number(p.dataset.duration);}));
+  await foreground(host);await move(3);await media(host,'dark','reduce');await stable(host);check('reduced motion shows final scene',await host.evaluate(()=>document.querySelector('.scene-secretary')?.dataset.playing==='final'));
+  await move(2);await openDemo(host);await stable(host);check('reduced motion shows complete demo',await host.evaluate(()=>{const p=document.querySelector('.demo-player');return p.dataset.playing==='false'&&Number(p.dataset.position)===Number(p.dataset.duration);}));
   // Reduced motion remains a static reading mode even after user controls.
   // Observe positions at two real times at least 30 ms apart; a fleeting stopped state cannot pass.
   const reducedState=async()=>host.evaluate(async()=>{
@@ -246,7 +245,7 @@ export async function run({root,dir,space,iteration}){
    const observedAt=performance.now();await new Promise(r=>setTimeout(r,32));
    return {observationMs:performance.now()-observedAt,before,beforePlaying,beforePulse,position:Number(p.dataset.position),duration:Number(p.dataset.duration),shot:Number(p.dataset.shot),playing:p.dataset.playing,pulse:Number(getComputedStyle(p.querySelector('.demo-cursor circle')).opacity),speedDisabled:p.querySelector('[data-demo-action="speed"]').disabled};
   });
-  for(const [index,id] of [[23,'practice1'],[31,'practice3b']]){
+  for(const [index,id] of [[2,'practice3b']]){
    await move(index);await openDemo(host);await stable(host);
    const durations=await host.evaluate(async()=>{const {demoDurations}=await import('/block-data.js');return demoDurations(JSON.parse(document.querySelector('.demo-player').dataset.demo));});
    const endAt=shot=>durations.slice(0,shot+1).reduce((sum,value)=>sum+value,0);
@@ -275,7 +274,7 @@ export async function run({root,dir,space,iteration}){
    execFileSync('python3',[join(root,'tests/ego/contact.py'),dir],{stdio:'inherit'});
    for(const x of sources)await rm(join(dir,x.file));await rm(join(dir,'contact-input.json'));
    report.contacts=['participant-1366x768','presentation-1920x1080'].map(group=>({file:`contact-${group}.jpg`,group,slides:sources.filter(x=>x.group===group).length,...(group.startsWith('participant')?{role:'student',width:1366,height:768}:{role:'presentation',width:1920,height:1080}),theme:'light'}));
-   for(const contact of report.contacts)check('required contact sheet covers all 37 slides',contact.slides===37,contact);
+   for(const contact of report.contacts)check('required contact sheet covers all 25 slides',contact.slides===25,contact);
    report.screens=report.screens.filter(x=>x.kind!=='contact-source');
   }
   report.summary={nativeVisibilityControlChecks:report.nativeVisibilityControls?.checks||0,sharedDemoSurfaceCases:report.sharedDemoViews?.length||0,sharedDemoMotionCases:report.sharedDemoMotion?.length||0,sharedDemoMessageSegments:report.sharedDemoMessages?.length||0,coverImageAreaCases:report.coverAreas?.length||0,coverLayoutCases:report.coverLayouts?.length||0,coverReducedReplayCases:report.coverReducedReplay?.length||0,coverNormalReplayCases:report.coverNormalReplay?.length||0,firstScreenCases:report.firstScreens.length,memeStateCases:report.memeLayouts?.length||0,wowCaptureCases:report.wowCaptures?.length||0,wowLayoutCases:report.wowLayouts?.length||0,practiceCopyCases:report.practiceCopies?.length||0,layoutCases:report.layouts.length,practicePanelCases:report.practiceLayouts.length,cursorCases:report.cursors.length,midpointCases:report.midpoints.length,interactionCases:report.interactions?.length||0,modalCases:report.modalLayouts?.length||0,shellCases:report.shellLayouts?.length||0,activeStateCases:report.activeLayouts?.length||0,colorControlChecks:report.colorControls?.checks||0,colorFixtureCases:report.colorControls?.computed.length||0,scrollCases:report.scrolls.length,checks:report.checks.length,failures:report.failures.length};await save();console.log(report.summary);

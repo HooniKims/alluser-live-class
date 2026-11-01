@@ -1,5 +1,5 @@
 // Preserve authored text; repeated fields (shot, item, q) stay in source order.
-export const sceneKinds = ['assembly','reuse','journey','finale','secretary','team','results','revision','worksheet','everyday','personalize','hero','chapter','compare','define','evolution','anatomy','agentlog','autonomy','flip','sort','usecases','formula','decide','watch','rules','download','findings','skill','mywork','flow','demo','windows','break'];
+export const sceneKinds = ['taskpick','efficiency','route','road','desk','aha','verify','complete','assembly','reuse','journey','finale','secretary','team','results','revision','worksheet','everyday','personalize','hero','chapter','compare','define','evolution','anatomy','agentlog','autonomy','flip','sort','usecases','formula','decide','watch','rules','download','findings','skill','mywork','flow','demo','windows','break'];
 export function parseBlock(body) {
   const fields = Object.create(null), rows = [], lines = [];
   let fenced = false;

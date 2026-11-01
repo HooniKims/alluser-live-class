@@ -22,7 +22,7 @@ export async function runMidpoints({host,student,move,control,viewport,media,for
    for(const page of [host,student]){await viewport(page,width,height);await media(page,theme,'no-preference');}
    const page=role==='student'?student:host;
    await foreground(page);await presentation(role==='presentation');
-   for(const [index,id] of [[23,'practice1'],[31,'practice3b']]){
+   for(const [index,id] of [[2,'practice3b']]){
     await move(index);await openDemo(page);await stable(page,{entry:true});
     const points=await page.evaluate(async()=>{
      const {demoDurations}=await import('/block-data.js'),data=JSON.parse(document.querySelector('.demo-player').dataset.demo),durations=demoDurations(data);
@@ -50,9 +50,9 @@ export async function runMidpoints({host,student,move,control,viewport,media,for
  for(const config of [{role:'host',width:1366,theme:'light'},{role:'student',width:390,theme:'dark'}]){
   const {role,width,theme}=config,page=role==='host'?host:student;
   await foreground(page);await presentation(false);await viewport(page,width);await media(page,theme,'no-preference');
-  await move(24);await stable(page,{entry:true});
+  await move(16);await stable(page,{entry:true});
   if(await page.evaluate(()=>!!document.querySelector('.practice-tabs')))await page.click('.practice-tabs button >> nth=0');
-  await page.click('[data-practice-id="A"] .open-demo');
+  await page.click('[data-practice-id="reuse"] .open-demo');
   await page.waitForSelector('.demo-modal .demo-player',{state:'visible'});
   if(await page.evaluate(()=>document.querySelector('.demo-modal .demo-player').dataset.playing==='true'))await page.click('.demo-modal [data-demo-action="play"]');
   await page.waitForFunction(()=>document.querySelector('.demo-modal .demo-player')?.dataset.playing==='false');
@@ -67,7 +67,7 @@ export async function runMidpoints({host,student,move,control,viewport,media,for
   await page.waitForFunction(()=>document.querySelector('.demo-modal .demo-player')?.dataset.stage==='folder'&&document.querySelector('.demo-modal .demo-player').dataset.playing==='false');
   for(const resized of [false,true]){
    const actualWidth=width+(resized?13:0);if(resized)await viewport(page,actualWidth);
-   const context={...config,width:actualWidth,resized,slide:25,id:'practice1',stage:'folder',surface:'replay modal'};
+   const context={...config,width:actualWidth,resized,slide:17,id:'practice3b',stage:'folder',surface:'replay modal'};
    await stable(page);
    const cursor=await page.evaluate(cursorAudit),geometry=await page.evaluate(()=>{
     const player=document.querySelector('.demo-modal .demo-player'),view=player.querySelector('.demo-viewport'),camera=player.querySelector('.demo-camera'),svg=player.querySelector('.demo-cursor');
